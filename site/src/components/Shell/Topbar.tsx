@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Moon, Search, Sun, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { BounceMark } from "@/components/Shell/BounceMark";
 
 type Theme = "light" | "dark";
 
@@ -89,8 +90,12 @@ export function Topbar() {
 
   return (
     <header className="topbar topbar-slim" ref={headerRef}>
-      <Link href="/" className="topbar-wordmark">
-        bigbounce
+      {/* Mark + wordmark. The mark is the lab's favicon drawing in currentColor
+          (BounceMark.tsx); it inherits --ink from .topbar-wordmark so it and
+          the word are always the same colour, in both themes. */}
+      <Link href="/" className="topbar-wordmark" aria-label="bigbounce — home">
+        <BounceMark size={20} />
+        <span>bigbounce</span>
       </Link>
       <nav className="topbar-nav" aria-label="Primary">
         {NAV_ITEMS.map((item) => {

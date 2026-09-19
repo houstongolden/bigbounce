@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Band, PageHeader, StatRow, EvidenceChip, RowList } from "@/components/primitives";
 import { MathText } from "@/components/MathText";
+import { BounceMark } from "@/components/Shell/BounceMark";
 import { tracks } from "@/data/tracks";
 import { getPaperBySlug } from "@/data/papers";
 import { getLivePapers, displayVersion } from "@/lib/livePapers";
@@ -52,8 +53,11 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* 1 — Hero */}
-      <Band tone="base" width="content">
+      {/* 1 — Hero. The one grained band on the page, on the lab's own field
+          (the bounce: dark disc opening into light), with the restored mark
+          above the eyebrow at plate scale. Copy and links unchanged. */}
+      <Band tone="base" width="content" className="grained fill-bounce">
+        <BounceMark size={56} className="hero-mark" title="BigBounce" />
         <p className="eyebrow">Spin-torsion cosmology · reproducible lab</p>
         <h1 style={{ fontFamily: "var(--font-mono-stack)", fontSize: 44, fontWeight: 600, lineHeight: 1.1, letterSpacing: "-0.02em", margin: "8px 0 12px", maxWidth: "16ch" }}>
           Was the Big Bang the beginning?

@@ -3822,3 +3822,61 @@ code {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Expedition layer (2026-09-19) — additive; nothing above changes.
+
+   Shared with hubify.com (design-system.css v3.3) so the two properties
+   read as one hand: the same grain, the same kind of gradient field, the
+   same mark treatment. Every value here resolves to a token already
+   defined in this file; there is no new colour.
+
+   The mark is back. `.topbar-wordmark` now carries the BounceMark
+   component beside the word (Shell/BounceMark.tsx — the favicon's own
+   geometry in currentColor). The 2026-09-08 pass replaced it and the revert
+   dropped it; the captain asked for the original.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+.topbar-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* ── Grain ─────────────────────────────────────────────────────────────
+   feTurbulence on a pseudo-element, soft-light blend: it textures paper and
+   dark from one rule, weighs nothing, and never intercepts a click. Used on
+   the homepage hero band only — grain on every band is wallpaper. */
+:root { --grain: 0.5; }
+[data-theme="dark"] { --grain: 0.42; }
+.grained { position: relative; isolation: isolate; }
+.grained::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--grain);
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
+  background-size: 220px 220px;
+}
+.grained > * { position: relative; z-index: 2; }
+
+/* ── The bounce field ───────────────────────────────────────────────────
+   The lab's mark as a background: a dark disc on the left that opens into
+   accent light on the right. Radials over the page ground, so it re-tints
+   itself per theme with no dark-specific rule. */
+.fill-bounce {
+  background:
+    radial-gradient(38% 60% at 12% 50%, color-mix(in srgb, var(--ink) 30%, transparent) 0%, transparent 70%),
+    radial-gradient(70% 90% at 86% 38%, color-mix(in srgb, var(--accent) 22%, transparent) 0%, transparent 65%),
+    var(--bg);
+}
+
+/* Hero mark: the drawing at plate scale, in ink, sitting above the eyebrow.
+   Sized in em so it tracks the type if the hero ever rescales. */
+.hero-mark {
+  color: var(--ink);
+  margin-bottom: 18px;
+}
