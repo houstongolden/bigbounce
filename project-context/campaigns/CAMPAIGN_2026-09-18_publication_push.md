@@ -588,3 +588,4 @@ Campaign closes when every A-criterion has its evidence line in the log, origin/
 - 2026-09-22 15:09 PT · LM-monitor · HEARTBEAT · disk_free=7G · lanes_alive=none · opus_lanes=0 · lease=skipped(director gone; lease commits were flooding origin) · ALERT-DISK 7G free · reclaim: reclaimed_mb=0
 - 2026-09-22 15:24 PT · LM-monitor · HEARTBEAT · disk_free=7G · lanes_alive=none · opus_lanes=0 · lease=skipped(director gone; lease commits were flooding origin) · ALERT-DISK 7G free · reclaim: reclaimed_mb=0
 - 2026-09-22 15:39 PT · LM-monitor · HEARTBEAT · disk_free=7G · lanes_alive=none · opus_lanes=0 · lease=skipped(director gone; lease commits were flooding origin) · ALERT-DISK 7G free · reclaim: reclaimed_mb=0
+- 2026-09-22 15:54 PT · LM-monitor · HEARTBEAT · disk_free=7G · lanes_alive=none · opus_lanes=0 · lease=skipped(director gone; lease commits were flooding origin) · ALERT-DISK 7G free · reclaim: reclaimed_mb=0
