@@ -1,229 +1,222 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { Band, PageHeader, StatRow, EvidenceChip, RowList } from "@/components/primitives";
-import { MathText } from "@/components/MathText";
-import { tracks } from "@/data/tracks";
-import { getPaperBySlug } from "@/data/papers";
-import { getLivePapers, displayVersion } from "@/lib/livePapers";
-import { getRecentActivity } from "@/lib/liveActivity";
-import { reproPrograms, reproExperiments } from "@/data/repro";
+import { works, activeWorks, programSummary, ROLE_LABEL } from "@/data/lineup";
+import { ScrollFx } from "@/components/bb/ScrollFx";
+import { FnlExplorer } from "@/components/bb/FnlExplorer";
+import { BounceSim } from "@/components/bb/BounceSim";
 
-// ──────────────────────────────────────────────────────────────────────
-// Homepage — REDESIGN_SPEC.md §3.1. Full-width bands, no cards. Readiness
-// and version numbers come ONLY from lib/livePapers.ts (Convex-first);
-// this file never re-types a readiness percentage.
-// ──────────────────────────────────────────────────────────────────────
+export const metadata: Metadata = {
+  title: { absolute: "BigBounce — Did the universe bounce?" },
+  description:
+    "An open, agent-run research lab testing whether the universe contracted and bounced before the Big Bang. Real papers, real data, and an honest account of what is and is not known.",
+  alternates: { types: { "text/markdown": "/index.md", "text/plain": "/llms.txt" } },
+};
 
-const NULLS = [
-  {
-    label: "Pulsar timing (nHz background)",
-    detail: "14.3 dex below the NANOGrav 15-yr signal",
-    href: "https://github.com/Hubify-Projects/bigbounce/tree/main/research/track_a3_multichannel",
-  },
-  {
-    label: "Primordial black holes",
-    detail: "f_PBH = 0, 7.0 dex short of a detectable population",
-    href: "https://github.com/Hubify-Projects/bigbounce/tree/main/research/track_a3_multichannel",
-  },
-  {
-    label: "High-z PNG / early-SMBH seeds",
-    detail: "FIRAS excludes the amplitude by roughly 1.8e3×",
-    href: "https://github.com/Hubify-Projects/bigbounce/tree/main/research/track_a3_multichannel",
-  },
-  {
-    label: "Chiral gravitational waves (LISA band)",
-    detail: "no parity-odd operator exists in minimal ECH; Δ_h ≤ 6e−13",
-    href: "https://github.com/Hubify-Projects/bigbounce/tree/main/research/chiral_gw_gate",
-  },
-];
+const HERO_LINES = ["Did the universe", "begin with a bang,", "or shrink first", "and bounce back?"];
 
-export default async function HomePage() {
-  const live = await getLivePapers();
-  const liveBySlug = new Map(live.map((p) => [p.slug, p]));
-
-  const runnableCount = reproExperiments.filter((e) => e.status === "runnable-now").length;
-  const totalCostUsd = reproExperiments.reduce(
-    (acc, e) => acc + (e.reproduction?.est_cost_usd ?? 0),
-    0,
-  );
-  const publishReadyCount = live.filter((p) => p.readinessComputed >= 90).length;
-
-  const activity = await getRecentActivity(5);
-  const readiness95Count = live.filter((p) => p.readinessComputed === 95).length;
+export default function Home() {
+  const ranked = activeWorks.filter((w) => w.rank).sort((a, b) => (a.rank ?? 9) - (b.rank ?? 9));
+  const releases = activeWorks.filter((w) => !w.rank);
+  const retired = works.filter((w) => w.role === "retired" || w.role === "folded");
 
   return (
-    <>
-      {/* 1 — Hero */}
-      <Band tone="base" width="content">
-        <p className="eyebrow">Spin-torsion cosmology · reproducible lab</p>
-        <h1 style={{ fontFamily: "var(--font-mono-stack)", fontSize: 44, fontWeight: 600, lineHeight: 1.1, letterSpacing: "-0.02em", margin: "8px 0 12px", maxWidth: "16ch" }}>
-          Was the Big Bang the beginning?
-        </h1>
-        <p style={{ fontSize: 19, lineHeight: 1.55, maxWidth: "62ch", color: "var(--text-secondary)" }}>
-          This lab tests a nonsingular bounce against data that exists now — and publishes the nulls.
-        </p>
-        <div style={{ display: "flex", gap: 20, marginTop: 18, fontSize: 15 }}>
-          <Link href="/explained" style={{ color: "var(--accent)", fontWeight: 600 }}>
-            Start with the explainer &rarr;
-          </Link>
-          <Link href="/papers" style={{ color: "var(--text-secondary)" }}>
-            All works
-          </Link>
+    <ScrollFx className="bb">
+      {/* Hero: stacked lines */}
+      <section className="bb-hero">
+        <div className="bb-wrap">
+          <div className="bb-eyebrow">BigBounce · an open, agent-run cosmology lab</div>
+          <h1 className="bb-h1 bb-lines" style={{ marginTop: 28 }}>
+            {HERO_LINES.map((l, i) => (
+              <span className="bb-line" data-fx key={l} style={{ fontStyle: i % 2 ? "italic" : "normal" }}>
+                {l}
+              </span>
+            ))}
+          </h1>
+          <p className="bb-lede" style={{ marginTop: 36, maxWidth: 640 }}>
+            The standard story is a beginning followed by inflation. This lab bets on a bounce, and spent a year looking
+            for something in real data that could tell the two apart. Here is what it found, in full.
+          </p>
+          <div className="bb-row" style={{ marginTop: 32 }}>
+            <Link className="bb-btn" href="/papers/paper-a3m">
+              Read the lead paper
+            </Link>
+            <a className="bb-btn" data-variant="ghost" href="#findings">
+              The honest summary
+            </a>
+          </div>
         </div>
-      </Band>
+      </section>
 
-      {/* 1.5 — Started from one question (Hubify positioning band, 2026-09-04) */}
-      <Band tone="alt" width="prose">
-        <p className="eyebrow">Started from one question</p>
-        <p style={{ fontSize: 18, lineHeight: 1.5, fontWeight: 600, margin: "6px 0 10px" }}>
-          Was the Big Bang the beginning?
-        </p>
-        <p style={{ fontSize: 15, lineHeight: 1.6, color: "var(--text-secondary)", marginBottom: 16 }}>
-          This lab is a reproducible AI research agent guided by a human who asks the next
-          question, approves the compute, and pushes back — one question, months of work, many
-          lanes of research.
-        </p>
-        <StatRow
-          items={[
-            { value: 17, label: "ledger rows worked (as of 2026-09-04)", href: "https://github.com/Hubify-Projects/bigbounce/blob/main/project-context/NEXT_SCIENCE_LEDGER.md" },
-            { value: reproPrograms.length, label: "reproducibility programs", href: "/reproduce" },
-            { value: reproExperiments.length, label: "reproducibility manifests", href: "/reproduce" },
-            { value: readiness95Count, label: "works at readiness 95", href: "/status" },
-            { value: NULLS.length, label: "channels published as nulls", href: "#nulls" },
-          ]}
-        />
-        <div style={{ display: "flex", gap: 20, marginTop: 16, fontSize: 14.5, flexWrap: "wrap" }}>
-          <Link href="/research" style={{ color: "var(--accent)", fontWeight: 600 }}>
-            The three tracks &rarr;
-          </Link>
-          <Link href="/reviews" style={{ color: "var(--accent)", fontWeight: 600 }}>
-            The timeline &rarr;
-          </Link>
-          <Link href="/reproduce" style={{ color: "var(--accent)", fontWeight: 600 }}>
-            Reproduce it &rarr;
-          </Link>
+      {/* Simulation band */}
+      <section className="bb-night bb-section">
+        <div className="bb-wrap bb-instrument">
+          <div className="bb-reveal">
+            <BounceSim />
+          </div>
+          <div className="bb-reveal">
+            <div className="bb-eyebrow">The idea, simulated</div>
+            <h2 className="bb-h2" style={{ marginTop: 16 }}>
+              A universe that contracts like dust, turns around, and expands.
+            </h2>
+            <p className="bb-body" style={{ marginTop: 20 }}>
+              This is the matter-bounce background the papers test: a(t) = a<sub>B</sub>(1 + Υt²)<sup>1/3</sup>. Far
+              from the bounce it shrinks like ordinary matter; at t = 0 it reaches a smallest size without a singularity.
+              Drag the slider to move through it.
+            </p>
+          </div>
         </div>
-        <p style={{ marginTop: 18, fontSize: 15.5, fontStyle: "italic", color: "var(--text-secondary)" }}>
-          What if your next question could lead to a discovery?
-        </p>
-      </Band>
+      </section>
 
-      {/* 2 — Live result strip */}
-      <Band tone="base" width="content">
-        <StatRow
-          items={[
-            { value: publishReadyCount, label: "works publish-ready", href: "/status" },
-            { value: 3, label: "channels closed as nulls", href: "#nulls" },
-            { value: runnableCount, label: "experiment manifests runnable now", href: "/reproduce" },
-            { value: `$${totalCostUsd.toFixed(2)}`, label: "estimated reproduction cost", href: "/reproduce" },
-          ]}
-        />
-      </Band>
-
-      {/* 3 — The claim band */}
-      <Band tone="alt" width="prose">
-        <p className="eyebrow">The lab's strongest sentence</p>
-        <p className="mono" style={{ fontSize: 22, textAlign: "center", margin: "18px 0" }}>
-          <MathText>{"f_NL^local = −35/16  →  f_NL^after ∈ [−0.65, −0.50]"}</MathText>
-        </p>
-        <p style={{ fontSize: 14.5, lineHeight: 1.6, color: "var(--text-secondary)", textAlign: "center" }}>
-          The exact matter-contraction amplitude, transmitted through an explicit nonsingular bounce — the number a survey would actually see.
-        </p>
-        <div style={{ textAlign: "center", marginTop: 8 }}>
-          <EvidenceChip grade="derived" />
+      {/* Findings */}
+      <section id="findings" className="bb-section">
+        <div className="bb-wrap">
+          <div className="bb-eyebrow">What one year of work says</div>
+          <h2 className="bb-h2" style={{ marginTop: 16, maxWidth: 820 }}>
+            No evidence for a bounce yet. Several doors closed carefully, and one calculation that could change the answer.
+          </h2>
+          <div className="bb-grid-2" style={{ marginTop: 44 }}>
+            <div className="bb-card bb-reveal">
+              <h3 className="bb-h3">Established</h3>
+              <ul className="bb-list" style={{ marginTop: 16 }}>
+                {programSummary.established.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="bb-card bb-reveal">
+              <h3 className="bb-h3">Not established</h3>
+              <ul className="bb-list" data-tone="open" style={{ marginTop: 16 }}>
+                {programSummary.notEstablished.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
-      </Band>
+      </section>
 
-      {/* 4 — Three tracks band */}
-      <Band tone="base" width="content">
-        <p className="eyebrow">Research tracks</p>
-        <div className="row-list" style={{ marginTop: 8 }}>
-          {tracks.map((track) => {
-            const leadSlug = track.paperSlugs[0];
-            const lp = leadSlug ? liveBySlug.get(leadSlug) : undefined;
-            const stat = leadSlug ? getPaperBySlug(leadSlug) : undefined;
-            const readiness = lp?.readinessComputed ?? stat?.readiness;
-            return (
-              <Link key={track.slug} href={`/research/${track.slug}`} className="row">
-                <span className="row-main">
-                  <span className="row-title" style={{ fontSize: 18 }}>{track.navTitle}</span>
-                  <span className="row-purpose">{track.leadResult}</span>
-                  <span className="row-chips">
-                    <EvidenceChip grade={track.leadGrade} />
-                  </span>
-                </span>
-                {readiness !== undefined && (
-                  <span className="row-right mono">{readiness}% ready</span>
+      {/* Interactive f_NL */}
+      <section className="bb-night bb-section">
+        <div className="bb-wrap">
+          <div className="bb-eyebrow">The fingerprint</div>
+          <h2 className="bb-h2" style={{ marginTop: 16, maxWidth: 820 }}>
+            A bounce should leave the early ripples lopsided by −35/16. Follow that number.
+          </h2>
+          <div style={{ marginTop: 44 }} className="bb-reveal">
+            <FnlExplorer />
+          </div>
+        </div>
+      </section>
+
+      {/* Lineup */}
+      <section className="bb-section">
+        <div className="bb-wrap">
+          <div className="bb-row" style={{ justifyContent: "space-between", alignItems: "end" }}>
+            <div>
+              <div className="bb-eyebrow">The lineup · approved {programSummary.decision.date}</div>
+              <h2 className="bb-h2" style={{ marginTop: 16 }}>
+                Three papers worth sending
+              </h2>
+            </div>
+            <Link className="bb-btn" data-variant="ghost" href="/papers">
+              All works
+            </Link>
+          </div>
+          <div style={{ display: "grid", gap: 16, marginTop: 40 }}>
+            {ranked.map((w) => (
+              <Link className="bb-work bb-reveal" key={w.slug} href={`/papers/${w.slug}`}>
+                <div className="bb-work-rank">{w.rank}</div>
+                <div>
+                  <div className="bb-row">
+                    <span className="bb-chip">{w.code}</span>
+                    <span className="bb-chip" data-tone="muted">
+                      {ROLE_LABEL[w.role]} · {w.venue}
+                    </span>
+                  </div>
+                  <h3 className="bb-serif" style={{ fontSize: "clamp(24px, 3vw, 32px)", lineHeight: 1.15, margin: "16px 0 10px" }}>
+                    {w.plainTitle}
+                  </h3>
+                  <p className="bb-small" style={{ fontSize: 15, margin: 0 }}>
+                    {w.oneLiner}
+                  </p>
+                </div>
+                {w.figures[0] && (
+                  <div className="bb-work-thumb">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={w.figures[0].src} alt={w.figures[0].alt} loading="lazy" />
+                  </div>
                 )}
               </Link>
-            );
-          })}
-        </div>
-      </Band>
+            ))}
+          </div>
 
-      {/* 5 — Nulls band */}
-      <Band tone="deep" width="content" id="nulls">
-        <p className="eyebrow">What we ruled out</p>
-        <div className="row-list" style={{ marginTop: 8 }}>
-          {NULLS.map((n) => (
-            <a key={n.label} href={n.href} target="_blank" rel="noreferrer" className="row">
-              <span className="row-main">
-                <span className="row-title">{n.label}</span>
-                <span className="row-purpose">{n.detail} — closed as a null.</span>
+          <h3 className="bb-h3" style={{ marginTop: 64 }}>
+            Notes and releases
+          </h3>
+          <div className="bb-grid-3" style={{ marginTop: 18 }}>
+            {releases.map((w) => (
+              <Link className="bb-card bb-mini bb-reveal" key={w.slug} href={`/papers/${w.slug}`}>
+                <span className="bb-eyebrow">
+                  {w.code} · {ROLE_LABEL[w.role]}
+                </span>
+                <span className="bb-h3" style={{ marginTop: 8 }}>
+                  {w.plainTitle}
+                </span>
+                <span className="bb-small">{w.oneLiner}</span>
+              </Link>
+            ))}
+          </div>
+          <p className="bb-small" style={{ marginTop: 28 }}>
+            Folded or retired as standalone papers, records kept:{" "}
+            {retired.map((w, i) => (
+              <span key={w.slug}>
+                <Link href={`/papers/${w.slug}`}>{w.code}</Link>
+                {i < retired.length - 1 ? ", " : "."}
               </span>
-              <span className="row-right">
-                <EvidenceChip grade="null" />
-              </span>
-            </a>
-          ))}
+            ))}
+          </p>
         </div>
-        <p style={{ marginTop: 12, fontSize: 13.5 }}>
-          <a href="/research#contributions" style={{ color: "var(--accent)" }}>
-            See every contribution the lab claims &rarr;
-          </a>
-        </p>
-      </Band>
+      </section>
 
-      {/* 6 — Reproducibility band */}
-      <Band tone="base" width="content">
-        <p className="eyebrow">Reproducibility</p>
-        <p style={{ fontSize: 15, lineHeight: 1.6, maxWidth: "70ch", marginBottom: 12 }}>
-          Every experiment carries a manifest — inputs, scripts, compute venue, and an estimated
-          cost and wall-clock time to reproduce it. BigBounce is the flagship reproducible lab for
-          the Hubify platform.
-        </p>
-        <StatRow
-          items={[
-            { value: reproPrograms.length, label: "programs", href: "/reproduce" },
-            { value: reproExperiments.length, label: "experiment manifests", href: "/reproduce" },
-            { value: runnableCount, label: "runnable now", href: "/reproduce" },
-          ]}
-        />
-        <p style={{ marginTop: 12, fontSize: 13.5 }}>
-          <a href="https://huggingface.co/bamfai" target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
-            HuggingFace
-          </a>{" · "}
-          <a href="https://github.com/Hubify-Projects/bigbounce" target="_blank" rel="noreferrer" style={{ color: "var(--accent)" }}>
-            Backblaze B2 (via GitHub source)
-          </a>{" · "}
-          <Link href="/reproduce" style={{ color: "var(--accent)" }}>Zenodo releases &amp; DOIs &rarr;</Link>
-        </p>
-      </Band>
+      {/* Sky */}
+      <section className="bb-tint bb-section">
+        <div className="bb-wrap bb-instrument">
+          <figure className="bb-figure bb-reveal">
+            <div className="bb-plate">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/figures/p4p/fig_sky_map.png" alt="Galaxy handedness asymmetry across the sky, 8.47 million galaxies" />
+            </div>
+            <figcaption>Handedness asymmetry of 8.47M DESI Legacy galaxies. From P4P, Figure 1.</figcaption>
+          </figure>
+          <div className="bb-reveal">
+            <div className="bb-eyebrow">The second test</div>
+            <h2 className="bb-h2" style={{ marginTop: 16 }}>
+              Do galaxies prefer to spin one way?
+            </h2>
+            <p className="bb-body" style={{ marginTop: 20 }}>
+              If our universe formed inside a spinning black hole, galaxies might lean toward one spin direction. Across
+              887,472 clear spirals the sky shows noise and no axis, in agreement with two independent teams.
+            </p>
+            <Link className="bb-btn" href="/papers/paper-4p" style={{ marginTop: 8 }}>
+              Read P4P
+            </Link>
+          </div>
+        </div>
+      </section>
 
-      {/* 7 — Latest band */}
-      <Band tone="alt" width="content">
-        <p className="eyebrow">Latest</p>
-        <RowList
-          items={activity.events.slice(0, 5).map((e) => ({
-            title: e.headline,
-            purpose: e.detail,
-            href: "/activity",
-            right: new Date(e.timestamp).toISOString().slice(0, 10),
-          }))}
-        />
-        <p style={{ marginTop: 10, fontSize: 13 }}>
-          <Link href="/activity" style={{ color: "var(--accent)" }}>Full activity feed &rarr;</Link>
-        </p>
-      </Band>
-    </>
+      {/* Agents */}
+      <section className="bb-section bb-agent">
+        <div className="bb-narrow">
+          <div className="bb-eyebrow">Built for people and agents</div>
+          <h2 className="bb-h2" style={{ marginTop: 16 }}>
+            Every page is readable by machines too.
+          </h2>
+          <p className="bb-body" style={{ marginTop: 20 }}>
+            Start at <a href="/llms.txt">/llms.txt</a>. Every paper has a Markdown and a JSON twin: add{" "}
+            <code>.md</code> or <code>.json</code> to its URL. The full catalogue is at <a href="/api/papers">/api/papers</a>.
+          </p>
+        </div>
+      </section>
+    </ScrollFx>
   );
 }
