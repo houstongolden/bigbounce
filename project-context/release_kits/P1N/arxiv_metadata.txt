@@ -1,0 +1,18 @@
+arXiv submission metadata (P1N) -- paste into the arXiv form fields
+================================================================
+
+Title:        What Minimal Einstein-Cartan Torsion Does for the Bounce and Cannot Do for Dark Energy
+Authors:      Houston Golden
+Primary:      gr-qc
+Cross-lists:  astro-ph.CO, hep-th
+MSC / ACM:    (leave blank)
+Report-no:    (leave blank)
+Journal-ref:  (leave blank)
+DOI:          (leave blank)
+Comments:     12 pages, revtex4-2 (aps,prd,twocolumn). Manuscript revision v1N.0.9. Code and verification scripts at https://github.com/Hubify-Projects/bigbounce (commit ded46bc5df8d39bbaac7bfbee16b07f0376bab34)
+License:      CC BY 4.0 (arXiv form option "Creative Commons Attribution license")
+Source file:  paper1bc_ech_note_arxiv_v1N.0.9.tar.gz  (contains main.tex, main.bbl, references.bib)
+
+Abstract (1777 of 1920 characters; plain text, no TeX markup):
+
+Poplawski's Einstein-Cartan black-hole cosmology replaces the classical singularity with a torsion-supported bounce. Eliminating the non-propagating spin connection from the minimal Einstein-Cartan-Holst (ECH) action generates a spin-spin four-fermion contact term that, in the Einstein-Cartan limit gamma -> infinity, reduces to the Hehl-Datta term underlying that bounce mechanism. We ask whether the same mechanism can also source late-time dark-energy density and answer, systematically, no. We (i) derive the minimal axial-axial contact interaction -(3 kappa/16)[gamma^2/(1+gamma^2)] J_5^2 and show that its direct-channel, hard-cutoff, mean-field NJL scalar projection is repulsive, so the gap equation for this condensate channel has no nonzero solution; (ii) prove a perturbation-transparency theorem: torsion vanishes at every classical perturbation order and the Holst sector decouples identically via the algebraic Bianchi identity; and (iii) catalog fourteen mechanism-class constraints (two derived here, the rest argued or self-labelled heuristics) jointly bounding four channels by which minimal ECH could connect bounce-scale torsion to a late-time Lambda-like density. A six-member generating list of dimension-four local densities is either an exact total derivative, a Fierz-closed Planck-suppressed contact term on-shell, or identically vanishing on the torsion-free branch only. The result is a structural dichotomy: the same contact term supplying Poplawski's bounce mechanism as gamma -> infinity is, at finite physical gamma, parity-even, Planck-suppressed, and classically transparent to perturbations, and cannot generate late-time acceleration. No ECH dark-energy or birefringence prediction is made; the closure is channel-level, not operator-level.
