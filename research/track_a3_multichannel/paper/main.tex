@@ -2,7 +2,7 @@
 % Target journal: JCAP.  Class note: the JCAP style file (jcappub.sty) is not part of the local
 % TeX Live install, so this source stays in revtex4-2; the conversion is a packaging step.
 % Every number is traceable to a committed script/JSON (reproducibility statement) or a cited paper.
-\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,longbibliography,floatfix]{revtex4-2}
+\documentclass[aps,prd,twocolumn,preprintnumbers,superscriptaddress,nofootinbib,longbibliography,floatfix]{revtex4-2}
 
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -17,7 +17,7 @@
 \newcommand{\fpre}{f_{\rm NL}^{\rm pre}}
 \newcommand{\OmGW}{\Omega_{\rm GW}}
 \newcommand{\fpbh}{f_{\rm PBH}}
-\newcommand{\paperVersion}{v3M.1.0}
+\newcommand{\paperVersion}{v3M.1.1}
 \newcommand{\paperTimestamp}{November 30, 2026}
 
 \begin{document}
@@ -45,11 +45,15 @@ super-Hubble solution, gives $\fnlloc=-35/16$, in agreement with Li
 uniform factor of two applied after their (correct) shape function.
 (ii)~\emph{Its passage through the bounce.} A Bardeen-potential
 continuation, which involves no choice of Mukhanov--Sasaki variable,
-gives $\fafter=-1.25$ at cubic order on a Quintin-type background. On a
-loop-quantum-cosmology effective-dust background and a polynomial
-background the linear transfer alone gives $-1.09$ and $-1.14$; there the
-continuation is a one-parameter prescription and the cubic term is not
-computed, so no single number is claimed. The same continuation raises
+gives $\fafter=-1.25$ at cubic order on all three backgrounds studied.
+On two of them, a loop-quantum-cosmology effective-dust background and a
+polynomial one, $\dot H$ crosses zero smoothly. There the cubic integrand
+has a double pole and the value is a Hadamard finite part. It is the same
+for every time-symmetric continuation we evaluated, although the linear
+transfer alone varies between $-0.4$ and $-2.5$ across them; a
+time-asymmetric continuation leaves the loop-quantum value unchanged and
+shifts the polynomial one by $0.38$ per unit of its parameter. The same
+continuation raises
 the tensor-to-scalar ratio from $r=24$ to between $96$ and $9.4\times10^2$.
 (iii)~\emph{Why tensor-viable variants lose the signal.} For $P(X)$
 matter at constant sound speed, $r=24c_s$. Wherever the tree-level
@@ -115,9 +119,10 @@ Ref.~\cite{Cai2009}.
 \emph{The bounce} (Secs.~\ref{sec:transmission} and~\ref{sec:tensor}).
 On three explicit nonsingular backgrounds we follow the scalar and
 tensor modes through the bounce. A continuation defined by the Bardeen
-potential gives one cubic-order number on one background and
-linear-transfer numbers on the other two. We do not report a cubic-order
-amplitude on those two, because we have not computed it.
+potential gives the same cubic-order amplitude, $-1.25$, on all three.
+On the two backgrounds with a smooth zero of $\dot H$ the cubic integral
+exists only as a finite part, and we state how the result depends on the
+continuation.
 
 \emph{Tensor viability} (Secs.~\ref{sec:nogo} and~\ref{sec:evade}).
 We update the constant-sound-speed argument of Ref.~\cite{Li2016} to
@@ -377,9 +382,11 @@ $k\eta_B\lesssim10^{-2}$. $T_{\fnl}$ is the linear transfer, $\Delta$
 the cubic-order contribution generated in and after the bounce, and
 $\fafter=T_{\fnl}(-35/16)+\Delta$. For the Bardeen continuation on the
 Quintin-type background, $\Delta$ is the net bounce-plus-expansion
-contribution of the raw cubic action. On LQC and poly the cubic term has
-not been computed and no $\fafter$ is quoted; $R$ on poly is the
-principal-value member of a one-parameter family. The geometric rows
+contribution of the raw cubic action. On LQC and poly, $\Delta$ and
+$\fafter$ are Hadamard finite parts at the principal-value member of the
+family of continuations; along the time-symmetric members $T_{\fnl}$ and
+$\Delta$ change and their sum does not (Sec.~\ref{sec:bounce_cubic}). The
+geometric rows
 are a reference scheme, used in Sec.~\ref{sec:nogo}. Closed forms agree
 with the full numerical in-in integral to $3\times10^{-4}$.}
 \begin{ruledtabular}
@@ -387,8 +394,8 @@ with the full numerical in-in integral to $3\times10^{-4}$.}
 prescription & background & $R$ & $T_{\fnl}$ & $T_{\fnl}(-35/16)$ & $\Delta$ & $\fafter$ & $r_{\rm after}$ \\
 \colrule
 Bardeen & Quintin-type & $0.160$ & $1.03$ & $-2.25$ & $+1.00$ & $-1.25$ & $9.4\times10^2$ \\
-Bardeen & LQC & $1/2$ & $0.500$ & $-1.094$ & not computed & -- & $96.0$ \\
-Bardeen & poly & $3/8$ & $0.521$ & $-1.140$ & not computed & -- & $170.6$ \\
+Bardeen & LQC & $1/2$ & $0.500$ & $-1.094$ & $-0.156$ & $-1.25$ & $96.0$ \\
+Bardeen & poly & $3/8$ & $0.521$ & $-1.140$ & $-0.109$ & $-1.25$ & $170.6$ \\
 \colrule
 geometric ($z=a$) & Quintin-type & $1$ & $0.165$ & $-0.361$ & $-0.140$ & $-0.501$ & $24.0$ \\
 geometric ($z=a$) & LQC & $1$ & $0.250$ & $-0.547$ & $-0.104$ & $-0.651$ & $24.0$ \\
@@ -432,20 +439,73 @@ reduces $|\fnl|$. The difference from the geometric value on the same
 background, a factor of $2.5$, comes mainly from the linear variable,
 not from any single cubic operator.
 
-\emph{Bardeen continuation, LQC and poly backgrounds: not computed.}
-The cubic term requires the raw cubic in-in integral through a smooth
-zero of $\dot H$, where the integrand inherits the logarithm of the
-linear solution and a prescription is needed at cubic order as well. We
-have not carried this out. The linear-transfer values $-1.094$ and
-$-1.140$ are therefore not predictions for $\fafter$. To show the size
-of what is missing: if the cubic term on these backgrounds were as small
-as its geometric value there, or as large as the Quintin-type value
-$+1.0$, $\fafter$ would lie anywhere in $[-1.20,-0.09]$ (LQC) or
-$[-1.27,-0.13]$ (poly). Those intervals illustrate the uncertainty; they
-are not bounds, since nothing constrains the uncomputed term to lie
-between the two borrowed values. A single cubic-order number on these
-backgrounds is the principal open calculation of this paper
-(Sec.~\ref{sec:discussion}).
+\emph{Bardeen continuation, LQC and poly backgrounds.} Here the raw
+cubic integrand is singular at the two zeros of $\dot H$. In terms of
+the Bardeen potential and the shift potential
+$\psi=(\dot\Phi+H\Phi)/\dot H$, the constraints are
+$N_1=k^2\Phi/(a^2\dot H)$ and $\dot\zeta=HN_1$. The second gives
+$(H+\dot\zeta)/(1+N_1)=H$, which removes the cubic pole identically.
+What remains, in the distance $u$ from a crossing, is a double pole from
+the matter kinetic term,
+\begin{equation}
+a^3\dot H N_1^3\;\longrightarrow\;
+\frac{6\,k_1^2k_2^2k_3^2\,\Phi_1\Phi_2\Phi_3}{a^3\ddot H^{2}}\,\frac{1}{u^{2}},
+\label{eq:doublepole}
+\end{equation}
+and simple poles multiplied by up to two powers of $\ln|u|$. The
+numerical integrand reproduces the coefficient in
+Eq.~\eqref{eq:doublepole} to $10^{-13}$ and has no logarithm at the
+double pole. The integral therefore does not exist as a principal value,
+and we define it as a Hadamard finite part. At each crossing the linear
+solution is continued as $F+G(\ln|u|+\nu)$, with $F$ and $G$ analytic
+and $\nu=0$ the principal value. The interval
+$(-\delta,\delta e^{-\nu})$, on which $\zeta$ is continuous, is excised,
+terms $\delta^{-1}\ln^{j}\delta$ are discarded, and $\delta\to0$. The
+discarded term is the boundary value of a total time derivative. This is
+a definition: it is one cubic-order completion of the linear
+continuation, and the cubic action is that of general relativity with a
+single scalar on the given $a(t)$, which on LQC is an assumption about
+the effective theory.
+
+Two checks support the definition. The same code applied to the
+Quintin-type background reproduces Eq.~\eqref{eq:fafter} to
+$2\times10^{-7}$. Replacing the jump in $\dot H$ on that background by a
+smooth transition of half-width $d$ turns each NEC boundary into a
+simple zero of $\dot H$; the finite part then converges to the sharp
+value as $d\to0$, to $3\times10^{-5}$, and to $2\times10^{-7}$ when the
+smoothing is symmetric in time.
+
+At the principal value we find
+\begin{equation}
+\fafter=-1.25\quad\text{(LQC)},\qquad\fafter=-1.25\quad\text{(poly)},
+\label{eq:fafter_smooth}
+\end{equation}
+with $-1.2497$ and $-1.2496$ at $k\eta_B=10^{-3}$, $-1.2493$ on both at
+$3\times10^{-3}$, and $-1.245$ and $-1.246$ at $10^{-2}$. The values are
+independent of the radius at which the analytic finite part is joined to
+the numerical quadrature, of the quadrature step, of the starting point,
+and of the time coordinate in which the excision is symmetric, to
+$3\times10^{-5}$; they move by $3\times10^{-4}$ over final evaluation
+times $10\le\eta_*/\eta_B\le30$.
+
+The continuation has one parameter per crossing. (i)~For members
+symmetric under time reversal ($\nu$ at the second crossing, $-\nu$ at
+the first), $\fafter$ changes by less than $7\times10^{-4}$ while $R$
+runs from $0.17$ to $1$, the latter being the member that returns the
+geometric linear transfer. Over the same range $T_{\fnl}(-35/16)$ runs
+from $-2.5$ to $-0.4$ and $\Delta$ from $+1.3$ to $-0.8$. The division of
+$\fafter$ into a linear transfer and a cubic term therefore depends on
+the continuation, and their sum does not. (ii)~For the same shift
+$\nu_a$ at both crossings, which is not symmetric under time reversal,
+the LQC value changes by less than $2\times10^{-4}$ for $|\nu_a|\le1$,
+whereas on poly $\fafter=-1.25-0.38\,\nu_a$, that is
+$[-1.63,-0.87]$ over the same range.
+
+The three time-symmetric backgrounds thus give the same amplitude under
+time-symmetric continuation. At a common evaluation time
+$\eta_*=15\eta_B$ the three values agree to $6\times10^{-4}$ and lie
+within $8\times10^{-4}$ of $-5/4$. We have no analytic
+derivation of that number and do not claim that it is exact.
 
 \emph{Relation to earlier work.} The growth of non-Gaussianity through
 a bounce reported by Quintin \textit{et al.}~\cite{Quintin2015} and the
@@ -852,7 +912,7 @@ observable $\fnlloc$.}
 \begin{tabular}{llll}
 variant & tensor-viable & observable squeezed amplitude & sets the amplitude \\
 \colrule
-canonical field, $c_s=1$ & no ($r\ge24$) & $-1.25$ (Quintin-type); cubic order open (LQC, poly) & nothing (parameter-free) \\
+canonical field, $c_s=1$ & no ($r\ge24$) & $-1.25$ (finite part on LQC, poly) & nothing (parameter-free) \\
 $P(X)$, constant $c_s$, controlled & no ($r\ge1.9$) & Eqs.~\eqref{eq:fnlpre_Xn},~\eqref{eq:bounce_cubic_cs} & $c_s$ \\
 $P(X)$, $c_s<1.5\times10^{-3}$ & formally & no controlled prediction & -- \\
 curvaton spectator & yes & Eq.~\eqref{eq:curvaton}; intrinsic part $\le5\times10^{-6}$ & $r_{\rm dec}$ \\
@@ -908,11 +968,12 @@ not use the in-in expansion.
 The printed $-35/8$ of Ref.~\cite{Cai2009} is a uniform factor of two
 downstream of a correct shape function.
 
-Through a bounce the amplitude is reduced. On the one background where
-the continuation is unique and the cubic order is computed, it becomes
-$-1.25$. On two backgrounds with a smooth NEC crossing the linear
-transfer is close to one half, the continuation carries an order-one
-prescription freedom, and the cubic term is open.
+Through a bounce the amplitude is reduced to $-1.25$ on all three
+backgrounds. On the Quintin-type background the continuation is unique.
+On the two with a smooth NEC crossing the cubic integral is a finite
+part; its value does not depend on the time-symmetric continuation
+parameter, although the linear transfer does, and on the polynomial
+background it depends on a time-asymmetric one.
 
 The canonical background is excluded by its tensor amplitude, before
 and after the bounce. A constant sound speed does not repair it within
@@ -923,15 +984,20 @@ we quantify the residual intrinsic signal at $\le5\times10^{-6}$.
 
 \subsection{Limitations}
 
-(a)~\emph{Cubic order on two backgrounds.} $\fafter$ is not computed on
-the LQC and poly backgrounds under the Bardeen continuation
-(Sec.~\ref{sec:bounce_cubic}). The intervals quoted there are
-illustrations.
+(a)~\emph{Finite part on two backgrounds.} On the LQC and poly
+backgrounds $\fafter$ is a Hadamard finite part: the cubic integrand has
+a double pole at each zero of $\dot H$ and a divergent term is discarded
+(Sec.~\ref{sec:bounce_cubic}). Other cubic-order completions of the
+linear continuation are possible and have not been examined. On LQC the
+cubic action is that of general relativity on the given $a(t)$, not one
+derived from the effective theory.
 
 (b)~\emph{Prescription freedom.} On backgrounds with a smooth zero of
 $\dot H$ the linear continuation is one member of a one-parameter
 family. The LQC anchor rests on an assumption about the effective
-theory's kinetic weight; poly has no anchor.
+theory's kinetic weight; poly has no anchor. At cubic order a
+time-asymmetric continuation moves the poly value by $0.38$ per unit of
+its parameter, and nothing computed here fixes that parameter.
 
 (c)~\emph{Sound speed.} The $c_s\neq1$ analysis uses the geometric
 prescription, including the $1/c_s^4$ growth of
@@ -960,10 +1026,11 @@ Refs.~\cite{Akama2019,Akama2025}.
 
 \subsection{Outlook}
 
-Three calculations would change what can be said. The first is the
-cubic-order amplitude through a smooth NEC crossing, which would give
-$\fafter$ on the LQC and poly backgrounds and test whether $-1.25$ is
-typical. The second is an independent general-$c_s$ derivation of the
+Three calculations would change what can be said. The first is an
+analytic derivation of the common value $-1.25$ for time-symmetric
+bounces, which would say whether it is exactly $-5/4$, what it depends
+on, and whether the finite part is the unique cubic completion that
+gives it. The second is an independent general-$c_s$ derivation of the
 contraction-phase amplitude, which would settle item~(e). The third,
 and the one with observational consequences, is the squeezed amplitude
 and bounce transfer in a tensor-viable Horndeski model: if that class
@@ -1221,7 +1288,9 @@ geometric cubic term (\texttt{lane\_a\_vertex\_table},
 \texttt{lane\_b\_numerical}); raw-action cubic computation
 (\texttt{lane9b2\_s2\_rawadm}); Bardeen continuation on the Quintin-type
 background (\texttt{row9\_scheme\_independence\_2026\_09\_19}) and on
-LQC and poly (\texttt{row9b\_bardeen\_lqc\_2026\_09\_22}); tensor
+LQC and poly (\texttt{row9b\_bardeen\_lqc\_2026\_09\_22}); cubic order
+through a smooth zero of $\dot H$
+(\texttt{row24\_cubic\_smooth\_crossing\_2026\_11\_30}); tensor
 transfer (\texttt{row18a\_s2\_tensor}); checks at $k\eta_B\sim1$
 (\texttt{lane9a\_velocity\_dip}, \texttt{lane9c\_abs\_operator},
 \texttt{lane9c2\_lqc\_modes}).
