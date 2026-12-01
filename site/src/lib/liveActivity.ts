@@ -23,8 +23,11 @@ export type ActivitySummary = {
   pods: { total: number; running: number };
 };
 
+// Convex is legacy: only read when DATA_SOURCE=convex (Supabase is the default source).
 const CONVEX_URL =
-  process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || "";
+  process.env.DATA_SOURCE === "convex"
+    ? process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || ""
+    : "";
 
 export async function getRecentActivity(limit = 200): Promise<{
   events: ActivityEvent[];
