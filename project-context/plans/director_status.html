@@ -1,0 +1,76 @@
+<title>BigBounce Year-End Status</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+/* Single reading column: decisions first, then the lineup, then what runs without Houston */
+:root{--bg:#f6f7fa;--fg:#161a24;--muted:#5b6275;--card:#eceff5;--line:#dde2ec;--accent:#3a4fd8;--warn:#b5651d;--ok:#2f7d4f;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131b;--fg:#e8ebf2;--muted:#9aa2b6;--card:#181c27;--line:#262b38;--accent:#8a9bff;--warn:#e3a062;--ok:#6cc596;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10131b;--fg:#e8ebf2;--muted:#9aa2b6;--card:#181c27;--line:#262b38;--accent:#8a9bff;--warn:#e3a062;--ok:#6cc596;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:36px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:2rem}h2{font-size:1.15rem;margin-bottom:12px}
+.sub{color:var(--muted);margin:6px 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+ol,ul{margin:0;padding-left:1.2em;display:grid;gap:10px}
+b{font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:7px 10px;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+tr:nth-child(even) td{background:var(--bg)}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--bg);white-space:nowrap}
+.w{color:var(--warn)}.g{color:var(--ok)}
+</style>
+<main>
+<header>
+<h1>BigBounce year-end status</h1>
+<p class="sub">As of 30 Nov 2026 · Director: Mac Mini · Nothing is published publicly without your OK.</p>
+</header>
+
+<section>
+<h2>Needs you (only these)</h2>
+<div class="card"><ol>
+<li><b>✓ Lineup approved 30 Nov.</b> The A3M + P2 fixes are in progress, and P4P follows. Original summary: An independent audit found nothing ready to submit as it stands. Its plan: (1) fold P2 into A3M and fix its no-go argument → JCAP; this is desk work at $0. (2) Fix the chirality classifier, which flips its answer on 34% of spirals when they're rotated, then rerun P4P → MNRAS/OJAp, about $60–150 of GPU. (3) Submit P-SU only if an independent check reproduces its central number. Publish P1N, P1B and AF as an arXiv note, a software DOI and a data release, and retire P1A, P4, P5 and P3 as standalone papers. Read <code>project-context/plans/SCIENCE_AUDIT_2026-12.md</code>, which includes a plain-English explainer.</li>
+<li><b>On hold (your call):</b> no arXiv endorsement emails go out until every paper, release and site is truly ready. The codes are still in your inbox from 22 Jul. <a href="https://mail.google.com/mail/u/0/#search/arxiv+endorsement">Find the emails</a></li>
+<li><b>Running now (30 Nov):</b> A3M + P2 fold (Fable); BigBounce site → Supabase + redesign; Hubify.com + app redesign; P4P classifier diagnosis on the Air; release kits for P1N, P1B and AF. The P-SU check starts after A3M. Each lane ends in a PR or kit for you to review, and nothing ships to production without your OK.</li>
+</ol></div>
+</section>
+
+<section>
+<h2>Lineup</h2>
+<div class="tw"><table>
+<tr><th>Paper</th><th>Version</th><th>Ready</th><th>Next</th></tr>
+<tr><td>P2 · f<sub>NL</sub> = −35/16 derivation (PRD)</td><td>v1.7.131</td><td>95</td><td><span class="pill g">your approval</span></td></tr>
+<tr><td>P1N · Einstein-Cartan torsion note (CQG)</td><td>v1N.0.9</td><td>85</td><td>reconcile score, mint DOI</td></tr>
+<tr><td>P4P · 8.47M-galaxy spin-axis test (ApJS)</td><td>v4P.0.12</td><td>95*</td><td><span class="pill w">review board on v0.12</span></td></tr>
+<tr><td>P1B · namaster-proof software (JORS)</td><td>v2B.0.24</td><td>95*</td><td><span class="pill w">re-confirm after REJECT board</span></td></tr>
+<tr><td>A3M · multi-channel f<sub>NL</sub> flagship (PRD)</td><td>v3M.0.32</td><td>75</td><td>truth-audit the v0.32 board</td></tr>
+<tr><td>AF · DESI anomaly catalogue (ApJS)</td><td>vAF.0.8</td><td>80</td><td>science decision, then confirm</td></tr>
+<tr><td>P-SU · separate-universe criterion (PRD)</td><td>v1S.0.12</td><td>72</td><td>close derivation gates S13/S15</td></tr>
+<tr><td>P1A, P4, P5, P3</td><td>—</td><td>95</td><td>folded or supporting, per your lineup call</td></tr>
+</table></div>
+<p class="sub">* The stated score predates the latest edits, which haven't been reviewed yet. Six Zenodo DOIs are live, but each archives an older version. Nothing is on arXiv yet.</p>
+</section>
+
+<section>
+<h2>Recovered and lost data</h2>
+<div class="card"><ul>
+<li><span class="g">Recoverable:</span> pruned PDFs that past reviews audited (restore from git commit 0e09960d); MCMC chains and models on Hugging Face; the scan corpus on B2 (to be re-verified).</li>
+<li><span class="g">Found on the Air:</span> the full 23 GB bigbounce_datasets corpus, plus one September campaign doc that was never pushed (now copied to the Mini). The Pro has no BigBounce work on it.</li>
+<li><span class="w">Lost:</span> one Claude reviewer report (P-SU round 4, committed truncated; its audit summary survives); the Planck held-out checkpoint; the UMAP script.</li>
+</ul></div>
+</section>
+
+<section>
+<h2>Running without you</h2>
+<div class="card"><ul>
+<li>Data recovery sweep across the Pro, Air, B2 and HF (nothing gets deleted).</li>
+<li>Reconciling the SSOT index (it lags the per-paper files) and truth-auditing the A3M board.</li>
+<li>Compute budget: $0 local by default, ≤$300/mo for the GPU lane, ≤$800/mo for a push, and anything above that needs your OK. Draft in <code>project-context/plans/COMPUTE_BUDGET_2027.md</code>.</li>
+<li>Draft Hubify open-science / donate-compute blog post (private): <code>project-context/plans/HUBIFY_OPEN_SCIENCE_BLOG_DRAFT.md</code>.</li>
+<li>Site redesign with a clean full-paper reader page per article. It's proposed as its own session, waiting for a start.</li>
+</ul></div>
+</section>
+</main>

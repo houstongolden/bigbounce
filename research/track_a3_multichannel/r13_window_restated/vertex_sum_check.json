@@ -1,0 +1,52 @@
+{
+  "equilateral": {
+    "per_vertex": [
+      "-35/32",
+      "-5/32",
+      "-5/8",
+      "-15/128"
+    ],
+    "total": "-255/128"
+  },
+  "folded": {
+    "per_vertex": [
+      "-5/2",
+      "-5/32",
+      "2",
+      "-15/32"
+    ],
+    "total": "-9/8"
+  },
+  "squeezed": {
+    "per_vertex_limit": [
+      "-25/16",
+      "-5/32",
+      "0",
+      "-15/32"
+    ],
+    "total_limit": "-35/16",
+    "convergence": {
+      "k1=1e-3": {
+        "total_minus_target": 5.468746482031252e-07
+      },
+      "k1=1e-6": {
+        "total_minus_target": 5.468749999996484e-13
+      },
+      "k1=1e-9": {
+        "total_minus_target": 5.46875e-19
+      }
+    }
+  },
+  "collapsed_polynomial_identity": true,
+  "li_4.19_cs1_equals_vertex_sum": true,
+  "epsilon_order_squeezed": {
+    "e1": "-5/2",
+    "e2": "5/16",
+    "e3": "0"
+  },
+  "printed_over_vertex_sum": {
+    "squeezed": "2",
+    "equilateral": "2",
+    "folded": "2"
+  }
+}

@@ -108,8 +108,8 @@ export const liveStatus: LiveStatus = {
     {
       slug: "paper-a3m",
       number: "A3",
-      shortTitle: "Multi-channel consistency (Track A flagship submission candidate)",
-      version: "v3M.0.32",
+      shortTitle: "Matter-bounce bispectrum (lead paper; P2 folded in)",
+      version: "v3M.1.0",
       readiness: 75,
       pendingWork: "DA3M-VI-01 (2026-09-22): two now-false Sec. VI statements (wide-angle 'not applied', '2 of 5' splits) corrected against the lab's own LEDGER4_RESULT_v4/v5 -- wide-angle is a genuine null, all five splits were run. Real reasons for the QSO reproduction's sigma=25 vs. published 9.0: response lever b1-p=0.649 (p=1.6) vs 1.249 (p=1.0), the published number combines LRG+QSO vs. this fit's QSO-only, and n_shot fixed at 0 vs. DESI's full nuisance marginalisation. Ledger row 4 (LRG channel) opened: f_NL^loc=-3.4+-5.7 (p=1.0), AGREES with QSO at T=-0.159, all 15 systematics rows null, still cannot separate -35/16 from -35/8 (0.38 sigma). D-A3-15's authorized confirmation board runs on this exact PDF next in the same lane. Open for the director: push origin/main so the reproducibility branch pointers resolve, mint the frozen-release DOI."
     },
@@ -119,7 +119,7 @@ export const liveStatus: LiveStatus = {
       shortTitle: "DESI anomaly-list recovery",
       version: "v3.2.0-r17",
       readiness: 95,
-      pendingWork: "Exact r17 bounded confirmation and integration review remain; the served package is supporting provenance for the anomaly flagship, not a standalone submission.",
+      pendingWork: "v3M.1.0 (2026-11-30) lead-paper rebuild: P2 folded in, the joint no-go restated as two exclusions and a gap, Akama et al. engaged, 12 pp. Open: cubic-order amplitude on the LQC and polynomial backgrounds (ledger row 24); Li vs Akama c_s dependence (row 26); f_NL in the tensor-viable Horndeski branch (row 25); one review board on the exact PDF; JCAP class conversion. Readiness held at 75, no board has seen this version.",
     },
     {
       slug: "paper-4p",

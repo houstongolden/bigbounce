@@ -67,6 +67,30 @@ const GH_COMMIT = "https://github.com/Hubify-Projects/bigbounce/commit";
 /** Authored newest-first; the page re-sorts by dateISO desc (stable on ties). */
 export const reviewRounds: ReviewRound[] = [
   {
+    id: "a3m-lead-paper-rebuild-v3m-0-32-v3m-1-0-2026-11-30",
+    dateISO: "2026-11-30",
+    kind: "restructure",
+    title:
+      "A3M lead-paper rebuild: P2 folded in, the joint no-go restated as two exclusions and a gap, Akama et al. engaged \u2014 v3M.0.32 \u2192 v3M.1.0",
+    papers: ["A3"],
+    summary:
+      "Not a review round. Under the 2026-11-30 lineup decision the A3M manuscript was rebuilt as the lead paper (25 pp to 12 pp, JCAP target): P2's four-vertex derivation of f_NL = -35/16 folded in with its Zenodo record cited; the 'joint (r, f_NL) no-go' restated as what the calculation supports (controlled range excluded by the tensor bound alone, part of it also by Planck, and a tensor-viable corner that lies below perturbative control and is excluded by nothing computed); the cubic-order amplitude on the LQC and polynomial backgrounds stated as not computed; and the Horndeski evasion of the no-go by Akama, Hirano and Kobayashi (arXiv:1908.10663) and Akama (arXiv:2502.14850) cited and engaged. No board has reviewed this version and readiness is held at 75.",
+    keyTakeaways: [
+      "When the brief says 'make the claim genuinely joint or restate it honestly', check which one the numbers support before writing: here every controlled value of c_s is excluded by tensors alone, and the only tensor-viable range is where the bispectrum formula is 0.4 to 1.7 decades outside its own control criterion, so the claim was narrowed and 'joint' left the title",
+      "A bracket built from two borrowed values is not a bound. The LQC and polynomial cubic-order amplitudes are now printed as 'not computed', with the former intervals kept only as an illustration of what is missing",
+      "Verifying a citation against the source found something: Akama et al. Eq. (69) and Li et al. Eq. (5.1) agree at c_s = 1 but differ in their printed c_s dependence. Disclosed as not adjudicated, conclusions shown to hold under either, and opened as science ledger row 26",
+      "A figure drawn at compile time from the paper's own equations cannot carry a stale value (directive I6): the two PNG figures were dropped and the one remaining figure is pgfplots",
+    ],
+    links: [
+      { label: "A3M SSOT (v3M.1.0 section)", href: `${GH}/project-context/SSOT/paper-a3m/status.md` },
+      { label: "Science audit (A3M and P2 sections)", href: `${GH}/project-context/plans/SCIENCE_AUDIT_2026-12.md` },
+      { label: "Claim restatement (lineage record)", href: `${GH}/project-context/PAPER_LINEAGE_2026-08-05.md` },
+      { label: "Restated-window script and results", href: `${GH}/research/track_a3_multichannel/r13_window_restated/results.json` },
+      { label: "Next science ledger (rows 24\u201327)", href: `${GH}/project-context/NEXT_SCIENCE_LEDGER.md` },
+      { label: "A3M paper source", href: `${GH}/research/track_a3_multichannel/paper/main.tex` },
+    ],
+  },
+  {
     id: "p1n-fierz-row-sign-verification-v1n-0-8-v1n-0-9-2026-09-22",
     dateISO: "2026-09-22",
     kind: "closure-wave",

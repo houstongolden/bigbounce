@@ -1,0 +1,56 @@
+diff --git a/a/packages/namaster-proof/CITATION.cff b/b/packages/namaster-proof/CITATION.cff
+index e4df5df..f59ccec 100644
+--- a/a/packages/namaster-proof/CITATION.cff
++++ b/b/packages/namaster-proof/CITATION.cff
+@@ -5,8 +5,8 @@ type: software
+ authors:
+   - family-names: Golden
+     given-names: Houston
+-version: 0.1.7
+-date-released: 2026-07-16
++version: 0.1.8
++date-released: 2026-11-30
+ repository-code: "https://github.com/Hubify-Projects/bigbounce/tree/main/packages/namaster-proof"
+ license: MIT
+ keywords:
+diff --git a/a/packages/namaster-proof/codemeta.json b/b/packages/namaster-proof/codemeta.json
+index 527d65d..85580db 100644
+--- a/a/packages/namaster-proof/codemeta.json
++++ b/b/packages/namaster-proof/codemeta.json
+@@ -4,11 +4,11 @@
+   "name": "NaMaster Proof",
+   "identifier": "namaster-proof",
+   "description": "Exact NaMaster window operators and content-bound checkpoint receipts for reproducible spin-2 (E/B) pseudo-C_ell analyses.",
+-  "version": "0.1.7",
++  "version": "0.1.8",
+   "codeRepository": "https://github.com/Hubify-Projects/bigbounce/tree/main/packages/namaster-proof",
+   "issueTracker": "https://github.com/Hubify-Projects/bigbounce/issues",
+   "license": "https://spdx.org/licenses/MIT",
+-  "dateReleased": "2026-07-16",
++  "dateReleased": "2026-11-30",
+   "datePublished": "2026-07-16",
+   "programmingLanguage": {
+     "@type": "ComputerLanguage",
+diff --git a/a/packages/namaster-proof/pyproject.toml b/b/packages/namaster-proof/pyproject.toml
+index cb6bd2a..b2db550 100644
+--- a/a/packages/namaster-proof/pyproject.toml
++++ b/b/packages/namaster-proof/pyproject.toml
+@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
+ 
+ [project]
+ name = "namaster-proof"
+-version = "0.1.7"
++version = "0.1.8"
+ description = "Exact NaMaster window operators and content-bound checkpoint receipts"
+ readme = "README.md"
+ requires-python = ">=3.10"
+diff --git a/a/packages/namaster-proof/src/namaster_proof/__init__.py b/b/packages/namaster-proof/src/namaster_proof/__init__.py
+index d0f6c72..ecb1dba 100644
+--- a/a/packages/namaster-proof/src/namaster_proof/__init__.py
++++ b/b/packages/namaster-proof/src/namaster_proof/__init__.py
+@@ -33,4 +33,4 @@ __all__ = [
+     "windowed_bandpowers",
+ ]
+ 
+-__version__ = "0.1.7"
++__version__ = "0.1.8"

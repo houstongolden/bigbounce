@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "namaster-proof: exact NaMaster window operators and content-bound receipts for reproducible spin-2 pseudo-C_ell analyses",
+    "upload_type": "software",
+    "access_right": "open",
+    "license": "mit",
+    "version": "0.1.8",
+    "creators": [
+      {
+        "name": "Golden, Houston",
+        "affiliation": "Independent researcher",
+        "orcid": "0009-0008-5616-5994"
+      }
+    ],
+    "description": "<p><b>In plain English.</b> When cosmologists measure polarisation patterns in the cosmic microwave background from only part of the sky, the result passes through a mathematical \"window\" that must be handled exactly, and a published number is only trustworthy if the exact calculation was really run. namaster-proof is a small Python toolkit that (1) applies that window exactly instead of using a shortcut, and (2) saves each result together with a tamper-evident receipt, so anyone can later check that the file, and the way it was produced, have not been altered or skipped.</p><p><b>Technical detail.</b> The package contracts a uniformly rotated EE/EB/BE/BB spectrum through the complete bandpower-window operator of a caller-supplied spin-2 NaMaster workspace (no effective-multipole or bin-centre approximation), and writes JSON results with content-bound sidecar receipts using atomic per-file replacement, failing closed when result bytes or caller-asserted execution metadata change. It extends to an execution-trace contract tested under a sealed, pre-registered blind protocol (four batches) whose frozen rules and scripts are provided in the accompanying supplement archive. The in-house spin-0 MASTER estimator used in the blind test agrees with NaMaster (PyMaster 3.0) to round-off (mode-coupling matrix about 5e-13, bandpowers about 2e-12 relative difference). Python 3.10 or later; numpy is the only install requirement; PyMaster is optional. The documented limit is that a metadata forgery which fabricates the declared intermediate wholesale is not detected.</p><p><b>This version (0.1.8)</b> carries the package source, which is functionally unchanged from 0.1.7 (version, release date and citation metadata updated), and adds the blind-test supplement archive (frozen rule files RULES_v2 to v4, preregistrations, runner, reveal and verification scripts, PyMaster cross-check) that the 0.1.7 snapshot predates. The software is independent of, and not an official release of, the NaMaster library.</p>",
+    "keywords": [
+      "cosmology",
+      "NaMaster",
+      "pseudo-Cl",
+      "CMB polarization",
+      "reproducibility",
+      "provenance",
+      "verification"
+    ],
+    "notes": "Documentation and the accompanying manuscript are licensed CC BY 4.0; the software itself is MIT-licensed (see LICENSE in the archive).",
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.21481842",
+        "relation": "isDescribedBy",
+        "scheme": "doi",
+        "resource_type": "publication-article"
+      },
+      {
+        "identifier": "https://github.com/Hubify-Projects/bigbounce/tree/main/packages/namaster-proof",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "10.1093/mnras/stz093",
+        "relation": "cites",
+        "scheme": "doi"
+      }
+    ]
+  },
+  "_kit_notes": [
+    "Create this as a NEW VERSION of existing record 10.5281/zenodo.21481753 (use the record's 'New version' button) so the concept DOI and version chain are preserved; do not add an isNewVersionOf entry by hand.",
+    "Upload both archives: namaster-proof-0.1.8.tar.gz and namaster-proof-blind-test-supplement-0.1.8.tar.gz.",
+    "License deviation to confirm: the brief asked for CC BY 4.0 but the package LICENSE and the paper both state MIT for the software, so the software record uses MIT; CC BY 4.0 applies to the paper PDF (record 21481842)."
+  ]
+}
