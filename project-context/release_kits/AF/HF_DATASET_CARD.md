@@ -39,6 +39,10 @@ An autoencoder (SHA-256 `f5266ba4...5f07`) scores every science-target spectrum 
 
 Follow-up observation planning, anomaly-detection method benchmarking, and studies of how autoencoder reconstruction error relates to instrument calibration.
 
+## Photometry columns and the inverse-variance schema
+
+The enriched candidate table (`flagship_sample_v2_enriched.parquet`, 1,244 rows, 177 columns) carries Legacy Survey DR10 fluxes `flux_g`, `flux_r`, `flux_z`, `flux_w1`, `flux_w2` (nanomaggies) and `ebv`, with no uncertainties. Inverse variances cannot be computed from the released tables: they are measurement outputs of the Legacy Survey tractor catalogues, not functions of the fluxes. The reserved columns for a later table version are `flux_ivar_g`, `flux_ivar_r`, `flux_ivar_z`, `flux_ivar_w1`, `flux_ivar_w2` (nanomaggy^-2), joined on `targetid` from the DR10 sweeps.
+
 ## Known limitations
 
 - The score is almost entirely explained by the blue spectrograph arm's own reconstruction residual (94.9% of objects have it as worst-fit camera), evidence favouring a fixed-wavelength calibration origin over a spectral feature. It is uncorrelated with exposure quality and brightness (Spearman |rho| <= 0.10).
@@ -57,4 +61,4 @@ CC BY 4.0. Derived from DESI Data Release 1 (public), the DESI Legacy Imaging Su
 
 ## Citation
 
-Golden, H. A provenance-sealed DESI DR1 anomaly-score candidate catalogue: selection, validation, and a null known-object recovery benchmark. Zenodo, DOI to be added at publication.
+Golden, H. A provenance-sealed DESI DR1 anomaly-score candidate catalogue: selection, validation, and a null known-object recovery benchmark. Zenodo, DOI: TODO-DOI (none exists yet; fill after the Zenodo record is published).
