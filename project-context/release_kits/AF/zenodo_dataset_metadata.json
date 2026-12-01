@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "A provenance-sealed DESI DR1 anomaly-score candidate catalogue (1,244 objects) with validation contract and known-object recovery benchmark",
+    "upload_type": "dataset",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "version": "vAF.0.8",
+    "creators": [
+      {
+        "name": "Golden, Houston",
+        "affiliation": "Hubify Research",
+        "orcid": "0009-0008-5616-5994"
+      }
+    ],
+    "description": "<p><b>In plain English.</b> The Dark Energy Spectroscopic Instrument (DESI) has recorded the spectra of tens of millions of objects. A neural network was trained to flag spectra that look unusual, and this release is the list of the 1,244 most unusual science targets, together with everything needed to check how the list was made: the exact model and rules (locked by cryptographic hashes before the run), cross-matches against the SIMBAD and NED object databases and the AllWISE infrared catalogue, a 16-item validation contract, and a test of whether the method recovers known rare object classes. This is a candidate list for follow-up, not a discovery claim: the benchmark recovers none of its pre-declared classes at its bar, and the anomaly score is largely explained by the blue spectrograph arm's own reconstruction residual.</p><p><b>Technical detail.</b> An archived convolutional autoencoder, bound by SHA-256 to a sealed run contract, assigns a reconstruction-error anomaly score S to every science-target spectrum in DESI DR1 (iron): 28,425,963 raw rows deduplicate to 27,547,223 unique TARGETIDs, of which 21,793,550 pass the provenance gate (OBJTYPE=TGT, COADD_FIBERSTATUS=0, TARGETID>0). A pre-declared threshold rule yields 1,244 objects (the top 5.7e-5 of the science-target population). The release contains the candidate table (192 columns including 128 latent activations, per-camera residuals, DESI redshift solution, exposure-quality diagnostics, Legacy Survey photometry, AllWISE and SIMBAD/NED cross-match results, taxonomy labels), a descriptive taxonomy (23 clusters, 9 families over the 675 objects with no SIMBAD/NED counterpart; spherical sky embedding, seed 42), 30 rules-based follow-up targets in five tiers, the validation-contract results (11 PASS, 2 REPORTED, 1 STRUCTURED-BUT-WEAK, 2 FAIL by design), the recovery benchmark, manifests and SHA-256 sums, and the scripts that regenerate every number in the paper. Known limitations (documented in the paper and in the dataset card): the released schema carries Legacy Survey FLUX columns but no FLUX_IVAR inverse variances, one photometric-join defect is disclosed, and no selection function (completeness/purity) exists for this model. Reproduction of the scan costs about $1.31 of GPU time (7 h 43 min); regenerating the paper's tables and figures from the released files takes under a minute on a laptop.</p>",
+    "keywords": [
+      "DESI",
+      "DESI DR1",
+      "anomaly detection",
+      "autoencoder",
+      "spectroscopy",
+      "candidate catalogue",
+      "reproducibility",
+      "provenance"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "arXiv:2503.14745",
+        "relation": "isDerivedFrom",
+        "scheme": "arxiv"
+      },
+      {
+        "identifier": "https://data.desi.lbl.gov/public/dr1/",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/Hubify-Projects/bigbounce/tree/main/pipelines/p1_highz_tracers",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Derived from DESI Data Release 1 public data and public Legacy Surveys, AllWISE, SIMBAD and NED services; please cite DESI DR1 and acknowledge those services. SIMBAD and NED query results are included as cross-match annotations."
+  },
+  "_kit_notes": [
+    "VERIFY arXiv:2503.14745 is the DESI DR1 paper before publishing (identifier recalled from memory, not re-checked offline).",
+    "After the HF dataset exists add {\"identifier\": \"https://huggingface.co/datasets/<ORG>/<NAME>\", \"relation\": \"isIdenticalTo\", \"scheme\": \"url\"}; after the paper has a DOI/arXiv ID add isDescribedBy.",
+    "Upload the Section A + B files listed in ARTIFACTS.md (Zenodo allows 50 GB / 100 files per record; this is well under)."
+  ]
+}
