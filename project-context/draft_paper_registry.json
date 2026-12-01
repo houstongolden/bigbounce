@@ -128,8 +128,8 @@
     "tex_path": "research/track_a3_multichannel/paper/main.tex",
     "pdf_path": "research/track_a3_multichannel/paper/main.pdf",
     "site_slug": "paper-a3m",
-    "target_journal": "PRD (regular article)",
-    "article_type": "Multi-channel consistency of the matter-bounce prediction f_NL = -35/16 (exact amplitude, pulsar timing, primordial black holes, survey reach) -- Track A flagship submission candidate",
+    "target_journal": "JCAP (PRD regular article is the alternative)",
+    "article_type": "The matter-bounce bispectrum: exact amplitude f_NL = -35/16 (P2 four-vertex derivation folded in), passage through the bounce, and the loss of the signal in tensor-viable variants -- lead paper per the 2026-11-30 lineup decision",
     "review_profile": "PRD-STANDARD",
     "served_aliases": [
       "a3_multichannel_arxiv_v3M.0.2.pdf",

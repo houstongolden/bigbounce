@@ -814,3 +814,23 @@ Source: `project-context/plans/SCIENCE_AUDIT_2026-12.md`.
 | P1B | JORS software paper | Software DOI (namaster-proof). |
 | AF | Anomaly catalogue paper | Data release. |
 | P1A, P4, P5, P3 | Standalone papers | Retired as standalone; content lives in the above. Nothing deleted. |
+
+### 2026-11-30 — A3M v3M.1.0: claim restated (directive R3, original beside new)
+
+Executed under the decision above. The decision row asked to "make the 'joint' (r, f_NL) no-go
+genuinely joint". The calculation does not support a joint exclusion, so the claim was restated
+instead of strengthened. No lineup change; this records the change of claim.
+
+| | Original (v3M.0.32) | New (v3M.1.0) |
+|---|---|---|
+| Title | "Multi-channel tests of the matter-bounce prediction f_NL = −35/16 and a joint (r, f_NL) no-go for single-field matter bounces at constant sound speed" | "The matter-bounce bispectrum: the exact amplitude f_NL = −35/16, its passage through the bounce, and why tensor-viable variants lose the signal" |
+| No-go | "the single-field matter bounce, for the full P(X) k-essence class at constant sound speed, is jointly excluded by r and f_NL" | Two separate exclusions and a gap: controlled range (c_s ≳ 0.08) excluded by r alone, 0.08 ≲ c_s < 0.525 also by Planck f_NL; the tensor-viable corner c_s < 1.5e−3 is outside perturbative control and "excluded by nothing computed here" |
+| Transmission on LQC/poly | brackets [−1.20, −0.09] and [−1.27, −0.13] reported as results | linear transfer only (−1.094, −1.140); cubic order "not computed"; the brackets are an illustration, not bounds (ledger row 24) |
+| Scope vs prior work | Akama et al. not cited | No-go scoped to P(X) in GR; Horndeski evasion (arXiv:1908.10663, 2502.14850) described, with what it costs (the parameter-free amplitude) and what it leaves open (the bounce) |
+| P2 | standalone paper v1.7.131 | folded in as Sec. II + Appendix A; Zenodo record cited; its SPHEREx significance figures dropped |
+| Null channels | three full sections | Appendix C, one table |
+| Length / venue | 25 pp, PRD | 12 pp, JCAP target (revtex source for now) |
+
+Nothing deleted: v3M.0.32 remains in git history and at
+`public/papers/a3_multichannel_arxiv_v3M.0.32.pdf`; P2 v1.7.131 remains at
+`research/focused_paper_source_integration/` and on Zenodo.
