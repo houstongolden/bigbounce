@@ -67,6 +67,31 @@ const GH_COMMIT = "https://github.com/Hubify-Projects/bigbounce/commit";
 /** Authored newest-first; the page re-sorts by dateISO desc (stable on ties). */
 export const reviewRounds: ReviewRound[] = [
   {
+    id: "a3m-row24-cubic-smooth-crossing-v3m-1-0-v3m-1-1-2026-11-30",
+    dateISO: "2026-11-30",
+    kind: "closure-wave",
+    title:
+      "A3M science closure (ledger row 24): cubic order through a smooth NEC crossing computed on the LQC and polynomial backgrounds \u2014 v3M.1.0 \u2192 v3M.1.1",
+    papers: ["A3"],
+    summary:
+      "Not a review round. The one calculation v3M.1.0 named as open was done: the raw cubic in-in integral through the two smooth zeros of H-dot on the LQC effective-dust and polynomial backgrounds. The integrand has a double pole there, so the result is a Hadamard finite part, and the paper says so. f_NL after the bounce is \u22121.2497 (LQC) and \u22121.2496 (polynomial): the same \u22121.25 as on the Quintin-type background. It does not depend on the time-symmetric continuation parameter, although the linear transfer alone changes sixfold; a time-asymmetric continuation leaves LQC unchanged and moves the polynomial value by 0.38 per unit. No board has seen v3M.1.1; readiness held at 75.",
+    keyTakeaways: [
+      "Do the power counting before choosing a regulator: the constraint (H + zeta-dot)/N = H removes the cubic pole exactly, and what is left is one double pole from the matter kinetic term plus logarithmic simple poles, so a principal value is not enough and a finite part is needed",
+      "Gate the new ingredient on a case with a known answer: smoothing the Quintin-type jump into a simple zero and shrinking it returned the committed \u22121.2488 to 2e-5 before any new background was touched",
+      "A decomposition can depend on a prescription when its sum does not: along the time-symmetric family the linear transfer runs from \u22122.5 to \u22120.4 and the cubic term compensates, so the earlier linear-transfer numbers (\u22121.09, \u22121.14) were never predictions",
+      "Report the direction in which the answer does move: on the polynomial background a time-asymmetric continuation shifts the value linearly ([\u22121.63, \u22120.87] for a unit shift), and nothing computed fixes that parameter",
+      "Three backgrounds agreeing within 8e-4 of \u22125/4 is a numerical observation, not a derivation; the derivation is the next ledger item (row 28)",
+    ],
+    links: [
+      { label: "Row 24 findings", href: `${GH}/research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/ROW24_CUBIC_SMOOTH_CROSSING_2026-11-30.md` },
+      { label: "Results (JSON)", href: `${GH}/research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/results.json` },
+      { label: "Reproducibility manifest", href: `${GH}/reproducibility/manifests/experiments/a3-row24-cubic-smooth-crossing.json` },
+      { label: "A3M SSOT (v3M.1.1 section)", href: `${GH}/project-context/SSOT/paper-a3m/status.md` },
+      { label: "Next science ledger (rows 24 and 28)", href: `${GH}/project-context/NEXT_SCIENCE_LEDGER.md` },
+      { label: "A3M paper source", href: `${GH}/research/track_a3_multichannel/paper/main.tex` },
+    ],
+  },
+  {
     id: "a3m-lead-paper-rebuild-v3m-0-32-v3m-1-0-2026-11-30",
     dateISO: "2026-11-30",
     kind: "restructure",
