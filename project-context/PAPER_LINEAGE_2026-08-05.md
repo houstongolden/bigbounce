@@ -799,3 +799,18 @@ monopole (−15/8), the comoving-slice δN value (−5), and the uniform-density
 competing claims. D-PSU-2 / D-A3-15 is CLOSED: both papers' science gates on this item
 are complete; the remaining step for paper-su is venue selection, not further review
 rounds.
+
+## Decision 2026-11-30: lineup approved from the science audit (directive R3)
+
+Houston (verbatim, 2026-11-30): "Approve lineup"
+Source: `project-context/plans/SCIENCE_AUDIT_2026-12.md`.
+
+| Paper | Original claim / role | New role |
+|---|---|---|
+| A3M + P2 | Multi-channel f_NL tests + standalone exact −35/16 derivation | **Lead paper.** P2 folded into A3M → JCAP (PRD alternative). Fix: make the "joint" (r, f_NL) no-go genuinely joint, include the cubic term on both missing backgrounds, cite and address Akama et al. (arXiv:1908.10663, 2502.14850). |
+| P4P | 8.47M-galaxy chirality test (P4+P5 fold) | **Second.** Fix the classifier's rotation inconsistency (34% of spirals flip under 180° rotation), rerun, add image-level injection → MNRAS/OJAp. ~$60–150 GPU. |
+| P-SU | Separate-universe δN criterion | **Conditional.** Submit to JCAP only if an independent numerical check reproduces its central number. |
+| P1N | CQG torsion paper | arXiv note. |
+| P1B | JORS software paper | Software DOI (namaster-proof). |
+| AF | Anomaly catalogue paper | Data release. |
+| P1A, P4, P5, P3 | Standalone papers | Retired as standalone; content lives in the above. Nothing deleted. |
