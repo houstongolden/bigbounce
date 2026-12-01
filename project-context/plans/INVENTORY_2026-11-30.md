@@ -190,3 +190,7 @@ Not on this list but queued: P-SU (72; S13/S15 science, Pro CPU symbolic work); 
 - **One stray temp file was created by mistake:** `/tmp/dev_null_60400` (4 KB), from a `curl -o` that I pointed at a path instead of `/dev/null` while probing HF. It holds only a public HF API response. I did not delete it, per the read-only rule. Safe to remove.
 - The untracked `bigbounce/project-context/plans/` directory was created at 13:10 today by something other than this inventory (it appeared between my first and later `git status` calls).
 - The `hubify` binary was not run: it is not on PATH or built, and building would have changed disk. `hubify lab status` was therefore not executed.
+
+## Update 2026-11-30 (machine check)
+- **Air:** `~/Desktop/CODE_YOU/bigbounce_datasets/` is present (23 GB). This is the missing scan corpus. Air `main` was 202 commits ahead of origin; all of them were auto context-sync commits, and their net change is one file (`CAMPAIGN_2026-09-18_publication_push.md`), now copied onto the Mini.
+- **Pro:** has no bigbounce checkout. 56 GB free. No unpushed BigBounce work exists there.
