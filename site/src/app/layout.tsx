@@ -6,7 +6,11 @@ import { ScrollToTop } from "@/components/Shell/ScrollToTop";
 import { Topbar } from "@/components/Shell/Topbar";
 import { Footer } from "@/components/Shell/Footer";
 import { CommandSearch } from "@/components/Shell/CommandSearch";
+import { Newsreader } from "next/font/google";
 import "./globals.css";
+import "./bb.css";
+
+const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif", display: "swap", style: ["normal", "italic"] });
 
 const themeBootScript = `
 (function(){
@@ -22,7 +26,7 @@ const themeBootScript = `
 
 export const metadata: Metadata = {
   title: {
-    default: "BigBounce — Spin-Torsion Cosmology",
+    default: "BigBounce — Did the universe bounce?",
     template: "%s — BigBounce",
   },
   description:
@@ -42,7 +46,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${GeistSans.variable} ${GeistMono.variable}`}
+      className={`${GeistSans.variable} ${GeistMono.variable} ${serif.variable}`}
       suppressHydrationWarning
     >
       <head />

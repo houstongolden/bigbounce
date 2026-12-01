@@ -41,8 +41,11 @@ export type LivePaperState = {
   source: "convex" | "static-fallback";
 };
 
+// Convex is legacy: only read when DATA_SOURCE=convex (Supabase is the default source).
 const CONVEX_URL =
-  process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || "";
+  process.env.DATA_SOURCE === "convex"
+    ? process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || ""
+    : "";
 
 async function fetchFromConvex(): Promise<LivePaperState[] | null> {
   if (!CONVEX_URL) return null;

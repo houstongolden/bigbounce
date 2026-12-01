@@ -1,283 +1,311 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { papers, getPaperBySlug } from "@/data/papers";
-import { getLivePapers, getFiguresForPaper, displayVersion } from "@/lib/livePapers";
-import { sortedReviewRounds, type PaperId } from "@/data/reviewTimeline";
-import { reproExperiments } from "@/data/repro";
-import { paperSlugForCode } from "@/lib/reproLab";
-import { MathText } from "@/components/MathText";
-import { Band, PageHeader, EvidenceChip, type EvidenceGrade } from "@/components/primitives";
-import { contributions } from "@/data/tracks";
-import { CONTRIBUTION_TYPE_LABEL, CONTRIBUTION_TYPE_HINT } from "@/lib/contributionTypes";
-import { ExternalReviewPanel } from "@/components/ExternalReviewPanel";
-import { PaperFigureGallery } from "./PaperFigureGallery";
+import { works, getWork, ROLE_LABEL } from "@/data/lineup";
+import { getPaperLive } from "@/lib/data";
+import { ScrollFx, TocSpy } from "@/components/bb/ScrollFx";
+import { FnlExplorer } from "@/components/bb/FnlExplorer";
 
 export function generateStaticParams() {
-  return papers.map((p) => ({ slug: p.slug }));
+  return works.map((w) => ({ slug: w.slug }));
 }
 
-type PageParams = Promise<{ slug: string }>;
+type Params = Promise<{ slug: string }>;
 
-export async function generateMetadata({ params }: { params: PageParams }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { slug } = await params;
-  const paper = getPaperBySlug(slug);
-  if (!paper) return { title: "Not found" };
-  return { title: paper.plainTitle, description: paper.plainTitle };
+  const w = getWork(slug);
+  if (!w) return { title: "Not found" };
+  return {
+    title: `${w.code}: ${w.plainTitle}`,
+    description: w.oneLiner,
+    alternates: {
+      types: {
+        "text/markdown": `/papers/${w.slug}.md`,
+        "application/json": `/papers/${w.slug}.json`,
+      },
+    },
+  };
 }
 
-const SLUG_TO_PAPER_ID: Record<string, PaperId> = {
-  "paper-1a": "P1A",
-  "paper-1b": "P1B",
-  "paper-2": "P2",
-  "paper-3": "P3",
-  "paper-4": "P4",
-  "paper-5": "P5",
-};
+const SOURCE_LABEL = { supabase: "Supabase", convex: "Convex (legacy)", snapshot: "Snapshot" } as const;
 
-/** Pulls "md5 <hex>" out of a paper's pdfMeta artifact line for the header meta row. */
-function extractMd5(pdfMeta: string): string | null {
-  const m = pdfMeta.match(/md5 ([0-9a-f]{6,32})/i);
-  return m ? m[1].slice(0, 12) : null;
-}
-
-function stateLabel(status: string | null, staticVariant: string): string {
-  switch (status) {
-    case "active-drive-to-100":
-      return "active";
-    case "paused-houston-external":
-      return "paused — author review";
-    case "submitted-arxiv":
-      return "submitted to arXiv";
-    case "in-revision":
-      return "in revision";
-    case "accepted":
-      return "accepted";
-    default:
-      return staticVariant === "green" ? "ready" : staticVariant === "blue" ? "active" : "draft";
-  }
-}
-
-/** Heuristic evidence grade for a one-line result claim — used only until a
- * per-result grade field exists on Paper. Nulls stay "null" (never red). */
-function claimGrade(text: string): EvidenceGrade {
-  const t = text.toLowerCase();
-  if (t.includes("null") || t.includes("no dipole") || t.includes("excludes") || t.includes("rules out")) return "null";
-  if (t.includes("derive") || t.includes("exact") || t.includes("amplitude")) return "derived";
-  if (t.includes("confirm") || t.includes("measure")) return "measured";
-  return "open";
-}
-
-export default async function PaperDetailPage({ params }: { params: PageParams }) {
+export default async function PaperReader({ params }: { params: Params }) {
   const { slug } = await params;
-  const paper = getPaperBySlug(slug);
-  if (!paper) notFound();
+  const w = getWork(slug);
+  if (!w) notFound();
+  const live = await getPaperLive(w.slug);
+  const parent = w.foldedInto ? getWork(w.foldedInto) : undefined;
+  const isMain = w.role !== "retired" && w.role !== "folded";
 
-  const [liveStates, figures] = await Promise.all([
-    getLivePapers(),
-    getFiguresForPaper(slug),
-  ]);
-  const live = liveStates.find((p) => p.slug === slug);
-  const focusAreas = live?.focusAreas ?? [];
-  const readiness = live?.readinessComputed ?? paper.readiness;
-  const version = displayVersion(live?.currentVersion ?? paper.version);
-  const lastUpdated = live?.lastUpdated ?? paper.lastUpdated;
-  const state = stateLabel(live?.status ?? null, paper.statusVariant);
-  const openSummary = live
-    ? `${live.openBlockers}B / ${live.openMajors}M / ${live.openMinors}m / ${live.openCaveats}C open`
-    : null;
-
-  const inPaperFigures = figures.filter((f) => (f.status ?? "in-paper") === "in-paper");
-  const candidateFigures = figures.filter((f) => f.status === "candidate");
-
-  const paperId = SLUG_TO_PAPER_ID[slug];
-  const paperRounds = paperId ? sortedReviewRounds().filter((r) => r.papers.includes(paperId)) : [];
-  const recentRounds = paperRounds.slice(0, 5);
-
-  const manifests = reproExperiments.filter((e) => paperSlugForCode(e.paper ?? "none") === slug);
-
-  const pdfArtifactRaw = paper.artifacts.find((a) => a.kind === "primary" && a.href.toLowerCase().endsWith(".pdf"));
-  const pdfHref = live?.sitePdfPath ?? pdfArtifactRaw?.href ?? null;
-  const texArtifact = paper.artifacts.find((a) => a.label?.toLowerCase().includes("latex"));
-  const doiLink = paper.artifacts.find((a) => a.label?.toLowerCase().includes("doi") || a.label?.toLowerCase().includes("zenodo") || a.label?.toLowerCase().includes("arxiv"));
-
-  const role = paper.publicationRole.toLowerCase();
-  const kind = role.includes("software")
-    ? "Software"
-    : role.includes("data release")
-      ? "Data release"
-      : role.includes("note")
-        ? "Note"
-        : "Paper";
+  const toc: [string, string][] = [
+    ["overview", "Overview"],
+    ...(w.plain.length > 1 ? ([["understand", "Understand it"]] as [string, string][]) : []),
+    ...(w.figures.length ? ([["figures", "Figures"]] as [string, string][]) : []),
+    ...(w.slug === "paper-a3m" ? ([["explore", "Explore the numbers"]] as [string, string][]) : []),
+    ["paper", "Read the paper"],
+    ...(w.package.length ? ([["package", "Research package"]] as [string, string][]) : []),
+    ["progress", "Live progress"],
+    ...(w.glossary.length ? ([["glossary", "Glossary"]] as [string, string][]) : []),
+    ["agents", "For agents"],
+  ];
 
   return (
-    <>
-      <Band width="prose">
-        <p className="row-purpose" style={{ marginBottom: 4 }}>
-          <Link href="/papers">All works</Link> &rarr; {kind}
-        </p>
-        <PageHeader
-          eyebrow={kind}
-          title={<MathText>{paper.title}</MathText>}
-          lead={paper.plainTitle}
-          meta={[
-            { label: "version", value: version, mono: true },
-            { label: "date", value: lastUpdated ?? "—", mono: true },
-            { label: "pages", value: paper.pages, mono: true },
-            { label: "md5", value: extractMd5(paper.pdfMeta) ?? "—", mono: true },
-            { label: "target", value: paper.target, mono: true },
-          ]}
-        />
-        {contributions
-          .filter((c) => c.paperSlugs?.includes(paper.slug))
-          .map((c) => (
-            <span
-              key={c.id}
-              className="evidence-chip evidence-chip-type"
-              style={{ marginRight: 12 }}
-              title={CONTRIBUTION_TYPE_HINT[c.contributionType]}
-            >
-              <span className="evidence-chip-dot" aria-hidden="true" />
-              {CONTRIBUTION_TYPE_LABEL[c.contributionType]} &middot; {c.tier}
-            </span>
+    <ScrollFx className="bb">
+      <div className="bb-wrap bb-reader">
+        <nav className="bb-toc" aria-label="On this page">
+          <Link href="/papers" className="bb-small" style={{ marginBottom: 10 }}>
+            ← All works
+          </Link>
+          {toc.map(([id, label]) => (
+            <a key={id} href={`#${id}`}>
+              {label}
+            </a>
           ))}
-      </Band>
+        </nav>
+        <TocSpy ids={toc.map(([id]) => id)} />
 
-      <Band width="prose">
-        <div className="page-header-actions" style={{ borderTop: "1px solid var(--rule)", borderBottom: "1px solid var(--rule)", padding: "12px 0" }}>
-          {pdfHref && <a href={pdfHref} target="_blank" rel="noreferrer" className="page-header-action">Read PDF</a>}
-          {doiLink && <a href={doiLink.href} target="_blank" rel="noreferrer" className="page-header-action">{doiLink.label.toLowerCase().includes("arxiv") ? "arXiv" : "DOI"}</a>}
-          {texArtifact && <a href={texArtifact.href} target="_blank" rel="noreferrer" className="page-header-action">Source .tex</a>}
-          {manifests.length > 0 && <a href="#reproduce" className="page-header-action">Reproduction manifest</a>}
-          {(inPaperFigures.length + candidateFigures.length) > 0 && <a href="#figures" className="page-header-action">Figures</a>}
-        </div>
-      </Band>
-
-      <Band width="prose">
-        <h2 className="section-h2">Abstract</h2>
-        <p className="prose-body"><MathText>{paper.description}</MathText></p>
-      </Band>
-
-      <Band width="prose">
-        <h2 className="section-h2">Result summary</h2>
-        <ul className="result-summary-list">
-          {paper.keyResults.slice(0, 4).map((r, i) => (
-            <li key={i}>
-              <EvidenceChip grade={claimGrade(r)} />
-              <span><MathText>{r}</MathText></span>
-            </li>
-          ))}
-        </ul>
-      </Band>
-
-      {(inPaperFigures.length > 0 || candidateFigures.length > 0) && (
-        <Band width="prose" id="figures">
-          <h2 className="section-h2">Figures</h2>
-          <PaperFigureGallery inPaper={inPaperFigures} candidates={candidateFigures} paperNumber={paper.number} />
-        </Band>
-      )}
-
-      <Band width="prose">
-        <h2 className="section-h2">Readiness</h2>
-        <div className="readiness-line">
-          <strong className="readiness-line-value mono">{readiness}%</strong>
-          <div className="readiness-line-track">
-            <div className="readiness-line-fill" style={{ width: `${readiness}%` }} />
-          </div>
-        </div>
-        {openSummary && <p className="row-purpose mono">{openSummary}</p>}
-        <p className="row-purpose">
-          Readiness is publication readiness only — science, evidence, review convergence,
-          packaging, and Houston&rsquo;s final sign-off. Venue and submission are tracked
-          separately below, and never subtract from this number (directive P).
-        </p>
-      </Band>
-
-      <Band width="prose">
-        <h2 className="section-h2">Publishing</h2>
-        <p className="row-purpose">Not part of readiness.</p>
-        <div className="page-header-meta mono" style={{ marginTop: 8 }}>
-          <span className="page-header-meta-item"><span className="page-header-meta-label">target venue</span> {paper.target}</span>
-          <span className="page-header-meta-item"><span className="page-header-meta-label">state</span> {state}</span>
-          {live?.houstonSignOff && (
-            <span className="page-header-meta-item"><span className="page-header-meta-label">sign-off</span> {live.houstonSignOff}</span>
-          )}
-        </div>
-      </Band>
-
-      {recentRounds.length > 0 && (
-        <Band width="prose">
-          <details className="review-evidence-details">
-            <summary className="section-h2" style={{ cursor: "pointer", display: "inline-block" }}>
-              Review evidence ({paperRounds.length} rounds)
-            </summary>
-            <div className="row-list" style={{ marginTop: 12 }}>
-              {recentRounds.map((r) => (
-                <div key={r.id} className="row" style={{ cursor: "default" }}>
-                  <span className="row-main">
-                    <span className="row-title mono">{r.id}</span>
-                    <span className="row-purpose">{r.title}</span>
-                  </span>
-                  <span className="row-right mono">{r.dateISO}</span>
-                </div>
-              ))}
+        <article className="bb-article">
+          <section id="overview">
+            <div className="bb-row">
+              <span className="bb-chip">{w.code}</span>
+              <span className="bb-chip" data-tone={isMain ? undefined : "muted"}>
+                {ROLE_LABEL[w.role]}
+                {w.rank ? ` · #${w.rank}` : ""}
+              </span>
+              <span className="bb-chip" data-tone="muted">
+                {w.version} · {w.pages} pp
+              </span>
             </div>
-            <p className="row-purpose" style={{ marginTop: 8 }}>
-              Automated review is a gate on publication readiness, not a product.{" "}
-              <Link href={`/reviews?papers=${paperId}`}>Full review timeline &rarr;</Link>
+            <h1 className="bb-h2" style={{ marginTop: 24 }}>
+              {w.plainTitle}
+            </h1>
+            <p className="bb-small" style={{ marginTop: 14, fontSize: 15 }}>
+              {w.title}
             </p>
-            {pdfHref && (
-              <ExternalReviewPanel
-                paperNumber={paper.number}
-                paperTitle={paper.title}
-                paperVersion={version}
-                paperPath={texArtifact?.href.replace(/^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[^/]+\//, "") ?? "(see GitHub LaTeX source artifact)"}
-                pdfHref={pdfHref}
-                pdfMeta={paper.pdfMeta}
-                focusAreas={focusAreas}
-              />
+            <p className="bb-lede" style={{ marginTop: 24 }}>
+              {w.oneLiner}
+            </p>
+            {parent && (
+              <p className="bb-banner" style={{ marginTop: 24 }}>
+                {ROLE_LABEL[w.role]} in the 2026-11-30 lineup. Its content now lives in{" "}
+                <Link href={`/papers/${parent.slug}`}>
+                  {parent.code}: {parent.plainTitle}
+                </Link>
+                . Nothing was deleted.
+              </p>
             )}
-          </details>
-        </Band>
-      )}
-
-      {manifests.length > 0 && (
-        <Band width="prose" id="reproduce">
-          <h2 className="section-h2">Reproduce this</h2>
-          <div className="row-list">
-            {manifests.slice(0, 6).map((m) => (
-              <div key={m.id} className="row" style={{ cursor: "default" }}>
-                <span className="row-main">
-                  <span className="row-title">{m.title}</span>
-                  <span className="row-purpose">
-                    {m.environment.hardware} &middot; est. {m.reproduction.est_wall_clock} &middot;{" "}
-                    ${m.reproduction.est_cost_usd.toFixed(2)}
-                  </span>
-                </span>
-                <span className="row-right mono">{m.status}</span>
+            <div className="bb-row" style={{ marginTop: 28 }}>
+              <a className="bb-btn" href="#paper">
+                Read the paper
+              </a>
+              <a className="bb-btn" data-variant="ghost" href={w.pdf} download>
+                Download PDF
+              </a>
+            </div>
+            {w.keyNumbers.length > 0 && (
+              <div className="bb-grid-2" style={{ marginTop: 40 }}>
+                {w.keyNumbers.map((k) => (
+                  <div className="bb-card bb-reveal" key={k.label}>
+                    <div className="bb-stat-value">{k.value}</div>
+                    <div className="bb-stat-label">{k.label}</div>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-          <p className="row-purpose" style={{ marginTop: 8 }}>
-            <Link href="/reproduce">Full reproduction manifests &rarr;</Link>
-          </p>
-        </Band>
-      )}
+            )}
+            <dl className="bb-dl" style={{ marginTop: 36 }}>
+              <dt>Venue</dt>
+              <dd>{w.venue}</dd>
+              <dt>Decision</dt>
+              <dd>{w.verdict}</dd>
+            </dl>
+          </section>
 
-      <Band width="prose">
-        <h2 className="section-h2">Lineage</h2>
-        <p className="prose-body">
-          {paper.archivedInto
-            ? `Archived — ${paper.archivedInto.note} See the current version at `
-            : `${paper.publicationRole}. `}
-          {paper.archivedInto && (
-            <Link href={`/papers/${paper.archivedInto.successorSlug}`}>
-              paper-{paper.archivedInto.successorSlug}
-            </Link>
+          {w.plain.length > 1 && (
+            <section id="understand">
+              <div className="bb-eyebrow">In plain English</div>
+              <div className="bb-body" style={{ marginTop: 18 }}>
+                {w.plain.map((p) => (
+                  <p key={p.slice(0, 32)}>{p}</p>
+                ))}
+              </div>
+              <div className="bb-card bb-reveal" style={{ marginTop: 12 }}>
+                <div className="bb-eyebrow">Why it matters</div>
+                <p className="bb-body" style={{ margin: "12px 0 0" }}>
+                  {w.whyItMatters}
+                </p>
+              </div>
+              {(w.known.length > 0 || w.unknown.length > 0) && (
+                <div className="bb-grid-2" style={{ marginTop: 16 }}>
+                  <div className="bb-card bb-reveal">
+                    <h3 className="bb-h3">What is known</h3>
+                    <ul className="bb-list" style={{ marginTop: 16 }}>
+                      {w.known.map((k) => (
+                        <li key={k}>{k}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="bb-card bb-reveal">
+                    <h3 className="bb-h3">What is not known yet</h3>
+                    <ul className="bb-list" data-tone="open" style={{ marginTop: 16 }}>
+                      {w.unknown.map((k) => (
+                        <li key={k}>{k}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              )}
+              {w.nextScience.length > 0 && (
+                <div style={{ marginTop: 32 }}>
+                  <h3 className="bb-h3">Next science</h3>
+                  <ul className="bb-list" style={{ marginTop: 14 }}>
+                    {w.nextScience.map((k) => (
+                      <li key={k}>{k}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </section>
           )}
-          {!paper.archivedInto && "This work does not claim beyond its stated target and scope above."}
-        </p>
-      </Band>
-    </>
+
+          {w.figures.length > 0 && (
+            <section id="figures">
+              <div className="bb-eyebrow">Figures from the paper</div>
+              <div style={{ display: "grid", gap: 40, marginTop: 20 }}>
+                {w.figures.map((f) => (
+                  <figure className="bb-figure bb-reveal" key={f.src}>
+                    <a className="bb-plate" href={f.src} target="_blank" rel="noreferrer">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={f.src} alt={f.alt} loading="lazy" />
+                    </a>
+                    <figcaption>{f.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {w.slug === "paper-a3m" && (
+            <section id="explore">
+              <div className="bb-night" style={{ borderRadius: 18, padding: "32px 28px" }}>
+                <div className="bb-eyebrow">Explore the numbers</div>
+                <h2 className="bb-h3" style={{ marginTop: 10, fontSize: 24 }}>
+                  Where the fingerprint goes
+                </h2>
+                <div style={{ marginTop: 24 }}>
+                  <FnlExplorer />
+                </div>
+              </div>
+            </section>
+          )}
+
+          <section id="paper">
+            <div className="bb-eyebrow">The paper</div>
+            <iframe className="bb-pdf" src={`${w.pdf}#view=FitH`} title={`${w.code} PDF`} style={{ marginTop: 18 }} />
+            <div className="bb-row" style={{ marginTop: 16 }}>
+              <a className="bb-btn" href={w.pdf} target="_blank" rel="noreferrer">
+                Open full screen
+              </a>
+              <a className="bb-btn" data-variant="ghost" href={w.pdf} download>
+                Download PDF
+              </a>
+            </div>
+          </section>
+
+          {w.package.length > 0 && (
+            <section id="package">
+              <div className="bb-eyebrow">Research package</div>
+              <div className="bb-grid-2" style={{ marginTop: 18 }}>
+                {[...w.package, ...(w.models ?? [])].map((p) => (
+                  <a className="bb-card bb-mini" key={p.href} href={p.href} target="_blank" rel="noreferrer">
+                    <span className="bb-h3">{p.label}</span>
+                    <span className="bb-small">{new URL(p.href).hostname.replace("www.", "")}</span>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <section id="progress">
+            <div className="bb-row" style={{ justifyContent: "space-between" }}>
+              <div className="bb-eyebrow">Live progress</div>
+              <span className="bb-chip" data-tone="muted">
+                Source: {SOURCE_LABEL[live.source]}
+              </span>
+            </div>
+            {live.reviews.length > 0 && (
+              <>
+                <h3 className="bb-h3" style={{ marginTop: 22 }}>
+                  Latest referee verdicts
+                </h3>
+                <div className="bb-timeline" style={{ marginTop: 14 }}>
+                  {live.reviews.slice(0, 6).map((r) => (
+                    <div className="bb-tl-row" key={r.label + r.date}>
+                      <span className="bb-small">{r.date}</span>
+                      <div>
+                        <div className="bb-row" style={{ justifyContent: "space-between" }}>
+                          <strong style={{ fontSize: 15, fontWeight: 500 }}>{r.label}</strong>
+                          <span className="bb-verdict" data-v={r.recommendation}>
+                            {r.recommendation.replace("-", " ")}
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+            {live.versions.length > 0 && (
+              <>
+                <h3 className="bb-h3" style={{ marginTop: 32 }}>
+                  Recent versions
+                </h3>
+                <div className="bb-timeline" style={{ marginTop: 14 }}>
+                  {live.versions.slice(0, 6).map((v) => (
+                    <div className="bb-tl-row" key={v.version + v.createdAt}>
+                      <span className="bb-small">{v.date}</span>
+                      <div>
+                        <strong style={{ fontSize: 15, fontWeight: 500 }}>{v.version}</strong>
+                        <p>{v.changelog}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+            {live.reviews.length === 0 && live.versions.length === 0 && (
+              <p className="bb-small" style={{ marginTop: 16 }}>
+                No version or review records for this work in the data store.
+              </p>
+            )}
+          </section>
+
+          {w.glossary.length > 0 && (
+            <section id="glossary">
+              <div className="bb-eyebrow">Glossary</div>
+              <dl className="bb-dl" style={{ marginTop: 20 }}>
+                {w.glossary.map((g) => (
+                  <div key={g.term} style={{ display: "contents" }}>
+                    <dt>{g.term}</dt>
+                    <dd>{g.meaning}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
+          <section id="agents" className="bb-agent">
+            <div className="bb-eyebrow">For agents</div>
+            <p className="bb-body" style={{ marginTop: 14 }}>
+              This page is also available as <a href={`/papers/${w.slug}.md`}>Markdown</a> and{" "}
+              <a href={`/papers/${w.slug}.json`}>JSON</a>. The whole site is indexed at <a href="/llms.txt">/llms.txt</a>.
+            </p>
+            <p className="bb-small">
+              <code>{`curl https://bigbounce.hubify.app/papers/${w.slug}.md`}</code>
+            </p>
+          </section>
+        </article>
+      </div>
+    </ScrollFx>
   );
 }
