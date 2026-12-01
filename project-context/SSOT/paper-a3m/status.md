@@ -117,7 +117,11 @@ option was added so that page 1 prints the version; v3M.1.0 did not print it). T
 inspected, no overflow, Table II and Eq. (8) inside the margins. **I6:** the source has no
 `\includegraphics`; the one figure is pgfplots drawn from Eqs. (13)–(14) (geometric prescription) and
 does not render any changed value. PDF md5 `1c56bd4393ca722643ffe4ca83061ed5`, sha256 `461f16328cd24ca01ec605e31eda7d60b751bf895ad9228a78e29a08decd10d0`, 465904 bytes, mirrored byte-identical to
-`public/papers/` and `site/public/papers/` as `a3_multichannel_arxiv_v3M.1.1.pdf`.
+`public/papers/` and `site/public/papers/` as `a3_multichannel_arxiv_v3M.1.1.pdf`. Convex (reachable
+again): `paperVersions:bump` `k575edmtc6vn7j9meq35294dk18k9m1m` (v3M.1.1, md5 and 13 pp as above,
+`sitePdfPath` updated; read back as current), `activityFeed:add` `j57a0g5z5615eswrpg49bz85t98k8ac1`.
+Convex had not been written since v3M.0.26, and its `papers` row still carries the pre-rebuild title
+and target journal (no mutation run for those here). `readinessCap` left at 75.
 
 **Open before submission**
 
