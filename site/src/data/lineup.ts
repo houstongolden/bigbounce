@@ -96,22 +96,22 @@ export const works: Work[] = [
     slug: "paper-a3m",
     code: "A3M",
     title:
-      "Multi-channel tests of the matter-bounce prediction f_NL = −35/16 and a joint (r, f_NL) no-go for single-field matter bounces at constant sound speed",
+      "The matter-bounce bispectrum: the exact amplitude f_NL = −35/16, its passage through the bounce, and why tensor-viable variants lose the signal",
     plainTitle: "Does the simplest bouncing universe leave a fingerprint we can measure?",
     role: "lead",
     rank: 1,
     venue: "JCAP (PRD alternative)",
-    verdict: "Strengthen, then submit. P2 folds in as the derivation section.",
-    version: "v3M.0.32",
-    pages: 25,
-    pdf: "/papers/a3_multichannel_arxiv_v3M.0.32.pdf",
+    verdict: "Rebuilt as v3M.1.0 with P2 folded in; next: cubic term on the LQC/poly backgrounds, JCAP format, fresh review board.",
+    version: "v3M.1.0",
+    pages: 12,
+    pdf: "/papers/a3_multichannel_arxiv_v3M.1.0.pdf",
     sourcePath: "research/track_a3_multichannel/paper/main.tex",
     oneLiner:
       "A universe that shrank like dust before bouncing predicts a lopsidedness of exactly −35/16. Every version that survives today's gravitational-wave limits hides that signal.",
     plain: [
       "If the universe contracted before it expanded, the ripples that later grew into galaxies should be slightly lopsided in a specific way. Theory fixes the size: f_NL = −35/16, about −2.19. The simplest inflation model predicts nearly zero.",
       "The paper re-derives that number vertex by vertex and confirms it is half the value printed in the famous 2009 calculation. It then follows the signal through three explicit bounce models: on one it comes out at −1.25, on the other two only a range is known so far.",
-      "The hard part: the simplest bounce also makes far too many gravitational waves, roughly 670 times the BICEP/Keck limit. The standard repair, a second field, waters the fingerprint down by (r/24)², about a millionth. So, in every version checked, either the model is excluded or the signal is invisible.",
+      "The hard part: the simplest bounce also makes far too many gravitational waves. For matter with a constant sound speed, r = 24·c_s. Wherever the calculation is under control, the gravitational-wave limit alone rules the model out (and Planck also rules out c_s between 0.08 and 0.525). The only surviving corner is a very small sound speed (below about 0.0015), and nothing we have computed rules that corner in or out.",
     ],
     whyItMatters:
       "SPHEREx is measuring f_NL now and nothing has been published yet. Knowing which bounce models SPHEREx can separate from inflation turns a vague bet into a test with a date on it.",
@@ -124,6 +124,8 @@ export const works: Work[] = [
       "The cubic term on the LQC and polynomial backgrounds, so the transmitted amplitude there is still a bracket.",
       "Whether the low sound-speed region is excluded by anything beyond perturbative breakdown.",
       "What f_NL the tensor-viable bounce models of Akama et al. predict for SPHEREx.",
+      "The cubic term on the loop-quantum-cosmology and polynomial backgrounds (linear transfer only: −1.09 and −1.14).",
+      "Akama et al. and Li et al. print different sound-speed dependence; disclosed in the paper.",
     ],
     nextScience: [
       "Compute the cubic term on the LQC and polynomial backgrounds.",
