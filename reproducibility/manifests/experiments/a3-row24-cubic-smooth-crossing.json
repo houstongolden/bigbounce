@@ -1,0 +1,108 @@
+{
+  "manifest_version": "bigbounce-experiment/v1",
+  "id": "a3-row24-cubic-smooth-crossing",
+  "title": "Track A3 (ledger row 24): raw-ADM cubic in-in integral through a smooth zero of Hdot on the LQC effective-dust and poly backgrounds, as a Hadamard finite part, with its dependence on the continuation parameters",
+  "program": "bounce-theory",
+  "paper": "A3",
+  "kind": "derivation",
+  "inputs": [
+    {
+      "name": "raw-ADM cubic kernel, dust-contraction contour, Quintin background and real matter basis (imported unmodified)",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/lane9b2_s2_rawadm/lane9b2_s2_rawadm.py",
+      "checksum": "sha256:44b848063978e912770ed535a99f762765bc7b7e3ee96aee1be240c59c2f9d62"
+    },
+    {
+      "name": "committed Quintin f_NL^after values used as gate A",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/lane9b2_s2_rawadm/results.json",
+      "checksum": null
+    },
+    {
+      "name": "row 9b: linear Bardeen continuation on LQC/poly, closed forms R = 1/2 and 3/8, extension parameter nu (used as the linear gate and to fix the nu convention)",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/row9b_bardeen_lqc_2026_09_22/ROW9B_BARDEEN_LQC_2026-09-22.md",
+      "checksum": null
+    },
+    {
+      "name": "S1 linear transfer coefficients T_fNL = 0.24999984 (LQC), 0.19550111 (poly), used only to form Delta = f_after - T(-35/16)",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/row9b_bardeen_lqc_2026_09_22/results.json",
+      "checksum": null
+    }
+  ],
+  "apis": [],
+  "code": [
+    {
+      "path": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/row24_engine.py",
+      "entrypoint": "imported",
+      "sha256": "d3e02f4356eea6d3519ec100dc0aaa17be7106aeacb809a5df8867b426027fd4"
+    },
+    {
+      "path": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/row24_gate_quintin.py",
+      "entrypoint": "python3 row24_gate_quintin.py",
+      "sha256": "a8f2df3d754780b67495fcf596eb689f9ac79b0aa50d01112dbcfcba9f0e6c20"
+    },
+    {
+      "path": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/row24_run.py",
+      "entrypoint": "python3 row24_run.py",
+      "sha256": "74146c07f5de3a0f3a8275c422018ba9da7289812ff6df40aefe8cd160ebcf42"
+    }
+  ],
+  "environment": {
+    "python": "3.9.6; numpy 1.26.4, scipy 1.13.1 (solve_ivp DOP853, quad, brentq, simpson), sympy 1.14.0",
+    "hardware": "cpu-only; no GPU, no network"
+  },
+  "original_run": {
+    "venue": "local",
+    "gpu": null,
+    "pod_id_or_host": "MacBook Air (10 cores)",
+    "date": "2026-11-30",
+    "wall_clock": "gate 3.4 s; production run 217 s (about 14 CPU-min); the unmodified lane 9b-2 script re-run first, 24 s",
+    "actual_cost_usd": 0.0
+  },
+  "reproduction": {
+    "recommended_venue": "local",
+    "est_wall_clock": "under 5 min",
+    "est_cost_usd": 0.0,
+    "parallelizable": false,
+    "resume_support": false,
+    "notes": "Deterministic; no seeds, no data download, no fitting. Run from the directory: row24_gate_quintin.py (gate A, stop if it fails), then row24_run.py (gates A and B, then LQC and poly). Both import the committed lane9b2 module by relative path."
+  },
+  "outputs": [
+    {
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/gate_quintin.json",
+      "type": "result-json",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/gate_quintin.log",
+      "type": "log",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/results.json",
+      "type": "result-json",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/row24_run.log",
+      "type": "log",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/ROW24_CUBIC_SMOOTH_CROSSING_2026-11-30.md",
+      "type": "document",
+      "checksum": null
+    }
+  ],
+  "verification": "Re-run both scripts. gate_quintin.log: f_after -1.248829 / -1.245707 / -1.243712 with diff 2e-7 to lane 9b-2, 'gate A PASS'. row24_run.log: gate B Richardson limits -1.248805 (one-sided) and -1.248829 (time-symmetric), 'gate B PASS'; LQC principal value -1.249717 and poly -1.249620 at k eta_B = 1e-3, eta* = 15 eta_B; convergence lines unchanged under circle radius, quadrature step, contour, reparametrisation; R(PV) = 0.499963 and 0.374993; symmetric family within [-1.24983, -1.24921]; poly asymmetric slope -0.3809; double-pole coefficient equal to 6 J prod(k^2 Phi)/(a^3 h^2) at all four crossings.",
+  "status": "runnable-now",
+  "provenance": [
+    "project-context/NEXT_SCIENCE_LEDGER.md row 24",
+    "The value on LQC and poly is a Hadamard finite part of an integral with a double pole at each zero of Hdot; a divergent term is discarded. This is stated in the findings document and in A3M v3M.1.1 Sec. III C.",
+    "On LQC the cubic action is general relativity's on the given a(t); the effective theory's cubic action is not derived.",
+    "No analytic derivation of the common value -1.25 is given and -5/4 is not claimed as exact.",
+    "builds on manifests p2-a3-lane-9b2-s2-rawadm and a3-row9b-bardeen-lqc-poly; redoes neither"
+  ]
+}
