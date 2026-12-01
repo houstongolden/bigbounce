@@ -10,9 +10,9 @@ The package source at HEAD is still 0.1.7; the 0.1.8 archive already contains th
 | `project-context/release_kits/P1B/version_bump_0.1.7_to_0.1.8.patch` | apply with `git apply -p2` from the repo root | `e7748f20ec49949833b5328cbc59de8485479243c06797f2a8e8946af5f07da8` | 2269 |
 | `project-context/release_kits/P1B/make_software_archive.py` | deterministic rebuild script for the software archive | `1ad2a803f329e36229e766b3c1dcb9a0d6eff486b2bca136ffb8c9fbcfd7b3ad` | 992 |
 | `project-context/release_kits/P1B/zenodo_software_metadata.json` | Zenodo software metadata | `43287ca82017225dd9edaed729ff80f186bec04f69e10b4180ea2ce740ac3ad7` | 3883 |
-| `project-context/release_kits/P1B/paper1b_namaster_proof_v2B.0.24.pdf` | OPTIONAL describing paper PDF (see CHECKLIST step 8) | `eec6e6d4792b2d8ecb17b05a4ee97d4ec2b5bd1c1f579f41b92bfc8746dc5bbd` | 592052 |
-| `arxiv/paper1b_namaster_proof.pdf` | paper PDF at its repository path (identical to the kit copy) | `eec6e6d4792b2d8ecb17b05a4ee97d4ec2b5bd1c1f579f41b92bfc8746dc5bbd` | 592052 |
-| `project-context/SSOT/arxiv_tarballs/paper1b_namaster_proof_arxiv_v2B.0.24.tar.gz` | paper source bundle | `2561afd9097e6251fe5ea3c3f48413016d610ea93c3293d9a7cb95edf4bd6c2c` | 30507 |
+| `project-context/release_kits/P1B/paper1b_namaster_proof_v2B.0.25.pdf` | OPTIONAL describing paper PDF (see CHECKLIST step 8) | `47ee36240d966204011742ea093c9eade9b8c19d136ea322957868bba3e283aa` | 591968 |
+| `arxiv/paper1b_namaster_proof.pdf` | paper PDF at its repository path (identical to the kit copy) | `47ee36240d966204011742ea093c9eade9b8c19d136ea322957868bba3e283aa` | 591968 |
+| `project-context/SSOT/arxiv_tarballs/paper1b_namaster_proof_arxiv_v2B.0.25.tar.gz` | paper source bundle | `3a464928905163d3111fafec066385ec196f840984c4ebb047edba7c4f1e7419` | 30357 |
 | `packages/namaster-proof/LICENSE` | MIT license text | `f27578cb61270f6066ebdeb538de1fbaf02f1b0d719a723a38ccd4f8b99cd7a3` | 1071 |
 | `packages/namaster-proof/CITATION.cff` | citation metadata (still 0.1.7 until the patch is applied) | `b3b5cc811008b23df89937b46f819d2cef3f9d27ea20b54c635929188124abe9` | 406 |
 | `packages/namaster-proof/codemeta.json` | CodeMeta (still 0.1.7 until the patch is applied) | `a3872f9085e1a03f02cdfc3d698e261308ea909ce2e32dd5c26cf6cd39dd779d` | 1270 |
