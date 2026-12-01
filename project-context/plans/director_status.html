@@ -32,11 +32,9 @@ tr:nth-child(even) td{background:var(--bg)}
 <section>
 <h2>Needs you (only these)</h2>
 <div class="card"><ol>
-<li><b>Pick the lineup.</b> Submit the merged papers P1N (torsion note) and P4P (8.47M-galaxy chirality test) instead of the older P1A / P4 / P5? This has been open since 19 Sep, and everything else on the publish path waits on it.</li>
-<li><b>Approve P2</b> (the f<sub>NL</sub> = −35/16 paper). It's at 95% and ready. <a href="https://bigbounce.hubify.app/final-review">Open the review packet</a></li>
-<li><b>Forward the arXiv endorsement emails</b> (gr-qc, astro-ph) to qualified endorsers. The codes have been in your inbox since 22 Jul. <a href="https://mail.google.com/mail/u/0/#search/arxiv+endorsement">Find the emails</a></li>
-<li><b>Start the two redesign sessions in the desktop app</b> (BigBounce site + Supabase; Hubify.com + app). The briefs are written and ready to paste: <code>project-context/plans/SESSION_BRIEFS_2026-11-30.md</code>. The data layer moves from Convex to Supabase as part of that work.</li>
-<li><b>Free disk on the Mini</b> (5.7 GB left). I'll move bulk data to the Pro unless you'd rather do it yourself.</li>
+<li><b>✓ Lineup approved 30 Nov.</b> The A3M + P2 fixes are in progress, and P4P follows. Original summary: An independent audit found nothing ready to submit as it stands. Its plan: (1) fold P2 into A3M and fix its no-go argument → JCAP; this is desk work at $0. (2) Fix the chirality classifier, which flips its answer on 34% of spirals when they're rotated, then rerun P4P → MNRAS/OJAp, about $60–150 of GPU. (3) Submit P-SU only if an independent check reproduces its central number. Publish P1N, P1B and AF as an arXiv note, a software DOI and a data release, and retire P1A, P4, P5 and P3 as standalone papers. Read <code>project-context/plans/SCIENCE_AUDIT_2026-12.md</code>, which includes a plain-English explainer.</li>
+<li><b>On hold (your call):</b> no arXiv endorsement emails go out until every paper, release and site is truly ready. The codes are still in your inbox from 22 Jul. <a href="https://mail.google.com/mail/u/0/#search/arxiv+endorsement">Find the emails</a></li>
+<li><b>Running now (30 Nov):</b> A3M + P2 fold (Fable); BigBounce site → Supabase + redesign; Hubify.com + app redesign; P4P classifier diagnosis on the Air; release kits for P1N, P1B and AF. The P-SU check starts after A3M. Each lane ends in a PR or kit for you to review, and nothing ships to production without your OK.</li>
 </ol></div>
 </section>
 
@@ -60,7 +58,7 @@ tr:nth-child(even) td{background:var(--bg)}
 <h2>Recovered and lost data</h2>
 <div class="card"><ul>
 <li><span class="g">Recoverable:</span> pruned PDFs that past reviews audited (restore from git commit 0e09960d); MCMC chains and models on Hugging Face; the scan corpus on B2 (to be re-verified).</li>
-<li><span class="g">Not on the Mini:</span> the bigbounce_datasets corpus, the phase3_v2 parquets, and the chirality checkpoint. I'm checking the Pro and Air, then B2/HF.</li>
+<li><span class="g">Found on the Air:</span> the full 23 GB bigbounce_datasets corpus, plus one September campaign doc that was never pushed (now copied to the Mini). The Pro has no BigBounce work on it.</li>
 <li><span class="w">Lost:</span> one Claude reviewer report (P-SU round 4, committed truncated; its audit summary survives); the Planck held-out checkpoint; the UMAP script.</li>
 </ul></div>
 </section>
