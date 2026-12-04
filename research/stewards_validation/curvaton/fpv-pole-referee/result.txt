@@ -1,0 +1,5 @@
+turnaround field velocities [-4.67120455e-19 -1.35007391e-19]
+GR eigenvalues [-2.00000000e+00  4.36433641e-17] det -6.366878417893743e-17 pole residual 1.3877787807814457e-16
+indices [array([-1.00000000e+00,  5.55111512e-17]), array([2., 1.])]
+FPV printed eigenvalues [-1.88687703 -0.11312297] det 0.21344913903107737 pole residual 0.2667390354079415
+indices [array([-0.96180608, -0.10259686]), array([1.96180608, 1.10259686])]
