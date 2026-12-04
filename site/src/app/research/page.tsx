@@ -176,6 +176,34 @@ export default async function ResearchPage() {
                 </figcaption>
               </figure>
             )}
+            {track.slug === "track-c" && (
+              <figure id="desi-full-mask" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
+                <h4>How does removing the mean change the quadrupole?</h4>
+                <a href="/images/desi-full-mask.svg" aria-label="Open the full-size figure">
+                  <img src="/images/desi-full-mask.svg" width={760} height={700} alt="First-shell monopole and quadrupole responses, followed by grid sensitivity in nine shells. The quadrupole discrepancy stays negative in shell 1 and crosses zero in shells 4 and 9."
+                    style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }} />
+                </a>
+                <figcaption>
+                  <p>In the first Fourier shell, removing the weighted mean from the field gives a quadrupole response of −0.00096132. Subtracting the mean’s power instead gives −0.00301908. All four grids agree on the sign of the difference, with a maximum shift of 2.55%.</p>
+                  <p>One incident plane wave in the low-latitude northern footprint of DESI mock1, using 4,476,740 selected random points. The difference changes sign across grids in quadrupole shells 4 and 9. This geometry test supplies no sky measurement or constraint on primordial non-Gaussianity.</p>
+                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/response.csv">Figure data (CSV)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/results.json">Numerical receipt</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/run.py">Analysis code</a></p>
+                </figcaption>
+              </figure>
+            )}
+            {track.slug === "track-a" && (
+              <figure id="two-field-normalization" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
+                <h4>How do independent initial fluctuations change the predicted power?</h4>
+                <a href="/images/two-field-normalization.png" aria-label="Open the full-size figure">
+                  <img src="/images/two-field-normalization.png" width={1080} height={684} alt="Curvature power in units of 10⁻⁹. The first and second fields contribute 0.105659 and 1.276524. Independent powers sum to 1.382182. Coherent interference adds 0.734509 to reach 2.116692."
+                    style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }} />
+                </a>
+                <figcaption>
+                  <p>At the published notebook’s pivot, two equal-phase field inputs give dimensionless curvature power of 2.116692 × 10⁻⁹. Independent equal-variance inputs give 1.382182 × 10⁻⁹, 34.70% lower. Interference between coherent inputs accounts for the difference.</p>
+                  <p>Both calculations use the same two-field background and finite-time initialization, with the readout at +10¹² Planck times. This tests one pivot and one model. It does not establish a change in the measured sky spectrum.</p>
+                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/powers.csv">Figure data (CSV)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/result.json">Numerical receipt</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/check.py">Analysis code</a>{" · "}<a href="https://doi.org/10.1088/1361-6382/ae3423">Read the journal article</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/tree/9b4a8f0bbb5cd03c47024e6a3d0afffb846dc96f/research/stewards_validation/curvaton/fpv-reproduction">Inspect the first numerical implementation</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/7351c7e4dae9cb8fb95ffe90985c85d3e47d747b/research/stewards_validation/curvaton/fpv-note/note.pdf">Read the research note (PDF)</a></p>
+                </figcaption>
+              </figure>
+            )}
             {track.slug === "track-a" && (
               <figure id="curvaton-directional-power" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
                 <h4>Does a small shear leave a directional imprint before the bounce?</h4>
