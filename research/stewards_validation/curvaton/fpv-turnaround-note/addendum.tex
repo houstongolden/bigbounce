@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[margin=0.9in]{geometry}
-\usepackage{amsmath,amssymb,booktabs}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
 \usepackage[colorlinks=true,urlcolor=blue]{hyperref}
 \hypersetup{pdftitle={Classical scalar transfer at a dilute turnaround},pdfauthor={BigBounce numerical validation series}}
 \newcommand{\F}{\mathrm{FPV}}\newcommand{\GR}{\mathrm{GR}}
@@ -60,4 +60,31 @@ This establishes a regular classical comparison theory. Identifying a continuati
 [4] \href{https://github.com/houstongolden/bigbounce/tree/d1ba9f113218edce89f75ffd88fc328fc203245e/research/stewards_validation/curvaton/fpv-prehistory}{Signed-angle and signed-Raychaudhuri background checks}.\newline
 [5] \href{https://github.com/houstongolden/bigbounce/tree/cb637829c1e15d674bb7ecd0e4d2e3956b91bff1/research/stewards_validation/curvaton/fpv-regular-turnaround}{Constrained transfer, gauge comparison and off-root mass calculation}.\newline
 [6] \href{https://github.com/houstongolden/bigbounce/tree/c2307ed59f58a1950ed91b636c06a7648d8477fe/research/stewards_validation/curvaton/fpv-pole-referee}{Independent residue and indicial-exponent calculation}.
+\newpage\normalsize
+\section*{The mixed term in the original classical Hamiltonian}
+The discrepancy can be isolated before introducing a bounce. In the classical Hamiltonian of Pascual [7], compare Eqs.~(63) and (67) using the coefficients in Eqs.~(65--66). Write $\kappa=8\pi G$, $q=(p_1^2+p_2^2)/(a^2\pi_a^2)$, $g_i=\partial_i V_{\rm tot}$ and define
+\[
+ B_i=\frac{3a^5g_i}{\kappa\pi_a}+\frac{9p_iq}{\kappa},\quad
+ E_i=\frac{p_i}{2}-\frac{B_i}{3},\quad F_{ij}=\frac{3p_ip_j}{a\pi_a}.
+\]
+Extract the same overall $1/a^3$ from both Hamiltonians and count the monomial $Q^1Q^2$ once. Its coefficient in each expression simplifies to
+\begin{align*}
+ C_{63}&=-2\kappa B_1B_2/3+6\kappa E_1E_2+F_{12}(F_{11}+F_{22}),\\
+ C_{67}&=3\kappa p_1p_2/2-(3a^5/\pi_a)(p_1g_2+p_2g_1),\\
+ C_{63}-C_{67}&=-9p_1p_2 q .
+\end{align*}
+Both diagonal coefficients agree. The same generating-function derivative is added to each form in Eq.~(68). Transporting the difference into Eq.~(69) therefore gives $-18$ for the mixed quartic coefficient, in agreement with the classical mass in Eq.~(\ref{eq:mass}) [8].
+
+\textbf{A symmetry test at finite wavelength.} Set both potentials to zero. The action is invariant under a constant rotation of the two fields, including their perturbations. The background constraint gives $q=\kappa/6$ and $a\pi_a$ is constant. Eq.~(63) yields zero mass in every basis. Eq.~(74) as printed gives zero diagonal entries and $M_{12}/H^2=9\cos\theta\sin\theta$, where $\theta$ is the momentum direction. At $k/a=|H|$ the normalized operator $(KI+M)/H^2$ has the eigenvalues shown below. A rotation of coordinates alone changes its printed spectrum. This diagnostic applies at $H\ne0$ and uses no vacuum prescription.
+
+\begin{center}
+\includegraphics[width=0.88\linewidth]{field_rotation.pdf}
+\end{center}
+\textbf{Sensitivity in the bounce benchmark.} Keeping the finite integration interval and all other input fixed, changing only the mixed coefficient from $-9$ to $-18$ moves the pivot power of two independent input modes from $1.38218$ to $5.17913$ in units of $10^{-9}$. The corresponding coherent-input powers are $2.11669$ and $4.53334$ [9]. These are conditional sensitivity results. The classical derivation alone does not determine the effective quantum equations or the initial covariance.
+
+\small
+\textbf{Hamiltonian and sensitivity sources}\par
+[7] \href{https://arxiv.org/html/2503.20886v1#S6}{Pascual, arXiv:2503.20886v1 (2025)}, Eqs.~(18), (57), (63--74).\newline
+[8] \href{https://github.com/houstongolden/bigbounce/tree/e66cb332/research/stewards_validation/curvaton/fpv-field-rotation}{Symbolic substitution, field-rotation test and exact eigenvalues}.\newline
+[9] \href{https://github.com/houstongolden/bigbounce/tree/e75a322b/research/stewards_validation/curvaton/fpv-mixed-sensitivity}{Two numerical implementations of the finite-window pivot calculation}.
 \end{document}
