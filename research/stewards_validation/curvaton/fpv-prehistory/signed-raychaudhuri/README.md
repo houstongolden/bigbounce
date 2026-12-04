@@ -1,0 +1,5 @@
+# Low-density turnaround check
+
+Run verify.py with NumPy/SciPy. Starts from the FPV bounce using the independent piecewise cosmic-time background, then anchors H from the contracting Friedmann constraint once at t=-1e17 or -1e18. Beyond this anchor H is a signed dynamical variable with dH/dt=-4π(φdot²+ψdot²)(1-2ρ/ρc). No square root selects the sign in this chart. The scale factor reaches a maximum. All quantities use unreduced Planck units with bounce scale factor one.
+
+The positive energy denominator is the sum of both kinetic energies and the positive quasi-dust potential; the negative ekpyrotic potential cancels it. In result.json entries are ordered earlier, root, later at fractional offsets ±0.001 in |t|. constraint_over_positive compares matter and H-derived Friedmann densities in units of the same denominator. The pivot remains far below the local curvature scale even where aH vanishes. This local comparison alone does not classify the full coupled mode spectrum or determine a vacuum elsewhere.
