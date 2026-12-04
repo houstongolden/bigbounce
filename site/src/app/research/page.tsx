@@ -188,6 +188,17 @@ export default async function ResearchPage() {
                   <p>In the first Fourier shell, removing the weighted mean from the field gives a quadrupole response of −0.00096132. Subtracting the mean’s power instead gives −0.00301908. All four grids agree on the sign of the difference, with a maximum shift of 2.55%.</p>
                   <p>One incident plane wave in the low-latitude northern footprint of DESI mock1, using 4,476,740 selected random points. The difference changes sign across grids in quadrupole shells 4 and 9. This geometry test supplies no sky measurement or constraint on primordial non-Gaussianity.</p>
                   <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/response.csv">Figure data (CSV)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/results.json">Numerical receipt</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/f99ff65bc701a50f416ed7f71f8ff46575e9a8d3/research/stewards_validation/desi/finite-wave-los/full-mask/run.py">Analysis code</a></p>
+                  <h5>Does the incoming wave direction change the discrepancy?</h5>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums", marginBlock: 12 }}>
+                    <caption>First outgoing shell, 0.002 ≤ k &lt; 0.004 h/Mpc. Quadrupole difference is comparator minus field-level response.</caption>
+                    <thead><tr><th scope="col">Incoming direction</th><th scope="col">P₂ difference</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Along x</th><td>−0.00205776</td></tr>
+                        <tr><th scope="row">Angular average</th><td>+0.000203515</td></tr>
+                    </tbody>
+                  </table>
+                  <p>Both angular-averaged quadrupoles are negative. Their difference changes sign relative to the x-only result. This uses 4,476,740 NGC-low development mock 1 random points on a 96³ grid, 146 orientations and one incident wavenumber, q = 0.001 h/Mpc. The registered coarse comparison failed in shell 2 for both multipoles (16/18 passed). The separate finer comparison passed 18/18. Independent matched-mock inference remains untested.</p>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/ab7e9a55239b563bcf1808ae31cecdb4fb378077/research/stewards_validation/desi/finite-wave-los/angular-response/README.md">Read the angular-response study</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/ab7e9a55239b563bcf1808ae31cecdb4fb378077/research/stewards_validation/desi/finite-wave-los/angular-response/response.csv">Inspect all shells (CSV)</a></p>
                 </figcaption>
               </figure>
             )}
@@ -211,7 +222,18 @@ export default async function ResearchPage() {
                       <tr><th scope="row">-18</th><td>4.5333</td><td>5.1791</td><td>-0.6458</td></tr>
                     </tbody>
                   </table></div>
-                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/1c40795c888579397afd89e21d94a019f2d50af6/research/stewards_validation/curvaton/fpv-turnaround-note/addendum.pdf">Turnaround addendum (PDF)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/368ca2c0795546f3d0e78947c0f33d5d09ff5772/research/stewards_validation/curvaton/fpv-mixed-sensitivity/results.json">Sensitivity data (JSON)</a></p>
+                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/6fc5d735e80cb91d4473ed64f0d2601e8e47aebf/research/stewards_validation/curvaton/fpv-turnaround-note/addendum.pdf">Turnaround addendum (PDF)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/368ca2c0795546f3d0e78947c0f33d5d09ff5772/research/stewards_validation/curvaton/fpv-mixed-sensitivity/results.json">Sensitivity data (JSON)</a></p>
+                  <h5>Does a field rotation preserve both frequencies?</h5>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums", marginBlock: 12 }}>
+                    <caption>Squared frequencies in units of H² at k/a = |H| for two identical free fields.</caption>
+                    <thead><tr><th scope="col">Field axes</th><th scope="col">Printed Eq. 74</th><th scope="col">From Eq. 63</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">0°</th><td>1, 1</td><td>1, 1</td></tr>
+                        <tr><th scope="row">45°</th><td>−3.5, 5.5</td><td>1, 1</td></tr>
+                    </tbody>
+                  </table>
+                  <p>The printed simplification changes the frequency pair when the field axes rotate. Retaining the mixed term from Eq. 63 restores rotation covariance. This classical algebra check is open for specialist review. The quantum bounce and its initial state remain separate questions.</p>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/README.md">Read the field-rotation derivation</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/check.py">Check the algebra</a></p>
                 </figcaption>
               </figure>
             )}
