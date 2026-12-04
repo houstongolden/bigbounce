@@ -237,6 +237,12 @@ export default async function ResearchPage() {
                     <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/profile.py">Fit the free-bias model (Python)</a></li>
                     <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/bias-recovery.svg">Open the free-bias comparison chart</a></li>
                   </ul>
+                  <p>How noisy was the sampling test? The weighted mock 1 quasar counts are equivalent to 207,977 equally weighted objects at low latitude and 337,188 at high latitude. Matching the catalogue’s data-only shot noise gives 0.785 and 0.798 objects per synthetic support point. At one object per point, each independent half had about 1.6 times the catalogue noise. In 32 paired fields the error on the injected +100 contrast rose from 19.8 to 45.9 with field-level mean removal. This global comparison leaves the spatial sampling pattern and survey covariance undetermined.</p>
+                  <ul>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/a75ae3ac9c54d954edc77e2dcf328492393466a6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/occupancy.json">Weighted mock counts and normalization</a></li>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/a75ae3ac9c54d954edc77e2dcf328492393466a6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/README.md">Paired Poisson recovery and code</a></li>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/a75ae3ac9c54d954edc77e2dcf328492393466a6/research/stewards_validation/desi/fit-dev/fft-full.json">Native mock 1 estimator and input checksums</a></li>
+                  </ul>
                 </figcaption>
               </figure>
             )}
@@ -287,6 +293,12 @@ export default async function ResearchPage() {
                   <ul>
                     <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/5182e9f1b9132b6049b3b159b8ee919d595a6f72/research/stewards_validation/curvaton/fpv-fiducial-jacobi/result.json">Homogeneous derivatives (JSON)</a></li>
                     <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/5182e9f1b9132b6049b3b159b8ee919d595a6f72/research/stewards_validation/curvaton/fpv-fiducial-jacobi/check.py">Two numerical checks (Python)</a></li>
+                  </ul>
+                  <p>Does the discrepancy persist at finite wavelength? Three wavelengths and two initial perturbations were evolved on the same low-density expanding background. By twice the starting time, the printed mixed mass differed from canonical general relativity by up to 0.09258 for the displacement seed and 0.01323 for the velocity seed. These are absolute differences in field amplitudes or Hubble-scaled velocities per unit seed. With coefficient −18, the largest difference stayed below 2.57 × 10⁻¹¹, below the numerical convergence scale. The test covers classical propagation on this interval. Vacuum selection and evolution through the bounce remain open.</p>
+                  <ul>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/90a6019818247a297786d1b2fc7c2bab347c6f8c/research/stewards_validation/curvaton/fpv-classical-propagation/addendum.pdf">Finite-wavelength test and illustrated figure (PDF)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/90a6019818247a297786d1b2fc7c2bab347c6f8c/research/stewards_validation/curvaton/fpv-classical-propagation/trajectories.csv">Field trajectories (CSV)</a></li>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/90a6019818247a297786d1b2fc7c2bab347c6f8c/research/stewards_validation/curvaton/fpv-classical-propagation/README.md">Evolution protocol and classical reference</a></li>
                   </ul>
                 </figcaption>
               </figure>
