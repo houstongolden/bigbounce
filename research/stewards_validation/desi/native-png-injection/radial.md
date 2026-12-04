@@ -27,3 +27,5 @@ Subtracting the velocity-free measurement seed by seed exposes the incremental v
 | 0.01903 | 378 ± 15 | 392 | 633 ± 30 | 631 |
 
 At f = 0.93235 the radial displacement RMS spans 1.24–1.32 Mpc/h. For the first seed, 266 of 502,988 tracers move outside the initial redshift cuts; they remain in this before-displacement-selected sample. An independent real-space centered-difference check on k ≤ 0.003 h/Mpc gives a 0.594% relative L² residual in ∇·u + fδ. Raising only the estimator mesh from 96³ to 128³ changes the signed response by 0.00152% in P₀ and 0.0892% in P₂ (vector L² relative to the first seed's 96³ spectrum). This constrains estimator-mesh sensitivity for one field; field-mesh, volume and selection convergence remain open. The 96³ and 128³ runs took 140.4 and 20.5 seconds respectively.
+
+[Separate the measured velocity increment into fixed-footprint and transport terms.](transport.md)
