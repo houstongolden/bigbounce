@@ -13,8 +13,8 @@
 \newcommand{\fnl}{f_{\rm NL}}
 \newcommand{\eps}{\epsilon}
 \newcommand{\etal}{\textit{et~al.}}
-\newcommand{\paperVersion}{v1S.0.12}
-\newcommand{\paperTimestamp}{September 19, 2026}
+\newcommand{\paperVersion}{v1S.0.13}
+\newcommand{\paperTimestamp}{December 3, 2026}
 
 \begin{document}
 
@@ -138,11 +138,17 @@ I\equiv\frac{1}{\zeta_{L,f}}\int_{t_i}^{t_f}\!\frac{\eps}{c_s^2}\,\dot\zeta_L\,d
 \end{equation}
 exact on super-Hubble scales for any single-field history from a flat, super-Hubble initial
 slice; the dropped gradient term is $O(k_L^2/a_iH_i^2)$ or $O(k_L^2/a_fH_f^2)$, whichever
-end of the interval dominates. $I\to0$ (identity map) on any constant mode, including the
+end of the interval dominates. The derivation requires only that $\Sigma_i$ be flat; the
+initial value $\zeta_L(t_i)$ is unrestricted, and no pure-growing-mode assumption enters
+Eq.~\eqref{eq:lambda}. $I\to0$ (identity map) on any constant mode, including the
 attractor and the dominant ekpyrotic mode; $1-\lambda=I/3$ reduces to $\eps/3$ for constant
 $\eps$ (i.e.\ $I\to\eps$), so $\lambda\equiv1-I/3=1-\eps/3$, and to
 $\lambda_{\rm USR}=1+\eps_f/3-\sqrt{\eps_s\eps_f}/3$ for USR with $\eps=\eps_s(a/a_s)^{-6}$
-from a slow-roll-frozen $\zeta_{L,i}\neq0$ at $a_s$, $\zeta_L\propto a^3$ thereafter. At second
+and $\zeta_L=\zeta_s(a/a_s)^3$ for $a\ge a_s$. More generally, for
+$\zeta_L=\zeta_s[(1-b)+b(a/a_s)^3]$, with $b$ the growing fraction at $a_s$,
+$I=\sqrt{\eps_s\eps_f}-\eps_f/b+O(\eps_f a_s^3/a_f^3)$ exactly; the printed
+$\lambda_{\rm USR}$ is the case $b=1$, the leading $\sqrt{\eps_s\eps_f}/3$ term is
+independent of $b$, and only the subleading term depends on it, as $\eps_f/(3b)$. At second
 order, for constant $\eps$ and $c_s=1$, assuming $\zeta_L(t_i)=0$ (a pure growing mode, no
 constant piece on the initial slice), solving the exact ADM constraints to
 $O(\zeta_L\zeta_S)$ and integrating Eq.~\eqref{eq:threading} gives
@@ -288,12 +294,13 @@ roll is the identity map, consistent with Maldacena's consistency
 relation~\cite{Maldacena2003}. Ekpyrotic contraction ($\eps\gg3$) has $I=0$ because the
 physical long mode sits on the constant-$\zeta$ solution, reproducing the attractor
 behavior of single-field ekpyrosis found by Creminelli, Nicolis \&
-Zaldarriaga~\cite{Creminelli2004}; with $\dot\zeta_L=0$ the row is a consistency check on
+Zaldarriaga~\cite{Creminelli2004}; with $\dot\zeta_L=0$, $I=0$ holds exactly from a flat
+$\Sigma_i$ with $\zeta_L(t_i)\neq0$, and the row is a consistency check on
 the definition of $I$ rather than a nontrivial test of the criterion. The non-dominant,
 growing-$\Psi$ ekpyrotic mode would have $I=O(1)$ by the same criterion, but never sets
-$\zeta_L(t_f)$ and so is not physically realized. $\lambda_{\rm USR}$ assumes $\zeta_L$ is
-purely the growing $a^3$ mode from a slow-roll-frozen value at $a_s$; a slow-roll-to-USR
-transition with a non-negligible decaying piece is not covered.
+$\zeta_L(t_f)$ and so is not physically realized. At linear order a slow-roll-to-USR
+transition with a constant admixture is covered by the $b$-dependent form of $I$ above; the
+second-order USR statement remains structural (Sec.~\ref{sec:limits}).
 
 \section{What is new}
 
@@ -343,7 +350,7 @@ reason -- its kernel carries no $1/k_L$ pole (App.~A3) -- so the two labels' com
 results are $n_s$-independent for different reasons, and only the initial-position one stays
 fixed at exactly $-5$.
 
-\section{Limits}
+\section{Limits}\label{sec:limits}
 
 The second-order map, Eqs.~\eqref{eq:fmap}--\eqref{eq:generalw}, is exact for constant
 $\eps$ and $c_s=1$ (the scalar-field realization of a given $w$); it is not the
@@ -384,7 +391,11 @@ term (Sec.~A4, from re-running the committed in-in vertex assembly with general-
 power spectra) are derived and sympy-validated in
 \url{research/theory_audit/psu_gate_S12_translation_trace_2026_09_19}\texttt{.\{py,json\}}
 (SHA-256 \texttt{8b39192b\ldots} / \texttt{eaf940c0\ldots}), independently cross-checked by a
-blind second derivation. Manifest:
+blind second derivation. The initial-slice convention, the $b$-dependent USR form of $I$,
+and the linear admixture weight $\lambda_g$ are derived by exact sympy and checked by
+nonlinear $\delta N$ integration in
+\url{research/psu_gates_s13_s15/gates_s13_s15_linear.py} and its \texttt{results/} output
+(SHA-256 \texttt{ec3ba602\ldots} / \texttt{97b07b0a\ldots}). Manifest:
 \url{reproducibility/manifests/experiments/lift2-separate-universe-failure-criterion.json},
 \url{reproducibility/manifests/experiments/psu-gates-s1-s2-label-composition-criterion.json},
 \url{reproducibility/manifests/experiments/psu-gates-s9-s10-rho-slice-kc.json},
@@ -564,7 +575,14 @@ is not.
 
 For a long mode with a constant admixture, $\zeta_L=C+G$ with $g\equiv G_f/\zeta_{L,f}$ the
 growing-mode fraction and $\lambda_g=1-\eps g/3$, the second-order shift kernel is bilinear,
-$M(g)=\tfrac23\eps+gK^{\rm grow}_{\rm rest}+(1-g)K_c$, where $K_c$ is the constant-mode
+$M(g)=\tfrac23\eps+gK^{\rm grow}_{\rm rest}+(1-g)K_c$. The linear weight follows from
+Eq.~\eqref{eq:lambda} on a flat $\Sigma_i$: with constant $\eps$, $c_s=1$ and
+$G(t_i)/G_f\to0$, $\int\eps\dot\zeta_L\,dt=\eps G_f$, so $I=\eps g$ and
+$\lambda_g=1-\eps g/3$, which interpolates to $\lambda_0=1$ ($\delta N_c=\zeta_{L,f}=C$) at
+$g=0$ with no singular limit. A nonlinear $\delta N$ integration at $\eps=1.2,1.5,2.0$ and
+$g=0,\tfrac14,\tfrac12,1$ reproduces $\lambda_g$ to $\le7\times10^{-5}$; the same integration
+reproduces the $b$-dependent USR form of $I$ (Sec.~II) to $10^{-4}$ relative at
+$\eps_s=10^{-4},10^{-3}$. Here $K_c$ is the constant-mode
 piece, obtained by re-solving the ADM constraints at $(m_L,m_S)=(0,3/\eps-1)$; in the
 squeezed limit $K_c\to-\tfrac23\eps$, independent of the short-mode history. This exactly
 cancels the constant-mode \texttt{zlap} contribution $2\eps/3$: a constant long mode carries
@@ -579,7 +597,11 @@ f_{\rm map}(g)&=\frac{5}{12\,\lambda_g\lambda_1}\,
 \end{align}
 so $g=1$ reproduces the $-5$ (initial label) / $-\tfrac{25}{4}+\tfrac{15}{4}\mu^2$ (final
 label) compositions above exactly, and $g=0$ gives the null map $f_{\rm map}(0)=0$ for both
-labels -- a purely constant long mode carries no super-Hubble signal.
+labels -- a purely constant long mode carries no super-Hubble signal. The linear weight
+$\lambda_g$ is independently verified as above; the constant-mode kernel $K_c$ rests on the
+single constraint solve cited in the Reproducibility Statement, and an independent check of
+it (a second-order run with a constant long mode, $(m_L,m_S)=(0,3/\eps-1)$) has not been
+performed.
 
 The uniform-density ($\rho$-)slice question of Sec.~III is distinct from this admixture. On
 that slice the linear relation is $\delta N_{c,\rho}=\lambda'\zeta_1+3\lambda\zeta_2$, where

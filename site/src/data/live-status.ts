@@ -149,9 +149,9 @@ export const liveStatus: LiveStatus = {
       slug: "paper-su",
       number: "SU",
       shortTitle: "Separate-universe failure criterion (short note)",
-      version: "v1S.0.12",
+      version: "v1S.0.13",
       readiness: 72,
-      pendingWork: "R4 board COMPLETE (2026-09-19): Claude-opus leg (v1S.0.10) + Grok/Gemini API legs (v1S.0.11) all run and truth-audited -> v1S.0.12. 4 genuinely-real findings closed: S14's Cai-2009 citation (now backed by a new equation-level appendix), 3 App.~A2->A3 cross-reference errors, a Fig.1 caption clarity note, a Table I citation. S13 (initial-slice convention) and S15 (Appendix A5 lambda_g derivation) remain open real science gates needing a from-scratch derivation, not an edit. Per directive R2, paper-su's review-round budget is now spent -- no further board without a new science/scope decision.",
+      pendingWork: "v1S.0.13 (2026-12-03): gates S13 and S15 (linear) integrated. Eq. (2) needs only a flat initial slice (zeta_L(t_i) free); USR lambda generalised to a growing fraction b (printed form = b=1); lambda_g = 1 - eps g/3 derived and matched by nonlinear delta-N to <=7e-5. Open: an independent check of the constant-mode kernel K_c, then one board.",
     },
     {
       slug: "paper-af",

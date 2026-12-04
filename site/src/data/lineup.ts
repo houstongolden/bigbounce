@@ -312,9 +312,9 @@ export const works: Work[] = [
     rank: 3,
     venue: "JCAP, if the numerical check passes",
     verdict: "Submit only if an independent numerical check reproduces −5 against −35/16.",
-    version: "v1S.0.12",
+    version: "v1S.0.13",
     pages: 8,
-    pdf: "/papers/paper_su_criterion_v1S.0.12.pdf",
+    pdf: "/papers/paper_su_criterion_v1S.0.13.pdf",
     sourcePath: "arxiv/paper_su_criterion/main.tex",
     oneLiner:
       "The δN shortcut evaluates a different variable than the full calculation whenever the long ripple is still growing. For a dust contraction it gives −5 where the full answer is −35/16.",

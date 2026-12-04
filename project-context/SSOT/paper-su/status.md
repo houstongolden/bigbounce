@@ -381,6 +381,10 @@ term), both local CPU, \$0, under 5 seconds total compute.
 - **S15 linear part CLOSED, paper edit pending.** lambda_g = 1 - eps g/3 is derived from Eq. (1) on a flat Sigma_i. Nonlinear delta-N agrees to <= 7e-5 at eps = 1.2/1.5/2.0. The referee's g(1 - eps/3) fails by up to 1.0. g = 0 gives lambda = 1, so there is no 0/0. **Still open:** an independent re-check of K_c -> -2 eps/3 (M(0) = 0), which today rests only on S10. Next step: an s4 run with a constant long mode.
 - Readiness unchanged (72). It moves after the text edits land and a board runs.
 
+## 2026-12-03 — v1S.0.13: S13/S15 integrated into the paper
+
+Sec. II states the flat-Sigma_i convention (zeta_L(t_i) free) and the b-dependent USR form I = sqrt(eps_s eps_f) - eps_f/b (printed lambda_USR = b = 1); the ekpyrosis remark and the Sec. III limitation sentence updated; Appendix A5 derives lambda_g = 1 - eps g/3 with the nonlinear delta-N check and states that K_c has not been independently checked; Reproducibility Statement cites research/psu_gates_s13_s15/ (SHA-256 ec3ba602 / 97b07b0a). Directive-G: 8 pp, 0 undefined refs, md5 cc98114b9a21fb1eb5c607bcb62be743, served at site/public/papers/paper_su_criterion_v1S.0.13.pdf (+ public/papers/). Open: independent K_c re-check, then one board. Readiness 72.
+
 ## Close-the-gap section (open items, as of v1S.0.12 — superseded the v1S.0.2-era list below)
 
 - **S13 (NEW, R4 2026-09-19, Claude-opus leg, MAJOR 1) — initial-slice

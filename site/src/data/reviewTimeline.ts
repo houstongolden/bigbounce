@@ -67,6 +67,25 @@ const GH_COMMIT = "https://github.com/Hubify-Projects/bigbounce/commit";
 /** Authored newest-first; the page re-sorts by dateISO desc (stable on ties). */
 export const reviewRounds: ReviewRound[] = [
   {
+    id: "psu-s13-s15-integrated-v1s-0-13-2026-12-03",
+    dateISO: "2026-12-03",
+    kind: "closure-wave",
+    title: "Gates S13 and S15 (linear) integrated into paper-su v1S.0.13",
+    papers: ["PSU"],
+    summary:
+      "Science from commit d4b9767e (research/psu_gates_s13_s15/) written into the note. S13: Eq. (2) needs only a flat initial slice with zeta_L(t_i) unrestricted; for zeta_L = zeta_s[(1-b)+b(a/a_s)^3] in USR, I = sqrt(eps_s eps_f) - eps_f/b exactly at leading order, so the printed lambda_USR is the b = 1 case and its leading term is b-independent; the ekpyrosis row has I = 0 exactly from a flat slice with zeta_L(t_i) != 0. S15 (linear): lambda_g = 1 - eps g/3 is derived from Eq. (2) and reproduced by nonlinear delta-N to <= 7e-5; g = 0 gives lambda = 1 with no singular limit. The constant-mode kernel K_c still rests on a single constraint solve and is stated as not independently checked. Directive-G: v1S.0.12 -> v1S.0.13, 0 undefined refs, 8 pp, md5 cc98114b9a21fb1eb5c607bcb62be743, /latex-audit PASS.",
+    keyTakeaways: [
+      "S13 closed in-text: flat initial slice, zeta_L(t_i) free; USR lambda generalised to growing fraction b",
+      "S15 linear closed in-text: lambda_g = 1 - eps g/3 derived and checked by nonlinear delta-N",
+      "Open: independent check of K_c (constant long-mode second-order run), then one board",
+    ],
+    links: [
+      { label: "S13/S15 gate scripts", href: `${GH}/research/psu_gates_s13_s15/README.md` },
+      { label: "paper-su SSOT", href: `${GH}/project-context/SSOT/paper-su/status.md` },
+      { label: "paper-su source", href: `${GH}/arxiv/paper_su_criterion/main.tex` },
+    ],
+  },
+  {
     id: "a3m-row24-cubic-smooth-crossing-v3m-1-0-v3m-1-1-2026-11-30",
     dateISO: "2026-11-30",
     kind: "closure-wave",
