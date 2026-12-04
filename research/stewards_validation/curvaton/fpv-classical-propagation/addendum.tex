@@ -1,0 +1,29 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,graphicx,microtype}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\begin{document}
+{\small TECHNICAL ADDENDUM FOR REFEREE REVIEW}\par
+{\LARGE\bfseries A classical-limit test of the two-field bounce mass}\par
+The mixed mass printed by Frion, Pascual and Vidotto (FPV) gives a finite discrepancy from canonical general relativity (GR) on their fiducial low-density expanding trajectory. Replacing the mixed quartic coefficient $-9$ by $-18$ restores agreement over the tested interval. No perturbations in this test propagate through the bounce.
+
+\textbf{Matched data and units.} Set $G=1$ in unreduced Planck units. At $t_*=3{,}635{,}240$, $H_*=1.13762\times10^{-7}$ and $a_*=283.896$. For field velocity $v$, define $e=v/|v|$ and $n=(-e_2,e_1)$. Initial flat-gauge $(Q,\dot Q)$ columns are $(n,-e\,\nabla V\!\cdot n/|v|)$ and $(0,H_*n)$. Each has $v\cdot Q=0$ and $v\cdot\dot Q+\nabla V\cdot Q=0$: the linear GR momentum and energy constraints admit zero initial lapse and shift. On the matched slice the normal projection removes a clock displacement parallel to $v$.
+
+\textbf{Two tests.} The displacement seed's local projected acceleration residual (homogeneous acceleration inserted in the mode equation, divided by $H_*^2$) was $-0.38491922$ at $k=0$ with the printed mass, versus $-4.9\times10^{-16}$ with $-18$. The velocity seed had zero local residual for both. For finite $k$ we separately integrated $\ddot Q+3H\dot Q+(k^2/a^2+M)Q=0$ on one common GR background. The independent GR reference evaluated
+\[
+ M=V''-\frac{8\pi G}{a^3}\frac{d}{dt}\left(\frac{a^3 vv^{\mathsf T}}{H}\right)
+\]
+with a centered five-point derivative of the dense background trajectory. FPV matrices used their effective inverse momenta. The density fell from $3.77\times10^{-15}$ to $1.67\times10^{-15}$ times critical bounce density.
+
+\begin{center}\includegraphics[width=.91\linewidth]{residual.pdf}\end{center}
+{\small\textbf{Figure 1.} At each of 40 post-initial samples, the ordinate is the largest absolute GR difference among the two fields and two velocities divided by $H_*$ (only velocities are rescaled). Brown upper curves use the printed mass; blue lower curves use $-18$. Solid, dashed and dotted curves give $k/(a_*H_*)=1/16,1/4,1$. The horizontal line is the prespecified $10^{-6}$ threshold. All initial differences vanish and are omitted on the log scale.}
+
+By $1.25t_*$ the printed maximum across wavelengths and components reached 0.05229 and 0.002406 for the displacement and velocity seeds. By $2t_*$ these reached 0.09258 and 0.01323. Across both seeds, three wavelengths and both intervals, $-18$ stayed below $2.57\times10^{-11}$. Tightening solver tolerances and halving the derivative spacing changed individual trajectories by up to $1.55\times10^{-9}$, so the tiny residual does not resolve a physical high-density correction. These are field-transfer differences per specified seed; no vacuum state, curvature spectrum or through-bounce constraint matching was tested.
+
+{\small\href{https://arxiv.org/html/2509.06148v1#S3}{FPV, Eqs. 24--30}\quad
+\href{https://arxiv.org/pdf/0801.1085#page=9}{Langlois \& Renaux-Petel, Secs. 3.1--3.2}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/274530bf/research/stewards_validation/curvaton/fpv-constrained-limit}{Local test}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/cf2dae91/research/stewards_validation/curvaton/fpv-classical-propagation}{Protocol and trajectories}}
+\end{document}
