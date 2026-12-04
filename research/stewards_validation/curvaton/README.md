@@ -13,3 +13,11 @@ Extending from 12.5 to 13 e-folds and doubling integration steps changes fNL by 
 ## Relation to prior work
 
 This is a numerical benchmark for the parameter choice in the [row 15b entropy-sector investigation](../../track_a3_multichannel/row15b_entropy_sector/ROW15B_ENTROPY_SECTOR_2026-09-04.md). The sudden-decay comparison uses the quadratic single-source expression of [Sasaki, Väliviita and Wands](https://arxiv.org/abs/astro-ph/0607627). Their paper already treats continuous decay. The calculation here checks the consequence for this parameter choice.
+
+### A sign test for the decay approximation
+
+![Predicted conversion non-Gaussianity under two treatments of the same decay rate](decay-scan.png)
+
+Varying Γ at fixed initial σ/Mpl=0.02 and fixed initial radiation, the sudden-decay calculation crosses zero at Γ/Γref=1.13925. Integrating the continuous decay crosses zero at 1.86014, where Γref/m=1.9246933634×10⁻⁹. Between these two rates the approximations predict opposite signs for the dimensionless conversion fNL. Doubling the integration resolution moves the continuous root by less than 10⁻⁸ in Γ/Γref. No measured sky data enter this calculation. It concerns a post-bounce fluid approximation and single-source conversion; it cannot distinguish contraction from inflation. Continuous-decay non-Gaussianity is established prior work. The bracket and reproducible inputs test this lab's parameterization. [Existing theory](https://arxiv.org/abs/astro-ph/0607627)
+
+Run `python3 decay_scan.py` to regenerate the [37 samples](decay-scan.csv) and [root refinements](decay-roots.json), then `python3 plot_decay.py` with Matplotlib. The shaded band marks disagreement in predicted sign. It is not a statistical uncertainty band.

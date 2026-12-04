@@ -5,12 +5,12 @@ s0 = 0.02
 radiation = 1 - s0**2 / 6
 gamma = 1.924693363427238e-9
 
-def expansion(s, steps, end):
+def expansion(s, steps, end, decay_rate=gamma):
     # Fixed initial a and radiation on the flat slice. Local H is allowed to vary.
     sigma = s*s / 6
     def rhs(n, u, rad):
         matter = sigma * exp(n-u)  # rho_sigma * a^4
-        rate = gamma * exp(2*n) / sqrt(rad + matter)
+        rate = decay_rate * exp(2*n) / sqrt(rad + matter)
         return rate, rate * matter
 
     u, rad = 0., radiation
@@ -26,9 +26,9 @@ def expansion(s, steps, end):
     # Final uniform-density slice in the radiation era, up to a common constant.
     return log(rad)/4, sigma * exp(end-u)/rad
 
-def check(steps, fractional_step, end):
+def check(steps, fractional_step, end, decay_rate=gamma):
     h = s0*fractional_step
-    vals = [expansion(s0+i*h, steps, end) for i in (-2,-1,0,1,2)]
+    vals = [expansion(s0+i*h, steps, end, decay_rate) for i in (-2,-1,0,1,2)]
     a,b,c,d,e = [v[0] for v in vals]
     prime = (a-8*b+8*d-e)/(12*h)
     second = (-a+16*b-30*c+16*d-e)/(12*h*h)

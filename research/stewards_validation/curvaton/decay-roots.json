@@ -1,0 +1,11 @@
+{
+  "gamma_ref_over_mass": 1.924693363427238e-09,
+  "sigma_over_mpl": 0.02,
+  "continuous_roots": {
+    "2400": 1.8601350178942084,
+    "4800": 1.8601350272074342
+  },
+  "sudden_root": 1.1392451887950301,
+  "field_step_fraction": 0.002,
+  "end_efolds": 13.5
+}
