@@ -1,0 +1,179 @@
+{
+  "report": {
+    "field": {
+      "linear": {
+        "mean_contrast": 94.679160876282,
+        "rmse": 19.804500017465784,
+        "paired_shift": 4.884981308350689e-15,
+        "paired_ci": [
+          -6.579727462509312e-15,
+          1.634969007921069e-14
+        ],
+        "paired_sd": 3.1798852144967245e-14,
+        "boundary_hits_of_64": 0
+      },
+      "clipped": {
+        "mean_contrast": 94.67916087628201,
+        "rmse": 19.804500017465788,
+        "paired_shift": 0.0,
+        "paired_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_sd": 0.0,
+        "boundary_hits_of_64": 0
+      },
+      "cross_1": {
+        "mean_contrast": 87.76505440825491,
+        "rmse": 45.898895208811865,
+        "paired_shift": -6.9141064680270965,
+        "paired_ci": [
+          -21.017973437672104,
+          7.18976050161791
+        ],
+        "paired_sd": 39.1188986483419,
+        "boundary_hits_of_64": 0,
+        "passes": false
+      },
+      "auto_1": {
+        "mean_contrast": 0.09212523104037729,
+        "rmse": 99.90919146732266,
+        "paired_shift": -94.58703564524163,
+        "paired_ci": [
+          -101.58094316283294,
+          -87.59312812765032
+        ],
+        "paired_sd": 19.39850680138807,
+        "boundary_hits_of_64": 63
+      },
+      "cross_0.1": {
+        "mean_contrast": 56.86634476612252,
+        "rmse": 180.55721409928174,
+        "paired_shift": -37.81281611015948,
+        "paired_ci": [
+          -102.90689804992297,
+          27.281265829604003
+        ],
+        "paired_sd": 180.5468528233405,
+        "boundary_hits_of_64": 11,
+        "passes": false
+      },
+      "auto_0.1": {
+        "mean_contrast": 0.0,
+        "rmse": 100.0,
+        "paired_shift": -94.67916087628201,
+        "paired_ci": [
+          -101.66696731155032,
+          -87.6913544410137
+        ],
+        "paired_sd": 19.38158466070477,
+        "boundary_hits_of_64": 64
+      }
+    },
+    "comparator": {
+      "linear": {
+        "mean_contrast": 94.92206253574261,
+        "rmse": 20.561934719118106,
+        "paired_shift": -6.661338147750939e-16,
+        "paired_ci": [
+          -1.0669872874413933e-14,
+          9.337605244863746e-15
+        ],
+        "paired_sd": 2.774666374978725e-14,
+        "boundary_hits_of_64": 0
+      },
+      "clipped": {
+        "mean_contrast": 94.92206253574261,
+        "rmse": 20.561934719118106,
+        "paired_shift": 0.0,
+        "paired_ci": [
+          0.0,
+          0.0
+        ],
+        "paired_sd": 0.0,
+        "boundary_hits_of_64": 0
+      },
+      "cross_1": {
+        "mean_contrast": 88.59637862653028,
+        "rmse": 46.4576807769959,
+        "paired_shift": -6.325683909212344,
+        "paired_ci": [
+          -20.447844483839145,
+          7.796476665414456
+        ],
+        "paired_sd": 39.16963832709353,
+        "boundary_hits_of_64": 0,
+        "passes": false
+      },
+      "auto_1": {
+        "mean_contrast": 1.1125913272262897,
+        "rmse": 98.93240651576197,
+        "paired_shift": -93.80947120851633,
+        "paired_ci": [
+          -101.29069203488515,
+          -86.3282503821475
+        ],
+        "paired_sd": 20.75013327213429,
+        "boundary_hits_of_64": 58
+      },
+      "cross_0.1": {
+        "mean_contrast": 35.959490677024206,
+        "rmse": 190.11695060552827,
+        "paired_shift": -58.96257185871841,
+        "paired_ci": [
+          -125.68774772171471,
+          7.762604004277897
+        ],
+        "paired_sd": 185.0709027173305,
+        "boundary_hits_of_64": 12,
+        "passes": false
+      },
+      "auto_0.1": {
+        "mean_contrast": 0.0,
+        "rmse": 100.0,
+        "paired_shift": -94.92206253574261,
+        "paired_ci": [
+          -102.22075721939548,
+          -87.62336785208974
+        ],
+        "paired_sd": 20.243873414965623,
+        "boundary_hits_of_64": 64
+      }
+    }
+  },
+  "selection": [
+    {
+      "latitude": "low",
+      "sha256": "c05d469b25f6f189052c956bfa4463f255fb84bb6f9eaa8d833509c4fbbab4b0",
+      "full_rows": 4476740,
+      "selected": 279796,
+      "pre_normalized_weight": 248221.3199860893
+    },
+    {
+      "latitude": "high",
+      "sha256": "97a207d5194d0b253f1fb982652b6716e171b354b383b6c89e4aae930a511ab2",
+      "full_rows": 7135695,
+      "selected": 445981,
+      "pre_normalized_weight": 400561.31895127066
+    }
+  ],
+  "clipped_sites": [
+    0,
+    0
+  ],
+  "mean_pooled_counts": [
+    [
+      279790.84375,
+      27976.5
+    ],
+    [
+      446645.375,
+      44710.0625
+    ]
+  ],
+  "max_linear_error": 1.4516847592673322e-14,
+  "max_cross_error": 2.3874141816292425e-14,
+  "wall_seconds": 32.716585999995004,
+  "process_cpu_seconds": 33.810438,
+  "peak_rss_macos_bytes": 746684416
+}
