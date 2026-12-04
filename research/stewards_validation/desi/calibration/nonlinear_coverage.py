@@ -63,7 +63,7 @@ def jacobian(matrix, x):
                             matrix[:,6:]@high[1],matrix[:,6:]@high[2]))
 
 
-def statistic(matrix, data, delta):
+def profile_fits(matrix, data, delta):
     # Profile under the injected high-minus-low difference, then over the full model.
     def expand(z):
         return [z[0], z[1], z[2], z[1]+delta]
@@ -91,10 +91,19 @@ def statistic(matrix, data, delta):
     constrained = optimize(starts, (lo,hi), lambda z:value(matrix,expand(z))-data, jac_fixed)
     full_starts = [[2.5,f,2.5,f] for f in (-3.5,0.,3.5)] + [expand(constrained.x)]
     free = optimize(full_starts,(LOWER,UPPER),lambda x:value(matrix,x)-data,lambda x:jacobian(matrix,x))
+    return constrained, free
+
+
+def profile_statistic(constrained, free):
     test = 2*(constrained.cost-free.cost)
     if test < -1e-7:
         raise ArithmeticError('Constrained solution below unconstrained solution')
-    return max(0.,test), bool(np.any(constrained.active_mask)), bool(np.any(free.active_mask))
+    return max(0., test)
+
+
+def statistic(matrix, data, delta):
+    constrained, free = profile_fits(matrix, data, delta)
+    return profile_statistic(constrained, free), bool(np.any(constrained.active_mask)), bool(np.any(free.active_mask))
 
 
 def wilson(k,n):
