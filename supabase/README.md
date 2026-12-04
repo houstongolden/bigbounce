@@ -85,3 +85,9 @@ The scan matched literal mutation and seeder references in 1,616 canonical BigBo
 4. **Abort or roll back.** Keep both writer paths quiescent after any failed check. Before a Supabase content write, restore the known-good website deployment, verify its Convex marker and rows, then unset the server fence on the same named backend and resume legacy operators. After a Supabase content write, first reconcile approved additions, edits and tombstones into the intended rollback store and verify complete parity; retain the last good static release until reconciliation succeeds. Never reopen competing writers. Rolling back the dormant guard code itself is independent: the pinned rollback source reproduced all 27 prior deployed bundle hashes.
 
 The server fence and public cutover were not activated during this handoff.
+
+### Verify the deployed gallery read mode
+
+Run `python3 tools/figure-catchup/check_release.py convex-primary` against the current production gallery. For a staged release using the Supabase mirror, expect `supabase-verified-mirror`. After a coordinated writer cutover, expect `supabase-primary`. The checker reads the existing gallery HTML anonymously and exits nonzero on fallback, missing metadata, a duplicate tag, or a mode other than the requested one. It reports build-time provenance. Detecting writes since that build still requires comparing the live stores.
+
+The legacy source tag stays available. The new `bigbounce:figure-index-read-mode` tag also distinguishes explicit snapshot selection, a snapshot after a failed legacy read, and Convex after Supabase mirror drift or read error. Supabase authority continues to abort the build on an incomplete read.
