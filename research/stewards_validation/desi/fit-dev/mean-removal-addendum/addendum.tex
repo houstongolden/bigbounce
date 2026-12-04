@@ -1,0 +1,57 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=.85in]{geometry}
+\usepackage{amsmath,booktabs,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+{\large\bfseries Mean removal in the DESI quasar latitude-split mock window}\par
+{\small Author-review methods addendum to the matched-window fit \hfill Development mock 1}
+
+\textbf{Methods and results for insertion.}
+For the four cap/latitude masks of the development QSO mock ($0.8<z<2.1$),
+we used matched random catalogue 0 and the first-point line of sight.
+On a $96^3$ mesh of side $9{,}000\,h^{-1}{\rm Mpc}$, the 48-shell input grid carries constant theory multipoles $P_{0,2,4}$; the input DC
+mode and modes beyond the measured sphere carry zero power.
+The convolution still gives a nonzero \emph{output} monopole at zero,
+$S=V^{-1}\sum_b N_b\sum_{L=0,2,4}Q_L(b)P_L(b)/(2L+1)$, where
+$Q_L$ includes the multipole normalization and $N_b$ counts signed vectors.
+Following the scalar global integral-constraint prescription we subtract
+$C_\ell(k)=S Q_\ell(k)/Q_0(0)$ from the unconstrained bandpower.
+For the $f_{\rm NL}=+100$ theory input this subtraction changes sign
+between latitude masks for the first quadrupole bin in each cap.
+
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Footprint & Raw $S$ at $k=0$ & First-bin $C_0$ & First-bin $C_2$\\\midrule
+\input{table.tex}
+\end{tabular}\end{center}
+{\small All three columns are in $(h^{-1}{\rm Mpc})^3$. The first measured
+bin contains 658 signed modes at $0.002\leq k<0.004\,h\,{\rm Mpc}^{-1}$.
+A negative $C_2$ raises the corrected quadrupole.}
+
+\textbf{Infrared sensitivity and its cancellation.}
+Doubling the northern low-latitude box at fixed cell size changes $S$ by
+a factor 2.045 at $+100$. It changes $C_0$ from 6,459 to 12,889 while
+admitting longer input waves and increasing the output count to 5,604.
+These are changes to a subtraction term. The corrected bandpower also
+contains the unconstrained finite-$k$ response.
+
+An independent scalar test assigns all 4,476,740 northern low-latitude randoms
+to cell centers. Write $W$ for the normalized mask transform,
+$A=W(\mathbf k-\mathbf q)$ and $B=W(\mathbf k)W(-\mathbf q)$.
+Exact weighted-mean removal gives $|A-B|^2$, whereas the rank-one
+power subtraction gives $|A|^2-|B|^2$. Both vanish for a constant input.
+Averaging six signed axial waves over the same first shell, the respective
+small-$q$ coefficients are 89,311 and 88,968 $(h^{-1}{\rm Mpc})^2$;
+at $q=0.001\,h\,{\rm Mpc}^{-1}$ the approximation exceeds the exact response
+by 12.16\%. Thus the exact scalar window supplies a $q^2$ suppression,
+changing the low-$q$ quadratic PNG integrand from $q^{n_s-2}$ to $q^{n_s}$.
+The scalar calculation retains finite-cell self terms and has no velocity
+or first-point multipole weighting. It does not calibrate the native
+quadrupole, radial or angular selection constraints, or a covariance.
+No fitted contrast, uncertainty, or sky measurement follows.
+
+{\small\href{https://github.com/houstongolden/bigbounce/tree/27eea523/research/stewards_validation/desi/discrete-global-ic}{Frozen protocols, code and all nine bins}
+\quad\href{https://arxiv.org/html/2411.17623v2\#A1.SS6}{DESI integral-constraint prescription}}
+\end{document}
