@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}\hypersetup{pdftitle={Initial oscillator covariance},pdfauthor={BigBounce numerical validation series},pdfsubject={One-pivot benchmark},pdfkeywords={cosmology}}
+\newcommand{\Pow}{\mathcal P_{\mathcal R}}
+\title{Initial oscillator covariance at the pivot of a two-field loop quantum bounce}
+\author{BigBounce numerical validation series}
+\date{Author-review candidate}
+\begin{document}
+\maketitle
+\begin{abstract}
+At the released pivot of Frion, Pascual and Vidotto's quasi-dust ekpyrotic model, the same linear evolution gives dimensionless curvature power $2.11669\times10^{-9}$ for their simultaneous equal-phase seed and $1.38218\times10^{-9}$ for independent oscillators with the same individual normalization. The 34.70\% difference comes from one constructive interference term. We identify the initial covariance in the public notebook's pivot output and check the transfer with two implementations. This comparison concerns one mode and one background.
+\end{abstract}
+\section*{Which initial state does the pivot calculation test?}
+Frion, Pascual and Vidotto (FPV) evolve coupled scalar perturbations through an effective dressed-metric loop quantum bounce [1]. Their published Sec. 3.3 reports $\Pow\simeq2.118\times10^{-9}$. In the released notebook [2], the pivot solve gives both fields the same complex Hankel value $q$ and proper-time derivative $\dot q$ at the initial slice. Its final power is taken from this single solution. Independent fields can have identical positive-frequency mode functions while multiplying different annihilation operators. These statements specify different second moments.
+
+Let $R_\phi$ and $R_\psi$ be the final curvature responses when $(q,\dot q)$ seeds just one field and the other starts at zero. Each evolution retains both fields and their full coupling. Write $u=k^{3/2}(R_\phi,R_\psi)/(\sqrt{2}\pi)$, a row, and $C_{ij}=\langle a_i a_j^*\rangle$ for the initial seed second moment (equivalently the positive-frequency oscillator contraction). Then
+\begin{equation}
+ \Pow=uCu^\dagger,\qquad
+ C_{\rm ind}=I_2,\qquad C_{\rm sim}=\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+\end{equation}
+Squaring the simultaneous deterministic solution implements the rank-one form on the right. Both matrices have unit diagonals. Their difference contributes $2\,\mathrm{Re}(u_\phi u_\psi^*)$; its sign depends on the transfer and the specified relative seed phase. Independent seed covariance remains the identity under any unitary rotation. Initial independence permits subsequent correlations between the evolved fields. Two independent seed integrations have precedents in inflationary models [3,4]; here we use that bookkeeping with FPV's bounce dynamics.
+
+\newpage
+\section*{Benchmark and cross-checks}
+We use unreduced Planck units and $a_{\rm B}=1$. The notebook gives $k=5.437100977647855\times10^{-29}$, with initialization at proper time $t_i=-10^{12}$ and evaluation at $t_f=+10^{12}$. FPV Tables I--II specify $\gamma=0.2375$, $\epsilon=0.0029$, $U_0=0.75$, $\alpha=30$, $\beta=5$ and $f=2.1\times10^{-15}$. Both implementations use FPV's Eqs. (25)--(34), including the distinct inverse-momentum replacements. Their finite-time Hankel initialization uses $w_i\simeq-0.00290260$. At this pivot the initial argument is only $1.39\times10^{-22}$, so the vacuum was analytically extrapolated to the initial slice. An adiabatic vacuum in the asymptotic past can be carried to this slice if the analytic quasi-dust evolution is valid. Neither code verifies that prehistory numerically.
+
+The first code [5] integrates in $\mathrm{asinh}(t)$, cross-checks DOP853 against RK45, and evolves the simultaneous column directly. Its final complex amplitude agrees with the sum of the two field responses within $10^{-13}$ relative. A separate implementation [6] uses piecewise linear proper-time intervals, scaled velocities, a $45^\circ$ rotation of the seeds and the Hankel Wronskian for the small imaginary velocity. Its two rotated powers in units of $10^{-9}$ are 0.323837 and 1.058346. Their sum reproduces the field-basis result. The codes share the governing equations, background prescription, initialization and SciPy solver library. Tightening the second code's tolerance tenfold changes its independent power by $2.14\times10^{-9}$ relative.
+\begin{center}
+\includegraphics[width=0.78\linewidth,trim=0 0 0 22bp,clip]{../fpv-independent/powers.png}
+\end{center}
+\noindent\textbf{Figure 1.} Final dimensionless curvature power, in units of $10^{-9}$, at the released pivot. The first two rows add to the independent result. The fourth row gives the additional interference when the same initial field amplitude and phase are used simultaneously. It is a transfer product, not an empirical covariance estimate.
+
+\newpage
+\section*{Absolute normalization and tests that distinguish the claims}
+The simultaneous calculation is below the rounded journal value by 0.0618\% and below the notebook's saved $2.11846554\times10^{-9}$ by 0.0837\%. This difference exceeds the measured numerical tolerance variation. It is distinct from the much larger interference term, $0.734509\times10^{-9}$. In the common Hankel phase convention the second implementation bounds the relative transfer phase by $3\times10^{-67}$ radians using the imaginary-to-real amplitude ratios. Real transfer solutions for initial displacement and velocity carry the two quadratures separately; extracting the tiny phase by subtracting nearly equal complex Hankel values would lose precision. This verifies the specified initial data and phase convention. The physical covariance is a separate choice.
+\input{residual.tex}
+
+An independent solve at the specified pivot, initialization and output time that failed the unitary-basis or column-superposition tests would challenge the numerical result. Identifying a separate independent-oscillator contraction in the specific notebook expression used for its saved pivot output would challenge our reading of that output. A physically motivated correlated initial state would require its own specified covariance and could give a different power without contradicting either test.
+
+Calibrating this benchmark means matching the specified equations, initial data and saved diagnostic at fixed parameters. Tuning the quasi-dust/ekpyrotic transition or changing the initial state to fit the observed scalar amplitude is a different calculation. The one-mode difference supplies neither a revised spectrum nor a likelihood for the model. It leaves open the derivation of the initial state from the earlier contracting phase.
+
+\section*{References and reproducible materials}
+\small
+\noindent[1] E. Frion, M. Pascual and F. Vidotto, \emph{Quasi-dust ekpyrotic scenario in Loop Quantum Cosmology}, Class. Quantum Grav. 43, 055012 (2026). \href{https://doi.org/10.1088/1361-6382/ae3423}{Journal article}; \href{https://arxiv.org/abs/2509.06148v1}{arXiv version used for equations}.\par
+\noindent[2] E. Frion et al., \href{https://github.com/EFrion/Quasi-Dust-Ekpyrotic-Bouncing-Model/tree/59aacf3139232cb057f04fbb81ad052b6ed015db}{public model notebook, revision 59aacf31}.\par
+\noindent[3] C. van de Bruck, D. F. Mota and J. M. Weller, \href{https://arxiv.org/abs/1012.1567}{Embedding DBI inflation in scalar-tensor theory} (2011), discussion following Eq. (80) and Appendix.\par
+\noindent[4] C. van de Bruck, A. J. Christopherson and M. Robinson, \href{https://arxiv.org/abs/1503.06490}{Stabilising the Planck mass shortly after inflation} (2015), Sec. III.\par
+\noindent[5] \href{https://github.com/houstongolden/bigbounce/tree/9b4a8f0bbb5cd03c47024e6a3d0afffb846dc96f/research/stewards_validation/curvaton/fpv-reproduction}{Direct simultaneous and separate columns, source and outputs}.\par
+\noindent[6] \href{https://github.com/houstongolden/bigbounce/tree/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent}{Rotated-basis integration, numerical outputs, figure and CSV}.\par
+\end{document}
