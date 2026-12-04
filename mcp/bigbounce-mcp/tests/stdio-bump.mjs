@@ -33,7 +33,14 @@ const server = createServer(async (req, res) => {
       res.end("{}");
       return;
     }
-    if (req.url === "/rest/v1/rpc/staged_mcp_paper_states") {
+    const readRpc = req.url.split("/").at(-1);
+    if (
+      [
+        "staged_mcp_paper_states",
+        "staged_mcp_paper_caveats",
+        "staged_mcp_review_inputs",
+      ].includes(readRpc)
+    ) {
       const slug =
         body.p_slug === null
           ? "null"
@@ -46,9 +53,11 @@ const server = createServer(async (req, res) => {
             "-v",
             "ON_ERROR_STOP=1",
             "-c",
-            "set role service_role;select staged_mcp_paper_states(" +
+            "set role service_role;select coalesce(" +
+              readRpc +
+              "(" +
               slug +
-              ")",
+              "),'null'::jsonb)",
           ],
           { encoding: "utf8", maxBuffer: 8000000 },
         ),
@@ -163,11 +172,24 @@ try {
   assert.equal(reread.versions[1]._id, "old-1");
   assert.equal((await call(list))[1].currentVersion, "next");
   assert.equal(await call(get, { slug: "missing" }), null);
+  const prompt = "bigbounce_get_external_review_prompt",
+    caveats = "bigbounce_list_pathc_caveats";
+  const prepared = await call(prompt, { slug: "bulk" });
+  assert.equal(prepared.paperVersion, "next");
+  assert.equal(prepared.pdfPath, "/one.pdf");
+  assert.ok(prepared.prompt.includes("(c) c"));
+  const caveatRows = await call(caveats, { paperSlug: "bulk" });
+  assert.equal(caveatRows[0]._id, "sql-paper-caveat:1");
+  assert.equal(caveatRows[0].status, "deferred");
+  assert.equal(await call(prompt, { slug: "missing" }), null);
+  assert.deepEqual(await call(caveats, { paperSlug: "missing" }), []);
   deny = true;
   for (const [tool, arguments_] of [
     [list, {}],
     [get, { slug: "bulk" }],
     [name, args],
+    [prompt, { slug: "bulk" }],
+    [caveats, { paperSlug: "bulk" }],
   ])
     assert.ok(
       (await client.callTool({ name: tool, arguments: arguments_ })).isError,
@@ -192,6 +214,8 @@ try {
       [list, {}, "papers:listAllPaperStates"],
       [get, { slug: "fixture" }, "papers:getPaperState"],
       [name, legacyArgs, "paperVersions:bump"],
+      [prompt, { slug: "bulk" }, "papers:getExternalReviewPrompt"],
+      [caveats, { paperSlug: "bulk" }, "pathcCaveats:listForPaper"],
     ]) {
       const response = await rollback.callTool({
         name: tool,
@@ -199,7 +223,7 @@ try {
       });
       assert.equal(JSON.parse(response.content[0].text), "legacy:" + path);
     }
-    assert.equal(legacyHits, 3);
+    assert.equal(legacyHits, 5);
     assert.equal(sqlHits, oldSql);
   } finally {
     await rollback.close();

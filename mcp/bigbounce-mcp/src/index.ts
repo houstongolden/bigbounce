@@ -27,6 +27,7 @@ import {
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
 import { ConvexHttpClient } from "convex/browser";
+import { readReview } from "./review.js";
 import { bumpPaperVersion, readPaperState } from "./bump.js";
 import { z } from "zod";
 
@@ -190,9 +191,7 @@ const TOOLS = [
       required: ["paperSlug"],
     },
     handler: async (args: { paperSlug: string }) =>
-      convex.query("pathcCaveats:listForPaper" as any, {
-        paperSlug: args.paperSlug,
-      }),
+      readReview(args.paperSlug, "caveats", () => convex.query("pathcCaveats:listForPaper" as any, { paperSlug: args.paperSlug })),
   },
   {
     name: "bigbounce_close_pathc_caveat",
@@ -245,16 +244,14 @@ const TOOLS = [
   {
     name: "bigbounce_get_external_review_prompt",
     description:
-      "Get the canonical copy/paste external-review prompt for a paper. The prompt is generated from current Convex state (paper title + version + pdfMeta + focusAreas + open §pathc_caveats items) — replaces the hardcoded focusAreas array in site/src/app/papers/[slug]/page.tsx that drifted out of sync. Returns { paperSlug, paperVersion, pdfPath, prompt }.",
+      "Get the canonical copy/paste external-review prompt for a paper. The prompt is generated from the selected paper state (paper title + version + pdfMeta + focusAreas + open §pathc_caveats items) — replaces the hardcoded focusAreas array in site/src/app/papers/[slug]/page.tsx that drifted out of sync. Returns { paperSlug, paperVersion, pdfPath, prompt }.",
     inputSchema: {
       type: "object",
       properties: { slug: { type: "string" } },
       required: ["slug"],
     },
     handler: async (args: { slug: string }) =>
-      convex.query("papers:getExternalReviewPrompt" as any, {
-        slug: args.slug,
-      }),
+      readReview(args.slug, "prompt", () => convex.query("papers:getExternalReviewPrompt" as any, { slug: args.slug })),
   },
   {
     name: "bigbounce_list_tasks",

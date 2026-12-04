@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory(dir=pkg) as tmp:
     subprocess.run(['initdb','-A','trust','-U','postgres','-D',root/'db'],check=True,stdout=subprocess.DEVNULL)
     subprocess.run(['pg_ctl','-D',root/'db','-l',root/'log','-o',f"-h '' -k {root} -p 54867",'-w','start'],check=True,stdout=subprocess.DEVNULL)
     try:
-        for f in ['20261130000000_init.sql','20261204220000_stage_paper_version_bump.sql','20261204221000_stage_mcp_paper_reads.sql']:
+        for f in ['20261130000000_init.sql','20261204220000_stage_paper_version_bump.sql','20261204221000_stage_mcp_paper_reads.sql','20261204223000_stage_mcp_review_reads.sql']:
             run((migrations/f).read_text())
         run("""insert into papers(slug,number,title,short_title,target_journal,status,tex_path,site_pdf_path,focus_areas)
                values('fixture','1','Example','Ex.','other','in-revision','x','/old.pdf','[]');""")
@@ -28,7 +28,8 @@ with tempfile.TemporaryDirectory(dir=pkg) as tmp:
                values('bulk','v1','R1','direct','[]',2);
                insert into pathc_caveats(paper_slug,label,description,status) values('bulk','c','c','deferred');""")
         for role in ['anon','authenticated']:
-            assert 'permission denied' in run(f"set role {role};select staged_mcp_paper_states('bulk')",False)
+            for fn in ['staged_mcp_paper_states','staged_mcp_paper_caveats','staged_mcp_review_inputs']:
+                assert 'permission denied' in run(f"set role {role};select {fn}('bulk')",False)
         subprocess.run(['node','tests/stdio-bump.mjs'],cwd=pkg,env=env,check=True)
         p=dict(paperSlug='fixture',version='two',datestamp='December 4, 2026',texCommit='def',pdfMd5='00'*16,pdfPages=3,pdfSizeBytes=120,changelog='next',expectedParentId='sql-paper-version:1')
         def query(p,role='service_role'):

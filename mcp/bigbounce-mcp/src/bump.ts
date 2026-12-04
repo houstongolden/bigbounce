@@ -20,7 +20,7 @@ export async function bumpPaperVersion(
   return id;
 }
 
-async function rpc(name: string, body: Record<string, unknown>) {
+export async function rpc(name: string, body: Record<string, unknown>) {
   const origin = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!origin || !key)
