@@ -1,0 +1,142 @@
+[
+  {
+    "width": 0.5,
+    "duration_td": 1.153922213743875,
+    "optical_length_td_over_aB": 0.7556961137096404,
+    "planck_cutoff_kappa": 0.37000604265824794,
+    "eikonal_exponent_at_cutoff": 0.2796121284859214,
+    "kappa_for_unit_exponent_in_planck_physical_units": 3.576382775006666,
+    "cutoff_deformed_constant_seed": 1.0340131527125949,
+    "cutoff_dressed_constant_seed": 0.9313987620090652,
+    "cutoff_deformed_matrix": [
+      [
+        1.0340131527125949,
+        -0.5609448262370406
+      ],
+      [
+        -0.17378799213584378,
+        1.0613844438762852
+      ]
+    ],
+    "midpoint_relative_errors": [
+      4.0606612072835446e-08,
+      6.345239889071763e-10
+    ],
+    "pivot_eikonal_parameter": 1.601825007413957e-27,
+    "zero_mode_tensor_gain_vs_classical_at_thermal": 0.9987245830854653,
+    "missing_tail_bound_on_gain": 1.443881110276332e-34,
+    "formal_high_k_slope": 0.7555490697680953
+  },
+  {
+    "width": 0.2,
+    "duration_td": 1.2114656215300248,
+    "optical_length_td_over_aB": 0.8076563742731081,
+    "planck_cutoff_kappa": 0.40086099193688657,
+    "eikonal_exponent_at_cutoff": 0.3237579353352674,
+    "kappa_for_unit_exponent_in_planck_physical_units": 3.0887273819696506,
+    "cutoff_deformed_constant_seed": 1.0456330851527083,
+    "cutoff_dressed_constant_seed": 0.912169765888583,
+    "cutoff_deformed_matrix": [
+      [
+        1.0456330851527083,
+        -0.6097889113165087
+      ],
+      [
+        -0.21577908084181416,
+        1.0821957595459124
+      ]
+    ],
+    "midpoint_relative_errors": [
+      4.999579172881852e-08,
+      7.817415603739164e-10
+    ],
+    "pivot_eikonal_parameter": 1.7946380669783616e-27,
+    "zero_mode_tensor_gain_vs_classical_at_thermal": 0.9986294755241814,
+    "missing_tail_bound_on_gain": 1.443881110276332e-34,
+    "formal_high_k_slope": 0.8075081385811019
+  },
+  {
+    "width": 0.05,
+    "duration_td": 1.239837486851121,
+    "optical_length_td_over_aB": 0.8351329582310472,
+    "planck_cutoff_kappa": 0.4166978449134171,
+    "eikonal_exponent_at_cutoff": 0.34799810391104413,
+    "kappa_for_unit_exponent_in_planck_physical_units": 2.873578875175773,
+    "cutoff_deformed_constant_seed": 1.0528565559633754,
+    "cutoff_dressed_constant_seed": 0.9006636096457672,
+    "cutoff_deformed_matrix": [
+      [
+        1.0528565559633754,
+        -0.6379727425926888
+      ],
+      [
+        -0.23933116802550264,
+        1.0948184300385013
+      ]
+    ],
+    "midpoint_relative_errors": [
+      5.464066976657023e-08,
+      8.538347806563706e-10
+    ],
+    "pivot_eikonal_parameter": 1.894425965166912e-27,
+    "zero_mode_tensor_gain_vs_classical_at_thermal": 0.9985712307840978,
+    "missing_tail_bound_on_gain": 1.443881110276332e-34,
+    "formal_high_k_slope": 0.8349845011359146
+  },
+  {
+    "width": 0.01,
+    "duration_td": 1.2473877747496274,
+    "optical_length_td_over_aB": 0.8426288241396188,
+    "planck_cutoff_kappa": 0.4209593607669928,
+    "eikonal_exponent_at_cutoff": 0.3547124911736567,
+    "kappa_for_unit_exponent_in_planck_physical_units": 2.8191846210186875,
+    "cutoff_deformed_constant_seed": 1.0549658122486631,
+    "cutoff_dressed_constant_seed": 0.8973479121608916,
+    "cutoff_deformed_matrix": [
+      [
+        1.0549658122486631,
+        -0.645923582817387
+      ],
+      [
+        -0.24590770058872258,
+        1.0984598453843213
+      ]
+    ],
+    "midpoint_relative_errors": [
+      4.7416844894954124e-08,
+      6.979132827211743e-10
+    ],
+    "pivot_eikonal_parameter": 1.9213370796326168e-27,
+    "zero_mode_tensor_gain_vs_classical_at_thermal": 0.9985543125971147,
+    "missing_tail_bound_on_gain": 1.443881110276332e-34,
+    "formal_high_k_slope": 0.8424803641021213
+  },
+  {
+    "width": 0.001,
+    "duration_td": 1.2490863780647987,
+    "optical_length_td_over_aB": 0.844325213896686,
+    "planck_cutoff_kappa": 0.4219202168934573,
+    "eikonal_exponent_at_cutoff": 0.3562378773759045,
+    "kappa_for_unit_exponent_in_planck_physical_units": 2.807113065477856,
+    "cutoff_deformed_constant_seed": 1.0554516599517738,
+    "cutoff_dressed_constant_seed": 0.896586638255165,
+    "cutoff_deformed_matrix": [
+      [
+        1.0554516599517738,
+        -0.647738084788159
+      ],
+      [
+        -0.24740474565095455,
+        1.0992957045234648
+      ]
+    ],
+    "midpoint_relative_errors": [
+      2.4562609313383277e-05,
+      3.453405783560015e-09
+    ],
+    "pivot_eikonal_parameter": 1.927407613375096e-27,
+    "zero_mode_tensor_gain_vs_classical_at_thermal": 0.998550420801627,
+    "missing_tail_bound_on_gain": 1.443881110276332e-34,
+    "formal_high_k_slope": 0.844176752399951
+  }
+]
