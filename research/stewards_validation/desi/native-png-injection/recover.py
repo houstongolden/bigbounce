@@ -44,16 +44,18 @@ def load(path):
     return pos[labels==0],wt[labels==0],pos[labels==1],wt[labels==1],record["sha256"]
 
 
-def expected():
+def expected(rate=0.):
     matrix, kin, kout, digest = model.kernel("window-mock1-SGC-low")
-    k = kin[0]
-    pk, transfer = model.physical_transfer(k,model.Z)
-    p = 2*model.B*BPHI*pk/transfer
-    p[(k<2*np.pi/BOX)|(k>KMAX)] = 0
-    return (np.r_[p,np.zeros(kin[1:].size)] @ matrix).reshape(kout.shape),digest
+    multipoles = []
+    for k, coefficient in zip(kin, (model.B + rate/3, 2*rate/3, 0.)):
+        pk, transfer = model.physical_transfer(k,model.Z)
+        p = 2*coefficient*BPHI*pk/transfer
+        p[(k<2*np.pi/BOX)|(k>KMAX)] = 0
+        multipoles.append(p)
+    return (np.concatenate(multipoles) @ matrix).reshape(kout.shape),digest
 
 
-def run(path):
+def run(path, radial=False, convergence=False):
     start = time.monotonic()
     assert path.name == "QSO_ffa_SGC_0_clustering.ran.fits"
     d,dw,r,rw,digest = load(path)
@@ -67,9 +69,13 @@ def run(path):
     sm, sp = np.zeros_like(k), np.zeros_like(k)
     sm[valid] = np.sqrt(pk[inv]/(BOX/N)**3)
     sp[valid] = sm[valid]/transfer[inv]
-    template, window_digest = expected()
+    rate = model.background()[1] if radial else 0.
+    template, window_digest = expected(rate)
+    los = d/np.linalg.norm(d,axis=1)[:,None]
+    mesh = 128 if convergence else N
     output = []
-    for seed in SEEDS:
+    diagnostics = {}
+    for seed in list(SEEDS)[:1] if convergence else SEEDS:
         rng = np.random.default_rng(seed)
         def modes():
             return np.fft.rfftn(rng.normal(size=(N,N,N)))
@@ -79,14 +85,42 @@ def run(path):
         m = modes()
         base = 1+model.B*sample(m,sm)
         linked, unrelated = sample(m,sp),sample(modes(),sp)
+        pos = d
+        displacement = np.zeros(len(d))
+        if radial:
+            wavevectors = (axis[:,None,None],axis[None,:,None],axis[None,None,:N//2+1])
+            factor = np.divide(1j*rate*sm,k*k,out=np.zeros_like(sm,dtype=complex),where=k>0)
+            for j, component in enumerate(wavevectors):
+                displacement += los[:,j]*sample(m,factor*component)
+            if convergence:
+                # Independent real-space divergence via periodic centered differences.
+                # Finite-difference truncation is O(dx^2), checked on a resolved band.
+                resolved = k <= .003
+                truth = np.fft.irfftn(m*sm*resolved,s=(N,N,N),axes=(0,1,2))
+                divergence = np.zeros_like(truth)
+                for j, component in enumerate(wavevectors):
+                    u = np.fft.irfftn(m*factor*component*resolved,s=(N,N,N),axes=(0,1,2))
+                    divergence += (np.roll(u,-1,axis=j)-np.roll(u,1,axis=j))/(2*BOX/N)
+                err = np.linalg.norm(divergence + rate*truth)/np.linalg.norm(rate*truth)
+                diagnostics["continuity_finite_difference_relative_l2_k_le_003"] = float(err)
+                assert err < .02
+                radius = np.linalg.norm(d,axis=1)
+                moved = radius + displacement
+                grid = np.linspace(0,2.1,21001)
+                dr = 2997.92458/np.sqrt(.315*(1+grid)**3+.685)
+                chi = np.r_[0,np.cumsum(.5*(dr[1:]+dr[:-1])*np.diff(grid))]
+                lo,hi = np.interp([.8,2.1],grid,chi)
+                diagnostics["tracers_moved_outside_cuts"] = int(np.sum((moved<=lo)|(moved>=hi)))
+            pos = d + displacement[:,None]*los
+            assert np.max(np.abs(pos)) < BOX/2
         powers, norms, shots = [], [], []
         for label,a,potential in (("zero",0,linked),("plus",AMPLITUDE,linked),
                                  ("minus",-AMPLITUDE,linked),("control_plus",AMPLITUDE,unrelated),
                                  ("control_minus",-AMPLITUDE,unrelated)):
             w = dw*(base+a*BPHI*potential)
             assert w.min()>0
-            poles = CatalogFFTPower(data_positions1=d,data_weights1=w,
-                randoms_positions1=r,randoms_weights1=rw,edges=EDGES,ells=(0,2),nmesh=N,
+            poles = CatalogFFTPower(data_positions1=pos,data_weights1=w,
+                randoms_positions1=r,randoms_weights1=rw,edges=EDGES,ells=(0,2),nmesh=mesh,
                 boxsize=BOX,boxcenter=np.zeros(3),los="firstpoint",position_type="pos",
                 interlacing=2,resampler="tsc").poles
             powers.append(poles.power.real.copy())
@@ -100,14 +134,14 @@ def run(path):
             return float(np.sum(diff[sl]*template[sl])/denom)
         odd = (fixed[1]-fixed[2])/2
         control = (fixed[3]-fixed[4])/2
-        output.append(dict(seed=seed,norms=norms,shotnoise=shots,power_native=powers.tolist(),
+        output.append(dict(seed=seed,radial_rms=float(np.sqrt(np.mean(displacement**2))),norms=norms,shotnoise=shots,power_native=powers.tolist(),
             fixed_odd=odd.tolist(),control_odd=control.tolist(),odd_amplitude=amp(odd),
             control_amplitude=amp(control),native_odd_amplitude=amp((powers[1]-powers[2])/2),
             plus_projection=amp(fixed[1]-fixed[0]),minus_projection=amp(fixed[2]-fixed[0])))
     def stats(key):
         x = np.array([row[key] for row in output])
-        return dict(mean=x.mean(axis=0).tolist(),mc_se=(x.std(axis=0,ddof=1)/np.sqrt(len(x))).tolist())
-    return dict(catalog_sha256=digest,window_sha256=window_digest,synthetic_rows=len(dw),
+        return dict(mean=x.mean(axis=0).tolist(),mc_se=(x.std(axis=0,ddof=1)/np.sqrt(len(x))).tolist() if len(x)>1 else None)
+    return dict(diagnostics=diagnostics, radial=radial, growth_rate=rate, estimator_mesh=mesh, catalog_sha256=digest,window_sha256=window_digest,synthetic_rows=len(dw),
         random_rows=len(rw),b=model.B,bphi=BPHI,amplitude=AMPLITUDE,k=poles.k.tolist(),
         nmodes=poles.nmodes.tolist(),template_per_unit=template.tolist(),cases=output,
         aggregate={key:stats(key) for key in ("odd_amplitude","control_amplitude",
@@ -118,4 +152,7 @@ def run(path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("catalog",type=Path)
-    print(json.dumps(run(parser.parse_args().catalog),indent=2))
+    parser.add_argument("--radial",action="store_true")
+    parser.add_argument("--convergence",action="store_true",help="128-cubed estimator on first seed")
+    args = parser.parse_args()
+    print(json.dumps(run(args.catalog,args.radial,args.convergence),indent=2))

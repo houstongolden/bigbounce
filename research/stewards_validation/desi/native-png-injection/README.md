@@ -31,3 +31,5 @@ The table compares the fixed-normalization half-difference against the window pr
 | 0.01903 | 2,659 ± 43 | 2,766 | -299 ± 193 | -295 |
 
 Run `python check_results.py` to independently recover the projections from the 40 stored spectra, normalization factors and template.
+
+[Follow the same fields through radial peculiar-velocity displacements and the native quadrupole estimator.](radial.md)
