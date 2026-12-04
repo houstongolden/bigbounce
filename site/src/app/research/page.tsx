@@ -43,6 +43,7 @@ export default async function ResearchPage() {
               title: stat.title,
               plainTitle: stat.plainTitle,
               version: lp?.currentVersion ?? stat.version,
+              versionLabel: lp && lp.source !== "static-fallback" && lp.currentVersion ? "Recorded" : "Snapshot",
               readiness: lp?.readinessComputed ?? stat.readiness,
             };
           })
@@ -61,7 +62,7 @@ export default async function ResearchPage() {
             <EvidenceChip grade={track.leadGrade} />
             {lead && (
               <p style={{ marginTop: 8, fontSize: 13, fontFamily: "var(--font-mono-stack)" }}>
-                Readiness: {lead.readiness}% · {displayVersion(lead.version)}
+                Readiness: {lead.readiness}% · {lead.versionLabel} {displayVersion(lead.version)}
               </p>
             )}
             <div style={{ marginTop: 10 }}>
@@ -70,7 +71,7 @@ export default async function ResearchPage() {
                   title: w.title,
                   purpose: w.plainTitle,
                   href: `/papers/${w.slug}`,
-                  right: `${displayVersion(w.version)} · ${w.readiness}%`,
+                  right: `${w.versionLabel} ${displayVersion(w.version)} · ${w.readiness}%`,
                 }))}
               />
             </div>

@@ -74,7 +74,7 @@ export default async function PaperReader({ params }: { params: Params }) {
                 {w.rank ? ` · #${w.rank}` : ""}
               </span>
               <span className="bb-chip" data-tone="muted">
-                {w.version} · {w.pages} pp
+                Catalogue edition {w.version} · {w.pages} pp
               </span>
             </div>
             <h1 className="bb-h2" style={{ marginTop: 24 }}>
@@ -258,7 +258,7 @@ export default async function PaperReader({ params }: { params: Params }) {
             {live.versions.length > 0 && (
               <>
                 <h3 className="bb-h3" style={{ marginTop: 32 }}>
-                  Recent versions
+                  Recorded version history
                 </h3>
                 <div className="bb-timeline" style={{ marginTop: 14 }}>
                   {live.versions.slice(0, 6).map((v) => (

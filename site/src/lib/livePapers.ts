@@ -1,21 +1,4 @@
-/**
- * Unified data layer for paper state — Convex-first with graceful fallback
- * to the static papers.ts + live-status.ts files.
- *
- * Phase 4 of the data-model rebuild (project-context/DATA_MODEL_ARCHITECTURE.md).
- *
- * Behavior:
- *   - If NEXT_PUBLIC_CONVEX_URL is set + Convex reachable → fetch live
- *     paper state from convex/papers.ts listAllPaperStates query.
- *   - Otherwise → merge static papers.ts + live-status.ts as before.
- *
- * Returns the SAME shape regardless of source, so callers don't have
- * to branch. The Convex source becomes canonical once Phase 1.5
- * (npx convex dev + seed migration) lands.
- *
- * Server-side only — uses ConvexHttpClient (not React useQuery), so safe
- * for use in Next.js server components without converting to client.
- */
+import { readSqlPaperStates } from "./sqlPaperStates";
 import { papers as staticPapers, type Paper } from "@/data/papers";
 import { liveStatus } from "@/data/live-status";
 
@@ -38,7 +21,7 @@ export type LivePaperState = {
   focusAreas: string[];
   // /never-claim-n4 novelty tier (N1/N2/N3). null when Houston hasn't picked yet.
   novelty: "N1" | "N2" | "N3" | null;
-  source: "convex" | "static-fallback";
+  source: "convex" | "supabase" | "static-fallback";
 };
 
 // Convex is legacy: only read when DATA_SOURCE=convex (Supabase is the default source).
@@ -118,17 +101,29 @@ function staticFallback(): LivePaperState[] {
 }
 
 /**
- * Server-side entry point used by app routes. Tries Convex first,
+ * Server-side entry point used by app routes. Uses the configured reader and
  * falls back to static if unavailable.
  */
 export async function getLivePapers(): Promise<LivePaperState[]> {
+  if (!["convex", "snapshot"].includes(process.env.DATA_SOURCE ?? "")) {
+    const origin = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const rest = process.env.SUPABASE_REST_URL || (origin && origin.replace(/\/$/, "") + "/rest/v1");
+    const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    if (!rest || !anon) return staticFallback();
+    try {
+      const states = await readSqlPaperStates(rest, anon);
+      if (states.length) return states;
+    } catch (error) {
+      console.warn("[livePapers] Public SQL read failed, using static fallback:", error);
+    }
+  }
   const convex = await fetchFromConvex();
   if (convex && convex.length > 0) return convex;
   return staticFallback();
 }
 
 export function isLive(states: LivePaperState[]): boolean {
-  return states.length > 0 && states[0].source === "convex";
+  return states.length > 0 && states[0].source !== "static-fallback";
 }
 
 /**

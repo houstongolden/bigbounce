@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   getLivePapers,
+  isLive as hasLiveState,
   getRunningPods,
   displayVersion,
   type LivePaperState,
@@ -58,7 +59,7 @@ function daysAgo(iso: string | null): number | null {
 
 export default async function StatusPage() {
   const [livePapers, runningPods] = await Promise.all([getLivePapers(), getRunningPods()]);
-  const isLive = livePapers.length > 0 && livePapers[0].source === "convex";
+  const isLive = hasLiveState(livePapers);
 
   const totalOpenBlockers = livePapers.reduce((s, p) => s + p.openBlockers, 0);
   const totalOpenMajors = livePapers.reduce((s, p) => s + p.openMajors, 0);
@@ -72,7 +73,7 @@ export default async function StatusPage() {
     <>
       <Band>
         <PageHeader
-          eyebrow={isLive ? "Live portfolio status" : "Static fallback"}
+          eyebrow={isLive ? `Live portfolio status · ${livePapers[0].source === "supabase" ? "Supabase" : "Convex"}` : "Static fallback"}
           title="Research program status"
           lead="One honest picture of where every work stands. Dates below are real last-update dates — a two-month-old date is a backlog signal, not a display bug."
           actions={[
@@ -110,7 +111,7 @@ export default async function StatusPage() {
                   );
                 },
               },
-              { key: "version", header: "Version", mono: true, render: (p) => displayVersion(p.currentVersion) },
+              { key: "version", header: isLive ? "Latest recorded" : "Snapshot version", mono: true, render: (p) => displayVersion(p.currentVersion) },
               {
                 key: "readiness",
                 header: "Readiness",
@@ -146,7 +147,7 @@ export default async function StatusPage() {
             Readiness follows directive P (2026-07-23): the headline % is package and review
             evidence, not a scientific endorsement, standalone-submission decision, or journal
             acceptance. P3 is an integrated Supporting Data Release; P5 is the standalone AJ
-            companion. Readiness is Convex-sourced only — never hand-edited here.
+            companion. Readiness comes from the portfolio state shown above.
           </p>
         </div>
       </Band>
@@ -169,7 +170,7 @@ export default async function StatusPage() {
                 <ReadinessBar value={p.publicationReadiness} />
                 {pdf && (
                   <a className="page-header-action" href={pdf.href} target="_blank" rel="noreferrer">
-                    Open exact PDF ↗
+                    Open review PDF ↗
                   </a>
                 )}
               </div>

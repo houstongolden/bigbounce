@@ -48,6 +48,7 @@ export default async function TrackPage({
         title: stat.title,
         plainTitle: stat.plainTitle,
         version: lp?.currentVersion ?? stat.version,
+        versionLabel: lp && lp.source !== "static-fallback" && lp.currentVersion ? "Recorded" : "Snapshot",
         readiness: lp?.readinessComputed ?? stat.readiness,
       };
     })
@@ -112,7 +113,7 @@ export default async function TrackPage({
             title: w.title,
             purpose: w.plainTitle,
             href: `/papers/${w.slug}`,
-            right: `${displayVersion(w.version)} · ${w.readiness}%`,
+            right: `${w.versionLabel} ${displayVersion(w.version)} · ${w.readiness}%`,
           }))}
         />
       </Band>
