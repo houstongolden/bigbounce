@@ -344,11 +344,11 @@ export const contributions: Contribution[] = [
     tier: "N1",
     contributionType: "reproduction",
     paperSlugs: ["paper-2"],
-    title: "DESI DR1 f_NL Reproduction with an Independent Likelihood",
+    title: "How closely do DESI quasars constrain primordial non-Gaussianity?",
     track: "Track A",
     oneLine:
-      "An independent scale-dependent-bias pipeline on official DESI DR1 full-shape/BAO products recovers the published f_NL^loc = −3.6 to 0.057σ — evidence for the lab's reproducibility discipline, not a new constraint.",
-    href: `${TREE}/research/focused_paper_source_integration`,
+      "Our quasar-only fit gives fNL = −2.17 ± 25.29 (1σ) with merger bias p = 1.6. DESI’s published −3.6 combines quasars and luminous red galaxies.",
+    href: "https://github.com/Hubify-Projects/bigbounce/blob/649bdbc071613a041874ca4b5a1b732e31438852/research/desi_png_reproduction/outputs/fnl_official_nshot0_summary.json",
   },
   {
     id: "reproducibility-first-lab",
