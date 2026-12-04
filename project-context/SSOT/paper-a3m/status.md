@@ -2,7 +2,13 @@
 title: "Paper A3M SSOT — The matter-bounce bispectrum: exact amplitude f_NL = -35/16, its passage through the bounce, and why tensor-viable variants lose the signal (P2 folded in)"
 type: ssot
 paper: A3M
-last_updated: 2026-11-30 -- v3M.1.1. LEDGER ROW 24 CLOSED BY COMPUTATION: the cubic-order
+last_updated: 2026-12-03 -- v3M.1.1 (paper unchanged). LEDGER ROW 28 CLOSED BY DERIVATION:
+the post-bounce value is exactly -5/4 for the isosceles squeezed configuration on any
+time-symmetric background with a time-symmetric crossing (dilation + time reversal +
+short-leg exchange); checked on LQC, poly, Quintin and a non-dust bounce. Angular term
+(5/4) I mu^2 found numerically, not derived. Text integration into the .tex is PENDING.
+Full detail in the "Row 28" section below.
+last_updated_prior_row24: 2026-11-30 -- v3M.1.1. LEDGER ROW 24 CLOSED BY COMPUTATION: the cubic-order
 amplitude through a smooth zero of Hdot is now computed on the LQC and poly
 backgrounds (Hadamard finite part of the raw-ADM in-in integral). f_NL^after =
 -1.2497 (LQC), -1.2496 (poly): -1.25 on all three backgrounds. Independent of the
@@ -67,6 +73,34 @@ review_profile: JCAP (PRD-REGULAR profile remains the fallback)
 target_journal: JCAP (PRD is the alternative). Source is still revtex4-2: jcappub.sty is not in the Mini's TeX Live and was not downloaded; conversion is a packaging step.
 headline_pct: 75 (COMPUTED by convex/papers.ts from open findings, capped at readinessCap=75; Convex UNAVAILABLE this bundle so the live number could not be recomputed -- stated as unchanged from v3M.0.30 pending recompute, not hand-set). Directive-P gate status: science 25 -- the propagation's own science is done, but automated-review convergence 25 remains NOT MET until a board confirms 0 genuinely-new-real on the exact v3M.0.31 PDF (none has run) / evidence 25 partial (frozen-release DOI unminted; branch pointers untrue until the push lands) / packaging 20 partial (no P-round this round) / Houston's final 5 not sought. No cap-95 recommendation is made on this evidence; this bundle explicitly did NOT run a board (task scope), so it cannot itself move the convergence gate.
 submission_status: draft, readiness HELD at 75 (not raised by this bundle) -- v3M.1.0 is a science/scope rebuild, the intervening decision directive R2 requires before any further round; NO review board has seen the v3M.1.0 PDF, so automated-review convergence is NOT MET for this exact artifact. The three September reports on v3M.0.32 (Grok REJECT, Gemini minor-to-major, Claude MAJOR) are addressed in substance by the rebuild but that is the author side's claim, not a board result. Convex skipped (down; Supabase migration planned).
+
+## Row 28 (2026-12-03) — the common value is exactly −5/4, derived; paper text not yet changed; no board run; readiness held at 75
+
+Source: `research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/`
+(`ROW28_MINUS_FIVE_FOURTHS_2026-12-03.md`, `row28_check.py`, `row28_check.log`, `results.json`), manifest
+`reproducibility/manifests/experiments/a3-row28-minus-five-fourths.json`. Local CPU, about 1–2 min, $0.
+
+**Derived.** Isosceles squeezed limit on a time-symmetric `a(t)` with a time-symmetric crossing. The growing
+mode is (even + odd)/2 on each leg. Time reversal removes every window integral with an odd number of odd
+legs; exchange of the two short legs cancels the remaining odd-long-leg terms; the constant half of the long
+mode acts by dilation (`ζ → ζ + λ` is `a → a e^λ`), giving `ζ2_S = −(3/2) ζ_L ζ_S` and
+`f_NL^after = (5/6)(−3/2) = −5/4`. No dependence on the background shape, the asymptotic equation of state
+or ν.
+
+**Checked.** Row-24 numbers reproduced to 6e-12. Each identity verified on LQC (5e-5 … 5e-4). `f + 5/4` falls
+as the squeezing ratio squared to a floor near 1e-5 on LQC, poly and Quintin. A non-dust time-symmetric
+bounce (`ε_late = 4/3`) gives −1.2478 … −1.2462, as predicted. The poly shift under the time-asymmetric
+continuation equals the time-odd part of the integral.
+
+**Found numerically, not derived.** Squeezed triangles with angle cosine μ: `f = −5/4 + (5/4) I μ²`,
+`I = 3` (LQC), `4` (poly) at the principal value, changing with ν.
+
+**For the paper (not yet done).** State −5/4 as exact with its conditions; drop the reading of "linear
+transfer × (−35/16) + cubic term" as two physical pieces; say the value is for μ = 0. The limitation "no
+analytic derivation of −1.25" in v3M.1.1 is now out of date.
+
+**Open.** The μ² coefficient analytically; LQC's insensitivity to ν_a; the finite-`T` compensation between
+window and pre-window terms.
 
 ## v3M.1.1 (2026-11-30) — ledger row 24 closed by computation: cubic order on LQC and poly, f_NL^after = −1.25 as a finite part; 12 pp → 13 pp; no board run; readiness held at 75
 

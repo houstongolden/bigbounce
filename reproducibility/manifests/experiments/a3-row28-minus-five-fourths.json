@@ -1,0 +1,88 @@
+{
+  "manifest_version": "bigbounce-experiment/v1",
+  "id": "a3-row28-minus-five-fourths",
+  "title": "Track A3 (ledger row 28): analytic derivation of the post-bounce squeezed amplitude f_NL = -5/4 on time-symmetric bounces from dilation, time reversal and short-leg exchange, with a numerical check of each step and a non-dust falsifier",
+  "program": "bounce-theory",
+  "paper": "A3",
+  "kind": "derivation",
+  "inputs": [
+    {
+      "name": "row-24 engine: backgrounds, regular Bardeen chart, finite-part crossing (imported unmodified)",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/row24_engine.py",
+      "checksum": "sha256:d3e02f4356eea6d3519ec100dc0aaa17be7106aeacb809a5df8867b426027fd4"
+    },
+    {
+      "name": "raw-ADM cubic kernel and dust-contraction contour (imported unmodified)",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/lane9b2_s2_rawadm/lane9b2_s2_rawadm.py",
+      "checksum": "sha256:44b848063978e912770ed535a99f762765bc7b7e3ee96aee1be240c59c2f9d62"
+    },
+    {
+      "name": "committed row-24 f_NL^after values used as the gate",
+      "type": "internal-artifact",
+      "locator": "research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/results.json",
+      "checksum": null
+    },
+    {
+      "name": "P-SU closed forms (delta N_c/zeta_f = 1 - I/3, general-eps contracting amplitude) used for comparison only",
+      "type": "internal-artifact",
+      "locator": "project-context/plans/PSU_INDEPENDENT_CHECK.md",
+      "checksum": null
+    }
+  ],
+  "apis": [],
+  "code": [
+    {
+      "path": "research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/row28_check.py",
+      "entrypoint": "/usr/bin/python3 row28_check.py",
+      "sha256": "e3e2e00777c565f90ce1027a05095160d3a9634758d328be40e3f9428006ba15"
+    }
+  ],
+  "environment": {
+    "python": "3.9.6 (macOS system python); numpy 1.26.4, scipy 1.13.1, sympy 1.14.0",
+    "hardware": "cpu-only; no GPU, no network"
+  },
+  "original_run": {
+    "venue": "local",
+    "gpu": null,
+    "pod_id_or_host": "MacBook Air (10 cores)",
+    "date": "2026-12-03",
+    "wall_clock": "50-125 s depending on load",
+    "actual_cost_usd": 0.0
+  },
+  "reproduction": {
+    "recommended_venue": "local",
+    "est_wall_clock": "under 3 min",
+    "est_cost_usd": 0.0,
+    "parallelizable": false,
+    "resume_support": false,
+    "notes": "Deterministic; no seeds, no data download. Run from the directory. Sections: sympy algebra gate, row-24 reproduction gate, S1-S4 window decomposition, continuation scan, limit scan, mu scan, non-dust falsifier."
+  },
+  "outputs": [
+    {
+      "locator": "research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/results.json",
+      "type": "result-json",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/row28_check.log",
+      "type": "log",
+      "checksum": null
+    },
+    {
+      "locator": "research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/ROW28_MINUS_FIVE_FOURTHS_2026-12-03.md",
+      "type": "document",
+      "checksum": null
+    }
+  ],
+  "verification": "Re-run the script. Expect: 'a_dd = -3*alpha**2/2 ... f_NL = -5/4 -> PASS'; 'gate PASS' with diffs <= 6e-12 to the row-24 values; LQC k eta_B = 1e-3, T = 15 row WELL-CONDITIONED with odd integrals <= 5.2e-05, R(e;o,o)/6W = 1.000296, R(e;e,e)/6W = 5.3e-04; limit scan f + 5/4 = 3.0e-08 (LQC, k eta_B 1e-4, squeeze 0.005) and <= 7e-5 at squeeze 0.005 on all three dust backgrounds; mu^2 slopes 3.75006 (LQC) and 5.00016 (poly) with I = 3.000000 and 4.000000; non-dust q = 3 rows between -1.2478 and -1.2385.",
+  "status": "runnable-now",
+  "provenance": [
+    "project-context/NEXT_SCIENCE_LEDGER.md row 28",
+    "The value -5/4 is derived for the isosceles squeezed configuration on a time-symmetric background with a time-symmetric finite-part prescription; the mu^2 coefficient (5/4) I is a numerical finding with a proposed closed form, not derived.",
+    "Window-decomposition rows flagged ILL-CONDITIONED in the log are limited by the linear-solver precision amplified by the analytically removed boundary term and are not used as evidence.",
+    "On LQC the cubic action is general relativity's on the given a(t), as in row 24.",
+    "builds on manifest a3-row24-cubic-smooth-crossing; redoes none of it"
+  ]
+}
