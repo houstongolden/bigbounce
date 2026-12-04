@@ -1,0 +1,30 @@
+{
+  "source_cursor": 1796410350591372858,
+  "source_rows": 63,
+  "source_projection_sha256": "aa8a86383f5f99d05a16988234351b03cf62b3109c8347887fa0eaca47010809",
+  "synthetic_rows": 62,
+  "synthetic_projection_sha256": "0732c12b33f2b14271bf87e7c34afb744aa924d132e4a7c2f545d2079250bc3c",
+  "source_versions": [
+    "historical diagnostic; superseded by v1B.0.108",
+    "v0.1.142-2026-07-22",
+    "v0.1.52-2026-06-09",
+    "v1.0.167",
+    "v1.0.271",
+    "v1.7.128",
+    "v1.7.45",
+    "v1B.0.51",
+    "v2B.0.14",
+    "v3.1.80",
+    "v3.2.0-r13"
+  ],
+  "before_and_after": {
+    "batch_receipts": 0,
+    "meta": null,
+    "physical_sha": "5e3d4166d083ad2388207aed2a041c27629df96d8ca404ea7a3775914fc6c167",
+    "rows": 63,
+    "shadow": null
+  },
+  "retry_unchanged_ctids": true,
+  "anon_and_authenticated_checkpoint_read_denied": true,
+  "transaction_rolled_back": true
+}

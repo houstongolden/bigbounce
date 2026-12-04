@@ -1,0 +1,23 @@
+{
+  "initial_rows": 63,
+  "initial_row_digest": "aa8a86383f5f99d05a16988234351b03cf62b3109c8347887fa0eaca47010809",
+  "final_rows": 62,
+  "final_row_digest": "e6505279df2fd0f8ca3a7e7a0e822bf782ede8b7028ba0a0baffe497daf10d82",
+  "changes": {
+    "before": "aaa63276c91b30e24fa29397f0bcadb3817a8e0115d5f9ffd0a1fd9791f54d1a",
+    "after": "80214266ec41a3e7a1853060de821931ee7f6f9c5daf025b5eb94cc4a78c077a",
+    "removed": [
+      "mh70by2x6bvcbem6apx7s5azr18b5ep4",
+      "mh712t4e10sdex0nnf5d4zcy0s88bm6e"
+    ],
+    "added": [
+      "test-replacement"
+    ],
+    "corrected": [
+      "mh701v8598y7njr0vctdamwaas8b5j7t",
+      "mh70b4sr391f5t2xz64szchm6h8b54jh"
+    ]
+  },
+  "final_matches": true,
+  "retry_stale_drift_checks": true
+}
