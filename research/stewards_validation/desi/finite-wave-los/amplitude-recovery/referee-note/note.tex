@@ -1,0 +1,40 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=.82in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,amsmath,microtype}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\fn}{f_{\rm NL}}
+\newcommand{\src}{https://github.com/houstongolden/bigbounce/tree/d4fcde84/research/stewards_validation/desi/finite-wave-los/amplitude-recovery}
+\begin{document}
+{\small TECHNICAL REFEREE NOTE\quad /\quad DEVELOPMENT SIMULATIONS}\par
+{\LARGE\bfseries Recovering a synthetic quasar latitude contrast}\par
+Allowing each latitude to fit its own density bias preserved the mean response to an injected contrast of 100 while increasing the error on a single realization. Converting that response to primordial-amplitude units requires a separate assumption about quasar selection.
+
+\textbf{Measurement.} The real-space field was $b\delta_m+\fn b_\phi\Phi$, with $\Phi=3\mathcal R/5$. Weighted positions came from one in sixteen random points in each mock1 northern-cap latitude footprint. A $96^3$ mesh measured nine shells of first-point monopole and quadrupole power. Training used 64 Gaussian fields and evaluation used 96 disjoint fields; the two regions shared phases within a field. Each regional fit saw a single spectrum. The field estimator subtracted its weighted mean before squaring. The comparator subtracted the power of the fitted mean after squaring. Each used its own calibration.
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Paired transfer (target 100)}&\multicolumn{2}{c}{RMSE at input $+100$}\\
+Estimator & Fixed $b$ & Regional $b$ free & Fixed $b$ & Regional $b$ free\\
+\midrule
+Field mean removal &101.61&102.30&22.44&28.90\\
+Power comparator &101.72&102.88&22.82&30.46\\
+\bottomrule
+\end{tabular}
+\end{center}
+Transfer is half the difference between the ensemble mean fitted contrasts at inputs $+100$ and $-100$; a constant offset cancels. The field estimator's mean null contrast was $-5.22$ at fixed bias and $-3.32$ with free bias. Its fixed-bias 95\% transfer interval, $[97.82,105.30]$, includes training resampling. Its free-bias interval, $[98.75,105.85]$, conditions on trained templates and resamples evaluation fields. The paired increase in positive-input RMSE was 6.45 before rounding (95\% evaluation bootstrap $[2.97,10.24]$). These intervals describe ensemble diagnostics; single-sky coverage was never measured.
+
+\textbf{Where recovery fails.} With regional bias free, quadrupole-only transfers were $-9.95$ and $-19.60$ for the field and power estimators. At input $+100$, respectively 157 and 139 of 192 regional fits hit a bias or amplitude bound. The source is isotropic: mask leakage and fluctuations generate the quadrupole here. This failure is specific to the real-space injection, geometry and weights; the experiment omits redshift-space velocities, discrete tracer noise and native survey assignment.
+
+\textbf{Response calibration.} The field is invariant under $(\fn,b_\phi)\mapsto(\lambda\fn,b_\phi/\lambda)$. Holding $g=\fn b_\phi=216.348935$ and $b=2.241604$ fixed, the registered $b_\phi=2.16349$ gives 100. Independent extraction of mean $p$ from three released simulation selections at $z=1.5$ gives $b_\phi=2(1.686)(b-p)$. Replacing 14, 21 or 34\% of the selection gives amplitudes 76.84, 76.72 or 76.91. The three selections overlap. Their spread measures selection sensitivity, with no likelihood refit, posterior interval or evidence for a sky contrast.
+
+\textbf{Falsifier.} Inject equal $\fn$ into both regions with independently calibrated, unequal regional $b_\phi$, then fit assuming the common registered response. A reproducible nonzero mean contrast inconsistent with zero under paired training and evaluation resampling would reject transport of that calibration to those selections.
+
+{\small\href{\src}{Fixed-bias receipt}\quad
+\href{\src/bias-profile}{Free-bias fits}\quad
+\href{\src/response-calibration}{Response calculation}\quad
+\href{https://arxiv.org/abs/2602.12357}{Fondi et al., Eq. 2}\quad
+\href{https://doi.org/10.5281/zenodo.18469267}{Figure 2 data}}
+\end{document}
