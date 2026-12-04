@@ -165,9 +165,13 @@ export async function readFigureIndex(env = process.env, request = fetch) {
     indexFigureRows(rows);
     return { source: "supabase", readMode: "supabase-primary", sections: sectionsFromRows(rows) };
   }
-  let source =
-    env.FIGURE_INDEX_SOURCE ||
-    (env.DATA_SOURCE === "snapshot" ? "snapshot" : "convex");
+  // Production serves the SQL projection only after the current writer agrees
+  // on every row. Local builds, explicit snapshots and rollback overrides retain their modes.
+  const productionBuild = env.VERCEL_ENV === "production";
+  const defaultSource = env.DATA_SOURCE === "snapshot" ? "snapshot"
+    : productionBuild ? "supabase" : "convex";
+  let source = env.FIGURE_INDEX_SOURCE || defaultSource;
+  const requireLiveWriter = productionBuild && source === "supabase";
   if (!["snapshot", "convex", "supabase"].includes(source))
     throw new Error("Invalid FIGURE_INDEX_SOURCE");
   let sections;
@@ -205,6 +209,7 @@ export async function readFigureIndex(env = process.env, request = fetch) {
       }
     }
   } catch (error) {
+    if (requireLiveWriter) throw new Error("Live authoritative figure read unavailable", {cause:error});
     console.warn(
       `[figure-index] ${source} unavailable (${error.message}); using committed snapshot`,
     );
