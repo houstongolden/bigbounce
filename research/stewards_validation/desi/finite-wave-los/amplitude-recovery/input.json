@@ -1,0 +1,55 @@
+{
+  "inputs": [
+    {
+      "latitude": "low",
+      "sha256": "c05d469b25f6f189052c956bfa4463f255fb84bb6f9eaa8d833509c4fbbab4b0",
+      "full_rows": 4476740,
+      "selected": 279796,
+      "pre_normalized_weight": 248221.3199860893
+    },
+    {
+      "latitude": "high",
+      "sha256": "97a207d5194d0b253f1fb982652b6716e171b354b383b6c89e4aae930a511ab2",
+      "full_rows": 7135695,
+      "selected": 445981,
+      "pre_normalized_weight": 400561.31895127066
+    }
+  ],
+  "b": 2.241604197,
+  "bphi": 2.1634893522839995,
+  "z": 1.491,
+  "coeff_order": [
+    "constant",
+    "linear in f/100",
+    "quadratic in f/100"
+  ],
+  "mask_order": [
+    "low",
+    "high"
+  ],
+  "estimator_order": [
+    "field",
+    "comparator"
+  ],
+  "pole_order": [
+    "P0",
+    "P2"
+  ],
+  "native_modes": [
+    658,
+    1850,
+    3754,
+    5938,
+    8954,
+    12586,
+    16708,
+    21170,
+    26674
+  ],
+  "closure_relative_max": [
+    6.91877704554541e-15,
+    6.287653020817181e-15
+  ],
+  "wall_seconds": 109.08461837499635,
+  "peak_rss_bytes": 934117376
+}
