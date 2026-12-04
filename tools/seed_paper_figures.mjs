@@ -21,6 +21,7 @@
 import { readFileSync, existsSync, copyFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname, basename, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { inPaperVersions } from "./in-paper-release.mjs";
 import { figureBackend, writeFigureBatch } from "./figure-batch-writer.mjs";
 import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
@@ -333,27 +334,25 @@ function resolveAsset(figFile, publicRoots, extraSourceDirs = []) {
   return { missing: true, basename: cleanName };
 }
 
-// Read current paperVersion from site/src/data/papers.ts (regex, not parse).
-function loadPaperVersions() {
-  const src = readFileSync(
-    join(REPO, "site/src/data/papers.ts"),
-    "utf8"
-  );
-  const versions = {};
-  // Each paper entry: slug: "paper-XYZ", ... version: "vX.Y.Z",
-  const re = /slug:\s*"([^"]+)"[\s\S]{0,400}?version:\s*"([^"]+)"/g;
-  let m;
-  while ((m = re.exec(src)) !== null) {
-    versions[m[1]] = m[2];
+async function loadPaperCards() {
+  const cards = new URL("../site/src/data/papers.ts", import.meta.url);
+  try {
+    return await import(cards.href);
+  } catch (error) {
+    if (error.code !== "ERR_UNKNOWN_FILE_EXTENSION") throw error;
+    // Older Node runtimes can use the TypeScript transform shipped with Convex.
+    const { createRequire } = await import("node:module");
+    const require = createRequire(import.meta.url);
+    const { transformSync } = createRequire(require.resolve("convex/package.json"))("esbuild");
+    const { code } = transformSync(readFileSync(cards, "utf8"), { loader: "ts", format: "esm" });
+    return import("data:text/javascript;base64," + Buffer.from(code).toString("base64"));
   }
-  return versions;
 }
 
 // ──────────────────────────────────────────────────────────────────
 // Main
 // ──────────────────────────────────────────────────────────────────
 async function main() {
-  const versions = loadPaperVersions();
   const missing = [];
   let totalUpserted = 0;
   const counts = {};
@@ -364,6 +363,11 @@ async function main() {
   if (requestedPaper && selectedPapers.length === 0) {
     throw new Error(`unknown paper slug: ${requestedPaper}`);
   }
+
+  // Read the same structured release cards as the site. Verify every selected
+  // release before a legacy prune or a Supabase batch can start.
+  const { papers } = await loadPaperCards();
+  const versions = inPaperVersions(selectedPapers.map(p => p.slug), papers, join(REPO, "public"));
 
   for (const paper of selectedPapers) {
     const texPath = join(REPO, paper.tex);
@@ -388,7 +392,7 @@ async function main() {
     });
     if (removed > 0) console.log(`  ↳ pruned ${removed} stale in-paper rows`);
 
-    const version = versions[paper.slug] || "unknown";
+    const version = versions.get(paper.slug);
     let kept = 0;
     for (const fig of figures) {
       const asset = resolveAsset(fig.figFile, paper.publicRoots);
