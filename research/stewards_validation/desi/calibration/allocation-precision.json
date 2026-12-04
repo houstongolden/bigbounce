@@ -1,0 +1,34 @@
+{
+  "release_index": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/",
+  "directory_count": 1000,
+  "first": 1,
+  "last": 1000,
+  "contiguous": true,
+  "sorted_id_list_sha256": "67d4ff71d43921d5739f387da09746f405e425b07d727e4c69d029461d1f051f",
+  "fit_file_sha256": "344c9da46d413f3d15cdeb28da677d85cecfb1773cf0575f47113872d3c6affb",
+  "development": 100,
+  "covariance": 401,
+  "holdout": 499,
+  "bands": 72,
+  "linear_parameters": 4,
+  "expected_sd_ratio": 1.0979244356809155,
+  "precision_mean_correction": 0.8175,
+  "illustrative_sd_target": 1.05,
+  "minimum_covariance_for_target": 734,
+  "max_bands_for_target_at_proposed_allocation": 41,
+  "slack_with_target_and_holdout": -233,
+  "numerical": {
+    "covariance_draws": 2048,
+    "independent_validation_vectors_per_draw": 16,
+    "analytic_variance_ratio": 1.2054380664652566,
+    "conditional_variance_ratio": {
+      "mean": 1.2064244694418027,
+      "mc_standard_error": 0.000855319549348532
+    },
+    "direct_mean_squared_contrast": {
+      "mean": 1.2160459717184682,
+      "mc_standard_error": 0.00927434566179396
+    },
+    "max_abs_full_GLS_error": 1.3322676295501878e-15
+  }
+}
