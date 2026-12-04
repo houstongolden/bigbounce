@@ -74,6 +74,23 @@ export default async function ResearchPage() {
                 }))}
               />
             </div>
+            {track.slug === "track-a" && (
+              <figure id="curvaton-decay" style={{ margin: "24px 0", maxWidth: "70ch" }}>
+                <h4>When does curvaton decay change the predicted sign?</h4>
+                <img src="/images/curvaton-decay-scan.png" width={1314} height={828}
+                  style={{ width: "100%", height: "auto", display: "block" }}
+                  alt="Conversion fNL crosses zero at 1.14 times the reference decay rate for sudden decay and at 1.86 times that rate for continuous decay." />
+                <figcaption>
+                  In this 37-point post-bounce model benchmark, shading marks the rates where
+                  the two approximations predict opposite signs for local non-Gaussianity.
+                  The calculation uses a single quadratic curvaton and no sky measurements.
+                  The lab tested this parameter choice using the theory of{" "}
+                  <a href="https://arxiv.org/abs/astro-ph/0607627">Sasaki, Väliviita and Wands</a>.
+                  {" "}<a href="https://github.com/houstongolden/bigbounce/blob/34dc9eeffd2cdccc7e6606755c64f13b2224a6dc/research/stewards_validation/curvaton/decay-scan.csv">Sampled values (CSV)</a>
+                  {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/34dc9eeffd2cdccc7e6606755c64f13b2224a6dc/research/stewards_validation/curvaton/decay_scan.py">Simulation code</a>
+                </figcaption>
+              </figure>
+            )}
             <p style={{ marginTop: 10, fontSize: 13 }}>
               <a href={`/research/${track.slug}`} style={{ color: "var(--accent)" }}>
                 Full track — channels, open items, boundary &rarr;
