@@ -38,15 +38,47 @@ def kernel(stem):
         return a["matrix_in_by_out"], a["kin"], a["kout"], sha(path)
 
 
-def forward_basis(kgrid, matrix, growth, growthrate):
+PM_H = ct._RESULTS.get_matter_power_interpolator(nonlinear=False, hubble_units=True, k_hunit=True)
+PM_MPC = ct._RESULTS.get_matter_power_interpolator(nonlinear=False, hubble_units=False, k_hunit=False)
+H = ct.H0/100
+
+
+def physical_transfer(k, z):
+    """DESI Eq. 3, Phi=3R/5. k in h/Mpc, both input powers in (Mpc/h)^3."""
+    params = ct._RESULTS.Params.InitPower
+    primordial = (9/25)*(2*np.pi**2/k**3)*params.As*(H*k/params.pivot_scalar)**(params.ns-1)
+    matter = PM_H.P(z,k)
+    return matter, np.sqrt(matter/primordial)
+
+
+def check_transfer(kgrid, growth):
+    # Compare absolute normalization with signed native CAMB delta_tot/R at its
+    # own physical-k knots (CAMB divides its transfer output by k_phys^2).
+    data = ct._RESULTS.get_matter_transfer_data()
+    use = (data.q >= H*kgrid.min()) & (data.q <= H*kgrid.max())
+    q = data.q[use]
+    errors = {}
+    for i,z in enumerate(ct._RESULTS.Params.Transfer.PK_redshifts):
+        _, transfer = physical_transfer(q/H,z)
+        native = (5/3)*q**2*data.transfer_z("delta_tot",i)[use]
+        assert np.all(native>0)
+        np.testing.assert_allclose(transfer,native,rtol=2e-6)
+        errors[str(z)] = float(np.max(abs(transfer/native-1)))
+    _, new = physical_transfer(kgrid,Z)
+    om = sum(ct._RESULTS.get_Omega(species) for species in ("baryon","cdm","nu"))
+    old = (2/3)*(299792.458*kgrid/100)**2*ct.Tk_camb(kgrid)*growth/om
+    return dict(native_knot_count=int(use.sum()),native_relative_errors_by_redshift=errors,
+                new_over_old_range=[float(np.min(new/old)),float(np.max(new/old))],
+                new_over_old_at_k003=float(np.interp(.003,kgrid,new/old)))
+
+
+def forward_basis(kgrid, matrix, growthrate):
     # Project the six coefficients once. For u=fNL*(b-p), the spectrum
     # is a polynomial in (b,u). All projections use the same physical units.
-    om = ct._RESULTS.get_Omega("baryon") + ct._RESULTS.get_Omega("cdm") + ct._RESULTS.get_Omega("nu")
     operators = []
     for ell,k in zip((0,2,4), kgrid):
-        pk = ct.pk_camb_z0(k)*growth**2
-        alpha = (299792.458*k/100)**2 * ct.Tk_camb(k)*growth/om
-        scale = 3*1.686/alpha
+        pk, transfer = physical_transfer(k,Z)
+        scale = 2*1.686/transfer
         a, c, d = {0:(1.,2*growthrate/3,growthrate**2/5),
                    2:(0.,4*growthrate/3,4*growthrate**2/7),4:(0.,0.,8*growthrate**2/35)}[ell]
         operators.append(np.stack([a*pk,2*a*pk*scale,a*pk*scale**2,c*pk,c*pk*scale,d*pk]))
@@ -58,19 +90,22 @@ def predict(coeff, b, fnl):
     return np.array([b*b,b*u,u*u,b,u,1.]) @ coeff
 
 
-def check_projected_model(kin, matrix, coeff, growth, rate):
+def check_projected_model(kin, matrix, coeff, rate):
     """Independent projection from the angular spectrum into Legendre multipoles."""
     mus, weights = np.polynomial.legendre.leggauss(12)
-    om = sum(ct._RESULTS.get_Omega(species) for species in ("baryon","cdm","nu"))
     largest = 0.
     for b, fnl in ((B,0.),(2.7,10.),(2.1,-10.)):
         multipoles = []
         for ell, k in zip((0,2,4),kin):
-            response = 3*1.686*om/((299792.458*k/100)**2*ct.Tk_camb(k)*growth)
+            # Independent units and primordial-power API: physical k, power in Mpc³.
+            q = H*k
+            matter_mpc = PM_MPC.P(Z,q)
+            phi_mpc = (9/25)*2*np.pi**2/q**3*ct._RESULTS.Params.scalar_power(q)
+            response = 2*1.686*np.sqrt(phi_mpc/matter_mpc)
             bias = b + fnl*(b-P)*response
             angular = (bias[:,None] + rate*mus**2)**2
             legendre = np.polynomial.legendre.Legendre.basis(ell)(mus)
-            multipoles.append((2*ell+1)*.5*(angular @ (weights*legendre))*ct.pk_camb_z0(k)*growth**2)
+            multipoles.append((2*ell+1)*.5*(angular @ (weights*legendre))*(H**3*matter_mpc))
         direct = np.concatenate(multipoles) @ matrix
         analytic = predict(coeff,b,fnl)
         np.testing.assert_allclose(analytic,direct,rtol=1.e-11,atol=1.e-7)
@@ -105,9 +140,10 @@ def main():
                 if kout_ref is None:
                     kout_ref = kout
                 np.testing.assert_allclose(kout, kout_ref, rtol=0, atol=1e-14)
-                coeff[sample,cap,side] = forward_basis(kin,matrix,growth,f)
-                angular_error[stem] = check_projected_model(kin,matrix,coeff[sample,cap,side],growth,f)
+                coeff[sample,cap,side] = forward_basis(kin,matrix,f)
+                angular_error[stem] = check_projected_model(kin,matrix,coeff[sample,cap,side],f)
                 hashes[stem] = digest
+    normalization = check_transfer(np.unique(kin), growth)
     rows = []
     for cap in ("NGC","SGC"):
         for side, other in (("low","high"),("high","low")):
@@ -124,7 +160,7 @@ def main():
                             np.testing.assert_allclose([result["b"],result["fnl"]],[B,value],atol=1e-7)
                         rows.append(dict(cap=cap,side=side,input_fnl=value,excluded_low_bins=cut,window=label,**result))
     out = dict(scope="Noiseless template-space development test; FKP catalog injection is separate.",
-               direct_angular_projection_max_abs_errors=angular_error, input_sha256=hashes, camb_transfer_sha256=sha(Path(ct.__file__)),camb_version=camb.__version__,
+               transfer_checks=normalization, direct_angular_projection_max_abs_errors=angular_error, input_sha256=hashes, camb_transfer_sha256=sha(Path(ct.__file__)),camb_version=camb.__version__,
                z=Z,p=P,b=B,D_sigma8=growth,f_fsigma8_over_sigma8=f,k=kout_ref[0].tolist(),
                loss="equal weight per retained P0 and P2 bin in power units",results=rows)
     (ROOT/"matched-response.json").write_text(json.dumps(out,indent=2)+"\n")

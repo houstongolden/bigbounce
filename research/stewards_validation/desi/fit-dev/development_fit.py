@@ -32,7 +32,7 @@ source = ROOT/"fft-full.json"
 mock = json.loads(source.read_text())
 if mock["mock"] != 1:
     raise ValueError("dev mock mismatch")
-growth, rate = background()
+_, rate = background()
 rows = []
 for side in ("low","high"):
     for selector in (side,"full"):
@@ -46,7 +46,7 @@ for side in ("low","high"):
             band = mock["splits"][cap+"_"+side]
             for output in kout:
                 np.testing.assert_allclose(output,band["k"],atol=1e-14)
-            operators.append(forward_basis(kin,matrix,growth,rate))
+            operators.append(forward_basis(kin,matrix,rate))
             data.extend([band["P0"],band["P2"]])
             hashes[stem] = digest
         bands = np.array(data)
@@ -60,7 +60,7 @@ for side in ("low","high"):
             row["independent_profile"] = profile
             rows.append(dict(latitude=side,window=selector,excluded_low_bins=skip,
                              bandpowers=int(mask.sum()),matrices=hashes,**row))
-out=dict(scope="Single measured development realization; no observed latitude fit or significance.",
+out=dict(transfer="DESI Eq. 3, positive sqrt(P_m(k,z)/P_Phi(k)), Phi=3R/5; k in h/Mpc",scope="Single measured development realization; no observed latitude fit or significance.",
          spectra_sha256=sha(source), noise="catalog estimator auto shotnoise removed; no residual shot term",
          covariance="none; equal absolute power residual weights across caps, bins and multipoles",
          integral_constraints="no calibrated global, radial or angular correction",

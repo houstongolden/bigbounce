@@ -1,4 +1,5 @@
 {
+  "transfer": "DESI Eq. 3, positive sqrt(P_m(k,z)/P_Phi(k)), Phi=3R/5; k in h/Mpc",
   "scope": "Single measured development realization; no observed latitude fit or significance.",
   "spectra_sha256": "74b738a5af7d35d1af1894e1cb04f77c00639d02652d72119db009cb455e0d1e",
   "noise": "catalog estimator auto shotnoise removed; no residual shot term",
@@ -15,13 +16,13 @@
         "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
         "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33"
       },
-      "b": 2.2404847414882108,
-      "fnl": -64.86634537970929,
-      "rms_power_residual": 15218.262598228064,
+      "b": 2.243675476718882,
+      "fnl": -50.856373431058955,
+      "rms_power_residual": 15212.962228920289,
       "independent_profile": {
-        "b": 2.240484725120579,
-        "fnl": -64.8663498155383,
-        "rms_power_residual": 15218.262598228066,
+        "b": 2.2436754796252467,
+        "fnl": -50.856378129507185,
+        "rms_power_residual": 15212.962228920276,
         "interior_basins": 1
       }
     },
@@ -34,13 +35,13 @@
         "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
         "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33"
       },
-      "b": 2.391811046001739,
-      "fnl": -105.1545717080722,
-      "rms_power_residual": 12714.814107456616,
+      "b": 2.395006023450936,
+      "fnl": -82.50479513975547,
+      "rms_power_residual": 12709.157833215175,
       "independent_profile": {
-        "b": 2.391811050221676,
-        "fnl": -105.15456779832196,
-        "rms_power_residual": 12714.814107456616,
+        "b": 2.3950060151272257,
+        "fnl": -82.50479685999302,
+        "rms_power_residual": 12709.157833215171,
         "interior_basins": 1
       }
     },
@@ -53,13 +54,13 @@
         "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
         "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
       },
-      "b": 2.1688215252933944,
-      "fnl": -42.909071667359214,
-      "rms_power_residual": 15738.775154115687,
+      "b": 2.17195847535575,
+      "fnl": -33.590386804525615,
+      "rms_power_residual": 15732.353352356728,
       "independent_profile": {
-        "b": 2.168821538095835,
-        "fnl": -42.90906145218554,
-        "rms_power_residual": 15738.775154115689,
+        "b": 2.1719585052699673,
+        "fnl": -33.59038563385905,
+        "rms_power_residual": 15732.353352356722,
         "interior_basins": 1
       }
     },
@@ -72,13 +73,13 @@
         "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
         "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
       },
-      "b": 2.568501393488664,
-      "fnl": -175.97941821726306,
-      "rms_power_residual": 12415.992256221789,
+      "b": 2.5718934266918514,
+      "fnl": -138.17743167194124,
+      "rms_power_residual": 12410.383101349156,
       "independent_profile": {
-        "b": 2.568501380057904,
-        "fnl": -175.9794235163125,
-        "rms_power_residual": 12415.992256221794,
+        "b": 2.5718934260950572,
+        "fnl": -138.17743179734185,
+        "rms_power_residual": 12410.383101349154,
         "interior_basins": 1
       }
     },
@@ -91,13 +92,13 @@
         "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
         "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
       },
-      "b": 2.474526532136324,
-      "fnl": -51.68146211192185,
-      "rms_power_residual": 10542.539519354981,
+      "b": 2.4779128424053933,
+      "fnl": -40.571511291159844,
+      "rms_power_residual": 10540.315727240395,
       "independent_profile": {
-        "b": 2.474526531794116,
-        "fnl": -51.68146052994214,
-        "rms_power_residual": 10542.53951935498,
+        "b": 2.477912840888007,
+        "fnl": -40.571510427588215,
+        "rms_power_residual": 10540.315727240397,
         "interior_basins": 1
       }
     },
@@ -110,13 +111,13 @@
         "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
         "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
       },
-      "b": 2.4362271044986326,
-      "fnl": -35.55090489757308,
-      "rms_power_residual": 8955.692474085901,
+      "b": 2.4391387558204043,
+      "fnl": -27.799969104164212,
+      "rms_power_residual": 8951.97527510913,
       "independent_profile": {
-        "b": 2.4362271121836594,
-        "fnl": -35.55090716428325,
-        "rms_power_residual": 8955.6924740859,
+        "b": 2.4391387063898806,
+        "fnl": -27.799957309159964,
+        "rms_power_residual": 8951.975275109096,
         "interior_basins": 1
       }
     },
@@ -129,13 +130,13 @@
         "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
         "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
       },
-      "b": 2.494516513002816,
-      "fnl": -58.29492338160318,
-      "rms_power_residual": 10316.79440078721,
+      "b": 2.497931345725279,
+      "fnl": -45.769890446830566,
+      "rms_power_residual": 10314.441398367173,
       "independent_profile": {
-        "b": 2.4945165109546568,
-        "fnl": -58.29492248536945,
-        "rms_power_residual": 10316.794400787208,
+        "b": 2.4979313472448714,
+        "fnl": -45.769891411973106,
+        "rms_power_residual": 10314.441398367178,
         "interior_basins": 1
       }
     },
@@ -148,13 +149,13 @@
         "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
         "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
       },
-      "b": 2.445753066490711,
-      "fnl": -38.43193659842278,
-      "rms_power_residual": 8942.778617507962,
+      "b": 2.448586556676359,
+      "fnl": -30.04322478289471,
+      "rms_power_residual": 8939.125406311816,
       "independent_profile": {
-        "b": 2.4457530607512323,
-        "fnl": -38.4319346201222,
-        "rms_power_residual": 8942.778617507962,
+        "b": 2.4485865659602637,
+        "fnl": -30.043227176097496,
+        "rms_power_residual": 8939.125406311814,
         "interior_basins": 1
       }
     }
