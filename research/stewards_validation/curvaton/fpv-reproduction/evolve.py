@@ -2,6 +2,7 @@
 import json
 import numpy as np
 from scipy.integrate import solve_ivp
+from scipy.optimize import brentq
 from scipy.special import expit, hankel1, h1vp
 from math import pi, sqrt, cosh, sinh, tanh, exp, log, log1p, acosh
 
@@ -23,7 +24,9 @@ def potentials(phi,psi):
     th=tanh(A*psi)
     V=rc*(1-eps)/2/cosh(A*psi)**2
     return U,V,np.array([U1,-2*A*th*V]),np.array([U2,2*A*A*V*(3*th**2-1)])
-def run(tol, method="DOP853", chart=.01):
+def run(tol, method="DOP853", chart=.01, k=k, samples=None, ti=-1e12):
+    assert ti < 0
+    zi=np.arcsinh(ti)
     opts=dict(method=method,rtol=tol,atol=tol*.002,max_step=.12)
     psi=acosh(sqrt((1-eps)*(1+f)/(2*f)))/A
     U,V,*_=potentials(0,psi)
@@ -49,13 +52,13 @@ def run(tol, method="DOP853", chart=.01):
     spans={}
     for side in [-1,1]:
         center=integrate(lambda z,y:rhs(z,y,True),(0,side*chart),[0,psi,p,0,0,0,pi/2],dense_output=True)
-        outer=integrate(rhs,(side*chart,side*Z),center.y[:6,-1],dense_output=True)
+        outer=integrate(rhs,(side*chart,zi if side<0 else Z),center.y[:6,-1],dense_output=True)
         spans[side]=(center,outer)
     def state(z):
         center,outer=spans[-1 if z<0 else 1];central=abs(z)<chart
         y=(center if central else outer).sol(z)
         return y,bg(z,y,central)
-    y,(u,vel,rho,s,c,H,grad,hess)=state(-Z)
+    y,(u,vel,rho,s,c,H,grad,hess)=state(zi)
     w=(vel@vel)/rho-1
     mu=1.5*(1-w)/(1+3*w)
     a=exp(y[4])
@@ -75,12 +78,32 @@ def run(tol, method="DOP853", chart=.01):
         mass=24*pi*m-(np.array([[18,9],[9,18]])*m)*(vel@vel)*inv2-6*inv*(np.outer(vel,grad)+np.outer(grad,vel))+np.diag(hess)
         Q,D=Y.reshape(2,2,3)
         return np.array([D,(tanh(z)-3*H*g)*D-g*g*((k*exp(-y[4]))**2*Q+mass@Q)]).ravel()
-    sol=integrate(mode,(-Z,Z),np.array([seeds,cosh(Z)*qdot_over_q*seeds]).ravel())
+    sol=integrate(mode,(zi,Z),np.array([seeds,cosh(zi)*qdot_over_q*seeds]).ravel(), dense_output=True)
+    if samples is not None:
+        for point in samples:
+            z=np.arcsinh(point["t"])
+            _,(_,v,_,_,_,h,_,_)=state(z)
+            fields=sol.sol(z)[:6].reshape(2,3)[:,2]*q
+            curve={"phi":fields[0], "psi":fields[1], "curvature":h*(v@fields)/(v@v),
+                   "entropy":h*(v[0]*fields[1]-v[1]*fields[0])/(v@v)}
+            background_curves={"H":h,"vphi":v[0],"vpsi":v[1],"abs_vpsi":abs(v[1])}
+            label=point["field"]
+            observed=(background_curves[label] if label in background_curves else
+                      k**3/(2*pi*pi)*abs(curve[label])**2)
+            point["relative_difference"]=float(observed/point["saved"]-1)
+    def equality(z):
+        y,(_,v,*_)=state(z)
+        U,V,*_=potentials(*y[:2])
+        return .5*(v[0]**2-v[1]**2)+U-V
+    z_eq=brentq(equality, np.arcsinh(1e6), np.arcsinh(1e7))
+    _,(_,ve,_,_,_,he,_,_)=state(z_eq)
+    eq_R=he*(ve @ (sol.sol(z_eq)[:6].reshape(2,3)[:,2]*q))/(ve@ve)
+    eq_power=float(k**3/(2*pi*pi)*abs(eq_R)**2)
     Q=sol.y[:6,-1].reshape(2,3)*q
     _,(_,vf,_,_,_,hf,_,_)=state(Z)
     R=hf*(vf@Q)/(vf@vf)
     power=k**3/(2*pi*pi)*abs(R)**2
-    return dict(method=method, chart=chart, tolerance=tol,psi_B=psi,p_phi_B=p,w_i=w,eta0=y[5]+L,
+    return dict(k=k, equality_t=sinh(z_eq),equality_power=eq_power,ti=ti, k_eta_eff=x, initial_a=a, initial_density=rho, initial_q_power=k**3/(2*pi*pi)*abs(q)**2, method=method, chart=chart, tolerance=tol,psi_B=psi,p_phi_B=p,w_i=w,eta0=y[5]+L,
                 simultaneous=power[2],phi_column=power[0],psi_column=power[1],
                 independent=sum(power[:2]),relative_linearity=abs(R[2]-R[:2].sum())/abs(R[2]))
 if __name__=="__main__":

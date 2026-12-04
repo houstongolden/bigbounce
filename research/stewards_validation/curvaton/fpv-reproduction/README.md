@@ -21,3 +21,25 @@ At the initial slice the computed w is −0.00290260002858. The initial complex 
 Run `python evolve.py` with Python, NumPy and SciPy. The program requires no notebook, network connection or data download. propagation.json records all four runs.
 
 The published journal article reports the rounded pivot amplitude 2.118 × 10⁻⁹ at k=5.44 × 10⁻²⁹ in Section 3.3. The higher-precision reference above is the saved notebook output. [Frion, Pascual and Vidotto, Classical and Quantum Gravity 43, 055012 (2026)](https://doi.org/10.1088/1361-6382/ae3423)
+
+## Locating the amplitude residual
+
+Direct notebook outputs provide a cleaner comparison than a visual overlay. At expansion-side field-energy equality (our t=3.6352414×10⁶), our pivot curvature power is 4.11302992×10⁻⁹ and the authors' saved ttrans2 result is 4.11647140×10⁻⁹. Their ratio differs from unity by −0.08360%. The subsequent transfer from equality to the final slice agrees to 1.31 parts per million. At the independent published diagnostic mode k=10⁻¹⁰, the final simultaneous power is 4.82936619×10⁻¹⁰ versus their 4.83341337×10⁻¹⁰, also −0.08373%. This is a second mode with the same initial-state convention.
+
+We decoded the four saved numerical LineBox arrays in the released pivot figure, preserving the authors' original sample coordinates. The input plot specifies signed-log base-ten time and natural-log power. At its first sample (t≈−10¹²), reconstructed curvature power agrees to 6.5×10⁻¹³ relative. Relative differences at t≈−10³, −1, +10³, and +8.4×10⁵ are −0.00029%, −0.0118%, −0.0515%, and −0.0767%. At the final sample both ψ power and curvature power have the same −0.08373% discrepancy. The sampled residual accumulates through the coupled evolution and is already present at equality. Neither the initial Hankel normalization nor the conversion of the frozen mode to final power explains its size. The data do not isolate a unique erroneous coefficient or integration setting. Saved adaptive plot samples have less diagnostic authority than the direct scalar outputs above.
+
+The Wolfram route computes H from the derivative of its interpolated volume, integrates the background in proper time, and uses a stiffness-switching method for the modes with working precision 25. Our integrator computes H using the Hamiltonian constraint outside a small bounce interval and integrates in asinh(t). Changing our step tolerance, solver and chart width probes our own truncation error; it does not reproduce Wolfram interpolation. Both implementations share the two-field action, printed mass terms, background parameters and Hankel prescription. The paper's printed temperature discrepancy does not shift this comparison: the notebook uses 2.35×10⁻¹³ GeV for the CMB temperature and specifies the exact numeric pivot used here.
+
+## Nearby modes and finite initial time
+
+With the same bounce parameters, proper final time and tᵢ=−10¹², the half-pivot and double-pivot powers give the same finite-difference scalar index 0.96486283 for the simultaneous seed and independent-mode sum. Across these modes the change is in amplitude at the reported precision. This interval supplies no test of the full spectral shape.
+
+| Initial proper time | k times (η₀−ηᵢ) | Final simultaneous P_R | Final independent P_R | Independent / simultaneous |
+|---:|---:|---:|---:|---:|
+| −10¹¹ | 6.49057×10⁻²³ | 2.14832901×10⁻⁹ | 1.40286328×10⁻⁹ | 0.6530021 |
+| −10¹² | 1.39211×10⁻²² | 2.11669168×10⁻⁹ | 1.38218243×10⁻⁹ | 0.6529919 |
+| −10¹³ | 2.98584×10⁻²² | 2.11364269×10⁻⁹ | 1.38018933×10⁻⁹ | 0.6529908 |
+
+At each preparation time we recompute the initial background density, scale factor, equation of state, effective conformal interval, Hankel order and both initial derivatives. All three values of k(η₀−ηᵢ) are far below unity: the authors' analytical extension of the quasi-dust Hankel vacuum is being sampled outside the horizon. Moving this finite slice does not establish a remote adiabatic vacuum or prove that mixing was negligible throughout an earlier contracted history. The two-column power prescription is established methodology; the computed interference size here pertains to the specified background and modes. [Two-field initial-mode method](https://arxiv.org/abs/1012.1567) · [Independent mode sum](https://arxiv.org/abs/1503.06490)
+
+Run `python trace.py /path/to/original.nb` with the exact upstream notebook. It verifies the source digest, extracts saved plot coordinates, and recomputes the three preparations, second published mode and neighboring slopes. trace.json contains the numeric results. The notebook is not redistributed.
