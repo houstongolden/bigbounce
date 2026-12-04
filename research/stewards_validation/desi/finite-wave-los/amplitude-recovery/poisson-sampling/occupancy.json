@@ -1,0 +1,60 @@
+{
+  "low": {
+    "raw_objects": 213174,
+    "raw_support": 279796,
+    "raw_ratio": 0.7618908061587728,
+    "data_sum": 182260.7098049039,
+    "data_squared_sum_inferred": 159723.9963975026,
+    "random_sum": 3972418.8918878855,
+    "random_squared_sum": 3721278.6685668104,
+    "subset_random_sum": 248221.3199860893,
+    "effective_data": 207977.30515029107,
+    "effective_support": 265042.2084204668,
+    "effective_random": 4240507.969994417,
+    "alpha": 0.04588154340346639,
+    "wnorm": 3.5531834365103214,
+    "shot_total": 47157.0699206764,
+    "shot_data": 44952.36433792788,
+    "shot_random": 2204.70558274852,
+    "reciprocal_data_shot": 2.224577093392761e-05,
+    "effective_volume": 9349071595.13629,
+    "d_scalar": 0.7846950355180895,
+    "full_draw_noise_relative_to_native_data": {
+      "1.0": 0.7846950355180895,
+      "0.1": 7.846950355180895
+    },
+    "half_draw_noise_relative_to_native_data": {
+      "1.0": 1.569390071036179,
+      "0.1": 15.69390071036179
+    }
+  },
+  "high": {
+    "raw_objects": 344629,
+    "raw_support": 445981,
+    "raw_ratio": 0.7727436819057314,
+    "data_sum": 294053.3569921325,
+    "data_squared_sum_inferred": 256436.6057898457,
+    "random_sum": 6409647.067425417,
+    "random_squared_sum": 6077555.246958202,
+    "subset_random_sum": 400561.31895127066,
+    "effective_data": 337188.119036344,
+    "effective_support": 422420.9075263229,
+    "effective_random": 6759885.160981046,
+    "alpha": 0.04587668461287773,
+    "wnorm": 6.156940343033497,
+    "shot_total": 43727.540004074326,
+    "shot_data": 41650.00657834871,
+    "shot_random": 2077.5334257256227,
+    "reciprocal_data_shot": 2.4009600049375236e-05,
+    "effective_volume": 14043887376.004755,
+    "d_scalar": 0.7982278173940345,
+    "full_draw_noise_relative_to_native_data": {
+      "1.0": 0.7982278173940345,
+      "0.1": 7.982278173940345
+    },
+    "half_draw_noise_relative_to_native_data": {
+      "1.0": 1.596455634788069,
+      "0.1": 15.96455634788069
+    }
+  }
+}
