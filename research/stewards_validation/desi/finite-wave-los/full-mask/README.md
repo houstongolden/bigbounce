@@ -18,3 +18,7 @@ All 1,312,214,400 archive bytes matched the pinned SHA-256. Of 11,612,435 catalo
 | P2 | −0.00096132 | −0.00301908 | −0.002057758 | 2.55% |
 
 The full mask resolves the earlier subsample disagreement in the first quadrupole shell for this plane wave. Both resolutions and both grid origins give a negative discrepancy, well inside the frozen 25% tolerance. The rank-one comparator overstates the magnitude of the negative response by a factor of 3.14. At higher wavenumber, P2 discrepancies change sign in shells 4 and 9 across grids, and P0 discrepancies change sign in shells 8 and 9. These calculations establish a response of this one footprint to this one incident direction and wavenumber. They supply neither a full survey window nor an estimate of primordial non-Gaussianity.
+
+![First-shell response and signed grid sensitivity in all nine shells.](response.svg)
+
+[Download the long-form CSV](response.csv) for all 72 shell, multipole, mesh and origin combinations. Each row identifies the input receipt by commit and SHA-256. Run `python3 plot_response.py` to regenerate the figure and table without third-party packages. In the lower plot each shell has its own scale, so whiskers compare grid sensitivity relative to that shell’s reference discrepancy. Crossing zero indicates a change of sign across grids. The raw dimensionless magnitudes are in the CSV.
