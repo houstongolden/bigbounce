@@ -1,0 +1,128 @@
+{
+  "sha256": {
+    "a3m-review.pdf": "6217f301a0f2a8332b53122a9437174f007a760a065f289024b16a590ea9bcc9",
+    "a3m-review.tex": "7b17be72990f2ed5cbafc06974d8dbe31beb7a81e84cc18f884d77fedc3581e3",
+    "rebuild_review.sh": "9e1adf516f71a7bf4033159b8a8596bff53a0ab967a58031448e269b3807cc70",
+    "check_candidate.py": "87fd5c07498f62c0abf814102ac86ae8a52825ccf864c6b55375fc9a474fd497",
+    "decay-sensitivity.csv": "c5a046e130d2c4c6e79325b7a71bb97c6e0c117e57be325d80291dc63f5b7ef3",
+    "decay-sensitivity.png": "60e8944067089216dd7c0cb95dd774da5705c299b20c0f5234dfad7a2cd7915d",
+    "decay_sensitivity.py": "ab6533992b8f658f3d4594051f672a2fe7698bc98979514c993b7abd31c49a89",
+    "plot_decay_sensitivity.py": "4604f147b7d84eec826a12b6c3eab25868602adf594425e6a964507f11904f27",
+    "../smoothing/results.json": "09a749a9f74ec589f27d114c7d35e98feb636dcb10ed069f88a3d5872e1c7294",
+    "../smooth-history/results.json": "e672da67c09aaafaec774bae1935704546ac2754f95d585b496c34f5c1a840cf",
+    "../junction-uv/results.json": "915f9fa33a017d5443c2e385fa374a90e03bf5d31e156746a27ddbe89f6a30a7",
+    "../canonical-matter/results.json": "346d2384674e92705e8a9605f59a02f6fb5154834dda08cac4138bef0a7241d6"
+  },
+  "source_receipt_commit": "813a06ce2dc23b204cef6b16ad6b71f3a2e46386",
+  "canonical_source": "439a3b5252afa09a2cf776a15c77a23a06b49c29",
+  "canonical_pdf_sha256": "205db079af716e4bf0f6d07ecebfa682cee44b391110c81db0ce70ae8979ec3d",
+  "canonical_tex_sha256": "993c7eb29255bc92b8cfd0ae5b3a15d1e8d957660ec83ed2d4bcac9a5323dd8c",
+  "canonical_pngs": {
+    "sigw_nhz_from_lab_spectrum_2026_09_04.png": "72affe27c946b112775e64cb253fed21b4398133731cc862847fff524b305bf1",
+    "pbh_compaction_fnl.png": "df54dde171a9210b9821733ae6428397815cca992ae95267c5f0b71bfcf079fc"
+  },
+  "engine": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026/Homebrew)",
+  "source_date_epoch": 1796342400,
+  "independent_clean_builds": 2,
+  "passes_per_build": 2,
+  "pages": 15,
+  "page_size_pt": [
+    612,
+    792
+  ],
+  "ink_boxes_pt": [
+    [
+      53.567998,
+      66.455998,
+      562.031983,
+      762.191977
+    ],
+    [
+      54.143998,
+      66.239998,
+      562.104053,
+      762.515977
+    ],
+    [
+      54.143998,
+      67.517998,
+      561.887983,
+      762.515977
+    ],
+    [
+      54.143998,
+      66.347998,
+      562.607983,
+      762.623977
+    ],
+    [
+      53.991069,
+      67.949998,
+      562.625983,
+      762.515977
+    ],
+    [
+      54.143998,
+      67.697998,
+      562.085983,
+      762.515977
+    ],
+    [
+      53.991069,
+      68.381998,
+      562.607983,
+      762.605977
+    ],
+    [
+      54.107998,
+      67.517998,
+      562.481983,
+      762.515977
+    ],
+    [
+      54.107998,
+      67.949998,
+      562.607983,
+      762.515977
+    ],
+    [
+      53.991069,
+      68.381998,
+      562.625983,
+      762.515977
+    ],
+    [
+      54.143998,
+      67.949998,
+      562.031983,
+      762.515977
+    ],
+    [
+      53.991069,
+      67.949998,
+      562.607983,
+      762.515977
+    ],
+    [
+      53.991069,
+      68.111998,
+      561.815983,
+      762.515977
+    ],
+    [
+      54.071998,
+      73.403998,
+      562.553983,
+      762.623977
+    ],
+    [
+      55.061998,
+      591.731982,
+      561.887983,
+      762.515977
+    ]
+  ],
+  "tex_errors": 0,
+  "undefined_references": 0,
+  "overfull_boxes": 0
+}

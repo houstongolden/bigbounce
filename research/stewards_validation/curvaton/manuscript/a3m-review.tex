@@ -905,6 +905,53 @@ be below $3.17\times10^{-154}$. This conditional bound concerns a
 specified initial slice. A smoothing phase or sourced shear changes
 the calculation. A dynamical realization of the assumed transition,
 a stable perturbation action and coupled backreaction remain open.
+
+\paragraph{Can a later stiff phase relax the shear requirement?}
+Consider the same effective Friedmann law. Replace quasi-dust by a
+$w=3$ contracting fluid at $\rho/\rho_c=10^{-12}$, returning to
+quasi-dust at the bounce. For the same massless test spectator the
+long-wave integral $\int dt/a^3$ must multiply the incoming vacuum
+momentum normalized on the new contracting branch. Rematching the
+physical pivot to the same thermal and decay history gives
+$\rho_c=0.2996\,m_{\rm Pl}^4$. The stiff phase reduces the unsourced
+shear-to-fluid density ratio by $10^6$ in 2.303 e-folds. Requiring that
+ratio to stay below one percent throughout the preceding 109.0 e-folds
+still requires an initial fraction below $3.57\times10^{-145}$ at
+$k/(a|H|)=100$. A small final shear cannot justify an isotropic
+solution through an earlier nonlinear epoch.
+
+The sharp history also changes the short-wave problem. For one real
+minimally coupled massless scalar, $v=a\delta\sigma$ has pump
+$U=a''/a$. Across the bounce jump the leading negative-frequency
+amplitude is $-\Delta U\exp(-2ik\eta_B)/(4k^2)$.
+The formal occupation energy per $d\ln k$, redshifted back to the
+bounce and divided by $\rho_c$, tends to 1.35 from this jump alone.
+This logarithmic tail requires $k/a_B\gg3.88\,m_{\rm Pl}$; a cutoff
+at the Planck scale leaves no controlled band for that estimate.
+The occupation term cannot establish a renormalized stress or a
+physical backreaction bound.
+
+To resolve both switches in the background, let
+$\rho/\rho_c=\mathrm{sech}^2 y$, with $y<0$ in contraction.
+Interpolate $w$ with compact, infinitely differentiable ramps centered
+at the same incoming density and at $y=0$. For half-width $0.2$ in
+$y$, rematching the incoming mode and the outgoing physical scale
+gives $\rho_c=0.3321\,m_{\rm Pl}^4$ and a throughout-contraction
+initial shear ceiling of $4.19\times10^{-145}$. At half-width $0.001$
+the density is $0.29975\,m_{\rm Pl}^4$, within $0.051\%$ of the sharp
+value. The resolved histories retain the long-wave normalization;
+their ultraviolet stress has not been calculated. On this prescribed
+background a monotonic canonical dominant field can realize the
+chosen $w(y)$ through
+$d\phi/dy=2M/\sqrt{3(1+w)}$ and $V=(1-w)\rho/2$.
+At half-width $0.2$, its local bounce curvature is
+$V_{,\phi\phi}=-41.33\rho_c/M^2$, or
+$\sqrt{|V_{,\phi\phi}|}=18.57\,m_{\rm Pl}$ at the matched density.
+This is a potential derivative along the background. An instability
+claim would require the coupled gauge-invariant mode equation and
+its evolution. The covariant gravitational completion, reheating
+dynamics and perturbative control remain open.
+
 The calculations and their independent checks are available
 with the numerical evidence~\cite{CurvatonBenchmarks}.
 
@@ -1512,9 +1559,9 @@ written and run under the author's direction and checked against the
 cited literature limits. Claude (Anthropic) assisted with literature
 cross-checks, drafting and \LaTeX; the author verified the physics
 content, equations and numbers of the released base manuscript against the
-archived script output. The proposed absolute-amplitude calculation and its
-revision text were prepared and checked by Codex. Author review of this
-addition is pending.
+archived script output. The proposed amplitude, smoothing and sharp-junction benchmarks and
+their revision text were prepared and checked by Codex. Author review
+of these additions is pending.
 
 %======================================================================
 \begin{thebibliography}{99}
@@ -1655,8 +1702,8 @@ addition is pending.
 JCAP \textbf{03}, 026 (2013), arXiv:1211.6269.
 
 \bibitem{CurvatonBenchmarks} Hubify BigBounce scientific workbench,
-\href{https://github.com/houstongolden/bigbounce/tree/175455f691f65026c43934f52245f92b6c86e745/research/stewards_validation/curvaton}{Curvaton transfer, continuous decay and tensor amplitudes},
-version 175455f6 (2026).
+\href{https://github.com/houstongolden/bigbounce/tree/813a06ce2dc23b204cef6b16ad6b71f3a2e46386/research/stewards_validation/curvaton}{Curvaton transfer, continuous decay, shear histories and junction tests},
+version 813a06ce (2026).
 
 \end{thebibliography}
 

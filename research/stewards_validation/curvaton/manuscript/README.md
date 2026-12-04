@@ -1,6 +1,6 @@
 # A3M manuscript revision for author review
 
-[Read the 14-page candidate PDF](a3m-review.pdf). The new benchmark begins in Section VI A on page 7. Page 8 contains the amplitude test, decay-rate sensitivity, physical pivot and initial shear requirement. [Candidate LaTeX](a3m-review.tex) · [Published base version v3M.1.2](https://bigbounce.hubify.app/papers/a3_multichannel_arxiv_v3M.1.2.pdf)
+[Read the 15-page candidate PDF](a3m-review.pdf). The new benchmark begins in Section VI A on page 7. Pages 8–9 give the decay sensitivity, physical pivot, shear ceiling, sharp-junction ultraviolet limit and smooth-background matter check. [Candidate LaTeX](a3m-review.tex) · [Published base version v3M.1.2](https://bigbounce.hubify.app/papers/a3_multichannel_arxiv_v3M.1.2.pdf)
 
 ## What the proposed revision establishes
 
@@ -9,6 +9,8 @@ The prior paper showed that a curvaton can dilute the intrinsic adiabatic bispec
 ![Computed tensor ratio and local conversion bispectrum for three initial curvaton fields and three decay rates](decay-sensitivity.png)
 
 The reference curve has initial field 0.02 in reduced Planck units. Three of the nine examples exceed the reference tensor bound. Connecting lines guide the eye between the computed points. [Underlying values](decay-sensitivity.csv) · [Figure source](plot_decay_sensitivity.py)
+
+Under the abrupt $w=3$ switch at $10^{-12}$ of the bounce density, matching the same pivot gives 0.2996 unreduced Planck densities. The shear fraction drops by a million late, but the 1% bound throughout requires an initial fraction below 3.57 × 10⁻¹⁴⁵. Resolving both switches at half-width 0.2 gives 0.3321 and 4.19 × 10⁻¹⁴⁵. The sharp ultraviolet tail only applies well above 3.88 unreduced Planck masses. On the smooth background a canonical dominant field realizes the specified history, with a local potential-curvature scale of 18.57 unreduced Planck masses. Neither calculation establishes a gauge-invariant instability or perturbative control. [Sharp histories](../smoothing/README.md) · [Ultraviolet calculation](../junction-uv/README.md) · [Resolved histories](../smooth-history/README.md) · [Canonical matter and independent check](https://github.com/houstongolden/bigbounce/tree/e2f24d4c/research/stewards_validation/curvaton/canonical-matter)
 
 ## Referee checks and revisions
 
@@ -23,4 +25,6 @@ The reference curve has initial field 0.02 in reduced Planck units. Three of the
 
 The source of the served paper is in the Hubify-Projects repository. The base LaTeX SHA-256 is `993c7eb29255bc92b8cfd0ae5b3a15d1e8d957660ec83ed2d4bcac9a5323dd8c`. Its 478,392-byte PDF matched the public version byte-for-byte, SHA-256 `205db079af716e4bf0f6d07ecebfa682cee44b391110c81db0ce70ae8979ec3d`. The research checkout contains an older manuscript. This candidate uses the verified public source. [Pinned base LaTeX](https://github.com/Hubify-Projects/bigbounce/blob/439a3b5252afa09a2cf776a15c77a23a06b49c29/research/track_a3_multichannel/paper/main.tex)
 
-The candidate source SHA-256 is `501670f7b563b500414ce07ad22efdf650922ca6c73984b30c6f11bcc8f33601`. Two pdfLaTeX passes with shell escape disabled produced 14 pages, zero undefined references or citations, zero overfull boxes and zero LaTeX errors. We rendered all pages and inspected the revised section, figures and tables. The candidate PDF SHA-256 is `ca42ac575ddfd69057beed716f1b6bdee90a341500f23467093b71ebd31e7235`. The draft label, date and AI disclosure distinguish the proposed addition from the released work. Author and external scientific review remain outstanding.
+The candidate source SHA-256 is `7b17be72990f2ed5cbafc06974d8dbe31beb7a81e84cc18f884d77fedc3581e3`. The candidate PDF SHA-256 is `6217f301a0f2a8332b53122a9437174f007a760a065f289024b16a590ea9bcc9`. Two clean build directories produced the same PDF bytes. Each ran pdfLaTeX twice with shell escape disabled. All 15 pages were rasterized and visually inspected, including the revised material on pages 8–9. The log has zero LaTeX errors, undefined references or overfull boxes. The [render receipt](render-receipt.json) records the per-page ink bounds, figure and numerical-input hashes, engine and fixed timestamp.
+
+Run `python3 check_candidate.py` to verify the hashes and the new numerical quotations against the archived results. To rebuild, obtain the two PNGs beside the pinned base LaTeX linked above, and run `sh rebuild_review.sh /path/to/canonical/figures /path/to/new-build-directory` with the recorded TeX environment. The build writes only to the new directory. This is a proposed revision based on the public v3M.1.2; author approval and external scientific review of the new text remain outstanding.
