@@ -69,7 +69,7 @@ def load(name, side):
     return pos, weights
 
 
-def measure(cap,side):
+def measure(cap,side,window=False):
     from mpi4py import MPI
     from pypower import CatalogFFTPower
     assert MPI.COMM_WORLD.size == 1
@@ -82,6 +82,9 @@ def measure(cap,side):
         interlacing=2, resampler="tsc", ells=(0,2), los="firstpoint").poles
     power = p.power.real
     assert np.isfinite(power).all() and np.all(np.any(power!=0,axis=1)) and np.all(p.nmodes>0)
+    if window:
+        from anisotropic_window import calculate
+        return calculate(SAMPLE,cap,side,p,r,rw)
     cpu = resource.getrusage(resource.RUSAGE_SELF)
     return dict(n_data=len(d), n_random=len(r), sum_data=float(dw.sum()), sum_random=float(rw.sum()),
         alpha=float(dw.sum()/rw.sum()),wnorm=float(p.wnorm), shotnoise=float(p.shotnoise_nonorm/p.wnorm),
@@ -90,7 +93,12 @@ def measure(cap,side):
         cpu_process_seconds=cpu.ru_utime+cpu.ru_stime,peak_rss_bytes_macos=cpu.ru_maxrss)
 
 
-if len(sys.argv) == 4:
+if len(sys.argv) == 5 and sys.argv[4] == "window":
+    for name in (f"{PREFIX}{sys.argv[2]}_clustering.dat.fits",f"{PREFIX}{sys.argv[2]}_0_clustering.ran.fits"):
+        with filepath(name).open("rb") as stream:
+            assert hashlib.file_digest(stream,"sha256").hexdigest() == FILES[name]["sha256"]
+    print(json.dumps(measure(sys.argv[2],sys.argv[3],window=True)))
+elif len(sys.argv) == 4:
     print(json.dumps(measure(*sys.argv[2:])))
 else:
     t0 = time.monotonic()

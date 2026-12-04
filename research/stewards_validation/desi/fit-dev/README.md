@@ -28,3 +28,11 @@ Follow [the isolated Apple Silicon MPI build](building.md) for the full FFT esti
 ```
 
 For the independent smooth-window software check, run `.venv/bin/python check_window.py`. It measures weighted random-pair counts in 40 separation bins with a seeded 4,000-object sample from each mask, then produces four finite 560 × 4 monopole-only matrices. The short-separation normalization and finite random density limit this to a software check. Its [outputs](window-smoke.json) should not be used as the final survey response.
+
+## Four anisotropic development windows
+
+For each observed cap and latitude subset we recomputed the reference spectrum, matched its normalization, used its own random catalog mask, and built the geometric window with first-point wide-angle mixing. Each operator maps 3,219 input elements (theory multipoles 0, 2, 4) to 18 outputs (9 bins for each of 0 and 2). All six multipole blocks were nonzero. The four window calculations took 34.36 seconds in total after computing the reference spectra. A seeded vector applied to each portable operator reproduced the native pypower output exactly.
+
+[Checksums and round-trip results](windows-portable.json) · [Window construction and open integral-constraint tests](window-protocol.md) · [Rerun commands](building.md)
+
+The single random index and the chosen mesh and transform grid are development settings. Check random density and resolution, calibrate the effect of estimating the survey selection function, and estimate covariance from independent paired realizations before a parameter fit.
