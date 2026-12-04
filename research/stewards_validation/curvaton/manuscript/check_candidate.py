@@ -26,6 +26,9 @@ check(smooth[-1]["rho_c_unreduced_planck4"],"0.29975",.000005)
 check(100*abs(smooth[-1]["rho_c_unreduced_planck4"]/sharp["rho_unreduced"]-1),"0.051",.0005)
 check(potential["Vphiphi_bounce_in_rhoc_over_M2"],"-41.33",.005)
 check(potential["sqrt_abs_Vphiphi_over_mPlanck"],"18.57",.005)
+metric = json.loads((ROOT.parent/"metric-constraints/results.json").read_text())
+assert len(metric) == 5 and max(r["max_reference_error"] for r in metric) <= 2.60e-11
+assert "2.60" in tex and "fig:adiabatic-paths" in tex
 for name, expected in json.loads((ROOT/"render-receipt.json").read_text())["sha256"].items():
     assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected, name
 print("Candidate numbers and artifact SHA-256 values verified.")
