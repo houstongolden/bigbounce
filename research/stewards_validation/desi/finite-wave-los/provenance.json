@@ -1,0 +1,142 @@
+{
+  "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_0_clustering.ran.fits",
+  "archived_full_sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969",
+  "header": {
+    "range": "bytes 0-28799/1312214400",
+    "sha256": "20cc6bea1ccbba57c8075b2fd53b37ecc662e127e86ea4165ac6cb55d10fea56"
+  },
+  "blocks": [
+    {
+      "range": "bytes 27338933-27353396/1312214400",
+      "sha256": "a5c250bcf567acf4d895093d65e564831fe04aad26aedcda234479f745a41336",
+      "first_row": 241861
+    },
+    {
+      "range": "bytes 82014209-82028672/1312214400",
+      "sha256": "5d80944a79fb6ef81f83a690c2f2bcdaeb85c75c61a4fed77900b1a36c4fc3cc",
+      "first_row": 725713
+    },
+    {
+      "range": "bytes 136689372-136703835/1312214400",
+      "sha256": "cd7e1f570c0b661451d2230809959b9085eebd68a42ce4834aab8a7a0243736e",
+      "first_row": 1209564
+    },
+    {
+      "range": "bytes 191364648-191379111/1312214400",
+      "sha256": "914700b115eb4d24c58a64ed222014cf6a87ba43266b96f18c5dcf946d850b25",
+      "first_row": 1693416
+    },
+    {
+      "range": "bytes 246039811-246054274/1312214400",
+      "sha256": "a9b3c7ecc6f9b318097f84a511c0ad40f2657e83a6e263087e3d2a443a8711de",
+      "first_row": 2177267
+    },
+    {
+      "range": "bytes 300715087-300729550/1312214400",
+      "sha256": "2aca5f4b36caaaa3488c0ee5b702d5f6d48e06f49ef9af18ecbcb85029c7ed36",
+      "first_row": 2661119
+    },
+    {
+      "range": "bytes 355390250-355404713/1312214400",
+      "sha256": "d9fb2bc7eb02bcf1f46a60b3bf40a73ab1fa7c3785219349f3f25fd3c3b685e4",
+      "first_row": 3144970
+    },
+    {
+      "range": "bytes 410065413-410079876/1312214400",
+      "sha256": "c80bc26dd6207ea7794d1b4589667727808c214bd6dbd26a6934cc80048379b5",
+      "first_row": 3628821
+    },
+    {
+      "range": "bytes 464740689-464755152/1312214400",
+      "sha256": "42dbf35ac6c541393e45f006fcb249a1f26a5678cf7b68fc1178d97090363a17",
+      "first_row": 4112673
+    },
+    {
+      "range": "bytes 519415852-519430315/1312214400",
+      "sha256": "784285764242513958d62efdee8473090d6c9cc9547aa04506982d56d3ba1559",
+      "first_row": 4596524
+    },
+    {
+      "range": "bytes 574091128-574105591/1312214400",
+      "sha256": "ed345684780ec71f24139bab0d4a93fdbd0165d24a46b0e04643ec079a843a7d",
+      "first_row": 5080376
+    },
+    {
+      "range": "bytes 628766291-628780754/1312214400",
+      "sha256": "6729828f9f45b949dc0b2f0c658a367d24d4e98e2af788792750168a82ffed64",
+      "first_row": 5564227
+    },
+    {
+      "range": "bytes 683441567-683456030/1312214400",
+      "sha256": "b07e07155219a24fade24ba14389c9aad7cd0a1c0b3543d8a36d4e4e8e77c576",
+      "first_row": 6048079
+    },
+    {
+      "range": "bytes 738116730-738131193/1312214400",
+      "sha256": "d897a2c11d21b3645d6d2013a99dee7e77e3d238a40d020fc82f469284377ef8",
+      "first_row": 6531930
+    },
+    {
+      "range": "bytes 792792006-792806469/1312214400",
+      "sha256": "bf03ee55810f37f504326b6c1221f0c00fca7bf9c8edeb01634ca1cd5eeb8444",
+      "first_row": 7015782
+    },
+    {
+      "range": "bytes 847467169-847481632/1312214400",
+      "sha256": "90afb99d7520fd070981e34d5d91eaf232573ed40a7c764e734f03680b380d07",
+      "first_row": 7499633
+    },
+    {
+      "range": "bytes 902142445-902156908/1312214400",
+      "sha256": "44336095496b2be83669c1f566795564a0c2cf14113f82c01e5e14f46be4eddb",
+      "first_row": 7983485
+    },
+    {
+      "range": "bytes 956817608-956832071/1312214400",
+      "sha256": "111804e43496cb584142af710f8c57b6d9217a87a9de7765548f9baff3aa7994",
+      "first_row": 8467336
+    },
+    {
+      "range": "bytes 1011492771-1011507234/1312214400",
+      "sha256": "bac917741f8c0ac2979c951000a83dc715d3cdd0a38dfc7a2c2dcb3fc889b44b",
+      "first_row": 8951187
+    },
+    {
+      "range": "bytes 1066168047-1066182510/1312214400",
+      "sha256": "3d710e71a3fe4e2ce7bfb5cf30f675442701b2baf15dba257646fad5cb25082a",
+      "first_row": 9435039
+    },
+    {
+      "range": "bytes 1120843210-1120857673/1312214400",
+      "sha256": "3afe6a88b2f526e772b2fbac0e407c760ae5949eb8acc1cf4d30d5b73dbee0c0",
+      "first_row": 9918890
+    },
+    {
+      "range": "bytes 1175518486-1175532949/1312214400",
+      "sha256": "74aab5e1a29bac5979b2704a5dd9bcc4c479ba4761173ba08586e10246dc8b03",
+      "first_row": 10402742
+    },
+    {
+      "range": "bytes 1230193649-1230208112/1312214400",
+      "sha256": "2c1c6ca025ede4f8006a4eb082cf6f8dd6d48eac5e85b386246bd1a9d2cbd318",
+      "first_row": 10886593
+    },
+    {
+      "range": "bytes 1284868925-1284883388/1312214400",
+      "sha256": "74d60c652ac1070315fd4be8f4c32bbb63bd11e80ddd300b3efa0ba4a19a9a03",
+      "first_row": 11370445
+    }
+  ],
+  "table_rows": 11612435,
+  "row_bytes": 113,
+  "columns": [
+    "RA",
+    "DEC",
+    "Z",
+    "WEIGHT",
+    "WEIGHT_FKP",
+    "block"
+  ],
+  "bytes_fetched": 375936,
+  "sample_sha256": "48d251fc95c5fe2af988daf9a03eb108c5b28fe2d2e69bbe745893b0968d4d3b"
+}
