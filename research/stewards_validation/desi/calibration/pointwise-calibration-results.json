@@ -1,0 +1,198 @@
+{
+  "protocol_commit": "7b2ddf6cad0d42f55a60282ae97871b4f8699e4f",
+  "seeds": {
+    "calibration": {
+      "0": 173101,
+      "120": 173103
+    },
+    "evaluation": {
+      "0": 271301,
+      "120": 271303
+    }
+  },
+  "sizes": {
+    "calibration": 384,
+    "evaluation": 768
+  },
+  "target": 0.6827,
+  "rank": 263,
+  "unconditional_probability": 0.6831168831168831,
+  "quantile_interval_ranks": [
+    244,
+    281
+  ],
+  "quantile_interval_probability": 0.9576589877361218,
+  "operator_sha256": "766e509a26aa4a9bb251f731f8953fa2993790ec9eb65ea1d260a359586316b3",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "thresholds": {
+    "0": {
+      "value": 0.8833594667862679,
+      "population_quantile_95": [
+        0.6885251763249123,
+        1.002988571860861
+      ]
+    },
+    "120": {
+      "value": 1.5180092691611744,
+      "population_quantile_95": [
+        1.3359427208921844,
+        1.7319151473331775
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "truth": 0,
+      "rule": "own",
+      "threshold": 0.8833594667862679,
+      "count": 521,
+      "n": 768,
+      "fraction": 0.6783854166666666,
+      "wilson95": [
+        0.6445329978624887,
+        0.710462185239813
+      ]
+    },
+    {
+      "truth": 0,
+      "rule": "swapped",
+      "threshold": 1.5180092691611744,
+      "count": 631,
+      "n": 768,
+      "fraction": 0.8216145833333334,
+      "wilson95": [
+        0.7929581813933344,
+        0.8470696304772389
+      ]
+    },
+    {
+      "truth": 0,
+      "rule": "plain",
+      "threshold": 1.0,
+      "count": 546,
+      "n": 768,
+      "fraction": 0.7109375,
+      "wilson95": [
+        0.6778891720570951,
+        0.7418861539470866
+      ]
+    },
+    {
+      "truth": 120,
+      "rule": "own",
+      "threshold": 1.5180092691611744,
+      "count": 544,
+      "n": 768,
+      "fraction": 0.7083333333333334,
+      "wilson95": [
+        0.6752135876274646,
+        0.7393793269445667
+      ]
+    },
+    {
+      "truth": 120,
+      "rule": "swapped",
+      "threshold": 0.8833594667862679,
+      "count": 425,
+      "n": 768,
+      "fraction": 0.5533854166666666,
+      "wilson95": [
+        0.5180464028911765,
+        0.5881930314679064
+      ]
+    },
+    {
+      "truth": 120,
+      "rule": "plain",
+      "threshold": 1.0,
+      "count": 451,
+      "n": 768,
+      "fraction": 0.5872395833333334,
+      "wilson95": [
+        0.5520698036323874,
+        0.6215409793446507
+      ]
+    }
+  ],
+  "discordances": [
+    {
+      "truth": 0,
+      "first": "own",
+      "second": "swapped",
+      "first_only": 0,
+      "second_only": 110
+    },
+    {
+      "truth": 0,
+      "first": "own",
+      "second": "plain",
+      "first_only": 0,
+      "second_only": 25
+    },
+    {
+      "truth": 0,
+      "first": "swapped",
+      "second": "plain",
+      "first_only": 85,
+      "second_only": 0
+    },
+    {
+      "truth": 120,
+      "first": "own",
+      "second": "swapped",
+      "first_only": 119,
+      "second_only": 0
+    },
+    {
+      "truth": 120,
+      "first": "own",
+      "second": "plain",
+      "first_only": 93,
+      "second_only": 0
+    },
+    {
+      "truth": 120,
+      "first": "swapped",
+      "second": "plain",
+      "first_only": 0,
+      "second_only": 26
+    }
+  ],
+  "boundaries": [
+    {
+      "phase": "calibration",
+      "truth": 0,
+      "constrained": 1,
+      "free": 2,
+      "retried_starts": 16
+    },
+    {
+      "phase": "calibration",
+      "truth": 120,
+      "constrained": 0,
+      "free": 1,
+      "retried_starts": 0
+    },
+    {
+      "phase": "evaluation",
+      "truth": 0,
+      "constrained": 1,
+      "free": 1,
+      "retried_starts": 4
+    },
+    {
+      "phase": "evaluation",
+      "truth": 120,
+      "constrained": 3,
+      "free": 4,
+      "retried_starts": 0
+    }
+  ],
+  "total_trials": 2304,
+  "elapsed_seconds": 37.13561495800968
+}
