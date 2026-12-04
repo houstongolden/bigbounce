@@ -13,7 +13,7 @@ site/scripts/supabase/local-down.sh
 ```
 
 ## Hosted project
-Creating the hosted Supabase project needs Houston's OK (not yet created). Then:
+The production site reads hosted Supabase. The public papers API identifies the source for each paper under `live.source`. For an explicitly authorized new deployment:
 `supabase link --project-ref <ref> && supabase db push`  (or `psql "$DB_URL" -f migrations/20261130000000_init.sql`),
 then run `import.mjs` with `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`.
 
@@ -25,3 +25,17 @@ then run `import.mjs` with `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`.
 ## Not snapshotted
 `galaxies`, `spectral_results` (bulk), `chat_messages`, `page_views` (private). `activity_feed`
 export is capped at 5000 rows. Empty in Convex: tasks, pipeline_state, reviews, models, checklist_items, mcmc_status.
+
+## Figure index and writer migration
+
+The two figure seeders still write to Convex. The default figure build therefore reads `figures:listAll`. The gallery, Explore count and site search use that same generated index. Candidate figures retain their status and retracted figures are omitted. The gallery reports the build source in `meta[name="bigbounce:figure-index-source"]`.
+
+For a **guarded shadow build**, set `FIGURE_INDEX_SOURCE=supabase`. The build reads the authoritative Convex rows and all PostgREST pages, comparing logical identities, Convex IDs, status, version, timestamp, URLs, captions and labels. An exact match selects Supabase. Drift or a failed mirror read retains the current Convex result. An unavailable authoritative source uses the committed snapshot and labels it accordingly. Production figures stay on the legacy default while the seeders write there. `FIGURE_INDEX_SOURCE=convex` explicitly rolls back; `FIGURE_INDEX_SOURCE=snapshot` chooses the offline fixture. Each choice applies only to figures.
+
+Run `node --test site/scripts/sync-figure-index.test.mjs` for paging, retraction, identity and fallback checks. Run `node site/scripts/plan-figure-sync.mjs` with the public Supabase URL and anonymous key (or local PostgREST override) for a **read-only** receipt. It returns 0 for equality and 2 for differences. The receipt records source/target SHA-256s, counts and keyed actions. An absent row requires review. A restored or re-seeded identity is distinguishable from an update. No database records are edited by either command.
+
+On 2026-12-04 the hosted and Convex source digests matched at `4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f` for 63 rows (37 in-paper, 26 candidate). The legacy, guarded Supabase and snapshot runs generated identical displayed sections under SHA-256 `f0520827e14db8b8de69c14410e7e7b49bb4de40672ff70d89addc6cc41ed6a8`. These receipts cover that capture only.
+
+**Next writer steps.** The in-paper seeder `tools/seed_paper_figures.mjs` prunes one paper's in-paper rows before upsert. The independent `tools/seed_paper_figure_candidates.mjs` owns candidates. Capture each intended complete batch, explicitly binding paper, status class and expected previous checksum. Use a single source owner and a service-role transaction with a unique logical key (paper slug, ordinal), validation of the previous checksum, and explicit retraction of approved missing rows only inside that batch. Confirm a failed or repeated batch leaves the prior valid release intact. Exercise addition, edits, retraction, restoration and concurrent writer conflict in disposable Postgres; prove parity over actual subsequent reseeds before retiring the Convex guard. Source backups and the existing seeders remain available. The current Postgres schema has a unique Convex ID but only a non-unique paper/ordinal index.
+
+**Other dependencies.** Paper versions and external reviews already have an independent Supabase adapter behind the public papers API. The activity, paper-state, readiness, publication-status and pod helpers still contain legacy readers or static fallbacks; the two figure write tools, other operations writers and archival exports require their own ownership review. The public explorer migration does not retire Convex.

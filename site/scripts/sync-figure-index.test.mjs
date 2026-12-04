@@ -1,0 +1,136 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { sectionsFromRows, supabaseRows } from "./sync-figure-index.mjs";
+
+const base = {
+  paperSlug: "paper-2",
+  ordinal: 2,
+  src: "figure.png",
+  title: "Power",
+  desc: "power spectrum",
+  alt: "Power by wavenumber",
+  paperVersion: "v1",
+};
+
+test("sorts figures, labels candidates and drops retractions", () => {
+  const [section] = sectionsFromRows([
+    { ...base, ordinal: 103, status: "candidate" },
+    { ...base, ordinal: 1, status: "retracted" },
+    { ...base, citationLabel: "fig:test" },
+  ]);
+  assert.equal(section.count, "2 figures");
+  assert.deepEqual(
+    section.items.map((x) => x.number),
+    ["Figure 2 (fig:test)", "Candidate #3"],
+  );
+  assert.equal(section.items[1].source, "Paper 2 · candidate pool");
+  assert.deepEqual(sectionsFromRows([]), []);
+});
+
+test("reads every page even when the server caps page size", async () => {
+  const ranges = [];
+  const rows = await supabaseRows(
+    "http://localhost/rest/v1",
+    "public",
+    async (url, { headers }) => {
+      assert.equal(url.pathname, "/rest/v1/paper_figures");
+      assert.equal(headers.apikey, "public");
+      ranges.push(headers.Range);
+      const idx = ranges.length - 1;
+      return Response.json([{ ...base, ordinal: idx }], {
+        headers: { "Content-Range": `${idx}-${idx}/2` },
+      });
+    },
+  );
+  assert.deepEqual(
+    rows.map((x) => x.ordinal),
+    [0, 1],
+  );
+  assert.deepEqual(ranges, ["0-499", "1-500"]);
+});
+
+test("accepts a genuinely empty source and rejects partial ranges", async () => {
+  assert.deepEqual(
+    await supabaseRows("http://localhost", null, async () =>
+      Response.json([], { headers: { "content-range": "*/0" } }),
+    ),
+    [],
+  );
+  await assert.rejects(
+    supabaseRows("http://localhost", null, async () =>
+      Response.json([base], { headers: { "content-range": "1-1/3" } }),
+    ),
+    /Incomplete figure range/,
+  );
+  await assert.rejects(
+    supabaseRows(
+      "http://localhost",
+      null,
+      async () => new Response(null, { status: 503 }),
+    ),
+    /503/,
+  );
+});
+
+import { planFigureSync } from "./plan-figure-sync.mjs";
+test("dry-run detects absent, retracted and rebound records without mutating either side", () => {
+  const r = (n, status = "in-paper") => ({
+    ...base,
+    _id: "id" + n,
+    ordinal: n,
+    status,
+    addedAt: 5,
+  });
+  const old = [r(1), r(2), r(3, "retracted"), r(4), r(5), r(7)],
+    next = [
+      { ...r(2), status: "retracted" },
+      r(3),
+      { ...r(4), _id: "new-id" },
+      r(5),
+      r(6),
+      { ...r(7), title: "Changed" },
+    ];
+  const a = planFigureSync(next, old);
+  assert.deepEqual(
+    a.changes.map((x) => x.action),
+    [
+      "review_absence",
+      "retract",
+      "review_restoration",
+      "rebind_reseeded_id",
+      "insert",
+      "update",
+    ],
+  );
+  assert.deepEqual(a, planFigureSync([...next].reverse(), [...old].reverse()));
+  assert.equal(planFigureSync(next, next).matches, true);
+  assert.throws(() => planFigureSync([...old, old[0]], next), /duplicate/);
+});
+
+import { readFigureIndex } from "./sync-figure-index.mjs";
+test("an opt-in mirror mismatch retains the authoritative rows; default never calls the mirror", async () => {
+  const row = { ...base, _id: "stable", addedAt: 5, status: "in-paper" };
+  const calls = [];
+  const request = async (url) => {
+    calls.push(String(url));
+    if (String(url).includes("/api/query"))
+      return Response.json({ status: "success", value: { "paper-2": [row] } });
+    return Response.json([{ ...row, status: "retracted" }], {
+      headers: { "content-range": "0-0/1" },
+    });
+  };
+  const cfg = {
+    CONVEX_URL: "http://legacy",
+    SUPABASE_REST_URL: "http://mirror",
+  };
+  const fallback = await readFigureIndex(
+    { ...cfg, FIGURE_INDEX_SOURCE: "supabase" },
+    request,
+  );
+  assert.equal(fallback.source, "convex");
+  assert.equal(fallback.sections[0].items.length, 1);
+  assert.equal(calls.length, 2);
+  calls.length = 0;
+  assert.equal((await readFigureIndex(cfg, request)).source, "convex");
+  assert.equal(calls.length, 1);
+});

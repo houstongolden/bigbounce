@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Band, PageHeader, RowList } from "@/components/primitives";
-import { getAllFiguresGroupedByPaper } from "@/lib/livePapers";
 import { figureSections } from "@/data/figures";
 import { contributions } from "@/data/tracks";
 import { CONTRIBUTION_TYPE_LABEL, CONTRIBUTION_TYPE_HINT } from "@/lib/contributionTypes";
@@ -22,14 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default async function ExplorePage() {
-  let figureCount = figureSections.reduce((s, sec) => s + sec.items.length, 0);
-  try {
-    const grouped = await getAllFiguresGroupedByPaper();
-    const liveCount = Object.values(grouped).reduce((s, rows) => s + rows.length, 0);
-    if (liveCount > 0) figureCount = liveCount;
-  } catch {
-    // static fallback count already set
-  }
+  const figureCount = figureSections.reduce((n, section) => n + section.items.length, 0);
 
   return (
     <>
