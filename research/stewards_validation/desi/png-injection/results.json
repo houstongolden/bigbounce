@@ -1,0 +1,51 @@
+{
+  "input_sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969",
+  "mask_rows": 4476740,
+  "occupied_cells": 1105,
+  "mesh": 32,
+  "box_mpc_h": 9000.0,
+  "k_long_range_h_mpc": [
+    0.0006981317007977319,
+    0.0029619219587722445
+  ],
+  "signed_modes": 340,
+  "draws": 512,
+  "short_draws_per_cell": 1024,
+  "seed": 410273,
+  "threshold_sigma": 1.5,
+  "fraction": 0.06680720126885809,
+  "analytic_bphi": 5.816031499867629,
+  "primordial_phi_rms": 3.912830987181063e-05,
+  "input_fnl": [
+    100.0,
+    -100.0
+  ],
+  "results": {
+    "plus_minus_baseline": {
+      "mean": 100.08886238424815,
+      "mc_se": 0.1964224938885574,
+      "single_draw_sd": 4.444533676997509
+    },
+    "minus_minus_baseline": {
+      "mean": -100.05950530681838,
+      "mc_se": 0.19324212325643964,
+      "single_draw_sd": 4.372570104496484
+    },
+    "unpaired_zero": {
+      "mean": 1.7854258050193306,
+      "mc_se": 1.2533191889495132,
+      "single_draw_sd": 28.359375919917593
+    },
+    "independent_long_control": {
+      "mean": 0.22885976772446998,
+      "mc_se": 1.6433486855297437,
+      "single_draw_sd": 37.18473598054659
+    },
+    "paired_odd": {
+      "mean": 100.07418384553326,
+      "mc_se": 0.13039356109990116,
+      "single_draw_sd": 2.950469480857681
+    }
+  },
+  "numpy": "2.5.5"
+}
