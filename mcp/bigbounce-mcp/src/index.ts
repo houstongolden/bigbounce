@@ -27,6 +27,7 @@ import {
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
 import { ConvexHttpClient } from "convex/browser";
+import { reviewOperation } from "./reviewOps.js";
 import { readReview } from "./review.js";
 import { bumpPaperVersion, readPaperState } from "./bump.js";
 import { z } from "zod";
@@ -78,7 +79,7 @@ const TOOLS = [
       },
       required: [],
     },
-    handler: async (args: { paperSlug?: string }) => {
+    handler: async (args: { paperSlug?: string; findingId?:string }) => reviewOperation("findings", args, async () => {
       if (args.paperSlug) {
         return convex.query("findings:listForPaper" as any, {
           paperSlug: args.paperSlug,
@@ -86,7 +87,7 @@ const TOOLS = [
         });
       }
       return convex.query("findings:listOpen" as any, {});
-    },
+    }),
   },
   {
     name: "bigbounce_truth_audit_finding",
@@ -95,7 +96,8 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        findingId: { type: "string", description: "Convex finding _id" },
+        expectedRevision: {type:"string",description:"Required for staged SQL writes: revision from review readback"},
+        findingId: { type: "string", description: "Finding row _id" },
         verdict: {
           type: "string",
           enum: ["VERIFIED", "FALSIFIED", "STALE", "OUT-OF-SCOPE", "OPINION"],
@@ -109,11 +111,11 @@ const TOOLS = [
       verdict: string;
       evidence: string;
     }) =>
-      convex.mutation("findings:truthAudit" as any, {
+      reviewOperation("audit",args,()=>convex.mutation("findings:truthAudit" as any, {
         findingId: args.findingId as any,
         verdict: args.verdict as any,
         evidence: args.evidence,
-      }),
+      })),
   },
   {
     name: "bigbounce_close_finding",
@@ -122,7 +124,8 @@ const TOOLS = [
     inputSchema: {
       type: "object",
       properties: {
-        findingId: { type: "string", description: "Convex finding _id" },
+        expectedRevision: {type:"string",description:"Required for staged SQL writes: revision from review readback"},
+        findingId: { type: "string", description: "Finding row _id" },
         closureStatus: {
           type: "string",
           enum: [
@@ -139,13 +142,13 @@ const TOOLS = [
       required: ["findingId", "closureStatus"],
     },
     handler: async (args: any) =>
-      convex.mutation("findings:close" as any, {
+      reviewOperation("close_finding",args,()=>convex.mutation("findings:close" as any, {
         findingId: args.findingId as any,
         closureStatus: args.closureStatus,
         closureCommit: args.closureCommit,
         closureArtifact: args.closureArtifact,
         closureNote: args.closureNote,
-      }),
+      })),
   },
   {
     name: "bigbounce_bump_paper_version",
@@ -191,7 +194,7 @@ const TOOLS = [
       required: ["paperSlug"],
     },
     handler: async (args: { paperSlug: string }) =>
-      readReview(args.paperSlug, "caveats", () => convex.query("pathcCaveats:listForPaper" as any, { paperSlug: args.paperSlug })),
+      reviewOperation("caveats",args,()=>readReview(args.paperSlug, "caveats", () => convex.query("pathcCaveats:listForPaper" as any, { paperSlug: args.paperSlug }))),
   },
   {
     name: "bigbounce_close_pathc_caveat",
@@ -202,6 +205,7 @@ const TOOLS = [
       properties: {
         paperSlug: { type: "string" },
         label: { type: "string", description: "Caveat label (a/b/c/...)" },
+        expectedRevision: {type:"string",description:"Scoped SQL revision from caveat readback"},
         closureMethod: {
           type: "string",
           enum: [
@@ -218,7 +222,7 @@ const TOOLS = [
       required: ["paperSlug", "label", "closureMethod"],
     },
     handler: async (args: any) =>
-      convex.mutation("pathcCaveats:close" as any, args),
+      reviewOperation("close_caveat",args,()=>convex.mutation("pathcCaveats:close" as any, args)),
   },
   {
     name: "bigbounce_list_pods",

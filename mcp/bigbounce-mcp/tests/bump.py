@@ -59,5 +59,13 @@ with tempfile.TemporaryDirectory(dir=pkg) as tmp:
         assert 'duplicate key' in run(query(dict(p,version='collision',expectedParentId=parent)),False)
         assert run("select site_pdf_path from papers where slug='fixture'")=='/three.pdf'
         assert run("select paper_version_ops.stamp('2026-12-04 PDT')=timestamptz '2026-12-04 07:00 UTC'")=='t'
+        run((pkg/'staged/review-operations.sql').read_text())
+        run("""insert into paper_version_ops.review_operators select '00000000-0000-4000-8000-000000000001',cap from unnest(array['read','audit','close_finding','close_caveat']) cap;
+          insert into paper_version_ops.review_operators values('00000000-0000-4000-8000-000000000003','read');
+          insert into findings(convex_id,round_id,paper_slug,reviewer_name,finding_id,classification,location,claim,proposed_fix,closure_status)
+          values('old-fixture-finding','fixture-round','fixture','fixture','F1','MAJOR','p1','claim','fix','open');""")
+        for role in ['anon','service_role']:
+            assert 'permission denied' in run(f"set role {role};select stage_review_operation('findings','{{}}')",False)
+        subprocess.run(['node','tests/review-ops.mjs'],cwd=pkg,env=env,check=True)
         print('Passed stdio dispatch, idempotence, expected-parent race, role denials, legacy collision, identity collision, rollback and mixed dates.')
     finally: subprocess.run(['pg_ctl','-D',root/'db','-m','fast','-w','stop'],check=True,stdout=subprocess.DEVNULL)
