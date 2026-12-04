@@ -177,6 +177,26 @@ export default async function ResearchPage() {
               </figure>
             )}
             {track.slug === "track-a" && (
+              <figure id="curvaton-directional-power" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
+                <h4>Does a small shear leave a directional imprint before the bounce?</h4>
+                <a href="/images/directional-power.png" aria-label="Open the full-size directional power figure">
+                  <img src="/images/directional-power.png" width={1026} height={722} alt="Three integrated modes follow a quadrupole. At equal physical wavenumber the power change goes from +0.1465% transverse to −0.2924% along the axis."
+                    style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }} />
+                </a>
+                <figcaption>
+                  <p>Compare modes of the same physical wavelength at the end of the calculation.
+                    Relative to isotropic contraction, power in the spectator field rises 0.1465%
+                    across the shear axis and falls 0.2924% along it. Circles show three integrated modes.
+                    The curve is the linear prediction for the change of directional scale between early exit and the final slice.</p>
+                  <p>The calculation stops when the density reaches one hundred-millionth of the bounce density.
+                    Predicting a signal in the microwave sky still requires anisotropic propagation through the bounce
+                    and conversion of the spectator fluctuation into observable curvature.</p>
+                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/1c39dd992d544a56a63c20d3ee03b0be9eeac1e0/research/stewards_validation/curvaton/directional-spectator/directional-power.csv">Figure data (CSV)</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/1c39dd992d544a56a63c20d3ee03b0be9eeac1e0/research/stewards_validation/curvaton/directional-spectator/README.md">Derivation and independent review</a></p>
+                </figcaption>
+              </figure>
+            )}
+            {track.slug === "track-a" && (
               <figure id="curvaton-scalar-transfer" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 90 }}>
                 <h4>Two adiabatic modes across the bounce</h4>
                 <p>Start with one unit of curvature and zero flux, or zero curvature and one unit of flux. Both evolve smoothly through the bounce in this single-field effective model.</p>
