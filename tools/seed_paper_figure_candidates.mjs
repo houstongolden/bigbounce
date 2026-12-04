@@ -19,6 +19,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { figureBackend, writeFigureBatch } from "./figure-batch-writer.mjs";
 import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
 
@@ -64,11 +65,13 @@ async function main() {
     const live = await client.query(api.papers.listAllPaperStates);
     for (const p of live || []) liveVersions[p.slug] = p.currentVersion || "live";
   } catch (e) {
+    if (figureBackend === "supabase") throw e;
     console.warn("[candidates] could not read live paper versions:", e.message);
   }
 
   let total = 0;
   for (const [slug, candidates] of Object.entries(manifest.candidates)) {
+    const batch = [];
     const version = liveVersions[slug] || "candidate-pool";
     console.log(`\n${slug} (${version}): ${candidates.length} candidates`);
     for (const c of candidates) {
@@ -78,11 +81,12 @@ async function main() {
         "site/public" + c.src,
       );
       if (!existsSync(assetPath)) {
+        if (figureBackend === "supabase") throw new Error("Missing asset: " + c.src);
         console.warn(`  SKIP #${c.ordinal} ${c.title} — missing asset ${c.src}`);
         continue;
       }
       try {
-        await client.mutation(api.figures.upsertByOrdinal, {
+        const row = {
           paperSlug: slug,
           ordinal: c.ordinal,
           src: c.src,
@@ -91,16 +95,19 @@ async function main() {
           desc: c.desc,
           paperVersion: version,
           status: "candidate",
-        });
-        console.log(`  OK   #${c.ordinal} ${c.title}`);
+        };
+        if (figureBackend === "supabase") batch.push(row);
+        else await client.mutation(api.figures.upsertByOrdinal, row);
+        if (figureBackend === "convex") console.log(`  OK   #${c.ordinal} ${c.title}`);
         total++;
       } catch (e) {
         console.error(`  FAIL #${c.ordinal} ${c.title}: ${e.message}`);
       }
     }
+    if (figureBackend === "supabase") await writeFigureBatch(slug, "candidate", batch);
   }
 
-  console.log(`\nSeeded ${total} candidate figures across ${Object.keys(manifest.candidates).length} papers.`);
+  console.log(`\nProcessed ${total} candidate figures across ${Object.keys(manifest.candidates).length} papers.`);
 }
 
 main().catch((e) => {

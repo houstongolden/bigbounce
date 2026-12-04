@@ -21,6 +21,7 @@
 import { readFileSync, existsSync, copyFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname, basename, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { figureBackend, writeFigureBatch } from "./figure-batch-writer.mjs";
 import { ConvexHttpClient } from "convex/browser";
 import { api } from "../convex/_generated/api.js";
 
@@ -367,6 +368,7 @@ async function main() {
   for (const paper of selectedPapers) {
     const texPath = join(REPO, paper.tex);
     if (!existsSync(texPath)) {
+      if (figureBackend === "supabase") throw new Error("Missing paper: " + paper.tex);
       console.warn(`✗ ${paper.label}: .tex not found at ${paper.tex}`);
       continue;
     }
@@ -379,7 +381,8 @@ async function main() {
     // Prune stale in-paper rows before re-seeding (figures removed from .tex
     // disappear). status="in-paper" filter preserves candidate rows seeded
     // by tools/seed_paper_figure_candidates.mjs.
-    const removed = await client.mutation(api.figures.removeByPaper, {
+    const batch = [];
+    const removed = figureBackend === "supabase" ? 0 : await client.mutation(api.figures.removeByPaper, {
       paperSlug: paper.slug,
       status: "in-paper",
     });
@@ -390,6 +393,7 @@ async function main() {
     for (const fig of figures) {
       const asset = resolveAsset(fig.figFile, paper.publicRoots);
       if (asset.missing) {
+        if (figureBackend === "supabase") throw new Error("Missing asset: " + fig.figFile);
         missing.push({ paper: paper.slug, figure: fig.figFile });
         console.log(`  ⚠ missing on disk: ${fig.figFile}`);
         continue;
@@ -397,7 +401,7 @@ async function main() {
       const title = captionTitle(fig.caption);
       const desc = truncate(fig.caption, 360);
       const alt = title || basename(fig.figFile);
-      await client.mutation(api.figures.upsertByOrdinal, {
+      const row = {
         paperSlug: paper.slug,
         ordinal: fig.ordinal,
         src: asset.publicPath,
@@ -407,16 +411,19 @@ async function main() {
         paperVersion: version,
         citationLabel: fig.label || undefined,
         status: "in-paper",
-      });
+      };
+      if (figureBackend === "supabase") batch.push(row);
+      else await client.mutation(api.figures.upsertByOrdinal, row);
       kept++;
       totalUpserted++;
     }
+    if (figureBackend === "supabase") await writeFigureBatch(paper.slug, "in-paper", batch);
     counts[paper.slug] = kept;
-    console.log(`  ✔ ${kept} figures upserted (version=${version})`);
+    console.log(`  ✔ ${kept} figures processed (version=${version})`);
   }
 
   console.log(`\n────────────────────────────`);
-  console.log(`Total upserted: ${totalUpserted}`);
+  console.log(`Total processed: ${totalUpserted}`);
   for (const [slug, n] of Object.entries(counts)) {
     console.log(`  ${slug.padEnd(10)} ${n}`);
   }
