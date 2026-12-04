@@ -1,0 +1,89 @@
+{
+  "w_dust": -0.002899556392654459,
+  "normalization": 2.0989e-09,
+  "decay_derivative": 20.42481,
+  "control": {
+    "f": 0.01,
+    "we": -0.002899556392654459,
+    "rho_unreduced": 5.892712511998756e-14,
+    "kappa": 3.428270720504426e-24,
+    "As": 2.098900000000003e-09,
+    "rms_sigma_M": 2.2430442874864106e-06,
+    "preparation_to_switch_efolds": 115.94765160262821,
+    "stiff_efolds": 1.5395206556213274,
+    "shear_bounce_over_switch": 102.71454651380343,
+    "initial_shear_for_one_percent_at_switch": 3.131114664369966e-154,
+    "k_over_a_absH_at_switch": 1.1053055616133717e-23,
+    "impulse_integral_to_thermal": 3.128041632217461,
+    "incoming_a_normalization": 1.0,
+    "post_osc_velocity_over_mfield": 4.957186259735583e-07
+  },
+  "cases": [
+    {
+      "f": 0.01,
+      "we": 3.0,
+      "rho_unreduced": 1.6378747705688437e-11,
+      "kappa": 8.396218842511561e-25,
+      "As": 2.0989000000000052e-09,
+      "rms_sigma_M": 2.2430442874864114e-06,
+      "preparation_to_switch_efolds": 116.45426470995899,
+      "stiff_efolds": 0.3837641821656742,
+      "shear_bounce_over_switch": 0.10000000000000006,
+      "initial_shear_for_one_percent_at_switch": 6.819103251342762e-155,
+      "k_over_a_absH_at_switch": 8.59863777390432e-24,
+      "impulse_integral_to_thermal": 5.988071262126271,
+      "incoming_a_normalization": 0.31481929436318246,
+      "post_osc_velocity_over_mfield": 6.343435020601661e-08,
+      "finite_k_check": {
+        "kappa": 0.000490689203557672,
+        "rms_over_longwave": 1.0000116856679684
+      }
+    },
+    {
+      "f": 1e-06,
+      "we": 3.0,
+      "rho_unreduced": 2.6283462689101347e-07,
+      "kappa": 7.459904673968529e-26,
+      "As": 2.098900000000002e-09,
+      "rms_sigma_M": 2.2430442874864097e-06,
+      "preparation_to_switch_efolds": 113.5957637602572,
+      "stiff_efolds": 1.1512925464970227,
+      "shear_bounce_over_switch": 0.0010000000000000002,
+      "initial_shear_for_one_percent_at_switch": 3.705268057645796e-151,
+      "k_over_a_absH_at_switch": 3.528285042382897e-23,
+      "impulse_integral_to_thermal": 48.470344413345806,
+      "incoming_a_normalization": 0.031202114302187663,
+      "post_osc_velocity_over_mfield": 6.964279108347509e-10,
+      "finite_k_check": {
+        "kappa": 1.0571578421687647e-05,
+        "rms_over_longwave": 1.0000371000338883
+      }
+    },
+    {
+      "f": 1e-12,
+      "we": 3.0,
+      "rho_unreduced": 0.29959912264352784,
+      "kappa": 2.2830676938388627e-27,
+      "As": 2.0989000000000003e-09,
+      "rms_sigma_M": 2.243044287486409e-06,
+      "preparation_to_switch_efolds": 109.01621776058298,
+      "stiff_efolds": 2.3025850929940455,
+      "shear_bounce_over_switch": 1.0000000000000004e-06,
+      "initial_shear_for_one_percent_at_switch": 3.5705477059851e-145,
+      "k_over_a_absH_at_switch": 3.414671715470202e-22,
+      "impulse_integral_to_thermal": 1494.0327520015485,
+      "incoming_a_normalization": 0.000973571936926784,
+      "post_osc_velocity_over_mfield": 6.91496715427832e-13,
+      "finite_k_check": {
+        "kappa": 3.343026627562094e-08,
+        "rms_over_longwave": 1.000037708139819
+      }
+    }
+  ],
+  "finite_k_rms_over_prediction_at_thermal": {
+    "0.003": 1.0004370238288753,
+    "0.001": 1.0000485562166905,
+    "0.0003": 1.0000043670237142
+  },
+  "refinement_relative": 1.3663736808666727e-11
+}
