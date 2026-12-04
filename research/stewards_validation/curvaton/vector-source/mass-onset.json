@@ -1,0 +1,61 @@
+{
+  "t_exit_over_tb": 1000.0,
+  "plateau_position": 0.9996816902199195,
+  "plateau_velocity_over_H0": 0.0004774648292756861,
+  "required_abs_gain": 9.656660740826985e-07,
+  "required_row2_range_if_background_preserved": [
+    -2093.730458435047,
+    -2093.7264134624547
+  ],
+  "hypothetical_retuned_initial_s_if_gain_common": 20711.093137447453,
+  "checks": [
+    {
+      "tau": 1.0,
+      "m_over_H": 1.0,
+      "energy_background": 0.01990354065366163,
+      "energy_gain_background": 0.9951770326830814,
+      "entropy_gain": 0.9950275059292543,
+      "relative_fractional_gain": 0.9998497485885259,
+      "energy_row": [
+        0.9951770326830814,
+        0.35028303307917963
+      ],
+      "fundamental": [
+        [
+          0.9876856706681107,
+          0.4186964340267879
+        ],
+        [
+          -0.04062613053030313,
+          0.17762743650004828
+        ]
+      ],
+      "determinant": 0.19245008972995217,
+      "tolerance_change": 2.401967513776526e-13
+    },
+    {
+      "tau": 15.0,
+      "m_over_H": 10.333333333333332,
+      "energy_background": 0.005807573116078491,
+      "energy_gain_background": 0.2903786558039246,
+      "entropy_gain": 0.2903813260874837,
+      "relative_fractional_gain": 1.000009195867209,
+      "energy_row": [
+        0.2903786558039246,
+        0.19917833481564082
+      ],
+      "fundamental": [
+        [
+          -0.18885583587489732,
+          -0.17500910244697565
+        ],
+        [
+          0.07352492925871239,
+          0.03745614968144926
+        ]
+      ],
+      "determinant": 0.005793719420299265,
+      "tolerance_change": 1.8669427115369785e-11
+    }
+  ]
+}
