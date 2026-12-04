@@ -139,6 +139,43 @@ export default async function ResearchPage() {
                 </figcaption>
               </figure>
             )}
+            {track.slug === "track-a" && (
+              <figure id="curvaton-smoothing" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
+                <h4>How early must shear be small?</h4>
+                <p>In three specified contraction histories, quasi-dust gives way to an ekpyrotic fluid
+                  with pressure three times its energy density. Each history starts with the largest
+                  shear fraction that stays below or at 1% throughout contraction. Each reaches that
+                  ceiling at its switch.</p>
+                <a href="/images/smoothing-history.png" aria-label="Open the full-size shear and fluid density figure">
+                  <img src="/images/smoothing-history.png" width={1140} height={1596}
+                    style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }}
+                    alt="Shear grows throughout quasi-dust contraction and falls after the switch. The lower panel shows the fluid densities needed to match the observed scalar amplitude." />
+                </a>
+                <figcaption>
+                  <p>Time runs toward the bounce from left to right. Panel A covers the full
+                    contraction; panel B enlarges the final three e-folds. For the earliest switch,
+                    the shear-to-fluid density ratio falls from 1% to 10<sup>−8</sup> by the bounce.
+                    The preceding 109 e-folds still require an initial fraction below
+                    {" "}3.57 × 10<sup>−145</sup> to stay below 1%. Late smoothing cannot justify
+                    treating an earlier shear-dominated epoch as isotropic.</p>
+                  <table style={{ width: "100%", maxWidth: 560, textAlign: "left", margin: "12px 0" }}>
+                    <caption style={{ textAlign: "left" }}>Panel C: bounce density matched to the scalar amplitude</caption>
+                    <thead><tr><th scope="col">Switch / bounce density</th><th scope="col">Bounce density (m<sub>Pl</sub>⁴)</th></tr></thead>
+                    <tbody>
+                      <tr><td>10<sup>−2</sup></td><td>1.64 × 10<sup>−11</sup></td></tr>
+                      <tr><td>10<sup>−6</sup></td><td>2.63 × 10<sup>−7</sup></td></tr>
+                      <tr><td>10<sup>−12</sup></td><td>0.300</td></tr>
+                    </tbody>
+                  </table>
+                  <p>Densities use the unreduced Planck mass. The calculation assumes unsourced shear,
+                    a canonical test curvaton and a prescribed transition. It does not establish stability
+                    near the bounce.</p>
+                  <p><a href="/evidence/curvaton/smoothing-history.csv" download>Plotted values (CSV)</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/f5c3d9947010012c184742a00e3cc06cc29b651c/research/stewards_validation/curvaton/smoothing/README.md">Derivation and numerical checks</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/f5c3d9947010012c184742a00e3cc06cc29b651c/research/stewards_validation/curvaton/smoothing/plot_history.py">Plotting code</a></p>
+                </figcaption>
+              </figure>
+            )}
             <p style={{ marginTop: 10, fontSize: 13 }}>
               <a href={`/research/${track.slug}`} style={{ color: "var(--accent)" }}>
                 Full track — channels, open items, boundary &rarr;
