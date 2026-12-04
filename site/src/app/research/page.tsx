@@ -93,11 +93,49 @@ export default async function ResearchPage() {
                     same expansion, so there is no linear conversion into curvature. The chart uses
                     a separate background of 0.02 M<sub>Pl</sub>. If the curvaton alone supplies the
                     observed scalar power, its fluctuation amplitude at the pivot scale must reach
-                    2.243 × 10<sup>−6</sup> M<sub>Pl</sub> at the onset of oscillations. Transfer from
-                    the earlier vacuum fluctuations to that amplitude remains unverified.{" "}
+                    2.243 × 10<sup>−6</sup> M<sub>Pl</sub> at the onset of oscillations. The test below follows
+                    that transfer on one specified bounce background.{" "}
                     <a href="https://github.com/houstongolden/bigbounce/blob/a0cc2795d257d75da6393132fc082d2cfe4920c1/research/stewards_validation/curvaton/vector-source/pivot-matching.md">Pivot calculation</a>
                     {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/a0cc2795d257d75da6393132fc082d2cfe4920c1/research/stewards_validation/curvaton/vector-source/pivot_matching.py">Numerical check</a>
                   </p>
+                </figcaption>
+              </figure>
+            )}
+            {track.slug === "track-a" && (
+              <figure id="curvaton-onset" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 80 }}>
+                <h4>Can a smooth mass onset preserve the background and suppress its fluctuations?</h4>
+                <p>On the specified effective dust-bounce metric, a free massless test curvaton leaves
+                  a superhorizon fluctuation amplitude of 1/(6 t<sub>B</sub>), where t<sub>B</sub> is the
+                  bounce timescale in natural units. At the illustrative bounce density of 0.41
+                  unreduced Planck densities, this gives 2.32 reduced Planck masses per logarithmic
+                  interval in wavenumber. That exceeds the chosen background of 0.02 reduced Planck
+                  masses, so linear curvature conversion is uncontrolled there.</p>
+                <img src="/images/curvaton-onset-gain.png" width={1200} height={560}
+                  style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }}
+                  alt="Logarithmic comparison of the required fluctuation gain, 0.000000966, and the smooth mass onset gain, 0.99503." />
+                <figcaption>
+                  <p>Matching the measured scalar amplitude on this single-source decay branch
+                    would require about a millionfold suppression. A homogeneous quadratic onset
+                    acts equally on a perfectly frozen perturbation and its background. We tested
+                    one smooth onset with the small residual plateau velocity retained.</p>
+                  <table style={{ width: "100%", maxWidth: 500, textAlign: "left", margin: "12px 0" }}>
+                    <caption style={{ textAlign: "left" }}>At the onset of oscillations (H = m)</caption>
+                    <thead><tr><th scope="col">Quantity</th><th scope="col">Value</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Required fluctuation gain</th><td>9.66 × 10<sup>−7</sup></td></tr>
+                      <tr><th scope="row">Tested fluctuation gain</th><td>0.99503</td></tr>
+                      <tr><th scope="row">Background amplitude</th><td>0.01990 M<sub>Pl</sub></td></tr>
+                    </tbody>
+                  </table>
+                  <p>The background in the table is the energy-equivalent field amplitude in reduced
+                    Planck units. With no extra suppression, the same normalization would instead
+                    require a bounce density of 3.82 × 10<sup>−13</sup> unreduced Planck densities.
+                    These are conditional amplitude tests. Reheating, a perturbed onset and nonlinear
+                    conversion can change the result.</p>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/053c6ad79cc13b9f781e958e82e47cc8d1000c94/research/stewards_validation/curvaton/vector-source/dust-bounce-transfer.md">Bounce derivation and code</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/053c6ad79cc13b9f781e958e82e47cc8d1000c94/research/stewards_validation/curvaton/vector-source/mass-onset.md">Mass-onset derivation and code</a>
+                    {" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/053c6ad79cc13b9f781e958e82e47cc8d1000c94/research/stewards_validation/curvaton/vector-source/dust-bounce-transfer.json">Bounce data (JSON)</a>
+                    {" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/053c6ad79cc13b9f781e958e82e47cc8d1000c94/research/stewards_validation/curvaton/vector-source/mass-onset.json">Onset data (JSON)</a></p>
                 </figcaption>
               </figure>
             )}
