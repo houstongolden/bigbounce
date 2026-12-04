@@ -1,0 +1,18 @@
+{
+  "archive_url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_0_clustering.ran.fits",
+  "archive_sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969",
+  "archive_bytes": 1312214400,
+  "http_requests": 1,
+  "archive_rows": 11612435,
+  "matched_z": 11612435,
+  "low_high_count": [
+    4476740,
+    7135695
+  ],
+  "low_high_weight": [
+    3972418.891887888,
+    6409647.067425417
+  ],
+  "high_selection_sha256": "97a207d5194d0b253f1fb982652b6716e171b354b383b6c89e4aae930a511ab2",
+  "wall_seconds": 1605.902639707987
+}

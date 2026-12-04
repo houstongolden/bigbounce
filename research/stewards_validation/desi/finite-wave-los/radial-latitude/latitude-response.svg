@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 530" width="750" height="530" role="img">
+  <title id="title">Direction dependence of the quadrupole discrepancy in two latitude cuts</title>
+  <desc id="desc">Dots show low latitude and squares high latitude. For isotropic finite-band input, comparator minus field-level response is +0.00031131 at low latitude and +0.00044050 at high latitude.</desc>
+  <rect width="750" height="530" fill="#ffffff" />
+  <text x="30" y="42" fill="#162936" font-family="Arial, sans-serif" font-size="26" font-weight="700">How direction changes the quadrupole discrepancy</text>
+  <text x="30" y="73" fill="#162936" font-family="Arial, sans-serif" font-size="17" font-weight="400">First output shell  ·  0.002 ≤ k &lt; 0.004 h/Mpc  ·  northern mock1 randoms</text>
+  <circle cx="41" cy="109" r="5.5" fill="#07567b" />
+  <text x="56" y="115" fill="#162936" font-family="Arial, sans-serif" font-size="18" font-weight="400">Low |b| ≤ 40°</text>
+  <rect x="255" y="104" width="10" height="10" fill="#a54013" />
+  <text x="276" y="115" fill="#162936" font-family="Arial, sans-serif" font-size="18" font-weight="400">High |b| &gt; 40°</text>
+  <line x1="245.0" y1="160" x2="245.0" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="237.0" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">-3</text>
+  <line x1="319.1666666666667" y1="160" x2="319.1666666666667" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="311.1666666666667" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">-2</text>
+  <line x1="393.33333333333337" y1="160" x2="393.33333333333337" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="385.33333333333337" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">-1</text>
+  <line x1="467.5" y1="160" x2="467.5" y2="432" stroke="#61727e" stroke-width="1.5" />
+  <text x="459.5" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">0</text>
+  <line x1="541.6666666666667" y1="160" x2="541.6666666666667" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="533.6666666666667" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">1</text>
+  <line x1="615.8333333333333" y1="160" x2="615.8333333333333" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="607.8333333333333" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">2</text>
+  <line x1="690.0" y1="160" x2="690.0" y2="432" stroke="#e3e7e9" stroke-width="1" />
+  <text x="682.0" y="457" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">3</text>
+  <text x="30" y="163" fill="#162936" font-family="Arial, sans-serif" font-size="18" font-weight="700">Single q = 0.001 h/Mpc</text>
+  <text x="30" y="313" fill="#162936" font-family="Arial, sans-serif" font-size="18" font-weight="700">Band 0.0008–0.0012 h/Mpc</text>
+  <text x="30" y="213" fill="#162936" font-family="Arial, sans-serif" font-size="17" font-weight="400">Equatorial x</text>
+  <line x1="314.882920800624" y1="202" x2="621.789120691019" y2="214" stroke="#a5acb4" stroke-width="2" />
+  <circle cx="314.882920800624" cy="202" r="5.5" fill="#07567b" />
+  <rect x="616.789120691019" y="209" width="10" height="10" fill="#a54013" />
+  <text x="30" y="270" fill="#162936" font-family="Arial, sans-serif" font-size="17" font-weight="400">All directions</text>
+  <line x1="482.5940610374505" y1="259" x2="498.22799260037766" y2="271" stroke="#a5acb4" stroke-width="2" />
+  <circle cx="482.5940610374505" cy="259" r="5.5" fill="#07567b" />
+  <rect x="493.22799260037766" y="266" width="10" height="10" fill="#a54013" />
+  <text x="30" y="363" fill="#162936" font-family="Arial, sans-serif" font-size="17" font-weight="400">Equatorial x</text>
+  <line x1="312.37890003667917" y1="352" x2="625.1832787336195" y2="364" stroke="#a5acb4" stroke-width="2" />
+  <circle cx="312.37890003667917" cy="352" r="5.5" fill="#07567b" />
+  <rect x="620.1832787336195" y="359" width="10" height="10" fill="#a54013" />
+  <text x="30" y="420" fill="#162936" font-family="Arial, sans-serif" font-size="17" font-weight="400">All directions</text>
+  <line x1="490.58864560041206" y1="409" x2="500.17018857991354" y2="421" stroke="#a5acb4" stroke-width="2" />
+  <circle cx="490.58864560041206" cy="409" r="5.5" fill="#07567b" />
+  <rect x="495.17018857991354" y="416" width="10" height="10" fill="#a54013" />
+  <text x="85" y="494" fill="#162936" font-family="Arial, sans-serif" font-size="20" font-weight="700">Comparator minus field-level response (units of 10⁻³)</text>
+  <text x="118" y="520" fill="#162936" font-family="Arial, sans-serif" font-size="15" font-weight="400">Positive values mean the comparator gives a larger signed response.</text>
+</svg>
