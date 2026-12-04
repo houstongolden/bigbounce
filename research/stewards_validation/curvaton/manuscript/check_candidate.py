@@ -29,6 +29,19 @@ check(potential["sqrt_abs_Vphiphi_over_mPlanck"],"18.57",.005)
 metric = json.loads((ROOT.parent/"metric-constraints/results.json").read_text())
 assert len(metric) == 5 and max(r["max_reference_error"] for r in metric) <= 2.60e-11
 assert "2.60" in tex and "fig:adiabatic-paths" in tex
+# FPV (3),(19),(20) in their G=1 units. Differentiate the potential independently.
+from math import acosh, cosh, pi, sqrt, tanh
+eps, fraction = .0029, 2.1e-15
+alpha = sqrt(6*pi*(1-eps))
+value = fraction/(1+fraction)
+psi = acosh(sqrt((1-eps)/(2*value)))/alpha
+def potential_over_rhoc(x):
+    return (1-eps)/(2*cosh(alpha*x)**2)
+slope = -2*alpha*tanh(alpha*psi)*value
+step = 1e-5
+finite = (potential_over_rhoc(psi+step)-potential_over_rhoc(psi-step))/(2*step)
+assert abs(finite/slope-1)<2e-8
+check(-slope*1e14,"1.82",.005)
 for name, expected in json.loads((ROOT/"render-receipt.json").read_text())["sha256"].items():
     assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected, name
 print("Candidate numbers and artifact SHA-256 values verified.")

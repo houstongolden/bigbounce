@@ -14,6 +14,8 @@ Under the abrupt $w=3$ switch at $10^{-12}$ of the bounce density, matching the 
 
 Figure 2 follows unit-curvature and unit-flux entry states across the bounce in one effective single-field prescription. The independent longitudinal and curvature integrations agree at all 321 plotted coordinates to within 4.2 × 10⁻¹². [Trajectories, data and solver](../metric-constraints/)
 
+The two-field comparison on page 9 tests the bounce potential slope from Frion, Pascual and Vidotto with an independent finite difference and distinguishes an exactly frozen spectator from their turning trajectory. The 1% shear threshold is a background criterion. [Two-field calculation](https://arxiv.org/abs/2509.06148) · [CMB quadrupole limits](https://arxiv.org/abs/2206.04037)
+
 ## Referee checks and revisions
 
 | Review on Pro | Change made to the paper |
@@ -27,6 +29,6 @@ Figure 2 follows unit-curvature and unit-flux entry states across the bounce in 
 
 The source of the served paper is in the Hubify-Projects repository. The base LaTeX SHA-256 is `993c7eb29255bc92b8cfd0ae5b3a15d1e8d957660ec83ed2d4bcac9a5323dd8c`. Its 478,392-byte PDF matched the public version byte-for-byte, SHA-256 `205db079af716e4bf0f6d07ecebfa682cee44b391110c81db0ce70ae8979ec3d`. The research checkout contains an older manuscript. This candidate uses the verified public source. [Pinned base LaTeX](https://github.com/Hubify-Projects/bigbounce/blob/439a3b5252afa09a2cf776a15c77a23a06b49c29/research/track_a3_multichannel/paper/main.tex)
 
-The candidate source SHA-256 is `c8668695a63f40fd5558c0b3e5ba890d8787d25cba997e34ac7de6c7fbb60ee5`. The candidate PDF SHA-256 is `6254db186d400053aaa3443b48b0226c911ae6661ef0aa2be6b5fa5bd55cecb8`. Two clean build directories produced the same PDF bytes. Each ran pdfLaTeX twice with shell escape disabled. All 15 pages were rasterized and visually inspected, including the revised material on pages 8–9. The log has zero LaTeX errors, undefined references or overfull boxes. The [render receipt](render-receipt.json) records the per-page ink bounds, figure and numerical-input hashes, engine and fixed timestamp.
+The candidate source SHA-256 is `247c4cc751a9200a1d7f7cd1bc5faab1d2288f26836e328e25399f7b93e92f2d`. The candidate PDF SHA-256 is `f99cb636d8d5c8ca5a361c5639371399c77f563e53fdb51387cc97997a0c538a`. Two clean build directories produced the same PDF bytes. Each ran pdfLaTeX twice with shell escape disabled. All 15 pages were rasterized and visually inspected, including the revised material on pages 8–9. The log has zero LaTeX errors, undefined references or overfull boxes. The [render receipt](render-receipt.json) records the per-page ink bounds, figure and numerical-input hashes, engine and fixed timestamp.
 
 Run `python3 check_candidate.py` to verify the hashes and the new numerical quotations against the archived results. To rebuild, obtain the two PNGs beside the pinned base LaTeX linked above, and run `sh rebuild_review.sh /path/to/canonical/figures /path/to/new-build-directory` with the recorded TeX environment. The build writes only to the new directory. This is a proposed revision based on the public v3M.1.2; author approval and external scientific review of the new text remain outstanding.
