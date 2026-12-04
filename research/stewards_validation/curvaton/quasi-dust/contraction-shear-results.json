@@ -1,0 +1,34 @@
+{
+  "w": -0.002899556392654459,
+  "kappa": 3.428270720504437e-24,
+  "thermal_transition_t_over_tB": 1000,
+  "endpoint_t_over_tB": -10.0,
+  "endpoint_rho_over_rho_c": 0.009900990099009901,
+  "max_endpoint_shear_fraction": 0.01,
+  "rows": [
+    {
+      "initial_k_over_a_absH": 1,
+      "log10_abs_t_over_tB": 70.27902532807717,
+      "contraction_efolds_to_minus_10tB": 106.6531640717884,
+      "log10_shear_fraction_growth": 139.3595545210274,
+      "max_initial_shear_fraction": 4.36963819492968e-142,
+      "log10_max_initial_shear_fraction": -141.3595545210274
+    },
+    {
+      "initial_k_over_a_absH": 10,
+      "log10_abs_t_over_tB": 73.29657532807717,
+      "contraction_efolds_to_minus_10tB": 111.29874462615854,
+      "log10_shear_fraction_growth": 145.4297545210274,
+      "max_initial_shear_fraction": 3.717452936291826e-148,
+      "log10_max_initial_shear_fraction": -147.4297545210274
+    },
+    {
+      "initial_k_over_a_absH": 100,
+      "log10_abs_t_over_tB": 76.31412532807717,
+      "contraction_efolds_to_minus_10tB": 115.9443251805287,
+      "log10_shear_fraction_growth": 151.49995452102743,
+      "max_initial_shear_fraction": 3.162608828708097e-154,
+      "log10_max_initial_shear_fraction": -153.49995452102743
+    }
+  ]
+}
