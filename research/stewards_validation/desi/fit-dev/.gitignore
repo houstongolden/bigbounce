@@ -1,0 +1,7 @@
+.venv/
+bin/
+cache/
+build-tmp/
+mamba-root/
+mpi-prefix/
+__pycache__/

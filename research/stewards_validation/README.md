@@ -8,6 +8,7 @@ The observed catalog matches all four archived counts. Limiting it to the redshi
 
 - [Catalogs, checksums, reconstruction and revised method](desi/README.md)
 - [Observed mode changes when the upper redshift cut changes](desi/observed-modes/README.md)
+- [Matched full-row observed and mock power spectra, timings and reproduction](desi/fit-dev/README.md)
 - [Measured split-window response and leakage](desi/window/README.md)
 - [Paired empirical null design](desi/calibration/README.md) and [externally witnessed execution check](desi/freeze/README.md)
 
