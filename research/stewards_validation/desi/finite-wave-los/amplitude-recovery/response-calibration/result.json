@@ -1,0 +1,35 @@
+{
+  "tracer_bias": 2.241604197,
+  "effective_redshift": 1.491,
+  "reference_p": 1.6,
+  "reference_bphi": 2.1634893522839995,
+  "reference_amplitude": 100,
+  "fixed_product": 216.34893522839997,
+  "delta_collapse": 1.686,
+  "cases": [
+    {
+      "replaced": 0.14,
+      "hosts": 258,
+      "member_sha256": "5697076f054ca75c8b6f989150f5a7e4c5c99cd4a47c6de3ef2dc81f3ff371b3",
+      "mean_p": 1.4066306634875136,
+      "assumed_bphi": 2.815530755004104,
+      "amplitude_at_fixed_product": 76.84126157879054
+    },
+    {
+      "replaced": 0.21,
+      "hosts": 258,
+      "member_sha256": "d42c83737b78ae02e1e6134399ebb76aad7beccb9dd15901dff1fde68717a82c",
+      "mean_p": 1.4052819038400566,
+      "assumed_bphi": 2.820078772535329,
+      "amplitude_at_fixed_product": 76.71733759191991
+    },
+    {
+      "replaced": 0.34,
+      "hosts": 258,
+      "member_sha256": "d776b9080665e9fcc52858b1b4f24a1e0a4475751e934c42bc7bbd0cc0ed830b",
+      "mean_p": 1.4073810467315055,
+      "assumed_bphi": 2.813000462705363,
+      "amplitude_at_fixed_product": 76.91038024939728
+    }
+  ]
+}
