@@ -1,0 +1,11 @@
+# Exact long-wave cancellation in the northern low-latitude mask
+
+In the first measured shell, 658 distinct Fourier vectors, a spatially constant scalar input cancels. A very long plane wave has a residual whose power falls as the square of its wavenumber. For the 96³ mesh, q=10⁻⁶ h/Mpc leaves 2.369 × 10⁻⁶ of the raw response. The independent second-moment calculation gives a limiting exact coefficient of 89,311 (Mpc/h)². The rank-one approximation gives 88,968 (Mpc/h)². At q=0.001 h/Mpc the approximate response exceeds the exact result by 12.16%. This measures one selection shape, six signed incident directions and one monopole shell. It includes the self contribution of the continuous finite-cell mask.
+
+With mask weights summing to one, put W(k)=Σ_x w_x exp(−ik·x). For an incoming plane wave at q, A=W(k−q) and B=W(k)W(−q). Exact subtraction of the weighted mean gives |A−B|². The scalar rank-one prescription gives |A|²−|B|². At q=0, A=B=W(k). The code retains the raw, cross and mean-squared terms and checks origin-shift invariance.
+
+For one centered coordinate x with ⟨x⟩=0, let G=FFT(wx), J=FFT(wx²). Averaging over opposite incident directions gives the exact q² coefficient |G|² and the rank-one coefficient |G|²−Re(W*J)+|W|²⟨x²⟩, with W* the complex conjugate. Average these over the output shell and three axes. The full-catalogue mask occupies 3,008 cells at 48³ and 18,400 at 96³. The exact coefficients are 87,841 and 89,311 (Mpc/h)². Small-q agreement with the independent finite plane waves is checked programmatically. A six-axis average integrates this second-order angular moment exactly. At finite q it is a specified directional test.
+
+For the local-PNG quadratic input power ∝ q^(n_s−4), the raw low-q integral scales as ∫q^(n_s−2)dq. The exact mean-subtracted scalar response contributes an additional q², yielding ∫q^n_s dq. This elementary cancellation explains why a sensitive unprojected zero-row term cannot establish divergence of a physical measured bandpower. No survey estimate of fNL follows from this test.
+
+Run response.py with the original SHA-verified mock 1 NGC random FITS in the fit-dev environment. [Frozen protocol](protocol.md) · [Numeric receipt](results.json) · [Runnable computation](response.py)
