@@ -1,0 +1,10 @@
+{
+  "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_0_clustering.ran.fits",
+  "sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969",
+  "bytes": 1312214400,
+  "rows": 11612435,
+  "selected": 4476740,
+  "sum_weight": 3972418.891887888,
+  "http_requests": 1,
+  "selection_sha256": "c05d469b25f6f189052c956bfa4463f255fb84bb6f9eaa8d833509c4fbbab4b0"
+}
