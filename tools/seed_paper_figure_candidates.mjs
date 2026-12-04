@@ -20,8 +20,8 @@ import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { figureBackend, writeFigureBatch } from "./figure-batch-writer.mjs";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
+import { candidateVersions, assertFresh } from "./candidate-versions.mjs";
+
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -44,7 +44,7 @@ async function main() {
     process.env.NEXT_PUBLIC_CONVEX_URL ||
     env.NEXT_PUBLIC_CONVEX_URL ||
     env.CONVEX_URL;
-  if (!url) {
+  if (figureBackend === "convex" && !url) {
     console.error("No NEXT_PUBLIC_CONVEX_URL in env or .env.local — abort");
     process.exit(1);
   }
@@ -55,18 +55,22 @@ async function main() {
   );
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 
-  const client = new ConvexHttpClient(url);
-
-  // Read current live papers so we can stamp candidate rows with the
-  // current paperVersion (display-only — candidates are not version-locked
-  // the way in-paper figures are).
+  let client, api, comparison;
   let liveVersions = {};
-  try {
-    const live = await client.query(api.papers.listAllPaperStates);
-    for (const p of live || []) liveVersions[p.slug] = p.currentVersion || "live";
-  } catch (e) {
-    if (figureBackend === "supabase") throw e;
-    console.warn("[candidates] could not read live paper versions:", e.message);
+  if (figureBackend === "supabase") {
+    const result = await candidateVersions(Object.keys(manifest.candidates));
+    liveVersions = result.versions;
+    comparison = result.witness;
+  } else {
+    const { ConvexHttpClient } = await import("convex/browser");
+    ({ api } = await import("../convex/_generated/api.js"));
+    client = new ConvexHttpClient(url);
+    try {
+      const live = await client.query(api.papers.listAllPaperStates);
+      for (const p of live || []) liveVersions[p.slug] = p.currentVersion || "live";
+    } catch (e) {
+      console.warn("[candidates] could not read live paper versions:", e.message);
+    }
   }
 
   let total = 0;
@@ -104,7 +108,10 @@ async function main() {
         console.error(`  FAIL #${c.ordinal} ${c.title}: ${e.message}`);
       }
     }
-    if (figureBackend === "supabase") await writeFigureBatch(slug, "candidate", batch);
+    if (figureBackend === "supabase") {
+      assertFresh(comparison);
+      await writeFigureBatch(slug, "candidate", batch);
+    }
   }
 
   console.log(`\nProcessed ${total} candidate figures across ${Object.keys(manifest.candidates).length} papers.`);
