@@ -37,5 +37,11 @@ def export(stamp):
 
 
 if __name__=="__main__":
-    result = [export("window-observed-"+cap+"-"+side) for cap in ("NGC","SGC") for side in ("low","high")]
-    (ROOT/"windows-portable.json").write_text(json.dumps(result,indent=2)+"\n")
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--sample",choices=("observed","mock1"),default="observed")
+    args = parser.parse_args()
+    sides = ("low","high","full") if args.sample == "mock1" else ("low","high")
+    result = [export(f"window-{args.sample}-{cap}-{side}") for cap in ("NGC","SGC") for side in sides]
+    filename = "windows-portable.json" if args.sample == "observed" else "windows-mock1-portable.json"
+    (ROOT/filename).write_text(json.dumps(result,indent=2)+"\n")

@@ -13,9 +13,19 @@ ROOT = Path(__file__).resolve().parent
 def calculate(sample,cap,side,p,r,rw):
     start = time.monotonic()
     parent = json.loads((ROOT/("fft-observed.json" if sample=="observed" else "fft-full.json")).read_text())
-    previous = parent["splits"][cap+"_"+side]
-    for actual,key in [(p.power.real[0],"P0"),(p.power.real[1],"P2"),(p.k,"k"),(p.nmodes,"nmodes"),(p.wnorm,"wnorm")]:
-        np.testing.assert_allclose(actual,previous[key],rtol=1e-12)
+    if side == "full":
+        halves = [parent["splits"][cap+"_"+key] for key in ("low","high")]
+        previous = {key: sum(row[key] for row in halves)
+                    for key in ("n_data", "n_random", "sum_data", "sum_random")}
+        assert len(r) == previous["n_random"]
+        np.testing.assert_allclose([rw.sum(), p.attrs["sum_data_weights1"]],
+                                   [previous["sum_random"],previous["sum_data"]],rtol=1e-12)
+        np.testing.assert_allclose(p.k,halves[0]["k"],atol=1e-14)
+        np.testing.assert_array_equal(p.nmodes,halves[0]["nmodes"])
+    else:
+        previous = parent["splits"][cap+"_"+side]
+        for actual,key in [(p.power.real[0],"P0"),(p.power.real[1],"P2"),(p.k,"k"),(p.nmodes,"nmodes"),(p.wnorm,"wnorm")]:
+            np.testing.assert_allclose(actual,previous[key],rtol=1e-12)
     stamp = "window-"+sample+"-"+cap+"-"+side
     p.save(str(ROOT/(stamp+"-reference.npy")))
     even = [(0,0),(2,0),(4,0)]

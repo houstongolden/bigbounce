@@ -46,7 +46,13 @@ CHI = np.r_[0.,np.cumsum(.5*(DERIV[1:]+DERIV[:-1])*np.diff(GRID))]
 
 
 def load(name, side):
-    target = FILES[name]["splits"]["2.1"][side]
+    halves = FILES[name]["splits"]["2.1"]
+    if side == "full":
+        target = {"n": sum(row["n"] for row in halves.values())}
+        if all("sum_weight_fkp" in row for row in halves.values()):
+            target["sum_weight_fkp"] = sum(row["sum_weight_fkp"] for row in halves.values())
+    else:
+        target = halves[side]
     pos = np.empty((target["n"],3))
     weights = np.empty(target["n"])
     seen = 0
@@ -55,9 +61,11 @@ def load(name, side):
         for i in range(0,len(rows),200000):
             chunk = rows[i:i+200000]
             sky = SkyCoord(chunk["RA"],chunk["DEC"],unit="deg")
-            high = abs(sky.galactic.b.degree) > 40
             z = chunk["Z"]
-            keep = (high if side == "high" else ~high) & (z>.8) & (z<2.1)
+            keep = (z>.8) & (z<2.1)
+            if side != "full":
+                high = abs(sky.galactic.b.degree) > 40
+                keep &= high if side == "high" else ~high
             end = seen + keep.sum()
             pos[seen:end] = np.interp(z[keep],GRID,CHI)[:,None]*sky[keep].cartesian.xyz.value.T
             weights[seen:end] = chunk["WEIGHT"][keep].astype(float)*chunk["WEIGHT_FKP"][keep].astype(float)
@@ -69,7 +77,7 @@ def load(name, side):
     return pos, weights
 
 
-def measure(cap,side,window=False):
+def measure(cap,side,mode=None):
     from mpi4py import MPI
     from pypower import CatalogFFTPower
     assert MPI.COMM_WORLD.size == 1
@@ -82,7 +90,10 @@ def measure(cap,side,window=False):
         interlacing=2, resampler="tsc", ells=(0,2), los="firstpoint").poles
     power = p.power.real
     assert np.isfinite(power).all() and np.all(np.any(power!=0,axis=1)) and np.all(p.nmodes>0)
-    if window:
+    if mode == "injection":
+        from catalog_injection import diagnose
+        return diagnose(SAMPLE, cap, side, p, d, dw, r, rw, EDGES)
+    if mode == "window":
         from anisotropic_window import calculate
         return calculate(SAMPLE,cap,side,p,r,rw)
     cpu = resource.getrusage(resource.RUSAGE_SELF)
@@ -93,11 +104,11 @@ def measure(cap,side,window=False):
         cpu_process_seconds=cpu.ru_utime+cpu.ru_stime,peak_rss_bytes_macos=cpu.ru_maxrss)
 
 
-if len(sys.argv) == 5 and sys.argv[4] == "window":
+if len(sys.argv) == 5 and sys.argv[4] in ("window", "injection"):
     for name in (f"{PREFIX}{sys.argv[2]}_clustering.dat.fits",f"{PREFIX}{sys.argv[2]}_0_clustering.ran.fits"):
         with filepath(name).open("rb") as stream:
             assert hashlib.file_digest(stream,"sha256").hexdigest() == FILES[name]["sha256"]
-    print(json.dumps(measure(sys.argv[2],sys.argv[3],window=True)))
+    print(json.dumps(measure(sys.argv[2], sys.argv[3], mode=sys.argv[4])))
 elif len(sys.argv) == 4:
     print(json.dumps(measure(*sys.argv[2:])))
 else:

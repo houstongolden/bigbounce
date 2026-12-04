@@ -1,0 +1,68 @@
+[
+  {
+    "file": "window-mock1-NGC-low-portable.npz",
+    "sha256": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "bytes": 458789,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 9.68863020898425,
+    "shape": [
+      3219,
+      18
+    ]
+  },
+  {
+    "file": "window-mock1-NGC-high-portable.npz",
+    "sha256": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "bytes": 458476,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 12.865088749997085,
+    "shape": [
+      3219,
+      18
+    ]
+  },
+  {
+    "file": "window-mock1-NGC-full-portable.npz",
+    "sha256": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+    "bytes": 458444,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 18.58385462500155,
+    "shape": [
+      3219,
+      18
+    ]
+  },
+  {
+    "file": "window-mock1-SGC-low-portable.npz",
+    "sha256": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "bytes": 458541,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 6.337187415978406,
+    "shape": [
+      3219,
+      18
+    ]
+  },
+  {
+    "file": "window-mock1-SGC-high-portable.npz",
+    "sha256": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158",
+    "bytes": 458762,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 9.393981458008057,
+    "shape": [
+      3219,
+      18
+    ]
+  },
+  {
+    "file": "window-mock1-SGC-full-portable.npz",
+    "sha256": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53",
+    "bytes": 458515,
+    "max_abs_dot_error": 0.0,
+    "elapsed_window_seconds": 13.049440917005995,
+    "shape": [
+      3219,
+      18
+    ]
+  }
+]
