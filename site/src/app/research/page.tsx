@@ -214,6 +214,29 @@ export default async function ResearchPage() {
                   </table>
                   <p>Averaging directions across the band reverses the sign only at low latitude. The isotropic high-minus-low difference is +0.000129189 per unit incident variance. All 18 paired shell and multipole comparisons passed the registered sign and 10% stability test. The largest paired shift was 3.76%. These two footprints share one random catalog and measure a deterministic survey response.</p>
                   <p><a href="https://github.com/houstongolden/bigbounce/blob/832da864c0b9d052ca95f4879d664b684d8f7143/research/stewards_validation/desi/finite-wave-los/radial-latitude/README.md">Paired-footprint study</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/832da864c0b9d052ca95f4879d664b684d8f7143/research/stewards_validation/desi/finite-wave-los/radial-latitude/paired.csv">All shells (CSV)</a></p>
+                  <h5>Can one spectrum per region recover the injected contrast?</h5>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
+                    <caption>Transfer in fNL units, target +100, on two cuts of the same northern development mask.</caption>
+                    <thead><tr><th scope="col">Mean-removal model</th><th scope="col">Joint P₀ + P₂</th><th scope="col">P₂ only</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Field-level</th><td>101.61</td><td>−7.32</td></tr>
+                      <tr><th scope="row">Comparator, own calibration</th><td>101.72</td><td>−22.00</td></tr>
+                    </tbody>
+                  </table>
+                  <img src="/images/desi-free-bias.svg" width={720} height={490} alt="Joint fits retain the injected contrast after fitting density bias. Quadrupole-only fits fail. Error in individual fields increases when density bias is free." style={{width: "100%", height: "auto"}} />
+                  <p>Each regional fit receives one spectrum. With fixed tracer bias, the joint transfers have 95% intervals of 97.82–105.30 and 98.21–105.45, including training resampling. Quadrupole-only recovery failed for both prescriptions.</p>
+                  <p>The 64 training and 96 evaluation Gaussian fields have disjoint seeds. High and low regions share phases within each realization. These real-space tracer-bias injections on a one-in-16 subset of one development random geometry do not estimate fNL from the sky.</p>
+                  <p>Allowing a separate density bias in each region gives joint transfers of 102.30 (98.75–105.85) for the field-level fit and 102.88 (99.17–106.60) for the comparator. These Monte Carlo intervals condition on the trained template. At injected contrast +100, the field-level root-mean-square error increases from 22.44 to 28.90 fNL units.</p>
+                  <p>None of 576 regional joint fits per estimator hit a parameter boundary. Quadrupole-only recovery still failed. The potential-response coefficient bφ stays fixed: freeing it leaves only the product fNL × bφ identifiable.</p>
+                  <ul>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/92ba7cad491eaceee1fc6d716437188b106774ba/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/recovery.json">Fixed-bias fit results (JSON)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/92ba7cad491eaceee1fc6d716437188b106774ba/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/powers.npz">Simulated power coefficients (NPZ)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/92ba7cad491eaceee1fc6d716437188b106774ba/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/fit.py">Fit the spectra (Python)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/results.json">Free-bias results (JSON)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/paired-errors.csv">Paired errors (CSV)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/profile.py">Fit the free-bias model (Python)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/cc5d101116d5bc8edf63482410c4ff02130be0d6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/bias-profile/bias-recovery.svg">Open the free-bias comparison chart</a></li>
+                  </ul>
                 </figcaption>
               </figure>
             )}
@@ -249,6 +272,22 @@ export default async function ResearchPage() {
                   </table>
                   <p>The printed simplification changes the frequency pair when the field axes rotate. Retaining the mixed term from Eq. 63 restores rotation covariance. This classical algebra check is open for specialist review. The quantum bounce and its initial state remain separate questions.</p>
                   <p><a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/README.md">Read the field-rotation derivation</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/check.py">Check the algebra</a></p>
+                  <h5>How does the nearby homogeneous background respond?</h5>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
+                    <caption>Final transverse field at 1,000 Planck times after the fiducial FPV bounce. The input scale, total bounce density and rolling branch are fixed.</caption>
+                    <thead><tr><th scope="col">Initial quantity varied</th><th scope="col">Final transverse response</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Quasi-dust field</th><td>0.999999984 (dimensionless)</td></tr>
+                      <tr><th scope="row">Proper-time field velocity</th><td>1.67287142 Planck times</td></tr>
+                    </tbody>
+                  </table>
+
+                  <p>The projection removes perturbations parallel to the final background velocity. Differencing full nonlinear patches checked the tangent calculation to a normalized discrepancy of 9.57 × 10⁻⁷. Both implementations used the published potentials.</p>
+                  <p>This is a derivative of neighboring homogeneous solutions over early expansion. A finite-wavelength, gauge-constrained perturbation also requires longitudinal and metric data. The comparison does not determine that mode or its quantum initial state.</p>
+                  <ul>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/5182e9f1b9132b6049b3b159b8ee919d595a6f72/research/stewards_validation/curvaton/fpv-fiducial-jacobi/result.json">Homogeneous derivatives (JSON)</a></li>
+                    <li><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/5182e9f1b9132b6049b3b159b8ee919d595a6f72/research/stewards_validation/curvaton/fpv-fiducial-jacobi/check.py">Two numerical checks (Python)</a></li>
+                  </ul>
                 </figcaption>
               </figure>
             )}
