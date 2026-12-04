@@ -1,0 +1,46 @@
+{
+  "conventions": "one canonical dominant field; reduced M; phi(0)=0",
+  "smooth_history_commit": "6aa5542ed4f497353be82b5ec572a9036a538202",
+  "cases": [
+    {
+      "width_y": 0.5,
+      "matched_rho_c_over_mPlanck4": 0.38976552654754987,
+      "max_scaled_KG_residual_across_ramps": 5.307822712665969e-12,
+      "Vphiphi_bounce_in_rhoc_over_M2": -5.828814733886523,
+      "independent_finite_difference": -5.828814739636257,
+      "sqrt_abs_Vphiphi_over_mPlanck": 7.556344820837124
+    },
+    {
+      "width_y": 0.2,
+      "matched_rho_c_over_mPlanck4": 0.3320729225391625,
+      "max_scaled_KG_residual_across_ramps": 2.993428114734399e-11,
+      "Vphiphi_bounce_in_rhoc_over_M2": -41.33484985790787,
+      "independent_finite_difference": -41.33484990091982,
+      "sqrt_abs_Vphiphi_over_mPlanck": 18.57354679263051
+    },
+    {
+      "width_y": 0.05,
+      "matched_rho_c_over_mPlanck4": 0.3073113137621247,
+      "max_scaled_KG_residual_across_ramps": 2.312898385282131e-10,
+      "Vphiphi_bounce_in_rhoc_over_M2": -675.371191358289,
+      "independent_finite_difference": -675.371192061791,
+      "sqrt_abs_Vphiphi_over_mPlanck": 72.2238225188685
+    },
+    {
+      "width_y": 0.01,
+      "matched_rho_c_over_mPlanck4": 0.3011207721976626,
+      "max_scaled_KG_residual_across_ramps": 5.527530476339041e-09,
+      "Vphiphi_bounce_in_rhoc_over_M2": -16906.701533768046,
+      "independent_finite_difference": -16906.701550967184,
+      "sqrt_abs_Vphiphi_over_mPlanck": 357.700650942817
+    },
+    {
+      "width_y": 0.001,
+      "matched_rho_c_over_mPlanck4": 0.2997508246510153,
+      "max_scaled_KG_residual_across_ramps": 7.82837247018374e-07,
+      "Vphiphi_bounce_in_rhoc_over_M2": -1690762.6430947743,
+      "independent_finite_difference": -1690762.6455726447,
+      "sqrt_abs_Vphiphi_over_mPlanck": 3568.9580641605107
+    }
+  ]
+}
