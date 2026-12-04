@@ -1,0 +1,12 @@
+{
+  "k_pivot_per_Mpc": 0.05,
+  "A_s": 2.0989031673191437e-09,
+  "r_BK18_95_upper": 0.036,
+  "N_s": 20.42481154650999,
+  "scalar_matched_density_unreduced": 3.8232949632005946e-13,
+  "r_at_unit_gains": 0.01917669984742959,
+  "density_times_tensor_gain_squared_max_unreduced": 7.177388172640673e-13,
+  "example_density_unreduced": 0.41,
+  "max_abs_tensor_gain_at_example": 1.3230957943897606e-06,
+  "max_tensor_to_scalar_gain_single_source": 1.3701380113685684
+}
