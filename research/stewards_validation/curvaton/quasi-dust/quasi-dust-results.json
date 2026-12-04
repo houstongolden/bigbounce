@@ -1,0 +1,72 @@
+{
+  "ns": 0.9649,
+  "w": -0.002899556392654459,
+  "w_68_from_tilt": [
+    -0.0032431361869630876,
+    -0.0025552606117740487
+  ],
+  "p": 0.668605325512419,
+  "nu": 1.51755,
+  "J": 3.128996698240078,
+  "C": 0.1649281368550215,
+  "dust_coefficient": 0.1666666666666667,
+  "tilt": -0.03509999999999991,
+  "r_undamped": 0.019176702751442797,
+  "densities": [
+    {
+      "kappa": 0.01,
+      "scalar_match_rho_unreduced": 3.34093010204582e-13,
+      "tensor_upper_rho_unreduced": 6.271854198949843e-13
+    },
+    {
+      "kappa": 0.0001,
+      "scalar_match_rho_unreduced": 2.842283471480029e-13,
+      "tensor_upper_rho_unreduced": 5.335755906503929e-13
+    },
+    {
+      "kappa": 1e-08,
+      "scalar_match_rho_unreduced": 2.0571567712459519e-13,
+      "tensor_upper_rho_unreduced": 3.861854914515082e-13
+    },
+    {
+      "kappa": 1e-20,
+      "scalar_match_rho_unreduced": 7.799511262892118e-14,
+      "tensor_upper_rho_unreduced": 1.4641850014752458e-13
+    }
+  ],
+  "finite_modes": [
+    {
+      "kappa": 0.003,
+      "initial": -10000000.0,
+      "final": 1000,
+      "rms": 0.18243436929261966,
+      "rms_over_same_time_asymptote": 0.9992357532653817,
+      "wronskian_error": 1.6833201499366623e-12
+    },
+    {
+      "kappa": 0.001,
+      "initial": -10000000.0,
+      "final": 1000,
+      "rms": 0.18611238884842754,
+      "rms_over_same_time_asymptote": 0.9999150633455419,
+      "wronskian_error": 1.4241274826076733e-11
+    },
+    {
+      "kappa": 0.0003,
+      "initial": -10000000.0,
+      "final": 1000,
+      "rms": 0.19010142600047944,
+      "rms_over_same_time_asymptote": 0.9999923554817697,
+      "wronskian_error": 6.786349260323732e-12
+    }
+  ],
+  "initial_time_and_tolerance_check": {
+    "kappa": 0.0003,
+    "initial": -100000000.0,
+    "final": 1000,
+    "rms": 0.1901014259998873,
+    "rms_over_same_time_asymptote": 0.9999923554786548,
+    "wronskian_error": 9.496736730341127e-12
+  },
+  "finite_k_power_slope": -0.03522840109685575
+}
