@@ -201,6 +201,16 @@ export default async function ResearchPage() {
                   <p>At the published notebook’s pivot, two equal-phase field inputs give dimensionless curvature power of 2.116692 × 10⁻⁹. Independent equal-variance inputs give 1.382182 × 10⁻⁹, 34.70% lower. Interference between coherent inputs accounts for the difference.</p>
                   <p>Both calculations use the same two-field background and finite-time initialization, with the readout at +10¹² Planck times. This tests one pivot and one model. It does not establish a change in the measured sky spectrum.</p>
                   <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/powers.csv">Figure data (CSV)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/result.json">Numerical receipt</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a63c521adccff7a0c4adfcf835c4cbbf048853c4/research/stewards_validation/curvaton/fpv-independent/check.py">Analysis code</a>{" · "}<a href="https://doi.org/10.1088/1361-6382/ae3423">Read the journal article</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/tree/9b4a8f0bbb5cd03c47024e6a3d0afffb846dc96f/research/stewards_validation/curvaton/fpv-reproduction">Inspect the first numerical implementation</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/7351c7e4dae9cb8fb95ffe90985c85d3e47d747b/research/stewards_validation/curvaton/fpv-note/note.pdf">Read the research note (PDF)</a></p>
+                  <p>At the same pivot and on the same background, changing only the mixed mass coefficient reverses the sign of interference. The published equations use −9. The midpoint and −18 test sensitivity. Matching a classical coefficient at −18 does not establish a replacement quantum theory.</p>
+                  <div style={{ overflowX: "auto", maxWidth: "100%" }}><table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}><caption>Final curvature power in units of 10⁻⁹. Interference is coherent power minus independent power.</caption>
+                    <thead><tr><th scope="col">Mixed term</th><th scope="col">Coherent</th><th scope="col">Independent</th><th scope="col">Interference</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">-9</th><td>2.1167</td><td>1.3822</td><td>+0.7345</td></tr>
+                      <tr><th scope="row">-13.5</th><td>3.1997</td><td>2.6545</td><td>+0.5452</td></tr>
+                      <tr><th scope="row">-18</th><td>4.5333</td><td>5.1791</td><td>-0.6458</td></tr>
+                    </tbody>
+                  </table></div>
+                  <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/1c40795c888579397afd89e21d94a019f2d50af6/research/stewards_validation/curvaton/fpv-turnaround-note/addendum.pdf">Turnaround addendum (PDF)</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/368ca2c0795546f3d0e78947c0f33d5d09ff5772/research/stewards_validation/curvaton/fpv-mixed-sensitivity/results.json">Sensitivity data (JSON)</a></p>
                 </figcaption>
               </figure>
             )}
