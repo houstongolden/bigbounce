@@ -36,3 +36,5 @@ For each observed cap and latitude subset we recomputed the reference spectrum, 
 [Checksums and round-trip results](windows-portable.json) · [Window construction and open integral-constraint tests](window-protocol.md) · [Rerun commands](building.md)
 
 The single random index and the chosen mesh and transform grid are development settings. Check random density and resolution, calibrate the effect of estimating the survey selection function, and estimate covariance from independent paired realizations before a parameter fit.
+
+[Measured mock fits, six matched and parent-cap matrices, and a catalog-weight injection](matched-mock.md) test which estimator choices move the latitude contrast. The one-realization fits have no covariance-calibrated significance.

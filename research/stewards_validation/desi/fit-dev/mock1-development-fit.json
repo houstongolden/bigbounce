@@ -1,0 +1,162 @@
+{
+  "scope": "Single measured development realization; no observed latitude fit or significance.",
+  "spectra_sha256": "74b738a5af7d35d1af1894e1cb04f77c00639d02652d72119db009cb455e0d1e",
+  "noise": "catalog estimator auto shotnoise removed; no residual shot term",
+  "covariance": "none; equal absolute power residual weights across caps, bins and multipoles",
+  "integral_constraints": "no calibrated global, radial or angular correction",
+  "parameters": "common b and fNL for both caps within each latitude fit; p=1.6 and fixed growth at z=1.491",
+  "results": [
+    {
+      "latitude": "low",
+      "window": "low",
+      "excluded_low_bins": 0,
+      "bandpowers": 36,
+      "matrices": {
+        "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+        "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33"
+      },
+      "b": 2.2404847414882108,
+      "fnl": -64.86634537970929,
+      "rms_power_residual": 15218.262598228064,
+      "independent_profile": {
+        "b": 2.240484725120579,
+        "fnl": -64.8663498155383,
+        "rms_power_residual": 15218.262598228066,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "low",
+      "window": "low",
+      "excluded_low_bins": 1,
+      "bandpowers": 32,
+      "matrices": {
+        "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+        "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33"
+      },
+      "b": 2.391811046001739,
+      "fnl": -105.1545717080722,
+      "rms_power_residual": 12714.814107456616,
+      "independent_profile": {
+        "b": 2.391811050221676,
+        "fnl": -105.15456779832196,
+        "rms_power_residual": 12714.814107456616,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "low",
+      "window": "full",
+      "excluded_low_bins": 0,
+      "bandpowers": 36,
+      "matrices": {
+        "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+        "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
+      },
+      "b": 2.1688215252933944,
+      "fnl": -42.909071667359214,
+      "rms_power_residual": 15738.775154115687,
+      "independent_profile": {
+        "b": 2.168821538095835,
+        "fnl": -42.90906145218554,
+        "rms_power_residual": 15738.775154115689,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "low",
+      "window": "full",
+      "excluded_low_bins": 1,
+      "bandpowers": 32,
+      "matrices": {
+        "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+        "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
+      },
+      "b": 2.568501393488664,
+      "fnl": -175.97941821726306,
+      "rms_power_residual": 12415.992256221789,
+      "independent_profile": {
+        "b": 2.568501380057904,
+        "fnl": -175.9794235163125,
+        "rms_power_residual": 12415.992256221794,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "high",
+      "window": "high",
+      "excluded_low_bins": 0,
+      "bandpowers": 36,
+      "matrices": {
+        "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+        "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+      },
+      "b": 2.474526532136324,
+      "fnl": -51.68146211192185,
+      "rms_power_residual": 10542.539519354981,
+      "independent_profile": {
+        "b": 2.474526531794116,
+        "fnl": -51.68146052994214,
+        "rms_power_residual": 10542.53951935498,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "high",
+      "window": "high",
+      "excluded_low_bins": 1,
+      "bandpowers": 32,
+      "matrices": {
+        "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+        "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+      },
+      "b": 2.4362271044986326,
+      "fnl": -35.55090489757308,
+      "rms_power_residual": 8955.692474085901,
+      "independent_profile": {
+        "b": 2.4362271121836594,
+        "fnl": -35.55090716428325,
+        "rms_power_residual": 8955.6924740859,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "high",
+      "window": "full",
+      "excluded_low_bins": 0,
+      "bandpowers": 36,
+      "matrices": {
+        "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+        "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
+      },
+      "b": 2.494516513002816,
+      "fnl": -58.29492338160318,
+      "rms_power_residual": 10316.79440078721,
+      "independent_profile": {
+        "b": 2.4945165109546568,
+        "fnl": -58.29492248536945,
+        "rms_power_residual": 10316.794400787208,
+        "interior_basins": 1
+      }
+    },
+    {
+      "latitude": "high",
+      "window": "full",
+      "excluded_low_bins": 1,
+      "bandpowers": 32,
+      "matrices": {
+        "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+        "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53"
+      },
+      "b": 2.445753066490711,
+      "fnl": -38.43193659842278,
+      "rms_power_residual": 8942.778617507962,
+      "independent_profile": {
+        "b": 2.4457530607512323,
+        "fnl": -38.4319346201222,
+        "rms_power_residual": 8942.778617507962,
+        "interior_basins": 1
+      }
+    }
+  ]
+}

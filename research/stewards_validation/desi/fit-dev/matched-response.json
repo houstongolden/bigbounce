@@ -1,0 +1,1008 @@
+{
+  "scope": "Noiseless template-space development test; FKP catalog injection is separate.",
+  "direct_angular_projection_max_abs_errors": {
+    "window-mock1-NGC-low": 1.3096723705530167e-10,
+    "window-mock1-NGC-high": 1.4915713109076023e-10,
+    "window-mock1-NGC-full": 1.4551915228366852e-10,
+    "window-mock1-SGC-low": 1.2369127944111824e-10,
+    "window-mock1-SGC-high": 1.2005330063402653e-10,
+    "window-mock1-SGC-full": 1.418811734765768e-10,
+    "window-observed-NGC-low": 1.6007106751203537e-10,
+    "window-observed-NGC-high": 1.382431946694851e-10,
+    "window-observed-SGC-low": 9.094947017729282e-11,
+    "window-observed-SGC-high": 1.964508555829525e-10
+  },
+  "input_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-NGC-full": "b78415c41c8f3831a087f8dfbfe24bc16658204c2c07fb961f72e25fed41ffd7",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158",
+    "window-mock1-SGC-full": "c9a5f49ca1685dcd9c184611b015590ab46e0db3a8143699b8499ad2be07dc53",
+    "window-observed-NGC-low": "9a49aee1bb2cf3ac4e1d5d80b6b4a88d5b58a98b9ff8ad5ef49f95885460fde3",
+    "window-observed-NGC-high": "ab9a9cc67febb71729cc1ce685b1772a6b4a0524a4bdfc870d22dff17addeda8",
+    "window-observed-SGC-low": "70d4036a2fa7a2faba3a9a539164774c98123902bc7c1d5afdfecb12bb7f5a7f",
+    "window-observed-SGC-high": "2350a0221738b15a57cca25a55475fcf372bc67b8da1e21e0d4a69cfa9af7447"
+  },
+  "camb_transfer_sha256": "dc8b88d202824df24d069a7fe51a63e14e205778bb6e0c653da58a84dffa3053",
+  "camb_version": "2.0.5",
+  "z": 1.491,
+  "p": 1.6,
+  "b": 2.241604197,
+  "D_sigma8": 0.49775011977235556,
+  "f_fsigma8_over_sigma8": 0.9323461556874562,
+  "k": [
+    0.0031595919060049497,
+    0.0050829258826471085,
+    0.007090285099937929,
+    0.009080941777185991,
+    0.011055702375346085,
+    0.013052952572238865,
+    0.015054090139709953,
+    0.01704099463240985,
+    0.019028303164540586
+  ],
+  "loss": "equal weight per retained P0 and P2 bin in power units",
+  "results": [
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -9.999999999999998,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.1983628143896645,
+      "fnl": -5.466326685103478,
+      "rms_power_residual": 302.43795674839606
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.201481507263233,
+      "fnl": -6.697861256881392,
+      "rms_power_residual": 241.67525984407462
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2398303615613817,
+      "fnl": -10.083159031297747,
+      "rms_power_residual": 4.7577327088293675
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -9.999999999999993,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2018182961925996,
+      "fnl": -7.143360565465798,
+      "rms_power_residual": 293.5435312111062
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.2036426989839315,
+      "fnl": -7.780862372381901,
+      "rms_power_residual": 240.36602488128045
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2397705613875853,
+      "fnl": -10.051694768185271,
+      "rms_power_residual": 4.170345312110022
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -6.445326922653465e-15,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.201970149228131,
+      "fnl": 3.141900810190056,
+      "rms_power_residual": 314.2397382118471
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.203771535279559,
+      "fnl": 2.4854483752322256,
+      "rms_power_residual": 247.88172490526136
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2398138148313698,
+      "fnl": -0.050536547771098096,
+      "rms_power_residual": 4.521002728156053
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2024957539049863,
+      "fnl": 2.8436829320723738,
+      "rms_power_residual": 309.9402788932691
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.203985712201307,
+      "fnl": 2.3786123603460365,
+      "rms_power_residual": 250.25234144593713
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.239783477376816,
+      "fnl": -0.0372589731429375,
+      "rms_power_residual": 3.9828633242727176
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 10.000000000000007,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.204012011822763,
+      "fnl": 12.564377349015723,
+      "rms_power_residual": 379.80490838454375
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.2045540903036516,
+      "fnl": 12.41545853703606,
+      "rms_power_residual": 275.45596438321627
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2398141929652957,
+      "fnl": 9.96843551584058,
+      "rms_power_residual": 3.4148642176159636
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 9.999999999999993,
+      "rms_power_residual": 1.2862197421537486e-12
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.20297690617326,
+      "fnl": 12.937285069284952,
+      "rms_power_residual": 335.8808638399286
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.204206849149909,
+      "fnl": 12.606577165436647,
+      "rms_power_residual": 265.27356772824965
+    },
+    {
+      "cap": "NGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2397859302504783,
+      "fnl": 9.981098235795464,
+      "rms_power_residual": 3.590759149333994
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -9.999999999999988,
+      "rms_power_residual": 1.3600249110312355e-12
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.238193512869002,
+      "fnl": -8.661697577033069,
+      "rms_power_residual": 70.58364523406472
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.2817459777858207,
+      "fnl": -13.133305632183609,
+      "rms_power_residual": 252.6003809714723
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2471426680508584,
+      "fnl": -10.052350124541592,
+      "rms_power_residual": 26.76923098046164
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -9.999999999999993,
+      "rms_power_residual": 1.2862197421537486e-12
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2394095692483593,
+      "fnl": -9.222984422733438,
+      "rms_power_residual": 53.38153947255853
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.2804221198489603,
+      "fnl": -12.2747461729077,
+      "rms_power_residual": 240.77440711233126
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2471478649089343,
+      "fnl": -10.049122992768392,
+      "rms_power_residual": 27.707270269941418
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.2391956427607758,
+      "fnl": 0.8616583141952702,
+      "rms_power_residual": 65.99043359316407
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.280655249293771,
+      "fnl": -2.6465184696705757,
+      "rms_power_residual": 246.0578622504954
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2471161066826837,
+      "fnl": -0.10084670526718688,
+      "rms_power_residual": 26.513650854124858
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2396056755884657,
+      "fnl": 0.666962916300618,
+      "rms_power_residual": 59.81376299470566
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.280314129474687,
+      "fnl": -2.4979257044062897,
+      "rms_power_residual": 249.7004518563867
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2471745586593483,
+      "fnl": -0.12549867332585077,
+      "rms_power_residual": 27.40237422248343
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 10.000000000000002,
+      "rms_power_residual": 8.57479828102499e-13
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.2400828875013272,
+      "fnl": 10.478347375302366,
+      "rms_power_residual": 106.3593610400418
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.2796954337875097,
+      "fnl": 7.540037715021986,
+      "rms_power_residual": 271.0760570812521
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2471241133903415,
+      "fnl": 9.83177651444407,
+      "rms_power_residual": 25.391811758016267
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 10.000000000000025,
+      "rms_power_residual": 3.0164526745969846e-12
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2397165857181585,
+      "fnl": 10.599999264700214,
+      "rms_power_residual": 71.75388660558724
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.280279060518973,
+      "fnl": 7.231347706147875,
+      "rms_power_residual": 264.09456283020717
+    },
+    {
+      "cap": "NGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2471846991762314,
+      "fnl": 9.804766045661427,
+      "rms_power_residual": 26.68103627084931
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.2416041970000005,
+      "fnl": -10.000000000000117,
+      "rms_power_residual": 3.5950934718225418e-12
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.154294177292352,
+      "fnl": 2.3769189092097855,
+      "rms_power_residual": 732.5140865409886
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.1536410362713374,
+      "fnl": 2.863315589894067,
+      "rms_power_residual": 749.0828524273413
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.239264004151049,
+      "fnl": -9.843071970229447,
+      "rms_power_residual": 10.279015335034831
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -10.000000000000023,
+      "rms_power_residual": 1.7166336045353887e-12
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.160691361935258,
+      "fnl": -1.192710673213182,
+      "rms_power_residual": 700.114354677384
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.160580988304639,
+      "fnl": -0.89969346238836,
+      "rms_power_residual": 718.4878779594719
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.239206514166632,
+      "fnl": -9.820980052087572,
+      "rms_power_residual": 10.49102960485665
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.163157862306299,
+      "fnl": 8.486855659452953,
+      "rms_power_residual": 778.7005659343644
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.162353158080952,
+      "fnl": 8.969893360293652,
+      "rms_power_residual": 789.7041064719139
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.239313343033365,
+      "fnl": 0.14985128448069093,
+      "rms_power_residual": 9.837863016404643
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.163655757030862,
+      "fnl": 7.8003526262496194,
+      "rms_power_residual": 746.5045330061812
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.163687219740913,
+      "fnl": 8.00671818479557,
+      "rms_power_residual": 765.1373646366155
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.239205063402321,
+      "fnl": 0.20367367208456796,
+      "rms_power_residual": 10.199720000423458
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 9.999999999999995,
+      "rms_power_residual": 1.5005896991793732e-12
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.1712633337909355,
+      "fnl": 15.310926125411878,
+      "rms_power_residual": 930.7701788422806
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.1699138121680734,
+      "fnl": 15.897987531709662,
+      "rms_power_residual": 925.7889610607283
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.239405176241815,
+      "fnl": 10.133071379001787,
+      "rms_power_residual": 9.842596504320571
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 9.999999999999988,
+      "rms_power_residual": 1.5752910326854155e-12
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.1661744801761285,
+      "fnl": 17.096292250185524,
+      "rms_power_residual": 827.8555836536556
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.1663280476579896,
+      "fnl": 17.224294015417918,
+      "rms_power_residual": 846.9203895535519
+    },
+    {
+      "cap": "SGC",
+      "side": "low",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2392330854961133,
+      "fnl": 10.21680554616589,
+      "rms_power_residual": 9.995303031627197
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -10.000000000000004,
+      "rms_power_residual": 8.57479828102499e-13
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.241767068200466,
+      "fnl": -10.328364321923402,
+      "rms_power_residual": 18.88717571597858
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.311705010730113,
+      "fnl": -16.594132476758016,
+      "rms_power_residual": 913.7113222112714
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2452246247101204,
+      "fnl": -9.74124228408671,
+      "rms_power_residual": 2.7446859523014884
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": -10.00000000000001,
+      "rms_power_residual": 1.8189894035458565e-12
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.241763942349025,
+      "fnl": -10.328255325539041,
+      "rms_power_residual": 19.7537665979845
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.325326943932633,
+      "fnl": -18.967862686022738,
+      "rms_power_residual": 718.6053446889056
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": -10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.245188507868639,
+      "fnl": -9.724772240172056,
+      "rms_power_residual": 2.805630593570415
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.2416968954877072,
+      "fnl": -0.28265898349414076,
+      "rms_power_residual": 19.291801141837936
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.3280755966393314,
+      "fnl": -11.121410966466973,
+      "rms_power_residual": 773.274488265326
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.2453521016856377,
+      "fnl": 0.15063902944514238,
+      "rms_power_residual": 3.3294353776964583
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 0.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2416585054283154,
+      "fnl": -0.2613465493893916,
+      "rms_power_residual": 19.294231142566932
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.3306368172433674,
+      "fnl": -11.0307231278261,
+      "rms_power_residual": 727.1451297633367
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 0.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.245225126029325,
+      "fnl": 0.20693115582478955,
+      "rms_power_residual": 2.795240532675214
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 9.999999999999998,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "full_cap",
+      "b": 2.24142697711168,
+      "fnl": 9.88529651234501,
+      "rms_power_residual": 27.462183482009863
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "opposite_latitude",
+      "b": 2.3312411043847807,
+      "fnl": -1.0773858083633157,
+      "rms_power_residual": 811.5271197273236
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 0,
+      "window": "observed_same_latitude",
+      "b": 2.245428555267866,
+      "fnl": 10.065208355793613,
+      "rms_power_residual": 4.0466611531523204
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "matched",
+      "b": 2.241604197,
+      "fnl": 10.0,
+      "rms_power_residual": 0.0
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "full_cap",
+      "b": 2.2415637443423915,
+      "fnl": 9.800134009386491,
+      "rms_power_residual": 19.57029088990453
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "opposite_latitude",
+      "b": 2.3343464119587667,
+      "fnl": -2.6296955580873425,
+      "rms_power_residual": 777.7540307253744
+    },
+    {
+      "cap": "SGC",
+      "side": "high",
+      "input_fnl": 10.0,
+      "excluded_low_bins": 1,
+      "window": "observed_same_latitude",
+      "b": 2.2452617420001078,
+      "fnl": 10.13749421839281,
+      "rms_power_residual": 2.825795135904991
+    }
+  ]
+}
