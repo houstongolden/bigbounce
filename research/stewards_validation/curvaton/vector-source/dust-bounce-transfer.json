@@ -1,0 +1,48 @@
+{
+  "final_t_over_tb": 1000.0,
+  "zero_mode_integral": 3.141592653589793,
+  "final_to_plateau_k0_ratio": 0.9996816902199194,
+  "finite_k": [
+    {
+      "k_tb_over_ab": 0.03,
+      "finite_time_to_k0_rms_ratio": 0.9239164294789317,
+      "earlier_start_relative_amplitude": 1.0524026095026784e-11,
+      "tighter_relative_amplitude": 1.1399325927641257e-11,
+      "wronskian_ratio": 1.0000000000029734
+    },
+    {
+      "k_tb_over_ab": 0.01,
+      "finite_time_to_k0_rms_ratio": 0.9913398703292874,
+      "earlier_start_relative_amplitude": 8.01758659463303e-12,
+      "tighter_relative_amplitude": 7.019607117797477e-12,
+      "wronskian_ratio": 1.0000000000087015
+    },
+    {
+      "k_tb_over_ab": 0.003,
+      "finite_time_to_k0_rms_ratio": 0.9992184467777258,
+      "earlier_start_relative_amplitude": 1.4062084829902233e-12,
+      "tighter_relative_amplitude": 1.8549606295437115e-12,
+      "wronskian_ratio": 1.000000000002094
+    },
+    {
+      "k_tb_over_ab": 0.001,
+      "finite_time_to_k0_rms_ratio": 0.999913139791307,
+      "earlier_start_relative_amplitude": 7.023492898383665e-12,
+      "tighter_relative_amplitude": 1.1050049764094183e-11,
+      "wronskian_ratio": 0.9999999999776623
+    },
+    {
+      "k_tb_over_ab": 0.0003,
+      "finite_time_to_k0_rms_ratio": 0.9999921823549591,
+      "earlier_start_relative_amplitude": 1.5558665467096944e-12,
+      "tighter_relative_amplitude": 1.2449152819726805e-11,
+      "wronskian_ratio": 0.9999999999865304
+    }
+  ],
+  "required_tb_reduced_planck": 74303.72840295912,
+  "required_rho_c_reduced_planck4": 2.4150021629099114e-10,
+  "required_rho_c_unreduced_planck4": 3.8232949632005946e-13,
+  "example_rho_c_unreduced_planck4": 0.41,
+  "required_post_plateau_gain_at_example": 9.656660740826985e-07,
+  "example_field_rms_in_reduced_planck": 2.322796534193682
+}
