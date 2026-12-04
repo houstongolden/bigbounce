@@ -1,0 +1,149 @@
+{
+  "astropy": "8.0.3",
+  "numpy": "2.5.5",
+  "redshift": "0.8 < Z < zmax",
+  "high": "abs(ICRS to Galactic latitude) > 40 degrees",
+  "summed_weight": "WEIGHT * WEIGHT_FKP, float64",
+  "files": {
+    "QSO_ffa_NGC_0_clustering.ran.fits": {
+      "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_0_clustering.ran.fits",
+      "size_bytes": 1312214400,
+      "sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969",
+      "schema": {
+        "RA": "D",
+        "DEC": "D",
+        "Z": "D",
+        "WEIGHT": "D",
+        "WEIGHT_FKP": "D"
+      },
+      "total_rows": 11612435,
+      "splits": {
+        "2.1": {
+          "low": {
+            "n": 4476740,
+            "sum_weight_fkp": 3972418.891887886
+          },
+          "high": {
+            "n": 7135695,
+            "sum_weight_fkp": 6409647.067425418
+          }
+        },
+        "3.1": {
+          "low": {
+            "n": 4476740,
+            "sum_weight_fkp": 3972418.891887886
+          },
+          "high": {
+            "n": 7135695,
+            "sum_weight_fkp": 6409647.067425418
+          }
+        }
+      }
+    },
+    "QSO_ffa_NGC_clustering.dat.fits": {
+      "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_clustering.dat.fits",
+      "size_bytes": 232058880,
+      "sha256": "8a0f3edba4a3f0f946217448b32fcd464ea9b177ac29c8d87bf510a53598d4c6",
+      "schema": {
+        "RA": "E",
+        "DEC": "E",
+        "Z": "E",
+        "WEIGHT": "D",
+        "WEIGHT_FKP": "D"
+      },
+      "total_rows": 557803,
+      "splits": {
+        "2.1": {
+          "low": {
+            "n": 213174,
+            "sum_weight_fkp": 182260.7098049039
+          },
+          "high": {
+            "n": 344629,
+            "sum_weight_fkp": 294053.3569921325
+          }
+        },
+        "3.1": {
+          "low": {
+            "n": 213174,
+            "sum_weight_fkp": 182260.7098049039
+          },
+          "high": {
+            "n": 344629,
+            "sum_weight_fkp": 294053.3569921325
+          }
+        }
+      }
+    },
+    "QSO_ffa_SGC_0_clustering.ran.fits": {
+      "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_SGC_0_clustering.ran.fits",
+      "size_bytes": 736076160,
+      "sha256": "5a92ee67e3f359a71ee2d2f22e21872b2f00556a4fb5fec7d1d95434b90d8a9b",
+      "schema": {
+        "RA": "D",
+        "DEC": "D",
+        "Z": "D",
+        "WEIGHT": "D",
+        "WEIGHT_FKP": "D"
+      },
+      "total_rows": 6513850,
+      "splits": {
+        "2.1": {
+          "low": {
+            "n": 2008407,
+            "sum_weight_fkp": 1721030.9668067403
+          },
+          "high": {
+            "n": 4505443,
+            "sum_weight_fkp": 3865369.993878648
+          }
+        },
+        "3.1": {
+          "low": {
+            "n": 2008407,
+            "sum_weight_fkp": 1721030.9668067403
+          },
+          "high": {
+            "n": 4505443,
+            "sum_weight_fkp": 3865369.993878648
+          }
+        }
+      }
+    },
+    "QSO_ffa_SGC_clustering.dat.fits": {
+      "url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_SGC_clustering.dat.fits",
+      "size_bytes": 124470720,
+      "sha256": "8685ea30f9ed3f5e77ef7d437c1545a049db3c2a845e286be585547745a18d8a",
+      "schema": {
+        "RA": "E",
+        "DEC": "E",
+        "Z": "E",
+        "WEIGHT": "D",
+        "WEIGHT_FKP": "D"
+      },
+      "total_rows": 299175,
+      "splits": {
+        "2.1": {
+          "low": {
+            "n": 92404,
+            "sum_weight_fkp": 79562.10727852341
+          },
+          "high": {
+            "n": 206771,
+            "sum_weight_fkp": 177872.0539285802
+          }
+        },
+        "3.1": {
+          "low": {
+            "n": 92404,
+            "sum_weight_fkp": 79562.10727852341
+          },
+          "high": {
+            "n": 206771,
+            "sum_weight_fkp": 177872.0539285802
+          }
+        }
+      }
+    }
+  }
+}

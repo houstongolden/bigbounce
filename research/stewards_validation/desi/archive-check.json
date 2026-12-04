@@ -1,0 +1,43 @@
+{
+  "estimator_redshift_cut": [
+    0.8,
+    3.1
+  ],
+  "official_product_filename_redshift_ranges": [
+    "0.8-2.1"
+  ],
+  "subsets": {
+    "high": {
+      "paired_fine_bins": 57,
+      "max_paired_k_on_north_grid": 0.05950052451775053,
+      "max_abs_cap_k_offset": 2.3293182281804853e-05,
+      "fit_vector_length": 36,
+      "nominal_dof_after_two_parameters": 34,
+      "north_raw_count_weight": 0.6219906445845148,
+      "unweighted_data_random_ratios_NGC_SGC": [
+        0.01734537226916946,
+        0.01672905665065354
+      ],
+      "has_weighted_totals": false
+    },
+    "low": {
+      "paired_fine_bins": 46,
+      "max_paired_k_on_north_grid": 0.048503765996880895,
+      "max_abs_cap_k_offset": 1.02147654872679e-05,
+      "fit_vector_length": 30,
+      "nominal_dof_after_two_parameters": 28,
+      "north_raw_count_weight": 0.6978297844700041,
+      "unweighted_data_random_ratios_NGC_SGC": [
+        0.01664512018906195,
+        0.01604735966737029
+      ],
+      "has_weighted_totals": false
+    }
+  },
+  "delta_fnl": -41.549827701142476,
+  "illustrative_signed_delta_over_sigma_by_assumed_correlation": {
+    "-0.5": -1.4572746398040182,
+    "0": -1.7832898915626427,
+    "0.5": -2.5156217881759013
+  }
+}
