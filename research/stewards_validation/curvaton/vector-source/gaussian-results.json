@@ -1,0 +1,62 @@
+{
+  "rms": 0.02,
+  "correlation_length": 3.0,
+  "scale_factor": 0.7,
+  "trace_power": [
+    {
+      "kL": 0.05,
+      "analytic": 3.4336612085527395e-10,
+      "quadrature": 3.433661208552757e-10,
+      "relative_error": 5.10702591327572e-15,
+      "coarse_relative_error": -7.882583474838611e-15
+    },
+    {
+      "kL": 0.5,
+      "analytic": 3.227642839097107e-08,
+      "quadrature": 3.2276428390971226e-08,
+      "relative_error": 4.884981308350689e-15,
+      "coarse_relative_error": -7.771561172376096e-15
+    },
+    {
+      "kL": 2.0,
+      "analytic": 2.0223409547096078e-07,
+      "quadrature": 2.0223409547096166e-07,
+      "relative_error": 4.218847493575595e-15,
+      "coarse_relative_error": -6.661338147750939e-15
+    },
+    {
+      "kL": 3.1622776601683795,
+      "analytic": 1.128113152747708e-07,
+      "quadrature": 1.1281131527477108e-07,
+      "relative_error": 2.4424906541753444e-15,
+      "coarse_relative_error": -5.88418203051333e-15
+    },
+    {
+      "kL": 5.0,
+      "analytic": 6.632669605785447e-09,
+      "quadrature": 6.632669605785435e-09,
+      "relative_error": -1.887379141862766e-15,
+      "coarse_relative_error": -4.884981308350689e-15
+    },
+    {
+      "kL": 8.0,
+      "analytic": 9.898220654264748e-13,
+      "quadrature": 9.898220654264688e-13,
+      "relative_error": -6.106226635438361e-15,
+      "coarse_relative_error": -2.142730437526552e-14
+    }
+  ],
+  "zero_limit": 0.0,
+  "total_source_variance": 5.484683165279215e-09,
+  "scalar_only": {
+    "linear_power_over_leading_limit": 1.0000869696976435,
+    "exact_finite_k_over_leading": 1.0001,
+    "x_initial": 200.0,
+    "x_final": 0.01,
+    "adopted_As": 2.1e-09,
+    "adopted_g": 10000.0,
+    "adopted_C": 0.031,
+    "published_scaling_at_cs_0002": 0.8544375000000001,
+    "published_vector_to_scalar_at_cs_1": 0.001884838051460113
+  }
+}
