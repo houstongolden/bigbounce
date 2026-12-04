@@ -1,0 +1,185 @@
+{
+  "protocol_commit": "90082eaa4c73f5ef57e625eeb8ae50fd3b844368",
+  "seed": 104729,
+  "trials_per_injection": 384,
+  "elapsed_seconds": 24.118415292003192,
+  "failed_trials": 0,
+  "retried_optimizer_starts": 10,
+  "operator_sha256": "766e509a26aa4a9bb251f731f8953fa2993790ec9eb65ea1d260a359586316b3",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "summary": [
+    {
+      "contrast": 0,
+      "metric": "known",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 274,
+          "denominator": 384,
+          "fraction": 0.7135416666666666,
+          "wilson95": [
+            0.6663822118275701,
+            0.7564709831317137
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 375,
+          "denominator": 384,
+          "fraction": 0.9765625,
+          "wilson95": [
+            0.9560631417005163,
+            0.9876214275378852
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 2,
+      "free_boundary_hits": 3
+    },
+    {
+      "contrast": 0,
+      "metric": "trained401",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 272,
+          "denominator": 384,
+          "fraction": 0.7083333333333334,
+          "wilson95": [
+            0.6609869139301737,
+            0.7515527884691277
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 376,
+          "denominator": 384,
+          "fraction": 0.9791666666666666,
+          "wilson95": [
+            0.9594348680634139,
+            0.9894064474549789
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 3,
+      "free_boundary_hits": 3
+    },
+    {
+      "contrast": 0,
+      "metric": "half_noise_control",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 143,
+          "denominator": 384,
+          "fraction": 0.3723958333333333,
+          "wilson95": [
+            0.32552969174968976,
+            0.4217897405307381
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 272,
+          "denominator": 384,
+          "fraction": 0.7083333333333334,
+          "wilson95": [
+            0.6609869139301737,
+            0.7515527884691277
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 2,
+      "free_boundary_hits": 3
+    },
+    {
+      "contrast": 120,
+      "metric": "known",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 209,
+          "denominator": 384,
+          "fraction": 0.5442708333333334,
+          "wilson95": [
+            0.4942646268881118,
+            0.5934000598717398
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 359,
+          "denominator": 384,
+          "fraction": 0.9348958333333334,
+          "wilson95": [
+            0.9056601930133784,
+            0.955516435745163
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 1,
+      "free_boundary_hits": 1
+    },
+    {
+      "contrast": 120,
+      "metric": "trained401",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 209,
+          "denominator": 384,
+          "fraction": 0.5442708333333334,
+          "wilson95": [
+            0.4942646268881118,
+            0.5934000598717398
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 355,
+          "denominator": 384,
+          "fraction": 0.9244791666666666,
+          "wilson95": [
+            0.8936440449094718,
+            0.9469055987291044
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 1,
+      "free_boundary_hits": 1
+    },
+    {
+      "contrast": 120,
+      "metric": "half_noise_control",
+      "coverage": [
+        {
+          "threshold": 1.0,
+          "covered": 105,
+          "denominator": 384,
+          "fraction": 0.2734375,
+          "wilson95": [
+            0.23126532728429788,
+            0.320097746356462
+          ]
+        },
+        {
+          "threshold": 3.841458820694124,
+          "covered": 204,
+          "denominator": 384,
+          "fraction": 0.53125,
+          "wilson95": [
+            0.48127558271394333,
+            0.5806053726459518
+          ]
+        }
+      ],
+      "constrained_boundary_hits": 1,
+      "free_boundary_hits": 1
+    }
+  ]
+}
