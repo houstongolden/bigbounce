@@ -1,0 +1,73 @@
+{
+ "source_parquet": "results_2026-08-07/phase3_v2/flagship_sample_v2_enriched.parquet",
+ "source_sha256": "c3b176ff2d355a421ac48d00c5b6565fdfce8956fe6298eb85596bfb94f09fff",
+ "n_rows": 1244,
+ "n_matched_1arcsec": 851,
+ "n_unmatched": 393,
+ "median_sep_arcsec": 0.0,
+ "max_sep_arcsec": 0.8995736631571049,
+ "release_counts": {
+  "9011": 449,
+  "10000": 402
+ },
+ "per_band": {
+  "g": {
+   "n_existing_nonzero": 881,
+   "n_compared": 840,
+   "max_abs_diff": 33.53643052490234,
+   "n_diff_gt_1e-4": 380,
+   "median_abs_diff": 4.539947509735187e-07,
+   "n_rel_diff_gt_1pct": 235,
+   "n_ivar_finite": 851,
+   "n_ivar_positive": 851,
+   "n_matched_but_existing_flux_zero": 11
+  },
+  "r": {
+   "n_existing_nonzero": 881,
+   "n_compared": 840,
+   "max_abs_diff": 25.85125065527344,
+   "n_diff_gt_1e-4": 384,
+   "median_abs_diff": 4.74518030889326e-07,
+   "n_rel_diff_gt_1pct": 284,
+   "n_ivar_finite": 851,
+   "n_ivar_positive": 851,
+   "n_matched_but_existing_flux_zero": 11
+  },
+  "z": {
+   "n_existing_nonzero": 880,
+   "n_compared": 839,
+   "max_abs_diff": 49.826419877685545,
+   "n_diff_gt_1e-4": 383,
+   "median_abs_diff": 4.780883795518776e-07,
+   "n_rel_diff_gt_1pct": 256,
+   "n_ivar_finite": 851,
+   "n_ivar_positive": 850,
+   "n_matched_but_existing_flux_zero": 12
+  },
+  "w1": {
+   "n_existing_nonzero": 837,
+   "n_compared": 797,
+   "max_abs_diff": 37.30936079321289,
+   "n_diff_gt_1e-4": 365,
+   "median_abs_diff": 4.6557617139342256e-07,
+   "n_rel_diff_gt_1pct": 348,
+   "n_ivar_finite": 851,
+   "n_ivar_positive": 851,
+   "n_matched_but_existing_flux_zero": 54
+  },
+  "w2": {
+   "n_existing_nonzero": 837,
+   "n_compared": 797,
+   "max_abs_diff": 88.62620978027344,
+   "n_diff_gt_1e-4": 365,
+   "median_abs_diff": 4.719848636369761e-07,
+   "n_rel_diff_gt_1pct": 352,
+   "n_ivar_finite": 851,
+   "n_ivar_positive": 851,
+   "n_matched_but_existing_flux_zero": 54
+  }
+ },
+ "output_parquet": "results_2026-08-07/phase3_v2/flagship_sample_v2_enriched_v3.parquet",
+ "output_sha256": "4bd0cad9845286ce7ae4c190c600c4c3d6054a0d0f6fa0fd2173ae5fa6029a57",
+ "output_columns": 191
+}

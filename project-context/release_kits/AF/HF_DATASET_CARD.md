@@ -41,14 +41,14 @@ Follow-up observation planning, anomaly-detection method benchmarking, and studi
 
 ## Photometry columns and the inverse-variance schema
 
-The enriched candidate table (`flagship_sample_v2_enriched.parquet`, 1,244 rows, 177 columns) carries Legacy Survey DR10 fluxes `flux_g`, `flux_r`, `flux_z`, `flux_w1`, `flux_w2` (nanomaggies) and `ebv`, with no uncertainties. Inverse variances cannot be computed from the released tables: they are measurement outputs of the Legacy Survey tractor catalogues, not functions of the fluxes. The reserved columns for a later table version are `flux_ivar_g`, `flux_ivar_r`, `flux_ivar_z`, `flux_ivar_w1`, `flux_ivar_w2` (nanomaggy^-2), joined on `targetid` from the DR10 sweeps.
+The enriched candidate table (`flagship_sample_v2_enriched.parquet`, 1,244 rows, 177 columns) carries Legacy Survey fluxes `flux_g`, `flux_r`, `flux_z`, `flux_w1`, `flux_w2` (nanomaggies) and `ebv`, with no uncertainties. The v3 table (`flagship_sample_v2_enriched_v3.parquet`, 191 columns) adds `flux_ivar_g`, `flux_ivar_r`, `flux_ivar_z`, `flux_ivar_w1`, `flux_ivar_w2` (nanomaggy^-2) from public Legacy Survey DR10 `ls_dr10.tractor` (NOIRLab Astro Data Lab TAP), matched by position (nearest primary source within 1 arcsec; `ls_dr10_match_sep_arcsec`, `ls_dr10_release`, `ls_dr10_brickid`, `ls_dr10_objid` record the match), together with the DR10 fluxes `ls_dr10_flux_*` for comparison. 851 of 1,244 rows are matched; the other 393 have NaN inverse variances (352 of them carry zero Legacy flux in the source table). For the 449 release-9011 matches the DR10 fluxes equal the released fluxes; for the 402 release-10000 matches 235 differ by more than 1% in g (DR10 reprocessing), so use `ls_dr10_flux_*` with `flux_ivar_*` for those rows. Script: `add_flux_ivar.py`; SHA-256 of the v3 table `4bd0cad9845286ce7ae4c190c600c4c3d6054a0d0f6fa0fd2173ae5fa6029a57`.
 
 ## Known limitations
 
 - The score is almost entirely explained by the blue spectrograph arm's own reconstruction residual (94.9% of objects have it as worst-fit camera), evidence favouring a fixed-wavelength calibration origin over a spectral feature. It is uncorrelated with exposure quality and brightness (Spearman |rho| <= 0.10).
 - The taxonomy is structured but not separated in the model's latent space; read it as a stratification of the candidate list, not as physical classes.
 - The known-object recovery benchmark recovers none of five reference classes at its pre-declared bar, and has little statistical power for rare classes (95% upper limits up to 12.5% recovery).
-- The released schema carries Legacy Survey `FLUX_*` columns but no inverse variances (`FLUX_IVAR_*`), so photometric dropout candidates can be refuted but not confirmed from the released tables alone. One photometric-join defect is disclosed in the paper.
+- Inverse variances exist only in the v3 table and only for the 851 positionally matched rows (DR10 values; see the schema section for the 235 rows whose DR10 flux differs from the released flux). The original table has none. One photometric-join defect is disclosed in the paper.
 - No selection function (completeness or purity) exists for this model and data pair; do not use the list for population statistics.
 
 ## Reproducibility
