@@ -374,6 +374,13 @@ plus `reproducibility/manifests/experiments/psu-gates-s1-s2-label-composition-cr
 (new in v1S.0.2, backs the label-resolved composition + restored gradient
 term), both local CPU, \$0, under 5 seconds total compute.
 
+## 2026-12-03 — Gates S13/S15 computed (lane P-SU gates, local CPU)
+
+`research/psu_gates_s13_s15/` (script, README, results). Paper is not edited (still v1S.0.12).
+- **S13 CLOSED (science), paper edit pending.** The convention is a flat Sigma_i with zeta_L(t_i) free. Eq. (2) needs no zeta_i = 0. The ekpyrosis row is consistent because I = 0 exactly for a constant mode. The printed lambda_USR is the exact b = 1 case of I = sqrt(eps_s eps_f) - eps_f/b, where b is the growing fraction at a_s. The leading term does not depend on b. Exact sympy, plus nonlinear delta-N, agree to 1e-4.
+- **S15 linear part CLOSED, paper edit pending.** lambda_g = 1 - eps g/3 is derived from Eq. (1) on a flat Sigma_i. Nonlinear delta-N agrees to <= 7e-5 at eps = 1.2/1.5/2.0. The referee's g(1 - eps/3) fails by up to 1.0. g = 0 gives lambda = 1, so there is no 0/0. **Still open:** an independent re-check of K_c -> -2 eps/3 (M(0) = 0), which today rests only on S10. Next step: an s4 run with a constant long mode.
+- Readiness unchanged (72). It moves after the text edits land and a board runs.
+
 ## Close-the-gap section (open items, as of v1S.0.12 — superseded the v1S.0.2-era list below)
 
 - **S13 (NEW, R4 2026-09-19, Claude-opus leg, MAJOR 1) — initial-slice
