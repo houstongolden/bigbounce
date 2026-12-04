@@ -1,0 +1,26 @@
+[
+  {
+    "coefficient": -9.0,
+    "independent": 1.3821824247416992e-09,
+    "independent_relative_difference": 6.569391697297533e-10,
+    "coherent": 2.1166916760302487e-09,
+    "coherent_relative_difference": 6.479299319295251e-10,
+    "interference": 7.345092512885494e-10
+  },
+  {
+    "coefficient": -13.5,
+    "independent": 2.6545390417235566e-09,
+    "independent_relative_difference": 6.712894684568482e-10,
+    "coherent": 3.199701521030918e-09,
+    "coherent_relative_difference": 6.574855104801713e-10,
+    "interference": 5.451624793073612e-10
+  },
+  {
+    "coefficient": -18.0,
+    "independent": 5.1791310366042046e-09,
+    "independent_relative_difference": 7.002618485074663e-10,
+    "coherent": 4.533341352379531e-09,
+    "coherent_relative_difference": 6.7486793930982e-10,
+    "interference": -6.457896842246735e-10
+  }
+]

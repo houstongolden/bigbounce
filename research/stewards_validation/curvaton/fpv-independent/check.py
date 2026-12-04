@@ -22,7 +22,7 @@ def potentials(x,y):
     v=.5*rhoC*(1-epsilon)/cosh(B*y)**2; s=tanh(B*y)
     return u+v,np.array([-a*u,-2*B*s*v]),np.array([(2*a*a-b)*u,2*B**2*(3*s*s-1)*v])
 
-def run(tol):
+def run(tol, mixed_magnitude=9.):
     f=2.1e-15; psi=acosh(sqrt((1-epsilon)*(1+f)/(2*f)))/B
     # State: fields, velocities times this segment's duration, log scale factor,
     # polymer angle (only evolved on the first short segment).
@@ -68,7 +68,7 @@ def run(tol):
                 mat=np.empty((2,2)); kinetic=vel@vel
                 for j in range(2):
                     for l in range(2):
-                        mat[j,l]=vel[j]*vel[l]*(24*pi-(18 if j==l else 9)*kinetic*sq)
+                        mat[j,l]=vel[j]*vel[l]*(24*pi-(18 if j==l else mixed_magnitude)*kinetic*sq)
                         mat[j,l]-=6*scale*(vel[j]*du[l]+vel[l]*du[j])
                     mat[j,j]+=ddu[j]+(k/a)**2
                 X,Y=v.reshape(2,2,4)
