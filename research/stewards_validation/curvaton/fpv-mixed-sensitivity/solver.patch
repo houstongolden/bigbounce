@@ -1,0 +1,37 @@
+--- evolve.py
++++ evolve.py
+@@ -24,7 +24,7 @@
+     th=tanh(A*psi)
+     V=rc*(1-eps)/2/cosh(A*psi)**2
+     return U,V,np.array([U1,-2*A*th*V]),np.array([U2,2*A*A*V*(3*th**2-1)])
+-def run(tol, method="DOP853", chart=.01, k=k, samples=None, ti=-1e12):
++def run(tol, method="DOP853", chart=.01, k=k, samples=None, ti=-1e12, mixed=9., angle=0.):
+     assert ti < 0
+     zi=np.arcsinh(ti)
+     opts=dict(method=method,rtol=tol,atol=tol*.002,max_step=.12)
+@@ -70,12 +70,15 @@
+     # Normalize propagation by complex q to keep both columns O(1) initially.
+     # Also carry a separately integrated simultaneous seed as a linearity control.
+     seeds=np.array([[1.,0.,1.],[0.,1.,1.]],dtype=complex)
++    rotation=np.array([[np.cos(angle),-np.sin(angle)],[np.sin(angle),np.cos(angle)]])
++    seeds[:,:2]=rotation
+     def mode(z,Y):
+         y,(_,vel,rho,s,c,H,grad,hess)=state(z);g=cosh(z)
+         m=np.outer(vel,vel)
+         inv=-4*pi*gamma*lam*c/(3*s)
+         inv2=(4*pi*gamma*lam/(3*s))**2
+-        mass=24*pi*m-(np.array([[18,9],[9,18]])*m)*(vel@vel)*inv2-6*inv*(np.outer(vel,grad)+np.outer(grad,vel))+np.diag(hess)
++        mass=24*pi*m-(np.array([[18,mixed],[mixed,18]])*m)*(vel@vel)*inv2-6*inv*(np.outer(vel,grad)+np.outer(grad,vel))+np.diag(hess)
++        assert np.array_equal(mass,mass.T) and np.isfinite(mass).all()
+         Q,D=Y.reshape(2,2,3)
+         return np.array([D,(tanh(z)-3*H*g)*D-g*g*((k*exp(-y[4]))**2*Q+mass@Q)]).ravel()
+     sol=integrate(mode,(zi,Z),np.array([seeds,cosh(zi)*qdot_over_q*seeds]).ravel(), dense_output=True)
+@@ -105,7 +108,7 @@
+     power=k**3/(2*pi*pi)*abs(R)**2
+     return dict(k=k, equality_t=sinh(z_eq),equality_power=eq_power,ti=ti, k_eta_eff=x, initial_a=a, initial_density=rho, initial_q_power=k**3/(2*pi*pi)*abs(q)**2, method=method, chart=chart, tolerance=tol,psi_B=psi,p_phi_B=p,w_i=w,eta0=y[5]+L,
+                 simultaneous=power[2],phi_column=power[0],psi_column=power[1],
+-                independent=sum(power[:2]),relative_linearity=abs(R[2]-R[:2].sum())/abs(R[2]))
++                independent=sum(power[:2]),relative_linearity=abs(R[2]-(R[:2] @ rotation.T).sum())/abs(R[2]))
+ if __name__=="__main__":
+     runs=[run(tol) for tol in [3e-9,3e-10,3e-11]]
+     runs.append(run(3e-11, method="RK45", chart=.04))
