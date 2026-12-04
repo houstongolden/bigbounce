@@ -1,0 +1,264 @@
+{
+  "observed_at": "2026-12-04T18:21:22.996178+00:00",
+  "canonical_repository": "Hubify-Projects/bigbounce",
+  "revision": "306dc3dc66b40e79c3076b50ccfea12d6fe624ec",
+  "supabase": "bbpgclrvllykqlhasayv",
+  "convex": "https://brilliant-panther-471.convex.cloud",
+  "approval_present": false,
+  "before": {
+    "mode": "read-only",
+    "matches": true,
+    "source_count": 63,
+    "target_count": 63,
+    "source_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "target_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "changes": []
+  },
+  "candidate": {
+    "exit": 1,
+    "plans": [],
+    "error": "Error: Version comparison differs: paper-1b",
+    "counts": []
+  },
+  "in_paper": {
+    "exit": 0,
+    "plans": [
+      {
+        "paper": "paper-1a",
+        "kind": "in-paper",
+        "input": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "mode": "plan",
+        "absent": [],
+        "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      {
+        "paper": "paper-1b",
+        "kind": "in-paper",
+        "input": "d263423c0fa6be10569adee945f77bdb88f283d50916ecbc37cd2761ce4650d9",
+        "mode": "plan",
+        "absent": [],
+        "expected": "06b2ffb01406b14e5c34279c5464b9fc04631efb8789fa4b6e09cc9efdaaea89"
+      },
+      {
+        "paper": "paper-2",
+        "kind": "in-paper",
+        "input": "3e9e408f4ed8a45bcf9d8c64f79baa0ab6a078a4a2e3ab52b69b25e2d3627bd4",
+        "mode": "plan",
+        "absent": [],
+        "expected": "5193e5c67edecdc9af194732b02a63ff4a0fba8f4be427b590536539eb1c03b7"
+      },
+      {
+        "paper": "paper-3",
+        "kind": "in-paper",
+        "input": "7731c4bbec10faecb0d9378aef29931b4504ef48fb97dc56772e398a7cd98a10",
+        "mode": "plan",
+        "absent": [],
+        "expected": "619ee678ef03eeaf943401a4bc13e2692a79769e6ef00dfc841f007dfe877f49"
+      },
+      {
+        "paper": "paper-4",
+        "kind": "in-paper",
+        "input": "6cc39356fa21763c02f208bc4715e3659413bfaca04b33d817f3c2cbe823bfeb",
+        "mode": "plan",
+        "absent": [],
+        "expected": "be8d790c3d62b1ad713dcdb7dbc9f12f1a7cd08e7bba4e7f3c22325344a34301"
+      },
+      {
+        "paper": "paper-5",
+        "kind": "in-paper",
+        "input": "514c4a4bca486c676bf637e99819f3eeec3be3a9a8cafe0ed986db76bef0714c",
+        "mode": "plan",
+        "absent": [],
+        "expected": "a86ec03aaba5964d379956c94cf94107d431f71da8285e26b22c1911afd2b68c"
+      }
+    ],
+    "error": null,
+    "counts": [
+      "\u2714 0 figures processed (version=unknown)",
+      "\u2714 3 figures processed (version=v2B.0.24)",
+      "\u2714 2 figures processed (version=v1.7.131)",
+      "\u2714 12 figures processed (version=v3.2.0-r17)",
+      "\u2714 11 figures processed (version=unknown)",
+      "\u2714 9 figures processed (version=unknown)"
+    ]
+  },
+  "after": {
+    "mode": "read-only",
+    "matches": true,
+    "source_count": 63,
+    "target_count": 63,
+    "source_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "target_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "changes": []
+  },
+  "proposed_in_paper_differences_by_ordinal": {
+    "paper-1a": {},
+    "paper-1b": {
+      "1": [
+        "paperVersion"
+      ],
+      "2": [
+        "paperVersion"
+      ],
+      "3": [
+        "paperVersion"
+      ]
+    },
+    "paper-2": {
+      "1": [
+        "paperVersion"
+      ],
+      "2": [
+        "paperVersion"
+      ]
+    },
+    "paper-3": {
+      "1": [
+        "paperVersion"
+      ],
+      "2": [
+        "paperVersion"
+      ],
+      "3": [
+        "paperVersion"
+      ],
+      "4": [
+        "paperVersion"
+      ],
+      "5": [
+        "paperVersion"
+      ],
+      "6": [
+        "paperVersion"
+      ],
+      "7": [
+        "paperVersion"
+      ],
+      "8": [
+        "paperVersion"
+      ],
+      "9": [
+        "paperVersion"
+      ],
+      "10": [
+        "paperVersion"
+      ],
+      "11": [
+        "paperVersion"
+      ],
+      "12": [
+        "paperVersion"
+      ]
+    },
+    "paper-4": {
+      "1": [
+        "paperVersion"
+      ],
+      "2": [
+        "paperVersion"
+      ],
+      "3": [
+        "paperVersion"
+      ],
+      "4": [
+        "paperVersion"
+      ],
+      "5": [
+        "paperVersion"
+      ],
+      "6": [
+        "paperVersion"
+      ],
+      "7": [
+        "paperVersion"
+      ],
+      "8": [
+        "paperVersion"
+      ],
+      "9": [
+        "paperVersion"
+      ],
+      "10": [
+        "paperVersion"
+      ],
+      "11": [
+        "paperVersion"
+      ]
+    },
+    "paper-5": {
+      "1": [
+        "paperVersion"
+      ],
+      "2": [
+        "paperVersion"
+      ],
+      "3": [
+        "paperVersion"
+      ],
+      "4": [
+        "paperVersion"
+      ],
+      "5": [
+        "paperVersion"
+      ],
+      "6": [
+        "paperVersion"
+      ],
+      "7": [
+        "paperVersion"
+      ],
+      "8": [
+        "paperVersion"
+      ],
+      "9": [
+        "paperVersion"
+      ]
+    }
+  },
+  "candidate_manifest_ordinals": {
+    "paper-1a": [
+      101,
+      102,
+      103,
+      104
+    ],
+    "paper-1b": [
+      101,
+      102,
+      103
+    ],
+    "paper-2": [
+      101,
+      102,
+      103
+    ],
+    "paper-3": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "paper-4": [
+      101
+    ],
+    "paper-5": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ]
+  },
+  "candidate_version_witness": "v2B.0.25",
+  "canonical_manifest_git_blob": "fa6739eab51ca9aa2b692692349ae2a9cd3a6ed5"
+}
