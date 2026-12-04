@@ -1,0 +1,40 @@
+{
+  "planck_As": 2.0989031673191437e-09,
+  "pivot_Mpc_inverse": 0.05,
+  "s_osc": 0.02,
+  "N_s": 20.42481154650999,
+  "N_ss": -164.88474800790962,
+  "required_delta_s_osc_rms_per_log_k": 2.2430458100677113e-06,
+  "required_fractional_field_fluctuation": 0.00011215229050338557,
+  "homogeneous_zero_N_s": 0.0,
+  "conditional_matching_diagnostics": [
+    {
+      "x": 0.01,
+      "free_delta_s_at_MplL0_1e5": 1.591629006401162e-06,
+      "required_abs_T": 1.4092767856370438,
+      "MplL0_over_abs_T": 70958.3816459422,
+      "free_scalar_tilt_minus_one": 0.00019998000199980003
+    },
+    {
+      "x": 0.5,
+      "free_delta_s_at_MplL0_1e5": 1.7794063585429429e-06,
+      "required_abs_T": 1.260558499917027,
+      "MplL0_over_abs_T": 79329.91607020401,
+      "free_scalar_tilt_minus_one": 0.4
+    },
+    {
+      "x": 1.0,
+      "free_delta_s_at_MplL0_1e5": 2.2507907903927657e-06,
+      "required_abs_T": 0.9965589959057444,
+      "MplL0_over_abs_T": 100345.28854873547,
+      "free_scalar_tilt_minus_one": 1.0
+    },
+    {
+      "x": 2.0,
+      "free_delta_s_at_MplL0_1e5": 3.5588127170858857e-06,
+      "required_abs_T": 0.6302792499585135,
+      "MplL0_over_abs_T": 158659.83214040802,
+      "free_scalar_tilt_minus_one": 1.6
+    }
+  ]
+}
