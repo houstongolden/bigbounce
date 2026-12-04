@@ -199,6 +199,21 @@ export default async function ResearchPage() {
                   </table>
                   <p>Both angular-averaged quadrupoles are negative. Their difference changes sign relative to the x-only result. This uses 4,476,740 NGC-low development mock 1 random points on a 96³ grid, 146 orientations and one incident wavenumber, q = 0.001 h/Mpc. The registered coarse comparison failed in shell 2 for both multipoles (16/18 passed). The separate finer comparison passed 18/18. Independent matched-mock inference remains untested.</p>
                   <p><a href="https://github.com/houstongolden/bigbounce/blob/ab7e9a55239b563bcf1808ae31cecdb4fb378077/research/stewards_validation/desi/finite-wave-los/angular-response/README.md">Read the angular-response study</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/ab7e9a55239b563bcf1808ae31cecdb4fb378077/research/stewards_validation/desi/finite-wave-los/angular-response/response.csv">Inspect all shells (CSV)</a></p>
+                  <h5>How does the response change across Galactic latitude?</h5>
+                  <p>Both footprints use one northern Galactic cap development random catalog, split at absolute Galactic latitude 40°. Low includes 40°. Single-q inputs use 0.001 h/Mpc. The finite band has constant input power from 0.0008 to 0.0012 h/Mpc. Along x fixes the incoming direction on the equatorial x-axis. Isotropic averages over incoming directions.</p>
+                  <a href="/images/desi-paired-latitude.svg" aria-label="Open full-size latitude comparison"><img src="/images/desi-paired-latitude.svg" width={750} height={530} alt="Paired high- and low-latitude responses for the four inputs. Exact values are listed in the adjacent table." style={{ width: "100%", height: "auto" }} /></a>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
+                    <caption>First outgoing shell, 0.002–0.004 h/Mpc. Values are 1,000 × the quadrupole response difference (comparator minus field-level mean removal) per unit incident variance.</caption>
+                    <thead><tr><th scope="col">Incident input</th><th scope="col">Low |b|</th><th scope="col">High |b|</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">Single q · along x</th><td>−2.05776</td><td>+2.08030</td></tr>
+                      <tr><th scope="row">Single q · isotropic</th><td>+0.20352</td><td>+0.41431</td></tr>
+                      <tr><th scope="row">Finite band · along x</th><td>−2.09152</td><td>+2.12607</td></tr>
+                      <tr><th scope="row">Finite band · isotropic</th><td>+0.31131</td><td>+0.44050</td></tr>
+                    </tbody>
+                  </table>
+                  <p>Averaging directions across the band reverses the sign only at low latitude. The isotropic high-minus-low difference is +0.000129189 per unit incident variance. All 18 paired shell and multipole comparisons passed the registered sign and 10% stability test. The largest paired shift was 3.76%. These two footprints share one random catalog and measure a deterministic survey response.</p>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/832da864c0b9d052ca95f4879d664b684d8f7143/research/stewards_validation/desi/finite-wave-los/radial-latitude/README.md">Paired-footprint study</a>{" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/832da864c0b9d052ca95f4879d664b684d8f7143/research/stewards_validation/desi/finite-wave-los/radial-latitude/paired.csv">All shells (CSV)</a></p>
                 </figcaption>
               </figure>
             )}
