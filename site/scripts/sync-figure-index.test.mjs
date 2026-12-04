@@ -134,3 +134,21 @@ test("an opt-in mirror mismatch retains the authoritative rows; default never ca
   assert.equal((await readFigureIndex(cfg, request)).source, "convex");
   assert.equal(calls.length, 1);
 });
+
+test("Supabase authority reads only PostgREST and does not publish a stale fallback", async () => {
+  const row = { ...base, _id: "stable", addedAt: 5, status: "in-paper" };
+  const env = {FIGURE_AUTHORITY:"supabase",SUPABASE_REST_URL:"https://example.invalid/rest/v1",
+    CONVEX_URL:"https://unavailable.invalid"};
+  let calls = 0;
+  const request = async url => {
+    calls++;
+    assert.equal(new URL(url).hostname, "example.invalid");
+    return Response.json([row], {headers:{"content-range":"0-0/1"}});
+  };
+  const result = await readFigureIndex(env,request);
+  assert.deepEqual(result.sections, sectionsFromRows([row]));
+  assert.equal(result.source,"supabase");
+  assert.equal(calls,1);
+  await assert.rejects(readFigureIndex(env,async()=>new Response("",{status:503})),/503/);
+  await assert.rejects(readFigureIndex({...env,FIGURE_INDEX_SOURCE:"convex"},request),/conflicts/);
+});

@@ -1,8 +1,15 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
-export const figureBackend = process.env.FIGURE_WRITE_SOURCE || "convex";
-if (!["convex", "supabase"].includes(figureBackend)) throw new Error("Invalid FIGURE_WRITE_SOURCE");
+export function resolveFigureWriter(env) {
+  const authority = env.FIGURE_AUTHORITY || "convex";
+  if (!["convex", "supabase"].includes(authority)) throw new Error("Invalid FIGURE_AUTHORITY");
+  const writer = env.FIGURE_WRITE_SOURCE || authority;
+  if (!["convex", "supabase"].includes(writer)) throw new Error("Invalid FIGURE_WRITE_SOURCE");
+  if (authority === "supabase" && writer === "convex") throw new Error("Legacy figure writes disabled");
+  return writer;
+}
+export const figureBackend = resolveFigureWriter(process.env);
 
 export async function writeFigureBatch(paper, kind, rows) {
   const url = process.env.SUPABASE_URL;

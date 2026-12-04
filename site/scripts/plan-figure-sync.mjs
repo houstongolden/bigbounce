@@ -16,7 +16,7 @@ const fields = [
   "addedAt",
 ];
 
-function indexRows(rows) {
+export function indexFigureRows(rows) {
   const byKey = new Map(),
     ids = new Set();
   for (const raw of rows) {
@@ -44,8 +44,8 @@ function digest(index) {
 }
 
 export function planFigureSync(sourceRows, targetRows) {
-  const source = indexRows(sourceRows),
-    target = indexRows(targetRows),
+  const source = indexFigureRows(sourceRows),
+    target = indexFigureRows(targetRows),
     changes = [];
   for (const key of [...new Set([...source.keys(), ...target.keys()])].sort()) {
     const desired = source.get(key),

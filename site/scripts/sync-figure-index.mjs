@@ -138,6 +138,19 @@ export async function legacyRows(env, request = fetch) {
 }
 
 export async function readFigureIndex(env = process.env, request = fetch) {
+  const authority = env.FIGURE_AUTHORITY || "convex";
+  if (!["convex", "supabase"].includes(authority)) throw new Error("Invalid FIGURE_AUTHORITY");
+  if (authority === "supabase") {
+    if (env.FIGURE_INDEX_SOURCE && env.FIGURE_INDEX_SOURCE !== "supabase")
+      throw new Error("Figure reader conflicts with Supabase authority");
+    const rest = supabaseEndpoint(env);
+    if (!rest) throw new Error("Missing authoritative PostgREST endpoint");
+    // Fail the build on an incomplete authoritative read; the deployed static release stays available.
+    const rows = await supabaseRows(rest, env.NEXT_PUBLIC_SUPABASE_ANON_KEY, request);
+    const { indexFigureRows } = await import("./plan-figure-sync.mjs");
+    indexFigureRows(rows);
+    return { source: "supabase", sections: sectionsFromRows(rows) };
+  }
   let source =
     env.FIGURE_INDEX_SOURCE ||
     (env.DATA_SOURCE === "snapshot" ? "snapshot" : "convex");

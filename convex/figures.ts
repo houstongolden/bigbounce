@@ -40,6 +40,11 @@ export const listAll = query({
 });
 
 // Idempotent upsert by (paperSlug, ordinal). Safe for seed-script re-runs.
+function requireLegacyFigureAuthority() {
+  if ((process.env.FIGURE_AUTHORITY || "convex") !== "convex")
+    throw new Error("Legacy figure writes disabled. Use the reviewed Supabase figure batch.");
+}
+
 export const upsertByOrdinal = mutation({
   args: {
     paperSlug: v.string(),
@@ -59,6 +64,7 @@ export const upsertByOrdinal = mutation({
     ),
   },
   handler: async (ctx, args) => {
+    requireLegacyFigureAuthority();
     const existing = await ctx.db
       .query("paper_figures")
       .withIndex("by_paper_ordinal", (q) =>
@@ -105,6 +111,7 @@ export const removeByPaper = mutation({
     ),
   },
   handler: async (ctx, args) => {
+    requireLegacyFigureAuthority();
     const rows = await ctx.db
       .query("paper_figures")
       .withIndex("by_paper", (q) => q.eq("paperSlug", args.paperSlug))
@@ -122,6 +129,7 @@ export const removeByPaper = mutation({
 export const remove = mutation({
   args: { id: v.id("paper_figures") },
   handler: async (ctx, args) => {
+    requireLegacyFigureAuthority();
     await ctx.db.delete(args.id);
   },
 });
