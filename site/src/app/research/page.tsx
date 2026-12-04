@@ -88,6 +88,16 @@ export default async function ResearchPage() {
                   <a href="https://arxiv.org/abs/astro-ph/0607627">Sasaki, Väliviita and Wands</a>.
                   {" "}<a href="https://github.com/houstongolden/bigbounce/blob/34dc9eeffd2cdccc7e6606755c64f13b2224a6dc/research/stewards_validation/curvaton/decay-scan.csv">Sampled values (CSV)</a>
                   {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/34dc9eeffd2cdccc7e6606755c64f13b2224a6dc/research/stewards_validation/curvaton/decay_scan.py">Simulation code</a>
+                  <p style={{ marginTop: 12 }}>
+                    At zero background field, positive and negative curvaton fluctuations give the
+                    same expansion, so there is no linear conversion into curvature. The chart uses
+                    a separate background of 0.02 M<sub>Pl</sub>. If the curvaton alone supplies the
+                    observed scalar power, its fluctuation amplitude at the pivot scale must reach
+                    2.243 × 10<sup>−6</sup> M<sub>Pl</sub> at the onset of oscillations. Transfer from
+                    the earlier vacuum fluctuations to that amplitude remains unverified.{" "}
+                    <a href="https://github.com/houstongolden/bigbounce/blob/a0cc2795d257d75da6393132fc082d2cfe4920c1/research/stewards_validation/curvaton/vector-source/pivot-matching.md">Pivot calculation</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/blob/a0cc2795d257d75da6393132fc082d2cfe4920c1/research/stewards_validation/curvaton/vector-source/pivot_matching.py">Numerical check</a>
+                  </p>
                 </figcaption>
               </figure>
             )}
