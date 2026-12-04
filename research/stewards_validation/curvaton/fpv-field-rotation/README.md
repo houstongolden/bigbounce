@@ -33,3 +33,22 @@ These are instantaneous eigenvalues of the operator multiplying the perturbation
 ## Reproduce
 
 Run `python3 check.py` with SymPy. The script substitutes the source coefficients, checks both diagonal identities with arbitrary potential gradients, and checks the eigenvalues on the free background. The Pro Codex steward and a separate blind Codex review independently recovered the mixed discrepancy and free-field splitting. Claude Code (Anthropic first-party OAuth, claude-opus-5-5, Pro) also independently simplified the supplied coefficient definitions and found the same missing term. That targeted review received the algebra only. Specialist and author review are outstanding.
+
+## Does the discrepancy accumulate during propagation?
+
+A separate conditional check applies the effective substitution in Frion, Pascual and Vidotto Eq. 30 to the same free, equal-kinetic-field example. This exercises the released form on a symmetry control with no potential gradients. It uses neither their quasi-dust potential nor their cosmological initial state. [Effective mode equations](https://arxiv.org/html/2509.06148v1#S3)
+
+Set $t_B^{-2}=3\kappa\rho_c$, $x=\operatorname{asinh}(t/t_B)$ and $K=k t_B/a_B$. The free-field background obeys $a=a_B\cosh^{1/3}x$, $\rho=\rho_c/\cosh^2 x$ and $\sin^2(\lambda b)=\rho/\rho_c$. In this time coordinate the friction term cancels. Eq. 30 gives $a^4/\pi_a^2\mapsto\kappa/(12\rho)$, so the transformed mode equation is
+
+$$
+Q_{xx}+[K^2\cosh^{4/3}x\,I+L]Q=0,\qquad L_{11}=L_{22}=0,\quad L_{12}=L_{21}=n_1n_2
+$$
+
+for the printed mixed coefficient. For −18 the whole matrix $L$ vanishes in this example. At $x=-1$ impose the same physical initial displacement along the background momentum, $Q=n$ and $Q_x=0$. At $x=1$ compare its projection back along the same direction. This is a transfer coefficient of the chosen effective equations.
+
+| $K$ | Printed −9, aligned | Printed −9, rotated 45° | −18, either basis |
+| ---: | ---: | ---: | ---: |
+| 0.1 | 0.975198273 | 0.138632501 | 0.975198273 |
+| 1.0 | −0.620837479 | −0.883839474 | −0.620837479 |
+
+Run **python3 effective_transfer.py** with SciPy and NumPy. Two integrations agree within $10^{-10}$ in each cell. One uses the reduced equation and DOP853 in $x$, and the other uses the original background momenta, the literal inverse-squared substitution and RK45 in cosmic time. The $K=0$ analytic control in the rotated basis gives $\cos(\sqrt{2})$ for the printed prescription. Symmetry constrains this example. Other possible high-density corrections require separate physical input.
