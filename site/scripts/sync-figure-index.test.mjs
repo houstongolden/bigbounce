@@ -143,6 +143,8 @@ test("Supabase authority reads only PostgREST and does not publish a stale fallb
   const request = async url => {
     calls++;
     assert.equal(new URL(url).hostname, "example.invalid");
+    assert.equal(url.searchParams.get("or"), "(status.is.null,status.in.(in-paper,candidate))");
+    assert.equal(url.searchParams.get("paper_slug"), "in.(paper-1a,paper-1b,paper-2,paper-3,paper-4,paper-5)");
     return Response.json([row], {headers:{"content-range":"0-0/1"}});
   };
   const result = await readFigureIndex(env,request);
@@ -151,4 +153,14 @@ test("Supabase authority reads only PostgREST and does not publish a stale fallb
   assert.equal(calls,1);
   await assert.rejects(readFigureIndex(env,async()=>new Response("",{status:503})),/503/);
   await assert.rejects(readFigureIndex({...env,FIGURE_INDEX_SOURCE:"convex"},request),/conflicts/);
+});
+
+
+test("primary reader rejects a misfiltered retraction or unknown paper before rendering", async () => {
+  const env = { FIGURE_AUTHORITY: "supabase", SUPABASE_REST_URL: "https://example.invalid/rest/v1" };
+  for (const override of [{status:"retracted"}, {paperSlug:"internal-study"}, {status:"private"}]) {
+    const row = {...base, _id:"stable", status:"in-paper", ...override};
+    await assert.rejects(readFigureIndex(env, async () =>
+      Response.json([row], {headers:{"content-range":"0-0/1"}})), /Unexpected record/);
+  }
 });

@@ -1,0 +1,19 @@
+{
+  "raw_rows": 63,
+  "legacy_rows": 63,
+  "shadow_rows": 63,
+  "pages": [
+    "0-10/63",
+    "11-21/63",
+    "22-32/63",
+    "33-43/63",
+    "44-54/63",
+    "55-62/63"
+  ],
+  "rendered_rows": 63,
+  "section_sha256": "7264602d31219076eb7da4121a2ab14b9dba4371551716473a89c1ff12e32567",
+  "slug_queries": 7,
+  "private_schema_anonymous_http": 406,
+  "raw_legacy_creation_times": 63,
+  "missing_shadow_creation_times": 63
+}

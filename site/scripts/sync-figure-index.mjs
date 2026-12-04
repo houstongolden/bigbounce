@@ -20,10 +20,14 @@ const labels = new Map([
 const select =
   "_id:convex_id,addedAt:added_at,paperSlug:paper_slug,ordinal,src,alt,title,desc,paperVersion:paper_version,citationLabel:citation_label,status";
 
-export async function supabaseRows(rest, anon, request = fetch) {
+export async function supabaseRows(rest, anon, request = fetch, { publishedOnly = false } = {}) {
   const url = new URL(rest.replace(/\/$/, "") + "/paper_figures");
   url.searchParams.set("select", select);
   url.searchParams.set("order", "paper_slug.asc,ordinal.asc,id.asc");
+  if (publishedOnly) {
+    url.searchParams.set("paper_slug", `in.(${[...labels.keys()].join(",")})`);
+    url.searchParams.set("or", "(status.is.null,status.in.(in-paper,candidate))");
+  }
   const rows = [];
   let total;
   do {
@@ -57,6 +61,9 @@ export async function supabaseRows(rest, anon, request = fetch) {
     )
       throw new Error("Incomplete figure range");
     total = Number(match[3]);
+    if (publishedOnly && page.some(row => !labels.has(row.paperSlug) ||
+        ![null, "in-paper", "candidate"].includes(row.status)))
+      throw new Error("Unexpected record in public figure page");
     rows.push(...page);
   } while (rows.length < total);
   if (rows.length !== total) throw new Error("Inconsistent figure count");
@@ -146,7 +153,7 @@ export async function readFigureIndex(env = process.env, request = fetch) {
     const rest = supabaseEndpoint(env);
     if (!rest) throw new Error("Missing authoritative PostgREST endpoint");
     // Fail the build on an incomplete authoritative read; the deployed static release stays available.
-    const rows = await supabaseRows(rest, env.NEXT_PUBLIC_SUPABASE_ANON_KEY, request);
+    const rows = await supabaseRows(rest, env.NEXT_PUBLIC_SUPABASE_ANON_KEY, request, { publishedOnly: true });
     const { indexFigureRows } = await import("./plan-figure-sync.mjs");
     indexFigureRows(rows);
     return { source: "supabase", sections: sectionsFromRows(rows) };
