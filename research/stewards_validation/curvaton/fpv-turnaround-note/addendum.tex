@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Classical scalar transfer at a dilute turnaround},pdfauthor={BigBounce numerical validation series}}
+\newcommand{\F}{\mathrm{FPV}}\newcommand{\GR}{\mathrm{GR}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}
+{\small BigBounce numerical validation series \hfill Author-review addendum}
+
+{\LARGE\bfseries Classical scalar transfer at a dilute turnaround\par}
+\medskip
+Continuing the background of Frion, Pascual and Vidotto (FPV) backward from their initial scalar slice reaches a low-density turnaround. Can one use regular classical perturbations there to specify the initial state of the covariance benchmark? A constrained two-field Einstein--scalar evolution crosses this event. A mixed term in the published FPV mode equations obstructs identifying that classical transfer with a generic continuation of the released prescription.
+
+\section*{The overlap test away from the turnaround}
+FPV study $|t|\leq10^{12}$ in unreduced Planck units [1]. An extension of their benchmark parameters reaches $H=0$ at $t_*=-2.049866785\times10^{18}$, $a_*=1.80149\times10^{10}$ [4]. This is a low-density maximum of $a$; the high-density LQC bounce occurs at $t=0$. Let $v=(\dot\phi,\dot\psi)^T$, $g=\nabla V_{\rm tot}$, $J=\nabla\nabla V_{\rm tot}$, $K=k^2/a^2$, and $G=1$. For minimally coupled canonical scalars in longitudinal gauge with vanishing anisotropic stress, $d$ denotes the field perturbations and $\Psi$ the metric potential. The momentum constraint, field equations and Hamiltonian constraint specialize to [3]
+\begin{align}
+ \dot\Psi &=4\pi v^Td-H\Psi, &
+ \ddot d&=-3H\dot d-(KI+J)d+4v\dot\Psi-2g\Psi,\\
+ 0&=K\Psi+4\pi\big[3Hv^Td+v^T\dot d-(v^Tv)\Psi+g^Td\big].\notag
+\end{align}
+For $H\ne0$, the flat-gauge field is $Q=d+v\Psi/H$. Its classical mass matrix is
+\begin{align}
+ M_{\GR}&=J-\frac{8\pi}{a^3}\frac{d}{dt}\left(\frac{a^3vv^T}{H}\right)\notag\\
+ &=J+24\pi vv^T+\frac{8\pi}{H}(vg^T+gv^T)
+       -\frac{32\pi^2}{H^2}(v^Tv)vv^T.\label{eq:mass}
+\end{align}
+In the mixed entry of $\Omega^2$ in FPV Eq.~(28), the kinetic-square term is
+\[
+ -9\,\frac{p_\phi p_\psi}{a^6\pi_a^2}(p_\phi^2+p_\psi^2).
+\]
+With $p_i=a^3v_i$, $1/\pi_a\to-4\pi/(3a^2 H)$, and $M=\Omega^2/a^2$, it yields $-16\pi^2 v_\phi v_\psi(v^Tv)/H^2$. Equation~(\ref{eq:mass}) gives twice that coefficient. The diagonal FPV terms use 18 and agree with GR in this limit. Each symmetric mixed entry multiplies the other field once in its own equation [1, Eqs.~(25--26)]. The notebook implements this same counting [2]. Doubling the entire mixed entry would also change the gradient terms, which already agree.
+
+\newpage
+\section*{A pole diagnostic with a regular classical control}
+Let $x=t-t_*$, $n=v_*/|v_*|$, and $D=\lim_{x\to0}x^2M$. For a simple turnaround, canonical GR gives $\dot H_*=-4\pi v_*^Tv_*\ne0$. If $\Psi_*$ is finite and nonzero and $d$ is smooth, $Q$ has a leading term proportional to $n/x$. The $x^{-3}$ coefficient in the mode equation then requires $(2I+D)n=0$. Canonical GR gives $D=-2nn^T$. FPV gives the same diagonal and mixed entries $-n_\phi n_\psi$. Two implementations obtain $n=(-0.960680,-0.277656)$ and the following dimensionless diagnostics [5,6].
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+ & Canonical GR & FPV as written\\
+\midrule
+Eigenvalues of $D$ & $(-2,0)$ & $(-1.886877,-0.113123)$\\
+$\|(2I+D)n\|_2$ & $<2\times10^{-16}$ & $0.266739$\\
+$T^2 M_{\phi\psi}$ at $x=0.01T$ & $-5337.46$ & $-2875.39$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $T=10^{18}$ Planck times and the comparison slice has $\rho/\rho_c=2.23\times10^{-40}$. The last row uses the full FPV sine and cosine substitutions at that slice. The test concerns the generic smooth nonzero-$\Psi_*$ pole. A vanishing $\Psi_*$ does not require that pole.
+
+For a classical control at $k=5.43710\times10^{-29}$, we evolved four independent longitudinal-gauge solutions across $x/T\in[-0.01,0.01]$. Entry data use $(d_\phi,d_\psi,T\dot d_\phi,T\dot d_\psi)$, with $\Psi$ fixed by the constraint. For $(10^{-6},0,0,0)$, $\Psi$ takes values $(-1.57942,-1.58529,-1.59116)\times10^{-5}$ at entry, turnaround and exit. Over the four unit basis solutions, the tighter run's maximum Hamiltonian residual in the displayed constraint, multiplied by $T^2$, was $1.86\times10^{-12}$. On $0.005\leq x/T\leq0.01$, separately propagating classical flat-gauge modes agreed with the transformed longitudinal solutions to $7.62\times10^{-13}$ in relative exit-state norm [5].
+
+This establishes a regular classical comparison theory. Identifying a continuation of the FPV modes would require compatible constraints and gauge transformations for that prescription. The pivot frequency at the event obeys $(k/a)/\sqrt{|\dot H|}=1.75\times10^{-21}$ [4]. The finite transfer selects no incoming vacuum. The authors' in-window calculation and the finite-slice covariance benchmark remain separate results.
+
+\small
+\textbf{Sources and reproducible calculations}\par
+[1] \href{https://doi.org/10.1088/1361-6382/ae3423}{Frion, Pascual and Vidotto, Class. Quantum Grav. 43, 055012 (2026)}; \href{https://arxiv.org/html/2509.06148v1#S3}{numbered equations}.\newline
+[2] \href{https://github.com/EFrion/Quasi-Dust-Ekpyrotic-Bouncing-Model/tree/59aacf3139232cb057f04fbb81ad052b6ed015db}{Released Mathematica notebook}, mixed frequency and mode equations, lines 103506--103692.\newline
+[3] \href{https://arxiv.org/pdf/astro-ph/0009131}{Gordon et al., Phys. Rev. D 63, 023506 (2001)}, Eqs.~(5), (8--11), (16).\newline
+[4] \href{https://github.com/houstongolden/bigbounce/tree/d1ba9f113218edce89f75ffd88fc328fc203245e/research/stewards_validation/curvaton/fpv-prehistory}{Signed-angle and signed-Raychaudhuri background checks}.\newline
+[5] \href{https://github.com/houstongolden/bigbounce/tree/cb637829c1e15d674bb7ecd0e4d2e3956b91bff1/research/stewards_validation/curvaton/fpv-regular-turnaround}{Constrained transfer, gauge comparison and off-root mass calculation}.\newline
+[6] \href{https://github.com/houstongolden/bigbounce/tree/c2307ed59f58a1950ed91b636c06a7648d8477fe/research/stewards_validation/curvaton/fpv-pole-referee}{Independent residue and indicial-exponent calculation}.
+\end{document}
