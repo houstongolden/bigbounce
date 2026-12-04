@@ -1,0 +1,36 @@
+{
+  "source": "https://brilliant-panther-471.convex.cloud",
+  "first_cursor": "1796413053242975914",
+  "second_cursor": "1796413955218477583",
+  "documents": 63,
+  "decoded_document_sha256": "d7988d6eb7610cb8911c532d5222f45c8d12030e4b63112603e40e5eb048d599",
+  "native_slug_queries": [
+    "paper-1a",
+    "paper-1b",
+    "paper-2",
+    "paper-3",
+    "paper-4",
+    "paper-5",
+    "unknown-figure-slug"
+  ],
+  "denied_roles": [
+    "anon",
+    "authenticated",
+    "service_role"
+  ],
+  "hosted_rollback_controls": [
+    "correction",
+    "changed field presence",
+    "deletion",
+    "replacement identity at same paper and ordinal",
+    "exact retry",
+    "unchanged original after rollback"
+  ],
+  "invalid_reassigned_creation_time": "rejected before SQL",
+  "governed_browser": [
+    "Paper 2 filter",
+    "four-vertex search",
+    "Open paper -> /papers/paper-2",
+    "unmatched search empty state"
+  ]
+}
