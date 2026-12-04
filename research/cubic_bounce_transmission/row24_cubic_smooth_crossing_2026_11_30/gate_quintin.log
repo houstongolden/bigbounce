@@ -1,0 +1,5 @@
+[symbolic] raw ADM cubic kernel built: 184 terms (0.4 s)
+k eta_B=0.001: f_after -1.248829 (lane 9b-2 -1.248829, diff +2.1e-07) | before -2.187275 (-2.187275) | parts {'contraction': -2.7269, 'seg_to_0.5': 1.6401, 'seg_to_4203.29': -0.162} | R 0.160033 | step-halving +0.0e+00 | Wronskian dev 3.9e-11
+k eta_B=0.003: f_after -1.245707 (lane 9b-2 -1.245707, diff +2.0e-07) | before -2.187228 (-2.187228) | parts {'contraction': -2.7266, 'seg_to_0.5': 1.6399, 'seg_to_4203.29': -0.159} | R 0.160038 | step-halving +1.6e-11 | Wronskian dev 4.3e-11
+k eta_B=0.01: f_after -1.243712 (lane 9b-2 -1.243712, diff +2.0e-07) | before -2.186686 (-2.186686) | parts {'contraction': -2.7618, 'seg_to_0.5': 1.6719, 'seg_to_235.844': -0.1537} | R 0.159818 | step-halving -1.3e-12 | Wronskian dev 9.2e-12
+gate A PASS (3.4 s)

@@ -1,8 +1,26 @@
 ---
-title: "Paper A3M SSOT — Multi-channel consistency of the matter-bounce prediction at f_NL = -35/16"
+title: "Paper A3M SSOT — The matter-bounce bispectrum: exact amplitude f_NL = -35/16, its passage through the bounce, and why tensor-viable variants lose the signal (P2 folded in)"
 type: ssot
 paper: A3M
-last_updated: 2026-09-22 -- v3M.0.32. Lane `L1f-a3m-lrg-board` closed
+last_updated: 2026-11-30 -- v3M.1.1. LEDGER ROW 24 CLOSED BY COMPUTATION: the cubic-order
+amplitude through a smooth zero of Hdot is now computed on the LQC and poly
+backgrounds (Hadamard finite part of the raw-ADM in-in integral). f_NL^after =
+-1.2497 (LQC), -1.2496 (poly): -1.25 on all three backgrounds. Independent of the
+time-symmetric continuation parameter (< 7e-4 while the linear transfer runs
+-2.5 ... -0.4); a time-asymmetric continuation leaves LQC unchanged and moves poly
+by 0.381 per unit ([-1.63, -0.87] for |nu_a| <= 1). Table II, Sec. III C, abstract,
+summary, limitations and outlook updated; 12 pp -> 13 pp. No board run. Full detail
+in the "v3M.1.1" section below.
+last_updated_prior_v3M_1_0: 2026-11-30 -- v3M.1.0. LEAD-PAPER REBUILD per the 2026-11-30
+lineup decision (PAPER_LINEAGE): P2's four-vertex derivation folded in
+(Sec. II + Appendix A, Zenodo 10.5281/zenodo.21461881 cited); the "joint
+(r, f_NL) no-go" RESTATED as two separate exclusions and an uncontrolled
+corner (title and abstract changed; nothing is called joint); cubic term on
+LQC/poly stated as NOT COMPUTED (ledger row 24), bracket demoted to an
+illustration; Akama et al. (1908.10663, 2502.14850) cited and engaged;
+25 pp -> 12 pp; nulls moved to an appendix table. No board run. Full detail
+in the "v3M.1.0" section below.
+last_updated_prior_v3M_0_32: 2026-09-22 -- v3M.0.32. Lane `L1f-a3m-lrg-board` closed
 `DA3M-VI-01` [DEFECT]: two now-false statements in Sec. VI (wide-angle "not
 applied" and "2 of 5 splits run") corrected against `LEDGER4_RESULT_v4/v5`
 (wide-angle is a genuine null; all five splits were run, independently
@@ -42,13 +60,159 @@ committed alone at `b289aa0f`, `PROPAGATION_NOTE.md`,
 `PBH_PERTURBATIVITY_2026-09-22.md`), manifest
 `reproducibility/manifests/experiments/a3-pbh-perturbativity-pointwise.json`.
 canonical_source: research/track_a3_multichannel/paper/main.tex
-canonical_pdf: research/track_a3_multichannel/paper/main.pdf (25 pp / 0 undef refs / md5 62153f02dcd5cd3158db2e69b2634f4f / sha256 563aaf399474e34314bb61b5a14fe1c9c1b2cd9037a4b9e72fc4d88aac3c2120)
-version: v3M.0.32 (2026-09-22, DA3M-VI-01 correction + LRG channel opened -- see "v3M.0.32" section below)
+canonical_pdf: research/track_a3_multichannel/paper/main.pdf (13 pp / 0 undef refs / 0 overfull boxes / md5 1c56bd4393ca722643ffe4ca83061ed5 / sha256 461f16328cd24ca01ec605e31eda7d60b751bf895ad9228a78e29a08decd10d0); served mirrors public/papers/ and site/public/papers/ a3_multichannel_arxiv_v3M.1.1.pdf, byte-identical
+version: v3M.1.1 (2026-11-30, ledger row 24 integrated -- see "v3M.1.1" section below; previous v3M.1.0 2026-11-30, lead-paper rebuild)
 registry_id: A3M (project-context/draft_paper_registry.json)
-review_profile: PRD-REGULAR
-target_journal: Physical Review D (regular article)
+review_profile: JCAP (PRD-REGULAR profile remains the fallback)
+target_journal: JCAP (PRD is the alternative). Source is still revtex4-2: jcappub.sty is not in the Mini's TeX Live and was not downloaded; conversion is a packaging step.
 headline_pct: 75 (COMPUTED by convex/papers.ts from open findings, capped at readinessCap=75; Convex UNAVAILABLE this bundle so the live number could not be recomputed -- stated as unchanged from v3M.0.30 pending recompute, not hand-set). Directive-P gate status: science 25 -- the propagation's own science is done, but automated-review convergence 25 remains NOT MET until a board confirms 0 genuinely-new-real on the exact v3M.0.31 PDF (none has run) / evidence 25 partial (frozen-release DOI unminted; branch pointers untrue until the push lands) / packaging 20 partial (no P-round this round) / Houston's final 5 not sought. No cap-95 recommendation is made on this evidence; this bundle explicitly did NOT run a board (task scope), so it cannot itself move the convergence gate.
-submission_status: draft, readiness 75 -- ROUNDS STOPPED under directive R2 from v3M.0.30, RE-ARMED 2026-09-22 by `D-A3-15` (one confirmation board on the exact v3M.0.31 PDF is now authorized, not yet spent; the director's call).
+submission_status: draft, readiness HELD at 75 (not raised by this bundle) -- v3M.1.0 is a science/scope rebuild, the intervening decision directive R2 requires before any further round; NO review board has seen the v3M.1.0 PDF, so automated-review convergence is NOT MET for this exact artifact. The three September reports on v3M.0.32 (Grok REJECT, Gemini minor-to-major, Claude MAJOR) are addressed in substance by the rebuild but that is the author side's claim, not a board result. Convex skipped (down; Supabase migration planned).
+
+## v3M.1.1 (2026-11-30) — ledger row 24 closed by computation: cubic order on LQC and poly, f_NL^after = −1.25 as a finite part; 12 pp → 13 pp; no board run; readiness held at 75
+
+Source: `research/cubic_bounce_transmission/row24_cubic_smooth_crossing_2026_11_30/`
+(`ROW24_CUBIC_SMOOTH_CROSSING_2026-11-30.md`, `results.json`, `row24_run.log`), manifest
+`reproducibility/manifests/experiments/a3-row24-cubic-smooth-crossing.json`. Run on the MacBook Air
+(system Python 3.9.6, numpy/scipy/sympy), local CPU, 217 s, $0.
+
+**What was computed.** The committed raw-ADM cubic kernel (lane 9b-2, unmodified) evaluated in a
+cosmic-time Bardeen chart `(Φ, ψ, ζ)` that is regular at `H = 0`, through the two simple zeros of `Ḣ` on
+each background.
+
+| quantity | LQC | poly |
+|---|---|---|
+| `f_NL^after`, principal value (`k η_B = 1e-3`, `η* = 15 η_B`) | **−1.2497** | **−1.2496** |
+| at `k η_B = 3e-3`, `1e-2` | −1.2493, −1.2450 | −1.2493, −1.2458 |
+| `Δ = f_NL^after − T(−35/16)` at the principal value | −0.156 | −0.109 |
+| time-symmetric family (`ν` from −1 to the member with `R = 1`) | [−1.2498, −1.2496] | [−1.2498, −1.2492] |
+| linear transfer alone over that family | −1.60 … −0.55 | −2.54 … −0.43 |
+| time-asymmetric direction, `\|ν_a\| ≤ 1` | [−1.2498, −1.2496] | `−1.2496 − 0.381 ν_a`: [−1.63, −0.87] |
+| convergence spread (radius, step, contour, match point, reparametrisation) | 7e-6 | 3e-5 |
+
+**Gates.** (A) the new chart reproduces lane 9b-2 on the sharp Quintin-type background to 2e-7
+(−1.248829). (B) the Quintin `Ḣ` jump smoothed into a simple zero and taken to zero width returns the
+sharp value to 2.4e-5, and to 1.3e-7 when the smoothing is time-symmetric. Linear gate: `R` = 0.499963
+and 0.374993 against row 9b's 1/2 and 3/8; `R(ν = π) = 1` (LQC) and `R(3.0232) = 1` (poly) reproduced.
+
+**What it is, stated at its strength.** The integrand has a double pole at each crossing
+(`6∏k²Φ/(a³Ḧ²u²)`, from the matter kinetic term; coefficient verified to 3e-14) and simple poles with up
+to two logarithms. A principal value does not exist; the number is a Hadamard finite part, a definition,
+with a divergent total-derivative term discarded. It is one cubic-order completion of the linear
+continuation. On LQC the cubic action is general relativity's on the given `a(t)`. The agreement of the
+three time-symmetric backgrounds (all within 8e-4 of −5/4 at a common `η*`) has no analytic derivation
+and −5/4 is not claimed as exact.
+
+**Changes to the paper.** Abstract (ii); introduction ("The bounce"); Table II (LQC and poly rows now
+carry `Δ` and `f_NL^after`; caption says they are finite parts at the principal-value member); Sec. III C
+(the "not computed" paragraph replaced by the power counting, Eq. (8), the definition, the two checks,
+Eq. (9), and the two-parameter dependence); Table IV first row; Summary; Limitations (a) and (b);
+Outlook (first item is now the analytic derivation, ledger row 28); reproducibility statement (new
+directory). The former illustrative intervals [−1.20, −0.09] and [−1.27, −0.13] are removed. Nothing
+else in the paper depends on the changed cells: the tensor ratios, the sound-speed window and the
+curvaton and Horndeski sections are untouched.
+
+**Directive G hygiene.** `\paperVersion` v3M.1.1, dated November 30, 2026 (the `preprintnumbers` class
+option was added so that page 1 prints the version; v3M.1.0 did not print it). Three pdflatex passes,
+0 undefined references, 0 overfull boxes, 13 pp. latex-audit visual pass: all 13 pages rendered and
+inspected, no overflow, Table II and Eq. (8) inside the margins. **I6:** the source has no
+`\includegraphics`; the one figure is pgfplots drawn from Eqs. (13)–(14) (geometric prescription) and
+does not render any changed value. PDF md5 `1c56bd4393ca722643ffe4ca83061ed5`, sha256 `461f16328cd24ca01ec605e31eda7d60b751bf895ad9228a78e29a08decd10d0`, 465904 bytes, mirrored byte-identical to
+`public/papers/` and `site/public/papers/` as `a3_multichannel_arxiv_v3M.1.1.pdf`. Convex (reachable
+again): `paperVersions:bump` `k575edmtc6vn7j9meq35294dk18k9m1m` (v3M.1.1, md5 and 13 pp as above,
+`sitePdfPath` updated; read back as current), `activityFeed:add` `j57a0g5z5615eswrpg49bz85t98k8ac1`.
+Convex had not been written since v3M.0.26, and its `papers` row still carries the pre-rebuild title
+and target journal (no mutation run for those here). `readinessCap` left at 75.
+
+**Open before submission**
+
+- Ledger row 28 (why −1.25; other cubic completions; the LQC effective cubic action), row 26, row 25.
+- One review board on the exact v3M.1.1 PDF (not run).
+- JCAP class conversion; frozen-release DOI.
+- Houston's read of the new Sec. III C: the finite-part definition and the poly asymmetric dependence
+  are the two things a referee will press on.
+- Commit attribution note: the bundle's commits carry the trailer requested in the task brief
+  ("Claude Opus 5.5"); the session that wrote them ran as Claude Fable 5.2.
+
+## v3M.1.0 (2026-11-30) — lead-paper rebuild: P2 folded in, "joint" no-go restated, Akama et al. engaged; 25 pp → 12 pp; no board run; readiness held at 75
+
+Source of the brief: `project-context/plans/SCIENCE_AUDIT_2026-12.md` (A3M and P2 sections) and the
+2026-11-30 lineup decision in `PAPER_LINEAGE_2026-08-05.md`. This is a rebuild of the manuscript, not a
+patch wave: the title, abstract, section structure and headline claim changed.
+
+**New title.** "The matter-bounce bispectrum: the exact amplitude f_NL^local = −35/16, its passage
+through the bounce, and why tensor-viable variants lose the signal".
+
+**What changed, by task item**
+
+1. **P2 folded in.** Sec. II (amplitude, per-vertex table, the published factor of two, the classical
+   derivation) and Appendix A (the four source-level vertex shape functions for general ε, the collapsed
+   degree-9 polynomial, the ε-order regrouping −5/2, +5/16, 0, and the in-in convention). P2's Zenodo
+   record 10.5281/zenodo.21461881 is cited as the derivation record. The Cai/Li factor of two is
+   disclosed in the form the lab's last gate (`psu_gate_S7_cai_factor_2026_09_05`) supports: Cai's vertex
+   rows = Li Eq. (4.19) at c_s = 1 = the vertex sum; Cai's quoted −35/8, −255/64, −9/4 and Fig. 5 are a
+   uniform ×2 downstream; the six-permutation reading of Cai Eq. (37) gives −(99/128)Σk³ and −305/64;
+   neither reading gives −35/8; "we do not claim to have reconstructed how the printed −35/8 arose".
+   P2's SPHEREx significance figures are NOT carried over (they assumed unit transmission).
+   New exact-rational check, standard library only: `r13_window_restated/vertex_sum_check.py`
+   (ALL CHECKS PASS; independently confirms Li 4.19 at c_s = 1 equals the four-vertex sum).
+2. **The "joint" no-go is restated, not defended.** The math supports two separate exclusions and a gap
+   (Sec. V, Table III, Fig. 1):
+   - c_s ≥ 0.525: f_NL inside Planck 95%, r ≥ 12.6 → excluded by r alone.
+   - 0.079 ≤ c_s < 0.525: controlled, r ≥ 1.9 → excluded by r, and independently by Planck f_NL.
+   - c_s < 0.079: the tree-level criterion 1.2|f_NL|ζ_rms ≤ 1 fails → no controlled prediction.
+   - c_s < 1.5e−3 (the only formally tensor-viable range): inside the uncontrolled region;
+     **excluded by nothing computed here**, and the paper says so.
+   The one genuinely joint statement the numbers do support is between tensor viability and
+   perturbative control: tensor viability needs c_s < 1.5e−3, control needs c_s ≳ 0.02–0.08; the corner
+   lies 0.4–1.7 decades below the floor under every variant computed (contraction term alone:
+   ε_NL = 199 at the edge, floor c_s = 0.021). "Joint" was removed from the title, abstract and section
+   heading. Source: `r13_window_restated/r13_window_restated.py` + `results.json` (reproduces the
+   earlier 0.525 / 0.624–0.632 / 0.073–0.079 / 350× / 11.5 / 15.2 figures as a gate), manifest
+   `a3-r13-window-restated`.
+3. **Cubic term on LQC and poly: NOT computed; stated as a scoped limitation.** Not feasible in this
+   session: the Mini has no numpy/scipy/sympy (and ~5 GB free disk, so none were installed), and the
+   existing raw-ADM script's mode machinery is Quintin-specific while the smooth Ḣ = 0 crossing needs a
+   cubic-order continuation that no committed script contains. Table II now prints "not computed" and no
+   f_NL^after for those two rows; the former brackets [−1.20, −0.09] and [−1.27, −0.13] are described as
+   an illustration built from two borrowed values, explicitly not bounds. Recorded as
+   `NEXT_SCIENCE_LEDGER.md` row 24, the next A3M science item.
+4. **Akama et al. cited and engaged** (new Sec. VI B; both records verified on arXiv; abstracts and the
+   relevant sections of the full text read before citing — 1908.10663 = Akama, Hirano, Kobayashi, PRD 101, 043529; 2502.14850 = Akama,
+   preprint). Evasion mechanism stated from their Eq. (45): r = 16 F_S c_s/(F_T c_t); k-essence fixes
+   F_S = (3/2)F_T and c_t = 1 so r = 24 c_s, Horndeski frees F_S/F_T (their example: r = 16 δ₁^{3/2}
+   δ₂^{−1/2} at c_s² = O(1), dangerous Λ₁ term tuned away). Scope consequences stated: (1) our
+   exclusion is a P(X)-in-GR statement only; (2) the parameter-free amplitude does not survive the
+   evasion (their squeezed f_NL is set by Lagrangian functions, not −35/16); (3) both Akama papers stop
+   at the end of contraction and assume the bounce changes nothing, which our GR backgrounds show is an
+   O(1) assumption. Also newly cited: Gao–Lilley–Peter (1406.4119), Delgado–Durrer–Pinto-Neto
+   (2108.06175), van Tent–Delgado–Durrer (2212.05977), all verified on arXiv.
+   **New finding while verifying:** Akama+2019 Eq. (69) and Li+2016 Eq. (5.1) agree at c_s = 1 (−35/16)
+   but, as printed and as we read them, have different c_s dependence (5/(16c_s²) vs 65/(8c_s²) on the
+   same λ/Σ line). Disclosed in Sec. V C as not adjudicated, with the conclusions shown to hold under
+   either; ledger row 26.
+5. **JCAP formatting: not applied.** `jcappub.sty` is not installed and was not downloaded. The source
+   stays revtex4-2 with a header note.
+6. **Directive G hygiene.** `\paperVersion` v3M.1.0, date November 30, 2026; recompiled with 0 undefined
+   references and 0 overfull boxes; all 12 pages rendered and inspected (latex-audit visual pass: no
+   overflow, tables and the figure inside the margins); aux files cleaned. **I6:** the two old PNG
+   figures (PTA, PBH) are no longer included; the only figure is drawn by pgfplots at compile time from
+   Eqs. (11)–(12), so it cannot carry a stale value, and its crossings (9.3 at c_s = 0.525, ε_NL = 1 at
+   0.079) were checked on the rendered page. PDF mirrored byte-identical to `public/papers/` and
+   `site/public/papers/` as `a3_multichannel_arxiv_v3M.1.0.pdf`. Convex steps skipped (down).
+7. **Removed:** internal-history language ("superseded", "earlier draft", "now computed"), the S1/S2
+   labels (now "geometric prescription" / "Bardeen continuation"; the artifact directory names are
+   unchanged), and the three null channels as full sections (now Appendix C, one table).
+
+**Open before submission**
+
+- Ledger row 24 (cubic term, LQC/poly) and row 26 (Li vs Akama c_s dependence) — science.
+- Ledger row 25 (f_NL in the tensor-viable Horndeski branch vs SPHEREx) — the positive direction.
+- One review board on the exact v3M.1.0 PDF (authorized under R2 by this scope change; not run).
+- JCAP class conversion; frozen-release DOI for the A3M artifacts.
+- Houston's read of the rebuilt text: the AI-usage disclosure says the author verified the physics
+  content against the script output, which is his statement to make true before it is submitted.
+- Commit attribution note: the bundle's commits carry the trailer requested in the task brief
+  ("Claude Opus 5.5"); the session that wrote them ran as Claude Fable 5.2.
 
 ## v3M.0.32 (2026-09-22) — DA3M-VI-01 (SVI false-statement correction) + LRG channel opened; no board run yet this bundle; readiness held at 75 pending the board below
 

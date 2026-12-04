@@ -19,8 +19,11 @@
  * instead of aging silently. See convex/readinessMetrics.ts for the full note.
  */
 
+// Convex is legacy: only read when DATA_SOURCE=convex (Supabase is the default source).
 const CONVEX_URL =
-  process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || "";
+  process.env.DATA_SOURCE === "convex"
+    ? process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || ""
+    : "";
 
 export type WaveVerdict = {
   reviewer: string; // ChatGPT | Grok | Gemini | OpenAI | Claude

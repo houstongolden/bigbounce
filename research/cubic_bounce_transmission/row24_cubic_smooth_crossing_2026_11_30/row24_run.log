@@ -1,0 +1,114 @@
+================================================================================================
+GATE A  sharp Quintin-type background, Bardeen chart vs committed lane 9b-2 (no crossing)
+   k eta_B=0.001  f_after -1.248829  lane 9b-2 -1.248829  diff +2.1e-07   f_before -2.187275
+   k eta_B=0.003  f_after -1.245707  lane 9b-2 -1.245707  diff +2.0e-07   f_before -2.187228
+   k eta_B=0.01  f_after -1.243712  lane 9b-2 -1.243712  diff +2.0e-07   f_before -2.186686
+   eta*=15 eta_B: -1.249211 ;  gate A PASS
+
+GATE B  Quintin-type with the Hdot jump smoothed over half-width d (simple zero of Hdot, finite part used);
+        d -> 0 must return the sharp value -1.248829
+   one-sided  d=0.1     f_after -0.930292  (circle radius halved: -0.930292)  crossings -0.515503 +0.509158
+   one-sided  d=0.05    f_after -1.213662  (circle radius halved: -1.213662)  crossings -0.503672 +0.502857
+   one-sided  d=0.025   f_after -1.244632  (circle radius halved: -1.244632)  crossings -0.500892 +0.500790
+   one-sided  d=0.0125  f_after -1.248309  (circle radius halved: -1.248309)  crossings -0.500220 +0.500207
+      observed order d^3.07 ; Richardson limit -1.248805 ; limit - sharp = +2.4e-05
+   symmetric  d=0.1     f_after -1.248748  (circle radius halved: -1.248748)  crossings -0.512282 +0.512282
+   symmetric  d=0.05    f_after -1.248806  (circle radius halved: -1.248806)  crossings -0.503263 +0.503263
+   symmetric  d=0.025   f_after -1.248823  (circle radius halved: -1.248823)  crossings -0.500841 +0.500841
+   symmetric  d=0.0125  f_after -1.248827  (circle radius halved: -1.248827)  crossings -0.500213 +0.500213
+      observed order d^1.85 ; Richardson limit -1.248829 ; limit - sharp = -1.3e-07
+   gate B PASS
+
+================================================================================================
+BACKGROUND lqc
+   PV  k eta_B=0.001  eta*=10   eta_B  f_after -1.249849   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.001  eta*=15   eta_B  f_after -1.249717   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.001  eta*=20   eta_B  f_after -1.249672   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.001  eta*=30   eta_B  f_after -1.249579   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.001  eta*=50   eta_B  f_after -1.249296   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.003  eta*=10   eta_B  f_after -1.249655   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.003  eta*=15   eta_B  f_after -1.249333   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.003  eta*=20   eta_B  f_after -1.249028   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.003  eta*=30   eta_B  f_after -1.248209   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.003  eta*=50   eta_B  f_after -1.245665   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.01   eta*=10   eta_B  f_after -1.247444   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.01   eta*=15   eta_B  f_after -1.244965   [Wronskian dev 3.3e-07]
+   PV  k eta_B=0.01   eta*=20   eta_B  f_after -1.241693   [Wronskian dev 3.3e-07]
+   crossing at -1.1547: double pole (ln^0) -4.654347e+08  analytic 6 J prod(k^2 Phi)/(a^3 h^2) -4.654347e+08 ; simple-pole coefficients of ln^0..3: ['3.307e+09', '-2.344e+09', '4.031e+08', '5.104e-07'] ; cubic pole: ['-1.6e-06', '-1.5e-07', '8.9e-08', '-5.0e-09']
+   crossing at +1.1547: double pole (ln^0) 4.654316e+08  analytic 6 J prod(k^2 Phi)/(a^3 h^2) 4.654316e+08 ; simple-pole coefficients of ln^0..3: ['4.492e+09', '2.721e+09', '4.031e+08', '-2.207e-07'] ; cubic pole: ['-2.1e-06', '3.4e-08', '2.0e-08', '2.6e-08']
+   convergence circle_radius                      {'0.5': -1.249717, '1.0': -1.249717, '2.0': -1.249717}
+   convergence quadrature_step                    {'1.0': -1.249717, '0.5': -1.249717}
+   convergence contour                            {'delta0.30': -1.249717, 'npts60001': -1.249717}
+   convergence dust_match_point                   {'t=-500': -1.2497106, 't=-2000': -1.249717, 't=-8000': -1.2497173}
+   convergence circle_radius_at_nu_a=0.5          {'0.5': -1.2497668, '1.0': -1.2497668, '2.0': -1.2497668}
+   convergence circle_radius_at_nu=1              {'0.5': -1.2497706, '1.0': -1.2497706, '2.0': -1.2497706}
+   linear gate: R(PV) = 0.499963  (row 9b closed form 0.5000, rel -7.4e-05)
+   symmetric family nu=-1.0000  R 0.34080  linear transfer -1.6047  f_after -1.249618  Delta = f_after - linear = +0.3551
+   symmetric family nu=-0.5000  R 0.42038  linear transfer -1.3009  f_after -1.249676  Delta = f_after - linear = +0.0512
+   symmetric family nu=+0.0000  R 0.49996  linear transfer -1.0938  f_after -1.249717  Delta = f_after - linear = -0.1559
+   symmetric family nu=+0.5000  R 0.57955  linear transfer -0.9436  f_after -1.249747  Delta = f_after - linear = -0.3061
+   symmetric family nu=+1.0000  R 0.65913  linear transfer -0.8297  f_after -1.249771  Delta = f_after - linear = -0.4201
+   symmetric family nu=+2.0000  R 0.81830  linear transfer -0.6683  f_after -1.249804  Delta = f_after - linear = -0.5815
+   symmetric family nu=+3.1416  R 1.00000  linear transfer -0.5469  f_after -1.249829  Delta = f_after - linear = -0.7030
+   asymmetric direction nu_a=-1.00 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249618
+   asymmetric direction nu_a=-0.50 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249667
+   asymmetric direction nu_a=-0.25 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249692
+   asymmetric direction nu_a=-0.10 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249707
+   asymmetric direction nu_a=+0.10 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249727
+   asymmetric direction nu_a=+0.25 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249742
+   asymmetric direction nu_a=+0.50 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249767
+   asymmetric direction nu_a=+1.00 (nu'_1 = nu'_2 = nu_a)  R 0.49996  f_after -1.249817
+   single-crossing shift (nu'_1, nu'_2) = (+0.5, +0.0)  f_after -1.249728
+   single-crossing shift (nu'_1, nu'_2) = (-0.5, +0.0)  f_after -1.249712
+   single-crossing shift (nu'_1, nu'_2) = (+0.0, +0.5)  f_after -1.249755
+   single-crossing shift (nu'_1, nu'_2) = (+0.0, -0.5)  f_after -1.249669
+   SUMMARY lqc: f_after(PV) = -1.24972 ; symmetric family nu in [-1, nu_S1]: [-1.24983, -1.24962] ; asymmetric |nu_a| <= 1: [-1.2498, -1.2496] ; d f/d nu_a = -0.0001 ; convergence spread 6.7e-06
+
+================================================================================================
+BACKGROUND poly
+   PV  k eta_B=0.001  eta*=10   eta_B  f_after -1.249647   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.001  eta*=15   eta_B  f_after -1.249620   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.001  eta*=20   eta_B  f_after -1.249591   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.001  eta*=30   eta_B  f_after -1.249507   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.001  eta*=50   eta_B  f_after -1.249240   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.003  eta*=10   eta_B  f_after -1.249504   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.003  eta*=15   eta_B  f_after -1.249308   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.003  eta*=20   eta_B  f_after -1.249044   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.003  eta*=30   eta_B  f_after -1.248291   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.003  eta*=50   eta_B  f_after -1.245884   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.01   eta*=10   eta_B  f_after -1.247870   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.01   eta*=15   eta_B  f_after -1.245760   [Wronskian dev 6.3e-06]
+   PV  k eta_B=0.01   eta*=20   eta_B  f_after -1.242818   [Wronskian dev 6.3e-06]
+   crossing at -0.5774: double pole (ln^0) -1.370046e+10  analytic 6 J prod(k^2 Phi)/(a^3 h^2) -1.370046e+10 ; simple-pole coefficients of ln^0..3: ['7.354e+09', '-7.329e+10', '5.339e+10', '4.730e-04'] ; cubic pole: ['1.3e-05', '4.4e-05', '1.4e-05', '2.6e-06']
+   crossing at +0.5774: double pole (ln^0) 1.370041e+10  analytic 6 J prod(k^2 Phi)/(a^3 h^2) 1.370041e+10 ; simple-pole coefficients of ln^0..3: ['4.441e+11', '3.141e+11', '5.339e+10', '4.625e-05'] ; cubic pole: ['-3.0e-05', '-7.3e-06', '-3.0e-06', '-1.7e-06']
+   convergence circle_radius                      {'0.5': -1.2496202, '1.0': -1.2496202, '2.0': -1.2496202}
+   convergence quadrature_step                    {'1.0': -1.2496202, '0.5': -1.2496202}
+   convergence contour                            {'delta0.30': -1.2496202, 'npts60001': -1.2496202}
+   convergence dust_match_point                   {'eta=-200 eta_B': -1.2495968, 'eta=-400 eta_B': -1.2496202, 'eta=-800 eta_B': -1.2496261}
+   convergence reparametrisation_eta=w+kappa*w^3  {'0.0': -1.2496202, '0.3': -1.2496202, '1.0': -1.2496202}
+   convergence circle_radius_at_nu_a=0.5          {'0.5': -1.4400461, '1.0': -1.4400461, '2.0': -1.4400461}
+   convergence circle_radius_at_nu=1              {'0.5': -1.249738, '1.0': -1.249738, '2.0': -1.249738}
+   convergence reparametrisation_at_nu_a=0.5      {'0.0': -1.4400461, '0.3': -1.4400461, '1.0': -1.4400461}
+   linear gate: R(PV) = 0.374993  (row 9b closed form 0.3750, rel -1.8e-05)
+   symmetric family nu=-1.0000  R 0.16824  linear transfer -2.5419  f_after -1.249212  Delta = f_after - linear = +1.2927
+   symmetric family nu=-0.5000  R 0.27162  linear transfer -1.5745  f_after -1.249494  Delta = f_after - linear = +0.3250
+   symmetric family nu=+0.0000  R 0.37499  linear transfer -1.1404  f_after -1.249620  Delta = f_after - linear = -0.1092
+   symmetric family nu=+0.5000  R 0.47837  linear transfer -0.8940  f_after -1.249692  Delta = f_after - linear = -0.3557
+   symmetric family nu=+1.0000  R 0.58174  linear transfer -0.7351  f_after -1.249738  Delta = f_after - linear = -0.5146
+   symmetric family nu=+2.0000  R 0.78849  linear transfer -0.5424  f_after -1.249794  Delta = f_after - linear = -0.7074
+   symmetric family nu=+3.0232  R 1.00004  linear transfer -0.4276  f_after -1.249827  Delta = f_after - linear = -0.8222
+   asymmetric direction nu_a=-1.00 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -0.868769
+   asymmetric direction nu_a=-0.50 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.059194
+   asymmetric direction nu_a=-0.25 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.154407
+   asymmetric direction nu_a=-0.10 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.211535
+   asymmetric direction nu_a=+0.10 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.287705
+   asymmetric direction nu_a=+0.25 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.344833
+   asymmetric direction nu_a=+0.50 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.440046
+   asymmetric direction nu_a=+1.00 (nu'_1 = nu'_2 = nu_a)  R 0.37499  f_after -1.630472
+   single-crossing shift (nu'_1, nu'_2) = (+0.5, +0.0)  f_after -1.377692
+   single-crossing shift (nu'_1, nu'_2) = (-0.5, +0.0)  f_after -1.176133
+   single-crossing shift (nu'_1, nu'_2) = (+0.0, +0.5)  f_after -1.323188
+   single-crossing shift (nu'_1, nu'_2) = (+0.0, -0.5)  f_after -1.121443
+   SUMMARY poly: f_after(PV) = -1.24962 ; symmetric family nu in [-1, nu_S1]: [-1.24983, -1.24921] ; asymmetric |nu_a| <= 1: [-1.6305, -0.8688] ; d f/d nu_a = -0.3809 ; convergence spread 2.9e-05
+
+DONE (216.6 s)

@@ -1,0 +1,54 @@
+{
+  "manifest_version": "bigbounce-experiment/v1",
+  "id": "a3-r13-window-restated",
+  "title": "A3M v3M.1.0 - the constant-c_s window of the single-field P(X) matter bounce restated as two exclusions and an uncontrolled corner (boundaries, control floors, comparison with Akama+2019 Eq. 69, curvaton dilution), plus an exact-rational check of the four-vertex shape table",
+  "program": "bounce-theory",
+  "paper": "A3",
+  "kind": "analysis",
+  "inputs": [
+    {"name": "Li, Quintin, Wang & Cai 2016 - Eq. (3.18) r = 24 c_s; Eq. (4.19) total shape function; Eq. (5.1) f_NL^local = -165/16 + 65/(8 c_s^2); Eq. (2.11) Sigma; Eq. (A.20) lambda/Sigma", "type": "external-literature", "locator": "https://arxiv.org/abs/1612.02036", "checksum": null, "license": null},
+    {"name": "Akama, Hirano & Kobayashi 2019 - Eq. (69), the k-essence squeezed amplitude as printed; Eq. (45) r = 16 F_S c_s/(F_T c_t)", "type": "external-literature", "locator": "https://arxiv.org/abs/1908.10663", "checksum": null, "license": null},
+    {"name": "Cai, Xue, Brandenberger & Zhang 2009 - the four cubic-vertex shape contributions (as transcribed in the P2 certification)", "type": "external-literature", "locator": "https://arxiv.org/abs/0903.0631", "checksum": null, "license": null},
+    {"name": "BICEP/Keck 2021 - r < 0.036 (95% CL)", "type": "external-literature", "locator": "https://arxiv.org/abs/2110.00483", "checksum": null, "license": null},
+    {"name": "Planck 2018 IX - local f_NL = -0.9 +/- 5.1", "type": "external-literature", "locator": "https://arxiv.org/abs/1905.05697", "checksum": null, "license": null},
+    {"name": "Ledger row 18(b) - Delta f_NL^bounce(c_s) = -(5/24) rho_B (6 c_s^2 - 5)/c_s^4 (geometric scheme) and the transfers T = 0.165 / 0.250 / 0.196", "type": "internal-artifact", "locator": "research/cubic_bounce_transmission/row18b_cs_bounce_cubic/results.json", "checksum": null, "license": null},
+    {"name": "P2 four-vertex certification (source-level vertex rows)", "type": "internal-artifact", "locator": "research/focused_paper_source_integration/scripts/p2_vertex_check.py", "checksum": null, "license": null}
+  ],
+  "apis": [],
+  "code": [
+    {"path": "research/track_a3_multichannel/r13_window_restated/r13_window_restated.py", "entrypoint": "cd research/track_a3_multichannel/r13_window_restated && python3 r13_window_restated.py", "sha256": "0ab62fec56de47703a51f073999abb495472848e5ac602b9dd3933c5705880aa"},
+    {"path": "research/track_a3_multichannel/r13_window_restated/vertex_sum_check.py", "entrypoint": "cd research/track_a3_multichannel/r13_window_restated && python3 vertex_sum_check.py", "sha256": "04e141a7e2f0221b4acff48223939d69996fb83f747e74b385c3141bc2c22b06"}
+  ],
+  "environment": {
+    "python": "python 3.15.2, standard library only (math, fractions, itertools, json); no numpy/scipy/sympy",
+    "hardware": "cpu-only; Apple M-series Mac mini"
+  },
+  "original_run": {
+    "venue": "local",
+    "gpu": null,
+    "pod_id_or_host": "Mac.lan",
+    "date": "2026-11-30",
+    "wall_clock": "< 1 s each",
+    "actual_cost_usd": 0.0
+  },
+  "reproduction": {
+    "recommended_venue": "local",
+    "est_wall_clock": "< 1 s each",
+    "est_cost_usd": 0.0,
+    "parallelizable": false,
+    "resume_support": false,
+    "notes": "Fully offline and deterministic. r13_window_restated.py evaluates closed forms already derived elsewhere (rows 14, 18b) and locates boundaries by bisection; it derives nothing new. vertex_sum_check.py uses exact rational arithmetic."
+  },
+  "outputs": [
+    {"locator": "research/track_a3_multichannel/r13_window_restated/results.json", "type": "result-json", "checksum": null},
+    {"locator": "research/track_a3_multichannel/r13_window_restated/vertex_sum_check.json", "type": "result-json", "checksum": null}
+  ],
+  "verification": "Re-run and confirm: tensor edge c_s = 0.0015; Planck 95% edges 0.5251/0.5261/0.5255 (Quintin/LQC/poly) and 0.6436 with the contraction term alone; control floors 0.0788/0.0734/0.0770 and 0.0211 (contraction term alone); eps_NL at the tensor edge 198.6 (contraction term alone), 7.6e6 (with the geometric bounce term); with the Akama+2019 Eq. (69) coefficient: Planck 95% edge 0.1627, floor 0.00415, eps_NL 7.64; curvaton weight 2.25e-6 and r thresholds 11.47 / 15.18. vertex_sum_check.py must print ALL CHECKS PASS (limits -35/16, -255/128, -9/8; collapsed polynomial identity; Li Eq. 4.19 at c_s = 1 equals the vertex sum; epsilon-order split -5/2, +5/16, 0; printed/vertex-sum ratio 2 in all three configurations).",
+  "status": "runnable-now",
+  "provenance": [
+    "project-context/PAPER_LINEAGE_2026-08-05.md, decision 2026-11-30 (A3M + P2 lead paper) and the v3M.1.0 claim restatement recorded beneath it",
+    "project-context/plans/SCIENCE_AUDIT_2026-12.md, A3M section (the 'joint' exclusion is not joint)",
+    "model-dependence disclosed: boundaries with the bounce term use the geometric scheme (z = a); the control criterion 1.2|f_NL| zeta_rms <= 1 is a tree-level diagnostic, not a strong-coupling analysis; the difference between the printed c_s dependence of Li+2016 Eq. (5.1) and Akama+2019 Eq. (69) is reported, not adjudicated (NEXT_SCIENCE_LEDGER row 26)",
+    "directive Q2 (per-experiment reproducibility manifest)"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "title": "What Minimal Einstein-Cartan Torsion Does for the Bounce and Cannot Do for Dark Energy",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "version": "v1N.0.9",
+    "creators": [
+      {
+        "name": "Golden, Houston",
+        "affiliation": "Independent Researcher, Los Angeles, California, USA",
+        "orcid": "0009-0008-5616-5994"
+      }
+    ],
+    "description": "<p><b>In plain English.</b> A well-known idea in gravity (Poplawski's black-hole cosmology) says that a collapsing star core does not end in a singularity: the spin of its matter produces a repulsive effect, a spin-twist of spacetime called torsion, that makes it bounce into a new expanding universe. This note asks whether that same torsion effect can also explain the accelerating expansion we see today (dark energy). The answer, worked out channel by channel, is no: the effect that drives the bounce becomes parity-even, Planck-suppressed and invisible to perturbations at the physical value of the Immirzi parameter, so it cannot drive late-time acceleration.</p><p><b>Technical summary.</b> We derive the minimal axial-axial contact interaction -(3 kappa/16)[gamma^2/(1+gamma^2)] J_5^2 from the Einstein-Cartan-Holst action and show its direct-channel, hard-cutoff, mean-field NJL scalar projection is repulsive, so the gap equation has no nonzero solution; prove a perturbation-transparency theorem (torsion vanishes at every classical perturbation order; the Holst sector decouples via the algebraic Bianchi identity); and catalog fourteen mechanism-class constraints bounding four channels (NJL contact, one-loop Holst correction, Immirzi running, parity-odd CMB coupling). A six-member list of dimension-four local densities is shown to be an exact total derivative, a Fierz-closed Planck-suppressed contact term on-shell, or vanishing on the torsion-free branch. No ECH dark-energy or birefringence prediction is made. Companion verification scripts are in the project repository.</p>",
+    "keywords": [
+      "Einstein-Cartan gravity",
+      "Holst action",
+      "torsion bounce",
+      "Poplawski cosmology",
+      "four-fermion interaction",
+      "dark energy",
+      "no-go result"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.21481838",
+        "relation": "cites",
+        "scheme": "doi",
+        "resource_type": "publication-preprint"
+      },
+      {
+        "identifier": "https://github.com/Hubify-Projects/bigbounce/tree/ded46bc5df8d39bbaac7bfbee16b07f0376bab34",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  },
+  "_kit_notes": [
+    "After arXiv announces the paper, add {\"identifier\": \"arXiv:<ID>\", \"relation\": \"isIdenticalTo\", \"scheme\": \"arxiv\"} to related_identifiers (Zenodo form: Related works).",
+    "Upload file: paper1bc_ech_note_v1N.0.9.pdf. publication_date defaults to the day of publishing.",
+    "10.5281/zenodo.21481838 is the archived companion manuscript already cited in the paper (CC-BY-4.0)."
+  ]
+}

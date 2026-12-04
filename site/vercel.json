@@ -10,9 +10,23 @@
         { "key": "CDN-Cache-Control", "value": "no-store" },
         { "key": "Vercel-CDN-Cache-Control", "value": "no-store" }
       ]
+    },
+    {
+      "source": "/(agent/.*\\.md|index\\.md)",
+      "headers": [{ "key": "Content-Type", "value": "text/markdown; charset=utf-8" }]
+    },
+    {
+      "source": "/(agent/.*\\.json|api/papers)",
+      "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt)",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
     }
   ],
   "rewrites": [
+    { "source": "/papers/:slug.md", "destination": "/agent/:slug.md" },
+    { "source": "/papers/:slug.json", "destination": "/agent/:slug.json" },
     { "source": "/old", "destination": "/old/index.html" },
     { "source": "/papers/:slug", "destination": "/papers/:slug.html" },
     { "source": "/papers/:slug/", "destination": "/papers/:slug.html" },

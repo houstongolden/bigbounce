@@ -1,0 +1,99 @@
+<title>BigBounce Year-End Status</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+/* Single reading column: decisions → timeline → papers → sites → releases → data → running/held. Rows are cards spaced by gap; no rules. */
+:root{--bg:#f6f7fa;--fg:#161a24;--muted:#5b6275;--card:#eceff5;--line:#dde2ec;--accent:#3a4fd8;--warn:#b5651d;--ok:#2f7d4f;--bad:#b3261e;
+--display:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131b;--fg:#e8ebf2;--muted:#9aa2b6;--card:#181c27;--line:#262b38;--accent:#8a9bff;--warn:#e3a062;--ok:#6cc596;--bad:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10131b;--fg:#e8ebf2;--muted:#9aa2b6;--card:#181c27;--line:#262b38;--accent:#8a9bff;--warn:#e3a062;--ok:#6cc596;--bad:#ff8a80;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:40px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:2rem}h2{font-size:1.15rem;margin-bottom:12px}
+.sub{color:var(--muted);margin:6px 0 0;font-size:14px}
+.rows{display:grid;gap:8px}
+.r{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:grid;gap:4px;min-width:0}
+.r .t{font-weight:600;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.r .d{color:var(--muted);font-size:14px}
+.r a{color:var(--accent)}
+.pill{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--bg);white-space:nowrap}
+.g{color:var(--ok)}.w{color:var(--warn)}.b{color:var(--bad)}.a{color:var(--accent)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:8px 12px;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+tr:nth-child(even) td{background:var(--bg)}
+code{font-size:12.5px}
+</style>
+<main>
+<header>
+<h1>BigBounce year-end status</h1>
+<p class="sub">Updated 1 Dec 2026 · Director: Mac Mini · Nothing goes public, no endorser is emailed and nothing is deployed to production without your OK.</p>
+</header>
+
+<section>
+<h2>Needs you (3)</h2>
+<div class="rows">
+<div class="r"><div class="t"><span class="pill b">Decide</span>OK $20/month for two Supabase projects?</div><div class="d">You approved creating them. Supabase quotes $10/month per project in your BAMF organization, so I need a yes on the cost before I create them.</div></div>
+<div class="r"><div class="t"><span class="pill a">Review</span>BigBounce site redesign</div><div class="d">New home with a bounce simulation and an f<sub>NL</sub> explorer, the approved lineup, a reader page per paper, and agent formats. The Vercel preview is built. <a href="https://github.com/Hubify-Projects/bigbounce/pull/4">Open PR #4</a></div></div>
+<div class="r"><div class="t"><span class="pill a">Review</span>Hubify.com + app redesign</div><div class="d">New homepage, an open-problems tracker (the Riemann Hypothesis is shown as unproven, per Clay), a donate-compute flow, a live BigBounce flagship page, and llms.txt. <a href="https://github.com/houstongolden/hubify/pull/48">Open PR #48</a></div></div>
+</div>
+<p class="sub">After you review each PR, I'll ask once for the go-ahead to promote it to production.</p>
+</section>
+
+<section>
+<h2>Timeline to "truly ready"</h2>
+<div class="tw"><table>
+<tr><th>Item</th><th>Work left</th><th>Estimate</th></tr>
+<tr><td>Supabase cutover (both)</td><td>Create the projects, load the data, point the sites at them, verify</td><td>~1 day after your yes</td></tr>
+<tr><td>Site polish (both)</td><td>Restyle the older pages, add "ask this paper" chat, a visual QA pass</td><td>1–2 weeks</td></tr>
+<tr><td>A3M (lead paper)</td><td>Cubic term on the Air, JCAP format, fresh review board</td><td>~1 week</td></tr>
+<tr><td>P4P</td><td>Classifier fix, GPU rerun (~$60–150), review board</td><td>1–2 weeks</td></tr>
+<tr><td>P-SU</td><td>Check passed. Close S13/S15, then a review board</td><td>~1 week</td></tr>
+<tr><td>Releases (P1N, P1B, AF)</td><td>Small fixes listed below, then uploads</td><td>1–2 days</td></tr>
+<tr><td><b>Everything ready → endorsements</b></td><td>Your final read, then endorser emails</td><td><b>~3 weeks, late Dec</b></td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Papers (approved lineup, 30 Nov)</h2>
+<div class="tw"><table>
+<tr><th>Paper</th><th>Venue</th><th>State</th><th>Open</th></tr>
+<tr><td><b>A3M + P2</b> · multi-channel f<sub>NL</sub> = −35/16 tests</td><td>JCAP</td><td><span class="pill g">v3M.1.1</span></td><td>P2 folded in; no-go restated honestly; Akama et al. engaged. Cubic term now computed on all three backgrounds: f<sub>after</sub> ≈ −1.25 on each (LQC −1.2497, poly −1.2496). With the time-asymmetric continuation, poly spans −1.63 to −0.87. Still open: an analytic derivation of why it's −1.25, the JCAP class, and a review board.</td></tr>
+<tr><td><b>P4P</b> · 8.47M-galaxy spin-axis test</td><td>MNRAS / OJAp</td><td><span class="pill w">reframe</span></td><td>Diagnosed: the classifier barely reads handedness. Its labels are mostly mirror-symmetric, and a rotation-augmented retrain still disagrees with itself 36% of the time. A clean rerun won't fix this, so the paper has to say what the classifier can and can't detect. Next: an image-level injection test to measure its real sensitivity (~$30–50 GPU), then rewrite the null claim to match. <code>P4P_ROTATION_DIAGNOSIS.md</code></td></tr>
+<tr><td><b>P-SU</b> · separate-universe criterion</td><td>JCAP</td><td><span class="pill g">reproduced</span></td><td>Independent code reproduces every central number: δN<sub>c</sub>/ζ = 1/2, separate-universe f<sub>NL</sub> = −5, in-in −35/16 + (15/16)μ², to about 5×10⁻⁵. Not covered: in-in for USR and for ε = 1.2. Next: close gates S13/S15, then a review board. <code>PSU_INDEPENDENT_CHECK.md</code></td></tr>
+<tr><td>P1N · torsion note</td><td>arXiv note</td><td><span class="pill g">kit ready</span></td><td>Clean 12-page build; your sign-off hold is still recorded.</td></tr>
+<tr><td>P1B · namaster-proof</td><td>Software DOI</td><td><span class="pill w">1 fix</span></td><td>Remove the past-error narration at paper line 618, then release v0.1.8 (MIT).</td></tr>
+<tr><td>AF · anomaly catalogue</td><td>Data release</td><td><span class="pill w">3 fixes</span></td><td>Pull the parquets from the Air, fill the DOI placeholder, add the flux inverse-variance columns.</td></tr>
+<tr><td>P1A, P4, P5, P3</td><td>—</td><td>retired</td><td>Their content lives on in the papers above. Nothing deleted.</td></tr>
+</table></div>
+<p class="sub">Reports: <code>project-context/plans/SCIENCE_AUDIT_2026-12.md</code> (includes a plain-English explainer) · release kits in <code>project-context/release_kits/</code></p>
+</section>
+
+<section>
+<h2>Supabase: my recommendation</h2>
+<div class="rows">
+<div class="r"><div class="t">Yes, move both. Most of the work is already done.</div><div class="d">Convex has been down since 21 Sep on a spending limit, so the live BigBounce site is stale anyway. Both PRs already port every table to Postgres and import the data, and Convex stays behind a flag as a fallback. What's left is creating the hosted projects and cutting over: about a day. It puts both projects on the same Vercel + Supabase + Next.js stack as BAMF, so patterns and components carry across. Cost: about $25–35/mo per project on Pro, or $0 on the free tier while traffic is low. My suggestion is to start free and upgrade when the compute-donation flow goes live.</div></div>
+</div>
+</section>
+
+<section>
+<h2>Data</h2>
+<div class="rows">
+<div class="r"><div class="t"><span class="pill g">Found</span>23 GB dataset corpus on the Air</div><div class="d">One unpushed September campaign doc was also recovered from the Air. The Pro has no BigBounce work on it.</div></div>
+<div class="r"><div class="t"><span class="pill g">Safe</span>Chains, models and old PDFs</div><div class="d">Chains and models are on Hugging Face. The pruned PDFs that reviewers audited can be restored from git commit 0e09960d.</div></div>
+<div class="r"><div class="t"><span class="pill b">Lost</span>Three items</div><div class="d">The P-SU round 4 Claude review (only its audit summary survives), the Planck held-out checkpoint, and the UMAP script.</div></div>
+</div>
+</section>
+
+<section>
+<h2>Running now · on hold</h2>
+<div class="rows">
+<div class="r"><div class="t"><span class="pill a">Next</span>A3M review board · P4P injection test once the GPU spend is OK'd · P-SU gates S13/S15</div><div class="d">The A3M cubic term and the P4P diagnosis are done.</div></div>
+<div class="r"><div class="t"><span class="pill w">On hold, your call</span>arXiv endorsement emails</div><div class="d">They wait until every paper, release and site is ready. The codes from 22 Jul are still in your inbox. <a href="https://mail.google.com/mail/u/0/#search/arxiv+endorsement">Find them</a></div></div>
+<div class="r"><div class="t"><span class="pill">Housekeeping</span>Git push</div><div class="d">The Mini's <code>main</code> has diverged from GitHub by one commit each way. I'll reconcile and push before the papers go out.</div></div>
+<div class="r"><div class="t"><span class="pill">Plans</span>Compute budget and Hubify blog draft</div><div class="d">Default $0 local, ≤$300/mo for the GPU lane; anything over $800 needs your OK. <code>project-context/plans/</code></div></div>
+</div>
+</section>
+</main>
