@@ -6,6 +6,10 @@
 
 The prior paper showed that a curvaton can dilute the intrinsic adiabatic bispectrum. The proposed addition tests the absolute normalization in the same specified history. A low-density, slightly tilted contraction can match the observed scalar amplitude and satisfy the reference tensor limit under the assumed transfers. A high-density dust example leads outside linear theory before a scalar-only damping proposal could be interpreted. The history matching the observed pivot also requires 115.94 e-folds of uninterrupted quasi-dust contraction if the pivot is initialized 100 times inside the Hubble radius. For unsourced homogeneous shear to remain below one percent at the chosen pre-bounce slice, the initial shear fraction would have to be below 3.17 × 10⁻¹⁵⁴. The article leaves open how the assumed homogeneous history arises from a stable coupled action. None of these calculations constitutes a measurement of the critical density or a prior probability for the initial shear. [Transfer and mass onset](../vector-source/mass-onset.md) · [Physical pivot](../quasi-dust/thermal-pivot.md) · [Shear calculation](../quasi-dust/contraction-shear.md)
 
+![Computed tensor ratio and local conversion bispectrum for three initial curvaton fields and three decay rates](decay-sensitivity.png)
+
+The reference curve has initial field 0.02 in reduced Planck units. Three of the nine examples exceed the reference tensor bound. Connecting lines guide the eye between the computed points. [Underlying values](decay-sensitivity.csv) · [Figure source](plot_decay_sensitivity.py)
+
 ## Referee checks and revisions
 
 | Review on Pro | Change made to the paper |
