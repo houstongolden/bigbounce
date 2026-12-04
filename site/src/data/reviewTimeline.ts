@@ -67,6 +67,25 @@ const GH_COMMIT = "https://github.com/Hubify-Projects/bigbounce/commit";
 /** Authored newest-first; the page re-sorts by dateISO desc (stable on ties). */
 export const reviewRounds: ReviewRound[] = [
   {
+    id: "a3m-row28-minus-five-fourths-v3m-1-1-v3m-1-2-2026-12-03",
+    dateISO: "2026-12-03",
+    kind: "closure-wave",
+    title: "A3M science closure (ledger row 28): the post-bounce amplitude \u22125/4 derived and written into the paper \u2014 v3M.1.1 \u2192 v3M.1.2",
+    papers: ["A3"],
+    summary:
+      "Not a review round. Commit 9777db7a derived why the three backgrounds agree: for the isosceles squeezed configuration on any time-symmetric bounce crossed time-symmetrically, f_NL after the bounce is exactly \u22125/4, from dilation invariance, time reversal and short-leg exchange. v3M.1.2 adds this as Appendix C and states what stays numerical (the angular term, LQC insensitivity to a time-asymmetric continuation). 14 pp. No board has seen v3M.1.2; readiness held at 75.",
+    keyTakeaways: [
+      "Symmetry fixed the number: odd-long-leg terms vanish by time reversal, and the constant half of the long mode rescales the short mode by \u22123/2",
+      "The split into linear transfer and cubic term is not physical; only the sum is, which is why the value ignored a sixfold change in the linear transfer",
+      "State the edge of the derivation: the angular term and the LQC nu_a insensitivity are numerical findings, printed as such",
+    ],
+    links: [
+      { label: "Row 28 derivation", href: `${GH}/research/cubic_bounce_transmission/row28_minus_five_fourths_2026_12_03/ROW28_MINUS_FIVE_FOURTHS_2026-12-03.md` },
+      { label: "A3M SSOT", href: `${GH}/project-context/SSOT/paper-a3m/status.md` },
+      { label: "A3M source", href: `${GH}/research/track_a3_multichannel/paper/main.tex` },
+    ],
+  },
+  {
     id: "psu-s13-s15-integrated-v1s-0-13-2026-12-03",
     dateISO: "2026-12-03",
     kind: "closure-wave",

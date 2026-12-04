@@ -2,11 +2,15 @@
 title: "Paper A3M SSOT — The matter-bounce bispectrum: exact amplitude f_NL = -35/16, its passage through the bounce, and why tensor-viable variants lose the signal (P2 folded in)"
 type: ssot
 paper: A3M
-last_updated: 2026-12-03 -- v3M.1.1 (paper unchanged). LEDGER ROW 28 CLOSED BY DERIVATION:
+last_updated: 2026-12-03 -- v3M.1.2. Row 28 INTEGRATED: new Appendix C (derivation of -5/4, numerical
+residue stated), abstract/Sec. III C/outlook/reproducibility updated; 14 pp, md5
+914b53516dd428911b1e5eb6538a84b5, served /papers/a3_multichannel_arxiv_v3M.1.2.pdf, Convex bumped.
+No board run; readiness held at 75.
+last_updated_prior_row28: 2026-12-03 -- v3M.1.1 (paper unchanged). LEDGER ROW 28 CLOSED BY DERIVATION:
 the post-bounce value is exactly -5/4 for the isosceles squeezed configuration on any
 time-symmetric background with a time-symmetric crossing (dilation + time reversal +
 short-leg exchange); checked on LQC, poly, Quintin and a non-dust bounce. Angular term
-(5/4) I mu^2 found numerically, not derived. Text integration into the .tex is PENDING.
+(5/4) I mu^2 found numerically, not derived. Text integration DONE in v3M.1.2.
 Full detail in the "Row 28" section below.
 last_updated_prior_row24: 2026-11-30 -- v3M.1.1. LEDGER ROW 24 CLOSED BY COMPUTATION: the cubic-order
 amplitude through a smooth zero of Hdot is now computed on the LQC and poly

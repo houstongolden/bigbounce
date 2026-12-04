@@ -109,9 +109,9 @@ export const liveStatus: LiveStatus = {
       slug: "paper-a3m",
       number: "A3",
       shortTitle: "Matter-bounce bispectrum (lead paper; P2 folded in)",
-      version: "v3M.1.1",
+      version: "v3M.1.2",
       readiness: 75,
-      pendingWork: "v3M.1.1 (2026-11-30): cubic order through the bounce computed on the LQC and polynomial backgrounds (science ledger row 24 closed). f_NL after the bounce is -1.25 on all three backgrounds; on LQC and polynomial it is a Hadamard finite part, independent of the time-symmetric continuation parameter, and on the polynomial background it shifts by 0.38 per unit of a time-asymmetric one. Open: analytic derivation of the common value (row 28); Li vs Akama c_s dependence (row 26); f_NL in the tensor-viable Horndeski branch (row 25); one review board on the exact PDF; JCAP class conversion. Readiness held at 75, no board has seen this version.",
+      pendingWork: "v3M.1.2 (2026-12-03): new Appendix C derives the post-bounce amplitude f_NL = -5/4 exactly for the isosceles squeezed configuration on any time-symmetric bounce with a time-symmetric continuation (dilation, time reversal, short-leg exchange; science ledger row 28). Still numerical: the angular term -5/4 + (5/4) I mu^2 and why LQC ignores a time-asymmetric continuation. Open: Li vs Akama c_s dependence (row 26); f_NL in the tensor-viable Horndeski branch (row 25); one review board on the exact PDF; JCAP class conversion. Readiness held at 75, no board has seen this version.",
     },
     {
       slug: "paper-3",
