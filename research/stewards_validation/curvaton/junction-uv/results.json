@@ -1,0 +1,73 @@
+{
+  "case_source_sha256": "09a749a9f74ec589f27d114c7d35e98feb636dcb10ed069f88a3d5872e1c7294",
+  "field": "one real massless minimally coupled scalar",
+  "coefficient": "isolated bounce jump, redshifted back to a_B",
+  "cases": [
+    {
+      "switch_density_ratio": 0.01,
+      "matched_density_unreduced": 1.6378747705688437e-11,
+      "bounce_jump_over_aB2_in_reduced_Planck_units": -1.5533567990929706e-08,
+      "occupation_coefficient_per_log_k_over_rho_c": 7.384690683500418e-11,
+      "sqrt_U_before_over_aB_in_unreduced_Planck_masses": 2.8692954805580126e-05,
+      "incoming_switch_jump_over_bounce_jump": 0.021113459962312457,
+      "local_step_checks": [
+        {
+          "k_over_sqrt_U_in": 10,
+          "occupation_energy_over_asymptote": 1.012621620870361
+        },
+        {
+          "k_over_sqrt_U_in": 100,
+          "occupation_energy_over_asymptote": 1.0001249402742187
+        },
+        {
+          "k_over_sqrt_U_in": 1000,
+          "occupation_energy_over_asymptote": 1.0000012492763868
+        }
+      ]
+    },
+    {
+      "switch_density_ratio": 1e-06,
+      "matched_density_unreduced": 2.6283462689101347e-07,
+      "bounce_jump_over_aB2_in_reduced_Planck_units": -0.00024927177709466956,
+      "occupation_coefficient_per_log_k_over_rho_c": 1.1850432373589043e-06,
+      "sqrt_U_before_over_aB_in_unreduced_Planck_masses": 0.003634763998830895,
+      "incoming_switch_jump_over_bounce_jump": 9.999979999999994e-06,
+      "local_step_checks": [
+        {
+          "k_over_sqrt_U_in": 10,
+          "occupation_energy_over_asymptote": 1.012621620870361
+        },
+        {
+          "k_over_sqrt_U_in": 100,
+          "occupation_energy_over_asymptote": 1.0001249402742192
+        },
+        {
+          "k_over_sqrt_U_in": 1000,
+          "occupation_energy_over_asymptote": 1.0000012492763868
+        }
+      ]
+    },
+    {
+      "switch_density_ratio": 1e-12,
+      "matched_density_unreduced": 0.29959912264352784,
+      "bounce_jump_over_aB2_in_reduced_Planck_units": -284.13914331129354,
+      "occupation_coefficient_per_log_k_over_rho_c": 1.3508034249786771,
+      "sqrt_U_before_over_aB_in_unreduced_Planck_masses": 3.880656444920327,
+      "incoming_switch_jump_over_bounce_jump": 9.99999999997999e-11,
+      "local_step_checks": [
+        {
+          "k_over_sqrt_U_in": 10,
+          "occupation_energy_over_asymptote": 1.0126216208703611
+        },
+        {
+          "k_over_sqrt_U_in": 100,
+          "occupation_energy_over_asymptote": 1.0001249402742187
+        },
+        {
+          "k_over_sqrt_U_in": 1000,
+          "occupation_energy_over_asymptote": 1.0000012492763872
+        }
+      ]
+    }
+  ]
+}
