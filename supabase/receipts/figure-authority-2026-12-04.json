@@ -1,0 +1,66 @@
+{
+  "website": "https://bigbounce.hubify.app/explore/figures",
+  "endpoint": "https://brilliant-panther-471.convex.cloud",
+  "provider_type": "dev",
+  "release": "7feb3c31067c1e710e1afc31ea30dc657168b71c",
+  "rollback_source": "15c171ce251973e8565d43f13ec309330af46554",
+  "remote_modules": 27,
+  "changed_modules": [
+    "figures.js"
+  ],
+  "prior_figure_bundle_sha256": "d89cd0f2c39cf766076eb1dfabe76b55e72d3fabe892f586873dd6c3cead5258",
+  "current_figure_bundle_sha256": "db72b826adaea3e142520cde68fcaff75970e9e8c7df29eb28d19fcdadc85cde",
+  "rollback_reproduced_all_prior_hashes": true,
+  "figure_authority_setting": "unset",
+  "postdeploy_parity": {
+    "mode": "read-only",
+    "matches": true,
+    "source_count": 63,
+    "target_count": 63,
+    "source_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "target_sha256": "4b5381462d585ae3de259351b46b931a6acb298b447b55f81229ad2208da712f",
+    "changes": []
+  },
+  "served_sections_sha256": "7264602d31219076eb7da4121a2ab14b9dba4371551716473a89c1ff12e32567",
+  "public_index_source": "convex",
+  "sampled_operational_log_events": 36,
+  "sampled_figure_write_events": 0,
+  "supabase_batch_receipts": 0,
+  "observation_date_utc": "2026-12-04",
+  "convex_cli_version": "1.34.0",
+  "operator_source_commit": "7feb3c31067c1e710e1afc31ea30dc657168b71c",
+  "outage_check": {
+    "unreachable_backend": "Convex",
+    "legacy_network_attempts": 0,
+    "supabase_projection_rows": 63,
+    "serialized_sections_sha256": "7264602d31219076eb7da4121a2ab14b9dba4371551716473a89c1ff12e32567"
+  },
+  "private_identical_replay": {
+    "engine": "disposable PostgreSQL",
+    "records": 63,
+    "paper_status_batches": 10,
+    "edited": 0,
+    "retracted": 0,
+    "row_versions_changed": 0,
+    "exact_retries_passed": 10
+  },
+  "caller_inventory": {
+    "canonical_bigbounce": {
+      "revision": "7feb3c31067c1e710e1afc31ea30dc657168b71c",
+      "code_and_config_files_scanned": 1616,
+      "legacy_write_entrypoints": [
+        "tools/seed_paper_figures.mjs",
+        "tools/seed_paper_figure_candidates.mjs"
+      ]
+    },
+    "hubify": {
+      "revision": "77bf2e5a17d12534c68f4c0a63bf96f4cbacb53e",
+      "code_and_config_files_scanned": 645,
+      "other_backend_ui": "src/components/figures-view.tsx"
+    },
+    "installed_hubify_cli": "0.1.0"
+  },
+  "operator_acknowledgements_observed": false,
+  "guard_activated": false,
+  "public_source_switched": false
+}
