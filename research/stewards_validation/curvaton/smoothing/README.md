@@ -32,3 +32,13 @@ The uninterrupted control gives ρ_c=5.893 × 10⁻¹⁴ m_Pl⁴. The 0.2996 res
 ## Checks
 
 [Run the solver](transfer.py) with NumPy/SciPy to regenerate the [numerical receipt](results.json). The finite-k test directly integrates the normalized complex field and its proper-time derivative through all three metric segments and compares with the analytic momentum solution at thermalization. For each switch, a test mode with k/(a|H|) ≈ 0.005 at the switch agrees within 3.8 × 10⁻⁵ in RMS. The physical pivots have switch ratios below 3.5 × 10⁻²²; comparison at exactly H=0 would be meaningless. For f=0.01 reducing κ from 0.003 to 0.0003 reduces the amplitude discrepancy from 4.37 × 10⁻⁴ to 4.37 × 10⁻⁶. Starting tenfold earlier and tightening tolerances tenfold at κ=0.001 change the amplitude by 1.4 × 10⁻¹¹. The post-thermal contribution uses the conserved-momentum limit, not a finite-k radiation integration.
+
+## Figure: shear before and after the switch
+
+![Three histories grow from shear fractions below 10⁻¹⁴⁴ to one percent at their respective switches. In the final three contraction e-folds the shear fractions fall, while the fluid densities rise toward different matched bounce densities.](smoothing-history.png)
+
+**Figure caption.** Time runs from left to right toward the bounce at zero remaining contraction e-folds. Each line starts with the largest shear-to-fluid density ratio allowed by a 1% ceiling at its switch from quasi-dust to ekpyrotic contraction. Dots mark the switches. Panel A shows shear growth over the full preparation interval. Panel B enlarges the final three e-folds: the earliest switch (purple, at one trillionth of the bounce density) lowers the ratio from 1% to 10⁻⁸. Panel C plots the fluid density itself, in unreduced Planck-density units. Each history has its own bounce density fixed by matching the same observed scalar amplitude. The shear curves assume conserved, unsourced test shear on the prescribed metric.
+
+**Manuscript interpretation.** Panel B alone could suggest that the final suppression suffices to prepare an isotropic bounce. Panel A shows the condition this omits: the earliest switch still requires a shear fraction below 3.57 × 10⁻¹⁴⁵ at pivot preparation. Panel C explains why using a common bounce density would compare different scalar amplitudes. These are conditional histories; the ordinate in A and B is normalized separately to the same switch ceiling.
+
+[Plotted numerical values (CSV)](smoothing-history.csv) · [Regenerate the figure](plot_history.py) · [Matched pivot and density results](results.json)
