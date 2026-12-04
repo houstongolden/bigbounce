@@ -1,0 +1,9 @@
+# Paired null test design
+
+Use a single row per independent mock realization with both fitted latitude estimates, after matching the data selection, angular windows, scale range and nuisance model. Estimate a fixed null center from development simulations only. For held-out simulation i use the absolute deviation of its paired difference from that frozen center. Rank the observed absolute deviation among held-out values, count ties as exceedances, and apply the plus-one correction. The inference assumes exchangeability under the specified null. Identically processing clean mocks will not calibrate imaging contamination or prove a model of it.
+
+The program accepts two CSVs with columns `realization,high,low`, a locked realization-ID list and the observed difference. It rejects incomplete holdout coverage, duplicates and development overlap. A release custodian still has to verify hashes and access timing. Identifiers alone cannot prove independence or blinding.
+
+A proposed allocation is 499 held-out realizations after reserving independent development and covariance data. At a true tail fraction of 5%, binomial sampling error for 499 independent draws is about 0.98 percentage points (one standard error); the finest rank increment is 0.002. These values are a design target. A subset of fewer than 499, selection after looking at outcomes, or reuse of covariance-training realizations changes the calibration. Predeclare a two-sided decision threshold such as 0.05 and any multiple-testing adjustment before release. A threshold crossing tests the specified null only.
+
+No empirical null probability has been computed for the DESI measurement. The historical −41.55 is an exploratory result from a mismatched estimator. Use the revised estimator's observed difference only after the calibration protocol is locked.
