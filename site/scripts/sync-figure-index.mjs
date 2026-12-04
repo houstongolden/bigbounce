@@ -20,13 +20,18 @@ const labels = new Map([
 const select =
   "_id:convex_id,addedAt:added_at,paperSlug:paper_slug,ordinal,src,alt,title,desc,paperVersion:paper_version,citationLabel:citation_label,status";
 
-export async function supabaseRows(rest, anon, request = fetch, { publishedOnly = false } = {}) {
+export async function supabaseRows(rest, anon, request = fetch, { publishedOnly = false, figureId } = {}) {
   const url = new URL(rest.replace(/\/$/, "") + "/paper_figures");
   url.searchParams.set("select", select);
   url.searchParams.set("order", "paper_slug.asc,ordinal.asc,id.asc");
   if (publishedOnly) {
     url.searchParams.set("paper_slug", `in.(${[...labels.keys()].join(",")})`);
     url.searchParams.set("or", "(status.is.null,status.in.(in-paper,candidate))");
+  }
+  if (figureId !== undefined) {
+    if (!publishedOnly || typeof figureId !== "string" || !figureId.length)
+      throw new Error("Expected a nonempty public figure ID");
+    url.searchParams.set("convex_id", "eq." + figureId);
   }
   const rows = [];
   let total;
@@ -67,6 +72,8 @@ export async function supabaseRows(rest, anon, request = fetch, { publishedOnly 
     rows.push(...page);
   } while (rows.length < total);
   if (rows.length !== total) throw new Error("Inconsistent figure count");
+  if (figureId !== undefined && (rows.length > 1 || rows.some(row => row._id !== figureId)))
+    throw new Error("Ambiguous or incorrect figure identity");
   return rows;
 }
 
