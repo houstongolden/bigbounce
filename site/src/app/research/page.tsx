@@ -176,6 +176,23 @@ export default async function ResearchPage() {
                 </figcaption>
               </figure>
             )}
+            {track.slug === "track-a" && (
+              <figure id="curvaton-scalar-transfer" style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 90 }}>
+                <h4>Two adiabatic modes across the bounce</h4>
+                <p>Start with one unit of curvature and zero flux, or zero curvature and one unit of flux. Both evolve smoothly through the bounce in this single-field effective model.</p>
+                <a href="/images/scalar-paths.png" aria-label="Open full-size adiabatic mode trajectories">
+                  <img src="/images/scalar-paths.png" width={1040} height={1000} style={{ width: "100%", height: "auto" }}
+                    alt="Unit-curvature and unit-flux inputs exit with curvatures 0.903 and 0.155. Near the bounce their finite fluxes pass continuously through −0.312 and 0.996." />
+                </a>
+                <figcaption>
+                  <p>Lines follow the longitudinal metric and field constraints. Open circles follow the independently integrated curvature equation. The upper panel spans the interval where the deformed-algebra gradient coefficient is negative. The lower panel enlarges the bounce and shows the finite part of the flux. Both axes are dimensionless. The smooth transition has half-width 0.2 in y and the physical bounce wavenumber equals one unreduced Planck mass.</p>
+                  <p>For these two modes, the largest difference across the plotted points is 4.2 × 10<sup>−12</sup> or less. Across five widths, all 20 endpoint matrix entries agree within 2.6 × 10<sup>−11</sup>. Entropy conversion and the validity of the effective equations at this wavelength remain open.</p>
+                  <p><a href="/evidence/curvaton/scalar-paths.csv" download>Download trajectories (CSV)</a>
+                    {" · "}<a href="https://github.com/houstongolden/bigbounce/tree/e412069a/research/stewards_validation/curvaton/metric-constraints">Equations, solver and plotting code</a>
+                    {" · "}<a href="https://arxiv.org/pdf/1111.3535#page=15">Original scalar constraints</a></p>
+                </figcaption>
+              </figure>
+            )}
             <p style={{ marginTop: 10, fontSize: 13 }}>
               <a href={`/research/${track.slug}`} style={{ color: "var(--accent)" }}>
                 Full track — channels, open items, boundary &rarr;
