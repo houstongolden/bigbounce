@@ -1,0 +1,814 @@
+[
+  {
+    "scan": {
+      "samples": 801,
+      "both_positive": 0,
+      "max_larger_eigenvalue_over_k2": -8.87461078545417e+39,
+      "max_k_over_curvature_scale": 5.727684493149271e-21
+    },
+    "pivot_over_curvature_at_turn": 1.7509742003160105e-21,
+    "tol": 1e-10,
+    "anchor": 1e+17,
+    "t_turn": -2.0498667850532777e+18,
+    "a_turn": 18014938853.440475,
+    "kinetic_turn": 1.182142575777946e-37,
+    "potential_turn": -1.1821425757500243e-37,
+    "Hdot_turn": -2.971048345247768e-36,
+    "scaled_constraint_turn": 1.125150724514818e-11,
+    "field_velocity": [
+      -4.671204549504863e-19,
+      -1.350073913622507e-19
+    ],
+    "points": [
+      {
+        "t": -1000000000000.0,
+        "k_over_aH": 6.899918734955653e-23,
+        "k_over_a_sqrt_abs_Hdot": 5.641954174327548e-23,
+        "w": -0.0029026000285971797,
+        "cancellation": 1.0000000000000908,
+        "matter_minus_gravity_over_abs_energies": 0.0,
+        "omega2_over_k2": [
+          -1.0593780950229798e+44,
+          -1.059360742797107e+44
+        ],
+        "offdiag_over_k2": -8.676112936384975e+38,
+        "abs_frequency_slew": [
+          0.6979313665090565,
+          0.6979197342660657
+        ],
+        "basis_rotation_per_k_eta": 8.162397019554715e+16
+      },
+      {
+        "t": -100000000000000.0,
+        "k_over_aH": 3.174216691320484e-22,
+        "k_over_a_sqrt_abs_Hdot": 2.5955033199976907e-22,
+        "w": -0.002900024707190106,
+        "cancellation": 1.0000000009092198,
+        "matter_minus_gravity_over_abs_energies": -1.300374423549091e-16,
+        "omega2_over_k2": [
+          -5.005632786469083e+42,
+          -5.0056316631034695e+42
+        ],
+        "offdiag_over_k2": -5.159000064383276e+35,
+        "abs_frequency_slew": [
+          0.6979253833152117,
+          0.6979254705180277
+        ],
+        "basis_rotation_per_k_eta": 1.9862756538465224e+21
+      },
+      {
+        "t": -1e+16,
+        "k_over_aH": 1.4602477725215728e-21,
+        "k_over_a_sqrt_abs_Hdot": 1.194016277207015e-21,
+        "w": -0.0028939502397257837,
+        "cancellation": 1.0000090925701568,
+        "matter_minus_gravity_over_abs_energies": 0.0,
+        "omega2_over_k2": [
+          -2.3676443689837476e+41,
+          -2.3652727037604915e+41
+        ],
+        "offdiag_over_k2": -5.518837248942869e+37,
+        "abs_frequency_slew": [
+          0.6954670580648248,
+          0.6979253295719503
+        ],
+        "basis_rotation_per_k_eta": 1065480726788690.2
+      },
+      {
+        "t": -1e+17,
+        "k_over_aH": 3.1328327929965952e-21,
+        "k_over_a_sqrt_abs_Hdot": 2.560884151305329e-21,
+        "w": -0.0022923357585772444,
+        "cancellation": 1.0009129022316579,
+        "matter_minus_gravity_over_abs_energies": 1.2997165000132908e-16,
+        "omega2_over_k2": [
+          -5.659089740318521e+40,
+          -5.141472368090659e+40
+        ],
+        "offdiag_over_k2": -1.2047039647693329e+39,
+        "abs_frequency_slew": [
+          0.48087928656212614,
+          0.6979092662857109
+        ],
+        "basis_rotation_per_k_eta": 4.5791806484818056e+16
+      },
+      {
+        "t": -1e+18,
+        "k_over_aH": 6.955212350555069e-21,
+        "k_over_a_sqrt_abs_Hdot": 5.419579883763017e-21,
+        "w": 0.09798974726784189,
+        "cancellation": 1.14479156852188,
+        "matter_minus_gravity_over_abs_energies": -6.566760771768166e-13,
+        "omega2_over_k2": [
+          -1.9003061163169727e+41,
+          -1.100533436272296e+40
+        ],
+        "offdiag_over_k2": -4.237491216280258e+40,
+        "abs_frequency_slew": [
+          0.5687078467420105,
+          0.7587098747471296
+        ],
+        "basis_rotation_per_k_eta": 1.796258224447971e+18
+      },
+      {
+        "t": -1.84488010654795e+18,
+        "k_over_aH": 1.2247489532419834e-20,
+        "k_over_a_sqrt_abs_Hdot": 4.0563295445016756e-21,
+        "w": 5.077660454760336,
+        "cancellation": 7.000937313834591,
+        "matter_minus_gravity_over_abs_energies": 6.302666446145585e-12,
+        "omega2_over_k2": [
+          -5.214577521254065e+42,
+          -8.687149554543508e+40
+        ],
+        "offdiag_over_k2": -1.1683941518116516e+42,
+        "abs_frequency_slew": [
+          0.6701702043709543,
+          7.982653481096164
+        ],
+        "basis_rotation_per_k_eta": 3.757846897630547e+19
+      },
+      {
+        "t": -2.0293681172027448e+18,
+        "k_over_aH": 5.703866066828942e-20,
+        "k_over_a_sqrt_abs_Hdot": 2.014286724600592e-21,
+        "w": 533.5702616418016,
+        "cancellation": 569.4764911473067,
+        "matter_minus_gravity_over_abs_energies": 1.3617706643941446e-11,
+        "omega2_over_k2": [
+          -4.964472860438602e+44,
+          -2.6036358768165424e+43
+        ],
+        "offdiag_over_k2": -8.003425352635098e+43,
+        "abs_frequency_slew": [
+          0.7225674652278493,
+          3.372469729949548
+        ],
+        "basis_rotation_per_k_eta": 2.858350449492057e+20
+      },
+      {
+        "t": -2.0478169182682245e+18,
+        "k_over_aH": 5.030620666290022e-19,
+        "k_over_a_sqrt_abs_Hdot": 1.7774603404329666e-21,
+        "w": 53400.29231559544,
+        "cancellation": 56136.92778100227,
+        "matter_minus_gravity_over_abs_energies": 1.1337251101783184e-11,
+        "omega2_over_k2": [
+          -4.933302960355286e+46,
+          -2.919641680021938e+45
+        ],
+        "offdiag_over_k2": -7.086354778510839e+45,
+        "abs_frequency_slew": [
+          0.7275365086454152,
+          3.010047172172548
+        ],
+        "basis_rotation_per_k_eta": 3.830928381859836e+20
+      },
+      {
+        "t": -2.0496617983747725e+18,
+        "k_over_aH": 4.9631345254596124e-18,
+        "k_over_a_sqrt_abs_Hdot": 1.7536241729149047e-21,
+        "w": 5339742.192653912,
+        "cancellation": 5605524.802187977,
+        "matter_minus_gravity_over_abs_energies": 1.1261807863008742e-11,
+        "omega2_over_k2": [
+          -4.930088134451933e+48,
+          -2.9519099464428134e+47
+        ],
+        "offdiag_over_k2": -6.980833332084282e+47,
+        "abs_frequency_slew": [
+          0.7352939136363352,
+          3.0068809533960668
+        ],
+        "basis_rotation_per_k_eta": 3.951922667029729e+20
+      },
+      {
+        "t": -2.0498462863854272e+18,
+        "k_over_aH": 4.956384334221992e-17,
+        "k_over_a_sqrt_abs_Hdot": 1.7512392109730954e-21,
+        "w": 530661199.3865152,
+        "cancellation": 556997070.6715341,
+        "matter_minus_gravity_over_abs_energies": 1.125191447485188e-11,
+        "omega2_over_k2": [
+          -4.929765565705254e+50,
+          -2.955137069750754e+49
+        ],
+        "offdiag_over_k2": -6.970121760181776e+49,
+        "abs_frequency_slew": [
+          0.735342806259059,
+          3.0035999806321994
+        ],
+        "basis_rotation_per_k_eta": 3.964308707399334e+20
+      }
+    ]
+  },
+  {
+    "scan": {
+      "samples": 801,
+      "both_positive": 0,
+      "max_larger_eigenvalue_over_k2": -8.874610785899428e+39,
+      "max_k_over_curvature_scale": 5.727684493044684e-21
+    },
+    "pivot_over_curvature_at_turn": 1.750974200303946e-21,
+    "tol": 1e-12,
+    "anchor": 1e+17,
+    "t_turn": -2.049866784872043e+18,
+    "a_turn": 18014938852.17586,
+    "kinetic_turn": 1.1821425759602043e-37,
+    "potential_turn": -1.1821425759597655e-37,
+    "Hdot_turn": -2.9710483457058335e-36,
+    "scaled_constraint_turn": 1.7674141040286228e-13,
+    "field_velocity": [
+      -4.671204549860136e-19,
+      -1.3500739137432595e-19
+    ],
+    "points": [
+      {
+        "t": -1000000000000.0,
+        "k_over_aH": 6.899918735027983e-23,
+        "k_over_a_sqrt_abs_Hdot": 5.641954174386693e-23,
+        "w": -0.0029026000285978107,
+        "cancellation": 1.000000000000091,
+        "matter_minus_gravity_over_abs_energies": 1.3002915463992949e-16,
+        "omega2_over_k2": [
+          -1.0593780950007727e+44,
+          -1.0593607427749002e+44
+        ],
+        "offdiag_over_k2": -8.67611293620172e+38,
+        "abs_frequency_slew": [
+          0.6979313664949136,
+          0.6979197342733774
+        ],
+        "basis_rotation_per_k_eta": 1.64635997871169e+16
+      },
+      {
+        "t": -100000000000000.0,
+        "k_over_aH": 3.1742166913538167e-22,
+        "k_over_a_sqrt_abs_Hdot": 2.595503320024944e-22,
+        "w": -0.0029000247071882326,
+        "cancellation": 1.0000000009092196,
+        "matter_minus_gravity_over_abs_energies": 2.600748847098252e-16,
+        "omega2_over_k2": [
+          -5.0056327863639306e+42,
+          -5.0056316629983337e+42
+        ],
+        "offdiag_over_k2": -5.159000064478104e+35,
+        "abs_frequency_slew": [
+          0.6979253833348913,
+          0.6979254706734226
+        ],
+        "basis_rotation_per_k_eta": 1.9891244583739442e+21
+      },
+      {
+        "t": -1e+16,
+        "k_over_aH": 1.4602477725368443e-21,
+        "k_over_a_sqrt_abs_Hdot": 1.1940162772195038e-21,
+        "w": -0.0028939502397289656,
+        "cancellation": 1.0000090925701584,
+        "matter_minus_gravity_over_abs_energies": 2.6007379889499067e-16,
+        "omega2_over_k2": [
+          -2.3676443689346683e+41,
+          -2.365272703711052e+41
+        ],
+        "offdiag_over_k2": -5.518837249788357e+37,
+        "abs_frequency_slew": [
+          0.6954670595178587,
+          0.6979253315232193
+        ],
+        "basis_rotation_per_k_eta": 1182432246049019.2
+      },
+      {
+        "t": -1e+17,
+        "k_over_aH": 3.132832793029378e-21,
+        "k_over_a_sqrt_abs_Hdot": 2.5608841513320082e-21,
+        "w": -0.0022923357584847736,
+        "cancellation": 1.0009129022318175,
+        "matter_minus_gravity_over_abs_energies": -1.2997165000131337e-16,
+        "omega2_over_k2": [
+          -5.659089740291353e+40,
+          -5.141472367983719e+40
+        ],
+        "offdiag_over_k2": -1.204703964954983e+39,
+        "abs_frequency_slew": [
+          0.48087928733359253,
+          0.6979092619258173
+        ],
+        "basis_rotation_per_k_eta": 4.579825756010877e+16
+      },
+      {
+        "t": -1e+18,
+        "k_over_aH": 6.955212350684374e-21,
+        "k_over_a_sqrt_abs_Hdot": 5.4195798837924924e-21,
+        "w": 0.09798974729601426,
+        "cancellation": 1.1447915685606955,
+        "matter_minus_gravity_over_abs_energies": -9.184113111313179e-14,
+        "omega2_over_k2": [
+          -1.9003061167581277e+41,
+          -1.1005334362523774e+40
+        ],
+        "offdiag_over_k2": -4.2374912173449555e+40,
+        "abs_frequency_slew": [
+          0.5687078464926435,
+          0.7587098801457323
+        ],
+        "basis_rotation_per_k_eta": 1.796258192211843e+18
+      },
+      {
+        "t": -1.8448801063848387e+18,
+        "k_over_aH": 1.2247489532194613e-20,
+        "k_over_a_sqrt_abs_Hdot": 4.056329544473694e-21,
+        "w": 5.077660454902502,
+        "cancellation": 7.000937314067504,
+        "matter_minus_gravity_over_abs_energies": -3.212756893358103e-13,
+        "omega2_over_k2": [
+          -5.214577521333417e+42,
+          -8.687149554224514e+40
+        ],
+        "offdiag_over_k2": -1.1683941518370107e+42,
+        "abs_frequency_slew": [
+          0.6701702038948432,
+          7.982653473279903
+        ],
+        "basis_rotation_per_k_eta": 3.757846900155787e+19
+      },
+      {
+        "t": -2.0293681170233226e+18,
+        "k_over_aH": 5.703866066942667e-20,
+        "k_over_a_sqrt_abs_Hdot": 2.01428672458525e-21,
+        "w": 533.5702657911205,
+        "cancellation": 569.4764955760229,
+        "matter_minus_gravity_over_abs_energies": 8.446709706456437e-14,
+        "omega2_over_k2": [
+          -4.964472860779773e+44,
+          -2.6036358770617406e+43
+        ],
+        "offdiag_over_k2": -8.003425353290171e+43,
+        "abs_frequency_slew": [
+          0.7225674651985087,
+          3.372469729745573
+        ],
+        "basis_rotation_per_k_eta": 2.858350449924557e+20
+      },
+      {
+        "t": -2.047816918087171e+18,
+        "k_over_aH": 5.030620667248362e-19,
+        "k_over_a_sqrt_abs_Hdot": 1.7774603404168073e-21,
+        "w": 53400.325776791535,
+        "cancellation": 56136.962957016105,
+        "matter_minus_gravity_over_abs_energies": 1.8239383450922577e-13,
+        "omega2_over_k2": [
+          -4.933302962380079e+46,
+          -2.919641681306789e+45
+        ],
+        "offdiag_over_k2": -7.086354781496813e+45,
+        "abs_frequency_slew": [
+          0.7275365085754348,
+          3.010047171834138
+        ],
+        "basis_rotation_per_k_eta": 3.830928381770397e+20
+      },
+      {
+        "t": -2.0496617981935557e+18,
+        "k_over_aH": 4.9631345259990284e-18,
+        "k_over_a_sqrt_abs_Hdot": 1.7536241729025088e-21,
+        "w": 5340073.815127882,
+        "cancellation": 5605872.930983151,
+        "matter_minus_gravity_over_abs_energies": 1.8336515976787758e-13,
+        "omega2_over_k2": [
+          -4.930088135654447e+48,
+          -2.9519099472385085e+47
+        ],
+        "offdiag_over_k2": -6.980833333875026e+47,
+        "abs_frequency_slew": [
+          0.7352939134601286,
+          3.006880952636249
+        ],
+        "basis_rotation_per_k_eta": 3.9519226667697786e+20
+      },
+      {
+        "t": -2.0498462862041943e+18,
+        "k_over_aH": 4.956384329130636e-17,
+        "k_over_a_sqrt_abs_Hdot": 1.751239210961005e-21,
+        "w": 533954146.1874127,
+        "cancellation": 560453441.184838,
+        "matter_minus_gravity_over_abs_energies": 1.7986590647472992e-13,
+        "omega2_over_k2": [
+          -4.929765555707939e+50,
+          -2.955137063831947e+49
+        ],
+        "offdiag_over_k2": -6.970121746135723e+49,
+        "abs_frequency_slew": [
+          0.7353428060775625,
+          3.0035999798533624
+        ],
+        "basis_rotation_per_k_eta": 3.964308707256375e+20
+      }
+    ]
+  },
+  {
+    "scan": {
+      "samples": 801,
+      "both_positive": 0,
+      "max_larger_eigenvalue_over_k2": -8.874610785942307e+39,
+      "max_k_over_curvature_scale": 5.72768449304306e-21
+    },
+    "pivot_over_curvature_at_turn": 1.7509742003043173e-21,
+    "tol": 1e-12,
+    "anchor": 1e+18,
+    "t_turn": -2.049866784871985e+18,
+    "a_turn": 18014938852.174583,
+    "kinetic_turn": 1.1821425759598712e-37,
+    "potential_turn": -1.182142575959359e-37,
+    "Hdot_turn": -2.9710483457049963e-36,
+    "scaled_constraint_turn": 2.0639350847353605e-13,
+    "field_velocity": [
+      -4.6712045498593805e-19,
+      -1.3500739137434093e-19
+    ],
+    "points": [
+      {
+        "t": -1000000000000.0,
+        "k_over_aH": 6.899918735027983e-23,
+        "k_over_a_sqrt_abs_Hdot": 5.641954174386693e-23,
+        "w": -0.0029026000285978107,
+        "cancellation": 1.000000000000091,
+        "matter_minus_gravity_over_abs_energies": 1.3002915463992949e-16,
+        "omega2_over_k2": [
+          -1.0593780950007727e+44,
+          -1.0593607427749002e+44
+        ],
+        "offdiag_over_k2": -8.67611293620172e+38,
+        "abs_frequency_slew": [
+          0.6979313664949136,
+          0.6979197342733774
+        ],
+        "basis_rotation_per_k_eta": 1.64635997871169e+16
+      },
+      {
+        "t": -100000000000000.0,
+        "k_over_aH": 3.1742166913538167e-22,
+        "k_over_a_sqrt_abs_Hdot": 2.595503320024944e-22,
+        "w": -0.0029000247071882326,
+        "cancellation": 1.0000000009092196,
+        "matter_minus_gravity_over_abs_energies": 2.600748847098252e-16,
+        "omega2_over_k2": [
+          -5.0056327863639306e+42,
+          -5.0056316629983337e+42
+        ],
+        "offdiag_over_k2": -5.159000064478104e+35,
+        "abs_frequency_slew": [
+          0.6979253833348913,
+          0.6979254706734226
+        ],
+        "basis_rotation_per_k_eta": 1.9891244583739442e+21
+      },
+      {
+        "t": -1e+16,
+        "k_over_aH": 1.4602477725368443e-21,
+        "k_over_a_sqrt_abs_Hdot": 1.1940162772195038e-21,
+        "w": -0.0028939502397289656,
+        "cancellation": 1.0000090925701584,
+        "matter_minus_gravity_over_abs_energies": 2.6007379889499067e-16,
+        "omega2_over_k2": [
+          -2.3676443689346683e+41,
+          -2.365272703711052e+41
+        ],
+        "offdiag_over_k2": -5.518837249788357e+37,
+        "abs_frequency_slew": [
+          0.6954670595178587,
+          0.6979253315232193
+        ],
+        "basis_rotation_per_k_eta": 1182432246049019.2
+      },
+      {
+        "t": -1e+17,
+        "k_over_aH": 3.1328327930293654e-21,
+        "k_over_a_sqrt_abs_Hdot": 2.5608841513319962e-21,
+        "w": -0.0022923357584836656,
+        "cancellation": 1.0009129022318175,
+        "matter_minus_gravity_over_abs_energies": 1.2997165000131323e-16,
+        "omega2_over_k2": [
+          -5.659089740291383e+40,
+          -5.141472367983771e+40
+        ],
+        "offdiag_over_k2": -1.2047039649549954e+39,
+        "abs_frequency_slew": [
+          0.4808792876239092,
+          0.6979092684993178
+        ],
+        "basis_rotation_per_k_eta": 4.5790834943012744e+16
+      },
+      {
+        "t": -1e+18,
+        "k_over_aH": 6.95521235068475e-21,
+        "k_over_a_sqrt_abs_Hdot": 5.419579883792355e-21,
+        "w": 0.09798974729607329,
+        "cancellation": 1.1447915685606982,
+        "matter_minus_gravity_over_abs_energies": -1.1989703800669954e-16,
+        "omega2_over_k2": [
+          -1.9003061167581394e+41,
+          -1.1005334362537058e+40
+        ],
+        "offdiag_over_k2": -4.2374912173454497e+40,
+        "abs_frequency_slew": [
+          0.5687078466716913,
+          0.7587098845027961
+        ],
+        "basis_rotation_per_k_eta": 1.7962581642967355e+18
+      },
+      {
+        "t": -1.8448801063847864e+18,
+        "k_over_aH": 1.2247489532198814e-20,
+        "k_over_a_sqrt_abs_Hdot": 4.056329544471938e-21,
+        "w": 5.077660454893112,
+        "cancellation": 7.000937314053122,
+        "matter_minus_gravity_over_abs_energies": 1.2109882461440667e-13,
+        "omega2_over_k2": [
+          -5.214577521337718e+42,
+          -8.687149554269196e+40
+        ],
+        "offdiag_over_k2": -1.1683941518380198e+42,
+        "abs_frequency_slew": [
+          0.6701702039405468,
+          7.982653475607667
+        ],
+        "basis_rotation_per_k_eta": 3.757846899358331e+19
+      },
+      {
+        "t": -2.029368117023265e+18,
+        "k_over_aH": 5.70386606695419e-20,
+        "k_over_a_sqrt_abs_Hdot": 2.0142867245850366e-21,
+        "w": 533.5702657454667,
+        "cancellation": 569.4764955272882,
+        "matter_minus_gravity_over_abs_energies": 2.4190239421048987e-13,
+        "omega2_over_k2": [
+          -4.964472860798594e+44,
+          -2.6036358770739893e+43
+        ],
+        "offdiag_over_k2": -8.003425353320799e+43,
+        "abs_frequency_slew": [
+          0.7225674651815287,
+          3.3724697296628143
+        ],
+        "basis_rotation_per_k_eta": 2.8583504498342412e+20
+      },
+      {
+        "t": -2.047816918087113e+18,
+        "k_over_aH": 5.030620667245902e-19,
+        "k_over_a_sqrt_abs_Hdot": 1.7774603404172462e-21,
+        "w": 53400.325788451104,
+        "cancellation": 56136.9629692742,
+        "matter_minus_gravity_over_abs_energies": 1.7847821968242816e-13,
+        "omega2_over_k2": [
+          -4.933302962370335e+46,
+          -2.919641681302642e+45
+        ],
+        "offdiag_over_k2": -7.0863547814849e+45,
+        "abs_frequency_slew": [
+          0.7275365085681855,
+          3.010047171803234
+        ],
+        "basis_rotation_per_k_eta": 3.8309283817366205e+20
+      },
+      {
+        "t": -2.0496617981934976e+18,
+        "k_over_aH": 4.963134525950899e-18,
+        "k_over_a_sqrt_abs_Hdot": 1.753624172902892e-21,
+        "w": 5340073.3387604235,
+        "cancellation": 5605872.4309048625,
+        "matter_minus_gravity_over_abs_energies": 1.992746026525829e-13,
+        "omega2_over_k2": [
+          -4.9300881355545256e+48,
+          -2.951909947180127e+47
+        ],
+        "offdiag_over_k2": -6.980833333735409e+47,
+        "abs_frequency_slew": [
+          0.7352939134651485,
+          3.0068809526560463
+        ],
+        "basis_rotation_per_k_eta": 3.9519226668095806e+20
+      },
+      {
+        "t": -2.0498462862041362e+18,
+        "k_over_aH": 4.956384328771164e-17,
+        "k_over_a_sqrt_abs_Hdot": 1.7512392109613765e-21,
+        "w": 533947469.11984277,
+        "cancellation": 560446432.7450333,
+        "matter_minus_gravity_over_abs_energies": 2.0217811941700537e-13,
+        "omega2_over_k2": [
+          -4.929765554988646e+50,
+          -2.9551370634022163e+49
+        ],
+        "offdiag_over_k2": -6.970121745120546e+49,
+        "abs_frequency_slew": [
+          0.735342806077136,
+          3.0035999798508954
+        ],
+        "basis_rotation_per_k_eta": 3.96430870731697e+20
+      }
+    ]
+  },
+  {
+    "scan": {
+      "samples": 801,
+      "both_positive": 0,
+      "max_larger_eigenvalue_over_k2": -8.874610784616298e+39,
+      "max_k_over_curvature_scale": 5.7276844930475765e-21
+    },
+    "pivot_over_curvature_at_turn": 1.750974200284383e-21,
+    "tol": 1e-12,
+    "anchor": 1e+16,
+    "t_turn": -2.0498667848745482e+18,
+    "a_turn": 18014938852.24255,
+    "kinetic_turn": 1.1821425759778666e-37,
+    "potential_turn": -1.1821425759802448e-37,
+    "Hdot_turn": -2.9710483457502238e-36,
+    "scaled_constraint_turn": -9.582897977725483e-13,
+    "field_velocity": [
+      -4.6712045499000985e-19,
+      -1.3500739137358172e-19
+    ],
+    "points": [
+      {
+        "t": -1000000000000.0,
+        "k_over_aH": 6.899918735027983e-23,
+        "k_over_a_sqrt_abs_Hdot": 5.641954174386693e-23,
+        "w": -0.0029026000285978107,
+        "cancellation": 1.000000000000091,
+        "matter_minus_gravity_over_abs_energies": 1.3002915463992949e-16,
+        "omega2_over_k2": [
+          -1.0593780950007727e+44,
+          -1.0593607427749002e+44
+        ],
+        "offdiag_over_k2": -8.67611293620172e+38,
+        "abs_frequency_slew": [
+          0.6979313664949136,
+          0.6979197342733774
+        ],
+        "basis_rotation_per_k_eta": 1.64635997871169e+16
+      },
+      {
+        "t": -100000000000000.0,
+        "k_over_aH": 3.1742166913538167e-22,
+        "k_over_a_sqrt_abs_Hdot": 2.595503320024944e-22,
+        "w": -0.0029000247071882326,
+        "cancellation": 1.0000000009092196,
+        "matter_minus_gravity_over_abs_energies": 2.600748847098252e-16,
+        "omega2_over_k2": [
+          -5.0056327863639306e+42,
+          -5.0056316629983337e+42
+        ],
+        "offdiag_over_k2": -5.159000064478104e+35,
+        "abs_frequency_slew": [
+          0.6979253833348913,
+          0.6979254706734226
+        ],
+        "basis_rotation_per_k_eta": 1.9891244583739442e+21
+      },
+      {
+        "t": -1e+16,
+        "k_over_aH": 1.4602477725368443e-21,
+        "k_over_a_sqrt_abs_Hdot": 1.1940162772195038e-21,
+        "w": -0.0028939502397289656,
+        "cancellation": 1.0000090925701584,
+        "matter_minus_gravity_over_abs_energies": 2.6007379889499067e-16,
+        "omega2_over_k2": [
+          -2.3676443689346683e+41,
+          -2.365272703711052e+41
+        ],
+        "offdiag_over_k2": -5.518837249788357e+37,
+        "abs_frequency_slew": [
+          0.6954670598297192,
+          0.697925332559067
+        ],
+        "basis_rotation_per_k_eta": 1369719216630354.0
+      },
+      {
+        "t": -1e+17,
+        "k_over_aH": 3.1328327930293834e-21,
+        "k_over_a_sqrt_abs_Hdot": 2.560884151332086e-21,
+        "w": -0.0022923357585012023,
+        "cancellation": 1.0009129022318173,
+        "matter_minus_gravity_over_abs_energies": -4.1201013050417014e-14,
+        "omega2_over_k2": [
+          -5.659089740291944e+40,
+          -5.141472367981034e+40
+        ],
+        "offdiag_over_k2": -1.2047039649548124e+39,
+        "abs_frequency_slew": [
+          0.4808792866699522,
+          0.6979092661867767
+        ],
+        "basis_rotation_per_k_eta": 4.5792139241869944e+16
+      },
+      {
+        "t": -1e+18,
+        "k_over_aH": 6.95521235066247e-21,
+        "k_over_a_sqrt_abs_Hdot": 5.4195798837946365e-21,
+        "w": 0.09798974729419807,
+        "cancellation": 1.144791568560758,
+        "matter_minus_gravity_over_abs_energies": -4.839883733219357e-12,
+        "omega2_over_k2": [
+          -1.9003061167611464e+41,
+          -1.1005334361817704e+40
+        ],
+        "offdiag_over_k2": -4.2374912173290857e+40,
+        "abs_frequency_slew": [
+          0.568707846667414,
+          0.7587098805238901
+        ],
+        "basis_rotation_per_k_eta": 1.7962581959299026e+18
+      },
+      {
+        "t": -1.8448801063870935e+18,
+        "k_over_aH": 1.2247489532049497e-20,
+        "k_over_a_sqrt_abs_Hdot": 4.056329544460084e-21,
+        "w": 5.077660455000925,
+        "cancellation": 7.000937314199797,
+        "matter_minus_gravity_over_abs_energies": -5.060693746880044e-12,
+        "omega2_over_k2": [
+          -5.2145775213677573e+42,
+          -8.687149553711612e+40
+        ],
+        "offdiag_over_k2": -1.168394151832197e+42,
+        "abs_frequency_slew": [
+          0.6701702039992589,
+          7.982653477565827
+        ],
+        "basis_rotation_per_k_eta": 3.757846899102432e+19
+      },
+      {
+        "t": -2.0293681170258028e+18,
+        "k_over_aH": 5.703866066847728e-20,
+        "k_over_a_sqrt_abs_Hdot": 2.0142867245652292e-21,
+        "w": 533.5702661894562,
+        "cancellation": 569.4764960007521,
+        "matter_minus_gravity_over_abs_energies": -1.2475659363473278e-12,
+        "omega2_over_k2": [
+          -4.964472860831075e+44,
+          -2.6036358770165643e+43
+        ],
+        "offdiag_over_k2": -8.003425353273352e+43,
+        "abs_frequency_slew": [
+          0.7225674651751004,
+          3.372469729687507
+        ],
+        "basis_rotation_per_k_eta": 2.858350449804857e+20
+      },
+      {
+        "t": -2.0478169180896737e+18,
+        "k_over_aH": 5.030620667167586e-19,
+        "k_over_a_sqrt_abs_Hdot": 1.7774603403971026e-21,
+        "w": 53400.32918868504,
+        "cancellation": 56136.96654372423,
+        "matter_minus_gravity_over_abs_energies": -9.559201356410522e-13,
+        "omega2_over_k2": [
+          -4.933302962448937e+46,
+          -2.9196416812690213e+45
+        ],
+        "offdiag_over_k2": -7.086354781501313e+45,
+        "abs_frequency_slew": [
+          0.7275365085759954,
+          3.0100471718770425
+        ],
+        "basis_rotation_per_k_eta": 3.8309283817624614e+20
+      },
+      {
+        "t": -2.0496617981960607e+18,
+        "k_over_aH": 4.963134525870938e-18,
+        "k_over_a_sqrt_abs_Hdot": 1.7536241728829342e-21,
+        "w": 5340107.897959673,
+        "cancellation": 5605908.710264779,
+        "matter_minus_gravity_over_abs_energies": -9.551643760052761e-13,
+        "omega2_over_k2": [
+          -4.93008813562784e+48,
+          -2.9519099471432384e+47
+        ],
+        "offdiag_over_k2": -6.980833333743781e+47,
+        "abs_frequency_slew": [
+          0.7352939134540356,
+          3.0068809526517564
+        ],
+        "basis_rotation_per_k_eta": 3.951922666750473e+20
+      },
+      {
+        "t": -2.0498462862066995e+18,
+        "k_over_aH": 4.956384328462545e-17,
+        "k_over_a_sqrt_abs_Hdot": 1.7512392109414413e-21,
+        "w": 534294387.609913,
+        "cancellation": 560810568.2476088,
+        "matter_minus_gravity_over_abs_energies": -9.563665765800298e-13,
+        "omega2_over_k2": [
+          -4.929765554606901e+50,
+          -2.9551370630924896e+49
+        ],
+        "offdiag_over_k2": -6.970121744485493e+49,
+        "abs_frequency_slew": [
+          0.7353428060716065,
+          3.00359997986943
+        ],
+        "basis_rotation_per_k_eta": 3.9643087073005175e+20
+      }
+    ]
+  }
+]
