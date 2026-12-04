@@ -17,8 +17,8 @@
 \newcommand{\fpre}{f_{\rm NL}^{\rm pre}}
 \newcommand{\OmGW}{\Omega_{\rm GW}}
 \newcommand{\fpbh}{f_{\rm PBH}}
-\newcommand{\paperVersion}{v3M.1.1}
-\newcommand{\paperTimestamp}{November 30, 2026}
+\newcommand{\paperVersion}{v3M.1.2}
+\newcommand{\paperTimestamp}{December 3, 2026}
 
 \begin{document}
 
@@ -52,7 +52,13 @@ has a double pole and the value is a Hadamard finite part. It is the same
 for every time-symmetric continuation we evaluated, although the linear
 transfer alone varies between $-0.4$ and $-2.5$ across them; a
 time-asymmetric continuation leaves the loop-quantum value unchanged and
-shifts the polynomial one by $0.38$ per unit of its parameter. The same
+shifts the polynomial one by $0.38$ per unit of its parameter.
+For the isosceles squeezed configuration we derive the common value exactly,
+$\fafter=-5/4$, for any time-symmetric bounce crossed time-symmetrically:
+it follows from dilation invariance, time reversal and the exchange
+symmetry of the short legs, and does not depend on the background's
+equation of state.
+The Bardeen
 continuation raises
 the tensor-to-scalar ratio from $r=24$ to between $96$ and $9.4\times10^2$.
 (iii)~\emph{Why tensor-viable variants lose the signal.} For $P(X)$
@@ -504,8 +510,12 @@ $[-1.63,-0.87]$ over the same range.
 The three time-symmetric backgrounds thus give the same amplitude under
 time-symmetric continuation. At a common evaluation time
 $\eta_*=15\eta_B$ the three values agree to $6\times10^{-4}$ and lie
-within $8\times10^{-4}$ of $-5/4$. We have no analytic
-derivation of that number and do not claim that it is exact.
+within $8\times10^{-4}$ of $-5/4$. Appendix~\ref{app:minus54} shows
+that $-5/4$ is exact for the isosceles squeezed configuration on any
+time-symmetric background with a time-symmetric continuation, and that
+the division into linear transfer and cubic term drops out of it. The
+same argument explains why a time-asymmetric continuation can move the
+value (on poly it does); why it does not on LQC is not derived.
 
 \emph{Relation to earlier work.} The growth of non-Gaussianity through
 a bounce reported by Quintin \textit{et al.}~\cite{Quintin2015} and the
@@ -1027,10 +1037,11 @@ Refs.~\cite{Akama2019,Akama2025}.
 \subsection{Outlook}
 
 Three calculations would change what can be said. The first is an
-analytic derivation of the common value $-1.25$ for time-symmetric
-bounces, which would say whether it is exactly $-5/4$, what it depends
-on, and whether the finite part is the unique cubic completion that
-gives it. The second is an independent general-$c_s$ derivation of the
+analytic derivation of the angular term of the post-bounce squeezed
+limit (Appendix~\ref{app:minus54}), which carries the background and
+continuation dependence that the isosceles value $-5/4$ does not, and a
+statement of whether other cubic completions preserve the symmetries
+that fix $-5/4$. The second is an independent general-$c_s$ derivation of the
 contraction-phase amplitude, which would settle item~(e). The third,
 and the one with observational consequences, is the squeezed amplitude
 and bounce transfer in a tensor-viable Horndeski model: if that class
@@ -1198,6 +1209,107 @@ order and by a non-local map at second order, and are not competing
 values of $\fnlloc$.
 
 %======================================================================
+\section{Why the post-bounce amplitude is $-5/4$}
+\label{app:minus54}
+
+\emph{Statement.} Let the background be time-symmetric, $a(-t)=a(t)$,
+and let the zeros of $\dot H$ be crossed with a time-symmetric
+continuation (the principal value or any time-symmetric member of the
+family of Sec.~\ref{sec:bounce_cubic}). Then for the raw-ADM cubic
+action of general relativity with one scalar, in the isosceles squeezed
+configuration $k_2=k_3=k_S$, $k_1=k_L$,
+\begin{equation}
+\fafter=\frac56\left(-\frac32\right)=-\frac54
+\label{eq:minus54}
+\end{equation}
+in the limit $k_ST\to0$, $k_L/k_S\to0$, $T/\eta_B\to\infty$, taken in
+that order, independent of the shape of $a(t)$, of the asymptotic
+equation of state and of the continuation parameter.
+
+\emph{Response formula.} On super-Hubble scales the vacuum mode is, to
+leading order, a real growing solution $G$ times a large constant, and
+the tree-level in-in bispectrum reduces to a classical second-order
+response. With $R(\cdot;\cdot,\cdot)$ the trilinear form obtained by
+integrating the cubic Lagrangian over the window $[-T,T]$ (first slot
+the long leg), and $(x,y)$ any real basis of short-leg solutions with
+constant Wronskian $W=x\,p_y-y\,p_x$, $p=2a^3\epsilon\dot\zeta$,
+\begin{align}
+\fafter&=\frac56\,\frac{\zeta^{(2)}_S(T)}{\zeta_L(T)\zeta_S(T)},\nonumber\\
+\zeta^{(2)}_S(T)&=\frac1W\bigl[y(T)R(G;x,G)-x(T)R(G;y,G)\bigr].
+\label{eq:response}
+\end{align}
+Evaluated with the numerical window integrals this reproduces the
+in-in window term of Sec.~\ref{sec:bounce_cubic} to all printed digits.
+
+\emph{Time-reversal basis.} Each leg has an even and an odd solution,
+$e(-t)=e(t)$, $o(-t)=-o(t)$, normalised to $e(T)=o(T)=1$; as $k\to0$,
+$e\to1$ and $a^3\epsilon\,\dot o=c_o$, so $W(e,o)=2c_o$. The growing mode
+of the contracting phase vanishes on the far contracting side and is
+constant after the bounce, so up to $O[(\eta_B/T)^3]$
+\begin{equation}
+G=\tfrac12(e+o),\qquad G(-T)=0,\quad G(T)=1.
+\label{eq:Geo}
+\end{equation}
+
+\emph{Three identities.} Write $\tilde R$ for $R$ with the total
+derivative $\mathrm d(-2a^3He^{3\zeta})/\mathrm dt$ removed; its
+contribution cancels in the combination below. (S1) On a time-symmetric
+background $K_3[a,b,c](-t)=K_3[\mathcal Ta,\mathcal Tb,\mathcal Tc](t)$,
+so $\tilde R$ vanishes whenever an odd number of legs is odd; this needs
+the finite part at the zeros of $\dot H$ to be taken time-symmetrically.
+(S2) For $k_2=k_3$, $R(o;o,e)=R(o;e,o)$. (S3) The action depends on $a$
+and a constant $\zeta$ only through $ae^{\zeta}$, so a long leg equal to
+$1$ acts as the dilation of the quadratic kernel,
+$K_3[1;x,y]=6a^3\epsilon\,\dot x\dot y-2a\epsilon k_S^2xy$; with
+$a^3\epsilon\dot o$ conserved this gives, as $k_S\to0$,
+$\tilde R(e;o,o)=12c_o=6W$ and $\tilde R(e;e,e)=0$.
+
+\emph{Assembly.} Inserting Eq.~\eqref{eq:Geo} in
+Eq.~\eqref{eq:response} with $(x,y)=(e,o)$, S1 removes four of the eight
+terms and S2 cancels two, leaving
+\begin{equation}
+\zeta^{(2)}_S(T)=\frac1{4W}\bigl[\tilde R(e;e,e)-\tilde R(e;o,o)\bigr]
+=-\frac32
+\end{equation}
+in units $\zeta_L(T)=\zeta_S(T)=1$, which is Eq.~\eqref{eq:minus54}.
+Every term with an odd long leg drops out; what remains is the constant
+half of the long mode rescaling the short mode. Equivalently, the most
+general second-order map of squeezed-sector data across the window that
+is dilation invariant, its own inverse under time reversal, and
+symplectic has $(6/5)\fafter=-3/2$ independently of the linear transfer;
+this is why $\fafter$ does not move while the continuation changes the
+linear transfer sixfold. In $d$ spatial dimensions the same steps give
+$-(5/12)d$; only $d=3$ was checked.
+
+\emph{Numerical checks.} The identities hold to the conditioning of the
+decomposition (S2 to $4\times10^{-13}$ on LQC; S3 difference $0.9998$ of
+$6W$). The full computation approaches $-5/4$ quadratically in
+$k_L/k_S$, to a residual of order $10^{-5}$ on LQC, poly and
+Quintin-type backgrounds. A non-dust time-symmetric bounce,
+$a=(1+\eta^2)^{3/2}$ with $\epsilon\to4/3$, gives $-1.247$ at
+$k_L/k_S=0.05$ with the same quadratic trend, excluding dust-specific
+alternatives ($-1.11$, $-1.54$, $-1.20$). A time-asymmetric continuation
+breaks S1: on poly the T-odd part of the assembly accounts for the
+shifts of $\fafter$ under $\nu_a$ ($-0.183$, $+0.180$, $-0.364$ against
+$-0.190$, $+0.190$, $-0.381$).
+
+\emph{What remains numerical.} (i)~The angular dependence. For squeezed
+triangles with $\mu=(k_3-k_2)/k_1$ the computed limit is
+\begin{equation}
+\fafter(\mu)=-\frac54+\frac54\,I\,\mu^2,\qquad
+I=\frac{\int\mathrm dt/a^3}{\mathrm{FP}\!\int\mathrm dt/(a^3\epsilon)},
+\label{eq:fmu}
+\end{equation}
+with fitted $\mu^2$ coefficients $3.75006$ (LQC, $I=3$) and $5.00016$
+(poly, $I=4$). S2 does not hold for $\mu\neq0$, so Eq.~\eqref{eq:fmu}
+is a numerical finding with a proposed closed form, not a derivation;
+unlike the isosceles value it depends on the background and on the
+continuation. (ii)~Why the LQC value is insensitive to $\nu_a$. (iii)~The
+finite-$T$ compensation between the window and the earlier evolution,
+which is observed, not derived. (iv)~The effective LQC cubic action,
+other cubic completions, and non-squeezed shapes.
+
+%======================================================================
 \section{Null channels on the canonical background}
 \label{app:nulls}
 
@@ -1290,7 +1402,10 @@ geometric cubic term (\texttt{lane\_a\_vertex\_table},
 background (\texttt{row9\_scheme\_independence\_2026\_09\_19}) and on
 LQC and poly (\texttt{row9b\_bardeen\_lqc\_2026\_09\_22}); cubic order
 through a smooth zero of $\dot H$
-(\texttt{row24\_cubic\_smooth\_crossing\_2026\_11\_30}); tensor
+(\texttt{row24\_cubic\_smooth\_crossing\_2026\_11\_30}); the derivation
+of $-5/4$ and its numerical checks, Appendix~\ref{app:minus54}
+(\texttt{row28\_minus\_five\_fourths\_2026\_12\_03/}\allowbreak\texttt{row28\_check.py},
+manifest \texttt{a3-row28-minus-five-fourths.json}); tensor
 transfer (\texttt{row18a\_s2\_tensor}); checks at $k\eta_B\sim1$
 (\texttt{lane9a\_velocity\_dip}, \texttt{lane9c\_abs\_operator},
 \texttt{lane9c2\_lqc\_modes}).
