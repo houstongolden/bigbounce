@@ -1,0 +1,67 @@
+{
+  "Mpl_times_L0": 100000.0,
+  "band_p_times_L0": [
+    0.5,
+    2.0
+  ],
+  "eta_times_inverse_L0": [
+    -6.0,
+    -1.0
+  ],
+  "spectra": [
+    {
+      "kL0": 0.1,
+      "shift_power_per_logk": 1.409524837740243e-24,
+      "evolution_power_per_logk": 1.4095248377402483e-24,
+      "stress_only_zero_initial_shift": 1.764275192188694e-24,
+      "normal_shear_squared_over_H_squared_per_logk": 1.7619060471753043e-27
+    },
+    {
+      "kL0": 0.5,
+      "shift_power_per_logk": 5.6634606810064505e-24,
+      "evolution_power_per_logk": 5.663460681006487e-24,
+      "stress_only_zero_initial_shift": 7.971256761225364e-24,
+      "normal_shear_squared_over_H_squared_per_logk": 1.7698314628145158e-25
+    },
+    {
+      "kL0": 1.0,
+      "shift_power_per_logk": 7.696940564461991e-24,
+      "evolution_power_per_logk": 7.696940564462082e-24,
+      "stress_only_zero_initial_shift": 1.0739182269941805e-23,
+      "normal_shear_squared_over_H_squared_per_logk": 9.621175705577489e-25
+    },
+    {
+      "kL0": 2.0,
+      "shift_power_per_logk": 2.5236393928002694e-24,
+      "evolution_power_per_logk": 2.5236393928002955e-24,
+      "stress_only_zero_initial_shift": 2.6216547369553987e-24,
+      "normal_shear_squared_over_H_squared_per_logk": 1.2618196964001347e-24
+    },
+    {
+      "kL0": 3.5,
+      "shift_power_per_logk": 1.0712971949954438e-27,
+      "evolution_power_per_logk": 1.0712971949954077e-27,
+      "stress_only_zero_initial_shift": 1.0632947456587743e-27,
+      "normal_shear_squared_over_H_squared_per_logk": 1.6404238298367734e-27
+    },
+    {
+      "kL0": 4.0,
+      "shift_power_per_logk": 0.0,
+      "evolution_power_per_logk": 0.0,
+      "stress_only_zero_initial_shift": 0.0,
+      "normal_shear_squared_over_H_squared_per_logk": 0.0
+    }
+  ],
+  "superhorizon_cancellation": [
+    {
+      "eta": -0.01,
+      "residual_vs_common_growth": 4.8994531854932456e-05,
+      "leading_estimate": 4.9e-05
+    },
+    {
+      "eta": -0.005,
+      "residual_vs_common_growth": 1.2249658203494931e-05,
+      "leading_estimate": 1.225e-05
+    }
+  ]
+}
