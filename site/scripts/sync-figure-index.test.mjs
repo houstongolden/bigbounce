@@ -164,3 +164,20 @@ test("primary reader rejects a misfiltered retraction or unknown paper before re
       Response.json([row], {headers:{"content-range":"0-0/1"}})), /Unexpected record/);
   }
 });
+
+test("release provenance distinguishes primary, checked mirror, drift, outage and explicit snapshot", async () => {
+  const cfg = { CONVEX_URL: "https://legacy.example", NEXT_PUBLIC_SUPABASE_URL: "https://mirror.example" };
+  const row = { ...base, _id:"id", addedAt:5, status:"in-paper" };
+  const mirror = {...cfg, FIGURE_INDEX_SOURCE:"supabase"};
+  const adapter = (status, rows) => async url => String(url).includes("/api/query")
+    ? Response.json({status:"success",value:{"paper-2":[row]}})
+    : Response.json(rows,{status,headers:{"content-range":"0-0/1"}});
+  const mode = async (env, request) => (await readFigureIndex(env, request)).readMode;
+  assert.equal(await mode(cfg,adapter(200,[row])),"convex-primary");
+  assert.equal(await mode(mirror,adapter(200,[row])),"supabase-verified-mirror");
+  assert.equal(await mode(mirror,adapter(200,[{...row,title:"changed"}])),"convex-after-mirror-drift");
+  assert.equal(await mode(mirror,adapter(503,[])),"convex-after-mirror-error");
+  assert.equal(await mode(mirror,async()=>new Response("",{status:503})),"snapshot-after-legacy-error");
+  assert.equal(await mode({...cfg,FIGURE_INDEX_SOURCE:"snapshot"},()=>{throw Error("unexpected fetch")}),"snapshot-selected");
+  assert.equal(await mode({...cfg,FIGURE_AUTHORITY:"supabase"},adapter(200,[row])),"supabase-primary");
+});

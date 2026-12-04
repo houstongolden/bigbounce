@@ -2,6 +2,7 @@
 export interface Figure { src: string; alt: string; number: string; title: string; desc: string; source: string }
 export interface FigureSection { title: string; count: string; items: Figure[] }
 export const figureIndexSource = "snapshot";
+export const figureIndexReadMode = "snapshot-selected";
 export const figureSections: FigureSection[] = [
   {
     "title": "Paper 1B — namaster-proof Software Verification (Exact pseudo-Cℓ Windows)",

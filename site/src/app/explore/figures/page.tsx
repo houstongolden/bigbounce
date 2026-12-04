@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { figureSections as sections, figureIndexSource } from "@/data/figures";
+import { figureSections as sections, figureIndexSource, figureIndexReadMode } from "@/data/figures";
 import { researchPrograms } from "@/data/papers";
 import { Band, PageHeader } from "@/components/primitives";
 import { FigureExplorer } from "./FigureExplorer";
 
 export const metadata: Metadata = {
   title: "Figures",
-  other: { "bigbounce:figure-index-source": figureIndexSource },
+  other: { "bigbounce:figure-index-source": figureIndexSource, "bigbounce:figure-index-read-mode": figureIndexReadMode },
   description:
     "Every research figure across the BigBounce portfolio, synced from each work's current LaTeX source, filterable by track.",
 };
