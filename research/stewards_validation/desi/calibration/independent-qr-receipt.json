@@ -1,0 +1,75 @@
+{
+  "data": "development mock 1",
+  "bandpowers": 72,
+  "bandpower_sha256": "74b738a5af7d35d1af1894e1cb04f77c00639d02652d72119db009cb455e0d1e",
+  "window_hashes": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "seed": 819371,
+  "points_per_metric": 1024,
+  "uniform_bounds": [
+    [
+      1.08,
+      -780.0,
+      1.08,
+      -780.0
+    ],
+    [
+      4.93,
+      780.0,
+      4.93,
+      780.0
+    ]
+  ],
+  "reference": [
+    2.241604197,
+    0.0,
+    2.241604197,
+    0.0
+  ],
+  "basis_probes": [
+    [
+      2.0,
+      -180.0
+    ],
+    [
+      2.0,
+      220.0
+    ],
+    [
+      3.3,
+      330.0
+    ],
+    [
+      3.3,
+      -260.0
+    ],
+    [
+      4.1,
+      40.0
+    ]
+  ],
+  "covariance_definitions": {
+    "equal": "1e8 I",
+    "correlated": "Cij=sigma_i sigma_j 0.54^abs(i-j); sigma=linspace(8000,16000,72) in loader order"
+  },
+  "results": {
+    "equal": {
+      "rank": 10,
+      "max_abs_delta_chi2_error": 1.7881393432617188e-07,
+      "max_error_over_max_one_abs_delta_chi2": 2.0837875580487233e-15
+    },
+    "correlated": {
+      "rank": 10,
+      "max_abs_delta_chi2_error": 1.4901161193847656e-07,
+      "max_error_over_max_one_abs_delta_chi2": 6.458351961975349e-15
+    }
+  },
+  "conditional_sd_inflation_percent": {
+    "10": 0.7604672266122048,
+    "72": 9.792443568091546
+  }
+}
