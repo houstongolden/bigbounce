@@ -1,0 +1,5 @@
+# Attribute the local residual sensitivity of mock 1
+
+Use the four existing windows, the released mock 1 only, the existing equal-power loss and both original bin cuts. No additional datasets enter. At zero residual fraction for each quadrature, differentiate the fitted high-minus-low contrast with respect to the fraction of the same observed residual restored to the averaged prediction.
+
+In coordinates x=(b,u), u=fNL(b−p), the power model is quadratic. For objective ||M(x)−D||²/2, use H=JᵀJ+Σᵢ(Mᵢ−Dᵢ)∇²Mᵢ. Then dx/dt=H⁻¹Jᵀ(Dobs−D₀). Contract with the gradient of fNL and attribute the linear functional to bins, caps and multipoles. Require positive curvature and an interior optimum for every fit. Check the sum against a centered finite-difference refit at ±0.001 and the existing zero-residual profile fit. Retain all signed contributions and report the error of extrapolating this local derivative to the measured endpoint. Contributions describe only local sensitivity along this particular residual, with no randomization or covariance claim.
