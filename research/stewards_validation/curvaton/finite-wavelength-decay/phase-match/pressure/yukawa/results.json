@@ -1,0 +1,99 @@
+{
+  "m_over_reduced_planck": 2.265831370884287e-09,
+  "reference_width_over_m": 1.924693363427238e-09,
+  "initial_sigma_over_reduced_planck": 0.019753713413362215,
+  "decay_radiation_density_over_3Mp2m2": 1.6330414040226853e-18,
+  "decay_peak_sigma_over_reduced_planck": 3.5253962664059387e-09,
+  "diagnostics": [
+    {
+      "g_rho": 106.75,
+      "T_over_m_onset": 11357.23882889721,
+      "T_over_m_decay": 0.40600298479963126,
+      "vacuum_width_coupling": {
+        "y": 0.0002199382191608551,
+        "fermion_mass_over_temperature": 0.16882980118063326,
+        "fermion_mass_over_vacuum_curvaton_mass": 1917.4403734436842,
+        "thermal_force_over_vacuum": 1.0142508300882749,
+        "thermal_hessian_over_vacuum": 0.9719153820537602,
+        "hessian_at_zero_over_vacuum": 1.0399098102394995
+      },
+      "pauli_matched_coupling": {
+        "y": 0.0002970597017602028,
+        "fermion_mass_over_temperature": 0.22803008307652728,
+        "fermion_mass_over_vacuum_curvaton_mass": 2589.792113673392,
+        "thermal_force_over_vacuum": 1.8206474377956723,
+        "thermal_hessian_over_vacuum": 1.69763490267701,
+        "hessian_at_zero_over_vacuum": 1.8970629756371358
+      },
+      "force_lower_bound_on_vacuum_to_pauli_matched_interval": 0.9980212338049838,
+      "max_early_fermion_temperature_over_reference_at_pauli_matched_y": 0.2698695484552684,
+      "pauli_width_fraction_at_decay": 0.5481683125939673,
+      "decay_fermion_mass_over_m_at_oscillation_peak": 0.0004621937788231649,
+      "decay_width_phase_space_at_peak": 0.9999987182617387,
+      "weak_onset_budget_y": 6.831767017284771e-05,
+      "vacuum_width_fraction_at_budget": 0.09648608524273314,
+      "pauli_width_fraction_at_budget": 0.05289061453630671,
+      "free_energy_derivative_absolute_discrepancy": 5.786669754481721e-10
+    },
+    {
+      "g_rho": 10.75,
+      "T_over_m_onset": 20161.02524458395,
+      "T_over_m_decay": 0.7207241609725493,
+      "vacuum_width_coupling": {
+        "y": 0.0002199382191608551,
+        "fermion_mass_over_temperature": 0.09510629296785313,
+        "fermion_mass_over_vacuum_curvaton_mass": 1917.4403734436842,
+        "thermal_force_over_vacuum": 3.2461716823810685,
+        "thermal_hessian_over_vacuum": 3.1935321174727944,
+        "hessian_at_zero_over_vacuum": 3.276992028773062
+      },
+      "pauli_matched_coupling": {
+        "y": 0.00038079202382205064,
+        "fermion_mass_over_temperature": 0.16466314002003785,
+        "fermion_mass_over_vacuum_curvaton_mass": 3319.7777227964452,
+        "thermal_force_over_vacuum": 9.590545576631024,
+        "thermal_hessian_over_vacuum": 9.20611255856474,
+        "hessian_at_zero_over_vacuum": 9.823124815878883
+      },
+      "force_lower_bound_on_vacuum_to_pauli_matched_interval": 3.1994036516162003,
+      "max_early_fermion_temperature_over_reference_at_pauli_matched_y": 0.13373329249834404,
+      "pauli_width_fraction_at_decay": 0.3335997546804934,
+      "decay_fermion_mass_over_m_at_oscillation_peak": 0.0005924725009591084,
+      "decay_width_phase_space_at_peak": 0.999997893858753,
+      "weak_onset_budget_y": 3.8428830671776175e-05,
+      "vacuum_width_fraction_at_budget": 0.030529024754802046,
+      "pauli_width_fraction_at_budget": 0.010184475168836672,
+      "free_energy_derivative_absolute_discrepancy": 7.508305088776979e-11
+    },
+    {
+      "g_rho": 110.25,
+      "T_over_m_onset": 11266.008639733578,
+      "T_over_m_decay": 0.4027416525636632,
+      "vacuum_width_coupling": {
+        "y": 0.0002199382191608551,
+        "fermion_mass_over_temperature": 0.17019695570631377,
+        "fermion_mass_over_vacuum_curvaton_mass": 1917.4403734436842,
+        "thermal_force_over_vacuum": 0.9976836436477788,
+        "thermal_hessian_over_vacuum": 0.9554926412722803,
+        "hessian_at_zero_over_vacuum": 1.0232701796812882
+      },
+      "pauli_matched_coupling": {
+        "y": 0.0002961216560283081,
+        "fermion_mass_over_temperature": 0.2291507340880585,
+        "fermion_mass_over_vacuum_curvaton_mass": 2581.6141500373587,
+        "thermal_force_over_vacuum": 1.7796268128252395,
+        "thermal_hessian_over_vacuum": 1.6584477981008956,
+        "hessian_at_zero_over_vacuum": 1.854937360357656
+      },
+      "force_lower_bound_on_vacuum_to_pauli_matched_interval": 0.9817253603508214,
+      "max_early_fermion_temperature_over_reference_at_pauli_matched_y": 0.27258110824263276,
+      "pauli_width_fraction_at_decay": 0.5516467572166365,
+      "decay_fermion_mass_over_m_at_oscillation_peak": 0.0004607342779249807,
+      "decay_width_phase_space_at_peak": 0.9999987263438213,
+      "weak_onset_budget_y": 6.887422703313129e-05,
+      "vacuum_width_fraction_at_budget": 0.09806455619345301,
+      "pauli_width_fraction_at_budget": 0.05409699442200698,
+      "free_energy_derivative_absolute_discrepancy": 3.6055536334345106e-10
+    }
+  ]
+}
