@@ -1,0 +1,36 @@
+{
+  "thermal_weight": 0.6490553544080038,
+  "baseline_Neff": 3.044,
+  "rows": [
+    {
+      "model": "resolved",
+      "bounds": {
+        "remaining": {
+          "energy_per_lnk_over_photons": 5.423137563247194e-19,
+          "photon_only_dNeff_per_lnk": -1.6508030742524458e-18,
+          "neutrino_only_dNeff_per_lnk": 2.3879184603643683e-18
+        },
+        "acoustic_energy_per_log_k": {
+          "energy_per_lnk_over_photons": 1.7564771896361862e-13,
+          "photon_only_dNeff_per_lnk": -5.346716565252551e-13,
+          "neutrino_only_dNeff_per_lnk": 7.734128550907996e-13
+        }
+      }
+    },
+    {
+      "model": "fitted dust",
+      "bounds": {
+        "remaining": {
+          "energy_per_lnk_over_photons": 9.608324098747477e-20,
+          "photon_only_dNeff_per_lnk": -2.924773855658732e-19,
+          "neutrino_only_dNeff_per_lnk": 4.230741747001692e-19
+        },
+        "acoustic_energy_per_log_k": {
+          "energy_per_lnk_over_photons": 3.1118521480664725e-14,
+          "photon_only_dNeff_per_lnk": -9.472477938714343e-14,
+          "neutrino_only_dNeff_per_lnk": 1.370212188724768e-13
+        }
+      }
+    }
+  ]
+}
