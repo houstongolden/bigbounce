@@ -15,6 +15,8 @@ The disjoint-redshift Fourier control checked 56 exact nonuniform modes per regi
 
 ## Status of the LRG input
 
+**Recovered December 5.** The official DESI HTTPS archive served all four specified LRG FFA files for public development mock 1. Every SHA-256 matched the official listing. The [matched native results](lrg-qso-native.md) supersede the access blocker documented below.
+
 The DESI/NERSC primary file endpoint established TLS but returned no bytes within the bounded requests from Pro. The listed European mirror responded at the DR1 catalog parent and returned 404 for the mocks directory and requested LRG file. The public AWS bucket listed LSS and QSO under the matching parent with zero results for the EZmock mock-1 prefix. The paper points to a future Zenodo deposit, and a title lookup of the Zenodo record API returned no match during this check. These are access observations for the tested routes. The published DESI docs list Globus as an alternative. [DESI access routes](https://data.desi.lbl.gov/doc/access/) · [AWS bucket](https://desidata.s3.us-west-2.amazonaws.com/index.html) · [Paper availability statement](https://arxiv.org/html/2604.05213v1#S6)
 
 Pro Codex ran the verified QSO control locally and reproduced the receipt byte for byte. For the next LRG check, recover the same-generation FFA catalogs and their randoms for the already open mock-1 identity. Match the 0.8–1.1 cross-selection, preserve shared realization and window provenance, and estimate the paired covariance only with a separately allocated ensemble. No independent or reserved realization was opened. Reproduce the control with `qso_overlap.py CATALOG_DIRECTORY` in the fit-dev environment with one BLAS thread and render with `plot_overlap.py` in the figure environment.
