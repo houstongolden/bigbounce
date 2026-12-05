@@ -45,11 +45,9 @@ export default async function ResearchPage() {
               plainTitle: stat.plainTitle,
               version: lp?.currentVersion ?? stat.version,
               versionLabel: lp && lp.source !== "static-fallback" && lp.currentVersion ? "Recorded" : "Snapshot",
-              readiness: lp?.readinessComputed ?? stat.readiness,
             };
           })
           .filter((w): w is NonNullable<typeof w> => w !== null);
-        const lead = works[0];
 
         return (
           <Band tone="alt" width="content" key={track.slug}>
@@ -61,18 +59,13 @@ export default async function ResearchPage() {
               {track.leadResult}
             </p>
             <EvidenceChip grade={track.leadGrade} />
-            {lead && (
-              <p style={{ marginTop: 8, fontSize: 13, fontFamily: "var(--font-mono-stack)" }}>
-                Readiness: {lead.readiness}% · {lead.versionLabel} {displayVersion(lead.version)}
-              </p>
-            )}
             <div style={{ marginTop: 10 }}>
               <RowList
                 items={works.map((w) => ({
                   title: w.title,
                   purpose: w.plainTitle,
                   href: `/papers/${w.slug}`,
-                  right: `${w.versionLabel} ${displayVersion(w.version)} · ${w.readiness}%`,
+                  right: `${w.versionLabel} ${displayVersion(w.version)}`,
                 }))}
               />
             </div>

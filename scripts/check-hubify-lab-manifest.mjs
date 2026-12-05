@@ -3,7 +3,7 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
-import { dirname, resolve } from "node:path";
+import { resolve } from "node:path";
 import process from "node:process";
 import YAML from "yaml";
 
@@ -28,10 +28,20 @@ function requireString(value, field) {
   return value.trim();
 }
 
-export async function checkManifest({ manifestPath = DEFAULT_MANIFEST, siteMetadataPath = DEFAULT_SITE_METADATA, repoRoot = process.cwd() } = {}) {
+function readSnapshotFile(repoRoot, snapshot, path) {
+  try {
+    return execFileSync("git", ["show", `${snapshot}:${path}`], {
+      cwd: repoRoot,
+      maxBuffer: 64 * 1024 * 1024,
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+  } catch {
+    throw new Error(`Missing or unreadable release file at ${snapshot}: ${path}`);
+  }
+}
+
+export async function checkManifest({ manifestPath = DEFAULT_MANIFEST, siteMetadataPath, repoRoot = process.cwd() } = {}) {
   const manifest = YAML.parse(await readFile(resolve(repoRoot, manifestPath), "utf8"));
-  const siteText = await readFile(resolve(repoRoot, siteMetadataPath), "utf8");
-  const site = parseSitePapers(siteText);
   const programs = manifest?.programs;
   if (!Array.isArray(programs)) throw new Error("manifest programs must be an array");
   const ids = programs.map((program) => requireString(program?.id, "program.id")).sort();
@@ -42,22 +52,29 @@ export async function checkManifest({ manifestPath = DEFAULT_MANIFEST, siteMetad
   try { execFileSync("git", ["cat-file", "-e", `${snapshot}^{commit}`], { cwd: repoRoot, stdio: "ignore" }); }
   catch { throw new Error(`science snapshot commit is not present in this checkout: ${snapshot}`); }
 
+  const metadataSource = siteMetadataPath ?? DEFAULT_SITE_METADATA;
+  const siteText = siteMetadataPath === undefined
+    ? readSnapshotFile(repoRoot, snapshot, DEFAULT_SITE_METADATA).toString("utf8")
+    : await readFile(resolve(repoRoot, siteMetadataPath), "utf8");
+  const site = parseSitePapers(siteText);
   const diffs = [];
   for (const program of programs) {
     const id = program.id.toLowerCase();
     const siteRecord = site.get(`paper-${id.slice(1)}`);
-    if (!siteRecord) { diffs.push(`${id}: missing from ${siteMetadataPath}`); continue; }
+    if (!siteRecord) { diffs.push(`${id}: missing from ${metadataSource}`); continue; }
     if (program.version !== siteRecord.version) diffs.push(`${id}: manifest version ${program.version} != site ${siteRecord.version}`);
-    const expectedPdf = `/${String(program.paper_pdf).replace(/^site\/public\//u, "")}`;
+    const pdf = requireString(program.paper_pdf, `${id}.paper_pdf`);
+    if (!/^site\/public\/papers\/[A-Za-z0-9._-]+\.pdf$/u.test(pdf)) {
+      throw new Error(`${id}: invalid public PDF path`);
+    }
+    const expectedPdf = pdf.slice("site/public".length);
     if (expectedPdf !== siteRecord.pdf) diffs.push(`${id}: manifest PDF ${expectedPdf} != site ${siteRecord.pdf}`);
-    const relativePath = String(program.paper_pdf).replace(/^site\/public\//u, "");
-    const absolutePath = resolve(repoRoot, "site/public", relativePath);
-    const actualHash = createHash("sha256").update(await readFile(absolutePath)).digest("hex");
+    const actualHash = createHash("sha256").update(readSnapshotFile(repoRoot, snapshot, pdf)).digest("hex");
     if (!/^[a-f0-9]{64}$/u.test(String(program.paper_sha256 ?? ""))) diffs.push(`${id}: paper_sha256 is missing or malformed`);
     else if (actualHash !== program.paper_sha256) diffs.push(`${id}: manifest hash ${program.paper_sha256} != file ${actualHash}`);
   }
   if (diffs.length) throw new Error(`Hubify lab manifest drift:\n${diffs.map((diff) => `- ${diff}`).join("\n")}`);
-  return { ok: true, manifestPath, siteMetadataPath, scienceSnapshotCommit: snapshot, programs: programs.length };
+  return { ok: true, manifestPath, siteMetadataPath: metadataSource, scienceSnapshotCommit: snapshot, programs: programs.length };
 }
 
 async function main() {

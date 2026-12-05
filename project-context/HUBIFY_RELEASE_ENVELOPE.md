@@ -49,3 +49,8 @@ The checked-in public release is `project-context/hubify-lab/lab.release.json`.
 It is pinned to manifest version `2026-08-19.1`. Regenerate it only from the
 same source manifest, version, and registered private key; CI compares bytes
 to prevent accidental re-signing or projection drift.
+
+The structural check reads paper metadata and PDF bytes from the manifest's
+`source.science_snapshot_commit`. Current website revisions can advance
+independently of that signed snapshot. Supply `--site-metadata` to compare a
+separate metadata file against the same pinned release artifacts.

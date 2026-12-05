@@ -6,7 +6,7 @@ import test from "node:test";
 import YAML from "yaml";
 import { checkManifest } from "./check-hubify-lab-manifest.mjs";
 
-test("checked-in Hubify projection matches site metadata, files, and hashes", async () => {
+test("checked-in Hubify projection matches metadata and PDF hashes at the pinned commit", async () => {
   const result = await checkManifest();
   assert.deepEqual(result, {
     ok: true,
@@ -26,7 +26,7 @@ test("manifest check reports deterministic artifact drift", async () => {
     const manifestPath = join(directory, "lab.yaml");
     await writeFile(manifestPath, YAML.stringify(manifest));
     await assert.rejects(
-      checkManifest({ manifestPath, siteMetadataPath: join(root, "site/src/data/papers.ts"), repoRoot: root }),
+      checkManifest({ manifestPath, repoRoot: root }),
       /p1a: manifest hash 0{64} != file 210be8f0b285034d88b9854c532eaac4a32147cea2621dedbaaac94540bbc7f0/,
     );
   } finally {

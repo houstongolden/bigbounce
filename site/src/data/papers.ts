@@ -156,12 +156,12 @@ export const researchPrograms: ResearchProgram[] = [
     question:
       "What do DESI's public galaxy and spectral data show when tested directly against the rotating-black-hole-universe spin-axis prediction and scanned for early-universe anomalies \u2014 and what does that say about bounce vs. inflation?",
     result:
-      "C1 \u00b7 P4\u2032 (v4P.0.11) folds P5 into P4 as the largest test of Po\u0142awski's galaxy-spin-axis prediction: a null so far, excluding alignment fractions \u03b7 > 0.98% at \u226595% coverage, a factor of 2\u201320\u00d7 below literature claims. C2 (paper-af, vAF.0.5) is the early-universe anomaly map's first full manuscript: a 1,244-object DESI DR1 anomaly-score catalogue whose R1 INT board closed 17/20 findings, reported honestly as a data release \u2014 ledger #8's pre-declared discovery condition is NOT met (no reference class clears the recovery bar). P3 remains its provenance/public-ID supporting release. C3 (namaster-proof) is an optional software note.",
+      "P4′ v4P.0.12 records a null dipole in the DESI classifier labels and the in-domain classifier correction. AF vAF.0.8 records the corrected taxonomy for the anomaly catalogue. The recovery benchmark leaves the discovery gate open.",
     limitation:
-      "P4\u2032's exclusion bears on the black-hole-universe model's spin-axis claim only \u2014 it is not itself a bounce-cosmology detection. C2 (paper-af) is a validated data release, not a discovery: its taxonomy carries no material latent-space structure and the recovery benchmark clears no reference class at the pre-declared bar; R1's board downgraded its one 'supports' quasar candidate to undecidable after finding it inside a disclosed photometric-join defect.",
+      "The observed-label sensitivity and the physical alignment sensitivity use different calibrations. The anomaly catalogue supports provenance and follow-up.",
     leadSlug: "paper-4p",
     supportSlugs: ["paper-af", "paper-3", "paper-1b"],
-    status: "P4\u2032 at readiness 95, fresh exact-version confirmation in hand. Paper-af (anomaly-score catalogue) at vAF.0.5, readiness 77, R1 INT board closed (directive R2 round 1 of 2 spent). P3 is provenance support for paper-af. P1B (namaster-proof) is an optional JOSS note.",
+    status: "Exact-version confirmation remains open for P4′ v4P.0.12 and AF vAF.0.8.",
   },
 ];
 
@@ -880,10 +880,10 @@ export const papers: Paper[] = [
     publicationRole: "Track C1 · DESI Data Products (on-vision)",
     standaloneSubmission: true,
     title: "The Largest Test of the Rotating-Black-Hole-Universe Galaxy-Spin-Axis Prediction: A Chirality-Dipole Null in 8.47M DESI Spirals with Void-Environment Cross-Check",
-    plainTitle: "Testing the 'universe born inside a rotating black hole' prediction against 8.5M DESI galaxies (result: null, excludes the literature amplitudes)",
+    plainTitle: "A galaxy spin-axis test using DESI classifier labels and an in-domain sensitivity calibration",
     version: "v4P.0.12",
     lastUpdated: "2026-09-22",
-    tldr: "Folds P4 (8.47M-galaxy chirality catalog, observed-label dipole null) and P5 (DESIVAST void/non-void environment contrast) into one ApJS paper, adding a new section reading Popławski's rotating-black-hole-universe papers for a computed dipole prediction. Under the minimal closure needed to make the claim testable, the catalog's own A₉₅ᵒᵇˢ≈0.98% sensitivity floor excludes alignment fractions η>0.98% at ≥95% coverage — a factor of 2–20× below the ~7–33% amplitudes reported by Longo (2011) and Shamir (2012–2025). Confirms the independent reanalyses of Iye, Yagi & Fukumoto (2021) and Patel & Desmond (2024). v4P.0.12: the v4P.0.11 hold is LIFTED — the PA-restoring dilution bound, re-measured directly on the classifier's own Smith42/galaxies imaging (not the out-of-domain viewer cutouts the withdrawn v4P.0.10/11 measurement used), gives D≤0.5998±0.0065 (primary_hc) / A₉₅ᵖʰʸˢ≥1.63%, in the conservative direction relative to the withdrawn out-of-domain bound. The sky-dependence dipole systematic (23% of A₉₅) remains out-of-domain and unchanged. Primary null result unchanged; readiness unchanged at 95.",
+    tldr: "The primary observed-label dipole test was null (one-sided rank p=0.238) with about 0.98% sensitivity at 95% coverage. v4P.0.12 uses the classifier’s own imaging to bound dilution. The central dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample. The sky-dependent systematic still needs an in-domain test.",
     path: publicationPath({}),
     pages: "16",
     refs: "—",
@@ -895,14 +895,14 @@ export const papers: Paper[] = [
     keyResults: [
       "8,474,531 DESI Legacy DR8 galaxies catalogued; primary real-space chirality-dipole null on 890,069 quality-controlled high-confidence rows (887,472 support the fit): z_mom=+0.635, one-sided rank p=0.238",
       "New Sec. 5 — 'The black-hole-universe prediction and its exclusion': Popławski's papers (arXiv:1007.0587, 1111.4595, 1410.3881, 1910.10819) state only a qualitative preferred-axis alignment tendency, not a computed dipole amplitude",
-      "Under the minimal closure A_pred≈η, the catalog's A₉₅ᵒᵇˢ≈0.98% sensitivity floor excludes η>0.98% at ≥95% coverage — 2–20× below the ~7–33% amplitudes reported by Longo (2011) and Shamir (2012, 2020, 2022, 2025)",
+      "The observed-label sensitivity is about 0.98% at 95% coverage. The central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample.",
       "Confirms the independent reanalyses of Iye, Yagi & Fukumoto (2021, arXiv:2011.00662) and Patel & Desmond (2024, arXiv:2404.06617)",
       "DESIVAST void/non-void environment contrast (145,766 classifier-labelled galaxies, folded in from P5): Δf_CW=+0.00145, p=0.66 — null across NSIDE=2/4/8 and 3,750 nearest-VoidFinder-MAXIMALS clusters",
       "No bounce-cosmology claim is made beyond this test — Sec. 6 is explicit this bears on the black-hole-universe model's spin-axis claim only",
       "4-pass compile: 0 undefined references/citations, 0 overfull hboxes, 0 LaTeX warnings; every page visually rendered and checked",
     ],
     surveys: ["DESI Legacy DR8 (8.47M galaxies)", "DESI DR1 zall-pix-iron.fits (matched subset)", "DESIVAST void catalogs (3 algorithms)"],
-    predictions: ["Chirality-dipole null (real-space, harmonic, WLS)", "Black-hole-universe spin-axis alignment exclusion η>0.98%", "Void/non-void chirality-environment null"],
+    predictions: ["Chirality-dipole null (real-space, harmonic, WLS)", "Spin-axis alignment sensitivity under classifier dilution", "Void/non-void chirality-environment null"],
     figures: ["Fig. 1: per-pixel HC CW-fraction sky map", "Fig. 2: T-Web secondary cosmic-web diagnostic", "Table 1: literature amplitude vs. A₉₅ᵒᵇˢ comparison"],
     remainingWork: [
       "A fresh INT confirmation board on the exact v4P.0.12 PDF is due (directive R2 round budget refreshed twice by the v4P.0.10/11 corrections) — not run in this lane",

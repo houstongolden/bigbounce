@@ -121,3 +121,22 @@ against the disposable gateway. Add `VERIFY_ACTIVITY_EXPORT=1` with
 `VERIFY_ACTIVITY_PAGE=1` to exercise the production static export. The hosted
 deployment order is migration,
 anonymous API readback, then site release verification at `/activity`.
+
+### Git-backed paper release imports
+
+Three public paper releases were registered from the canonical Git bundles. Their
+release PDFs matched the pinned source commits, the deployed repository revision,
+and the served files byte for byte.
+
+| Paper | Recorded release | Canonical bundle |
+| --- | --- | --- |
+| P1N | v1N.0.9 | [5ab0be6](https://github.com/Hubify-Projects/bigbounce/commit/5ab0be60857d4c63ed7fe8e9e973b5ec5fbd65bf) |
+| P4′ | v4P.0.12 | [69e0080](https://github.com/Hubify-Projects/bigbounce/commit/69e00802167160645a73d6e4f0b096695a1c79fb) |
+| AF | vAF.0.8 | [53b5039](https://github.com/Hubify-Projects/bigbounce/commit/53b50392d244298c6baf92aeeae597bac5c62ca2) |
+
+The repair retains the original Git release dates, records the pinned
+commits, updates the three PDF pointers, and leaves earlier versions in
+history. These rows have no Convex ID. The publication board still requires
+independent exact-version review and sign-off evidence. Research tracks
+display the recorded release beside each paper. The Status page carries the
+separate readiness estimates.

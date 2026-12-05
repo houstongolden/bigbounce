@@ -33,7 +33,7 @@ export const publicationArchitecture = {
     {
       title: "Track C — DESI data products (on-vision)",
       detail:
-        "P5 folded into P4 as P4′ (v4P.0.9): the largest test of the rotating-black-hole-universe galaxy-spin-axis prediction, excluding literature alignment amplitudes by 2–20×. The anomaly line (P3) is redirected to an early-universe anomaly map, now paper-af (vAF.0.4): a 1,244-object DESI DR1 anomaly-score catalogue whose R1 INT board closed 17/20 findings (readiness 75), reported as a validated data release, not a discovery (ledger #8 condition NOT met); namaster-proof (P1B) is an optional software note.",
+        "P4′ combines the galaxy chirality-dipole and void-environment tests. v4P.0.12 records the in-domain sensitivity correction. AF vAF.0.8 presents the DESI anomaly catalogue and corrected taxonomy. P1B is a software verification note.",
     },
   ],
 } as const;

@@ -129,7 +129,7 @@ export const tracks: Track[] = [
         currentData: "Derived and identified; consistent with the mechanism as stated.",
         grade: "derived",
         receiptLabel: "paper-1n source",
-        receiptHref: `${REPO}/arxiv/paper1n_ech_note.tex`,
+        receiptHref: `${REPO}/arxiv/paper1bc_ech_note/main.tex`,
       },
       {
         channel: "Minimal-ECH dark-energy routes (4 candidates)",
@@ -137,7 +137,7 @@ export const tracks: Track[] = [
         currentData: "All four candidate routes close under the algebra — none survives.",
         grade: "null",
         receiptLabel: "paper-1n source",
-        receiptHref: `${REPO}/arxiv/paper1n_ech_note.tex`,
+        receiptHref: `${REPO}/arxiv/paper1bc_ech_note/main.tex`,
       },
       {
         channel: "Chiral gravitational waves (LISA band)",
@@ -151,8 +151,8 @@ export const tracks: Track[] = [
     paperSlugs: ["paper-1n"],
     openItems: [
       {
-        item: "Houston's final sign-off read",
-        blocker: "Readiness 99 (v1N.0.6) — D-round and P-round complete 2026-09-18 (arXiv tarball rebuilt, CQG submission kit assembled) — pending Houston's personal review quote in SSOT/paper-1n/status.md.",
+        item: "Sign-off hold",
+        blocker: "v1N.0.9 verifies the scalar-channel sign and narrows the Fierz uniqueness claim to the stated projection. The existing sign-off hold still applies.",
       },
     ],
     boundary:
@@ -166,21 +166,21 @@ export const tracks: Track[] = [
     question:
       "What do DESI's public galaxy and spectral data show when tested directly against the rotating-black-hole-universe spin-axis prediction and scanned for early-universe anomalies — and what does that say about bounce vs. inflation?",
     leadResult:
-      "The largest test to date of Popławski's galaxy-spin-axis prediction, run on the 887,472-galaxy high-confidence subset of the 8.47M-galaxy DESI parent catalog with a void-environment cross-check, is a null: the catalog's own sensitivity floor excludes alignment fractions η > 0.98% at ≥95% coverage — a factor of 2–20× below the amplitudes reported in the literature it tests.",
+      "The DESI galaxy spin-axis test found no significant dipole in the classifier labels. Its observed-label sensitivity was about 0.98% at 95% coverage. Using the central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample.",
     leadGrade: "null",
     channels: [
       {
         channel: "Galaxy spin-axis alignment (chirality dipole)",
         prediction: "A preferred large-scale spin axis per the rotating-black-hole-universe model.",
-        currentData: "Null: z_mom=+0.635, rank p=0.238 on 890,069 QC'd galaxies; A_95 ≈ 0.98% exclusion.",
+        currentData: "Observed-label null (rank p=0.238). For the primary high-confidence sample, the central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63%.",
         grade: "null",
         receiptLabel: "paper-4p source",
-        receiptHref: `${REPO}/arxiv/paper4p_chirality.tex`,
+        receiptHref: `${REPO}/pipelines/p4prime_chirality_test/paper/main.tex`,
       },
       {
         channel: "Early-universe anomaly map (C2, redirected)",
         prediction: "Anomalies that strain single-field inflation (over-massive high-z galaxies, PNG, isolated early SMBHs).",
-        currentData: "paper-af (vAF.0.4): 1,244-object anomaly-score catalogue, 21,793,550-row science-target parent, no reference class clears the confirmed-class recovery bar — reported honestly as a data release, not a discriminator paper (ledger #8 condition NOT met). R1 INT board closed 17/20 findings, readiness 75.",
+        currentData: "vAF.0.8 records the corrected taxonomy and the findings closed after the vAF.0.7 review. The DESI DR1 catalogue contains 1,244 scored objects. The low-power recovery benchmark leaves the discovery gate open.",
         grade: "open",
         receiptLabel: "paper-af source",
         receiptHref: `${TREE}/pipelines/p1_highz_tracers/anomaly_flagship_draft`,
@@ -190,15 +190,15 @@ export const tracks: Track[] = [
     openItems: [
       {
         item: "C2 discriminator paper",
-        blocker: "paper-af (vAF.0.4, readiness 75): a validated data release, not yet a discriminator paper. R1 INT board closed 17/20 findings; directive R2 round 1 of 2 spent. The known-object recovery benchmark (ledger #8) clears no reference class at the pre-declared bar.",
+        blocker: "The known-object recovery benchmark clears no reference class at the preregistered threshold. The release record leaves vAF.0.8 confirmation open.",
       },
       {
-        item: "Houston's final sign-off read",
-        blocker: "P4′ v4P.0.8 readiness 95 — exact-version INT confirmation board closed 7 genuinely-new-real MAJOR + 12 MINOR 2026-09-18 — pending Houston's personal review quote in SSOT/paper-4p/status.md.",
+        item: "Confirm the corrected P4′ release",
+        blocker: "The dated v4P.0.12 release records the in-domain correction. An exact-version confirmation review and in-domain sky-systematic measurement remain open.",
       },
     ],
     boundary:
-      "P4′'s exclusion bears on the rotating-black-hole-universe model's spin-axis claim only — it is not itself a bounce-cosmology detection. P3 is a provenance/public-ID data release, not a validated anomaly-rate or discovery claim; P1B (namaster-proof) is a software/verification result, not a physical measurement.",
+      "The spin-axis test constrains the classifier-labelled catalog. Translating that test to a physical alignment limit requires classifier calibration. P3 provides dataset provenance, and P1B contributes a software verification method.",
   },
 ];
 
@@ -274,7 +274,7 @@ export const contributions: Contribution[] = [
     track: "Track B",
     oneLine:
       "The derived axial spin-spin contact term is identified with Popławski's torsion-bounce repulsion, stated alongside the same algebra's closure of four dark-energy routes.",
-    href: `${REPO}/arxiv/paper1n_ech_note.tex`,
+    href: `${REPO}/arxiv/paper1bc_ech_note/main.tex`,
   },
   {
     id: "chiral-gw-gate",
@@ -296,7 +296,7 @@ export const contributions: Contribution[] = [
     track: "Track C",
     oneLine:
       "The largest test of the rotating-black-hole-universe spin-axis prediction: a quality-controlled 890,069-row null (z_mom=+0.635, rank p=0.238) with a void-environment cross-check, excluding literature amplitudes 2–20×.",
-    href: `${REPO}/arxiv/paper4p_chirality.tex`,
+    href: `${REPO}/pipelines/p4prime_chirality_test/paper/main.tex`,
   },
   {
     id: "anomaly-catalogue-v2",
@@ -306,7 +306,7 @@ export const contributions: Contribution[] = [
     title: "Anomaly Catalogue v2 — Public Science-Target Data Release",
     track: "Track C",
     oneLine:
-      "1,244 science-target spectral anomalies released with provenance and cross-matching; paper-af (vAF.0.4, R1 board closed), answered as a data release, not yet a discovery paper, after no reference class cleared the confirmed-class bar.",
+      "The DESI DR1 catalogue provides scored objects with provenance and cross-matching. vAF.0.8 records the corrected taxonomy. The known-object recovery benchmark leaves the discovery gate open.",
     href: `${TREE}/pipelines/p1_highz_tracers/anomaly_flagship_draft`,
   },
   {
