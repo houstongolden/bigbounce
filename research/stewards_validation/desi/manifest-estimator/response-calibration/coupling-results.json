@@ -1,0 +1,103 @@
+{
+  "protocol": "e4cc5b13",
+  "zenodo_record": 18469267,
+  "archive_sha256": "972325e1c5cc70137455fa741cd1063011eac58ece4396a99a09334fd36e2848",
+  "samples": {
+    "1.9": {
+      "n": 325,
+      "mean": 1.4051350907881794,
+      "minimum": 0.5968413399942488,
+      "maximum": 1.5727357392819563,
+      "member_sha256": "4f436e3efd4c717d72b0ceadca6cffed23a6bc54154f7631ea0aca56cf141d1c",
+      "cases": {
+        "joint": {
+          "n": 325,
+          "min_positive_pairs": 0,
+          "max_positive_pairs": 85,
+          "same_positive_pairs": 0,
+          "independent_positive_pairs": 9001,
+          "independent_pairs": 105625,
+          "tied_pairs": 0,
+          "min_fraction": 0.0,
+          "max_fraction": 0.26153846153846155,
+          "independent_fraction": 0.08521656804733728,
+          "same_fraction": 0.0
+        },
+        "block_diagonal": {
+          "n": 325,
+          "min_positive_pairs": 0,
+          "max_positive_pairs": 26,
+          "same_positive_pairs": 0,
+          "independent_positive_pairs": 2288,
+          "independent_pairs": 105625,
+          "tied_pairs": 0,
+          "min_fraction": 0.0,
+          "max_fraction": 0.08,
+          "independent_fraction": 0.02166153846153846,
+          "same_fraction": 0.0
+        },
+        "identity": {
+          "n": 325,
+          "min_positive_pairs": 225,
+          "max_positive_pairs": 325,
+          "same_positive_pairs": 325,
+          "independent_positive_pairs": 92255,
+          "independent_pairs": 105625,
+          "tied_pairs": 0,
+          "min_fraction": 0.6923076923076923,
+          "max_fraction": 1.0,
+          "independent_fraction": 0.8734201183431952,
+          "same_fraction": 1.0
+        }
+      }
+    },
+    "2.1": {
+      "n": 292,
+      "mean": 1.3765156431382035,
+      "minimum": -1.07428271,
+      "maximum": 1.5790105974634714,
+      "member_sha256": "155b52c68ade7cf0380c76163d56afabb74afb116a40b63e600d85eb3bf92e46",
+      "cases": {
+        "joint": {
+          "n": 292,
+          "min_positive_pairs": 0,
+          "max_positive_pairs": 96,
+          "same_positive_pairs": 0,
+          "independent_positive_pairs": 9569,
+          "independent_pairs": 85264,
+          "tied_pairs": 0,
+          "min_fraction": 0.0,
+          "max_fraction": 0.3287671232876712,
+          "independent_fraction": 0.11222790392193657,
+          "same_fraction": 0.0
+        },
+        "block_diagonal": {
+          "n": 292,
+          "min_positive_pairs": 0,
+          "max_positive_pairs": 34,
+          "same_positive_pairs": 0,
+          "independent_positive_pairs": 2658,
+          "independent_pairs": 85264,
+          "tied_pairs": 0,
+          "min_fraction": 0.0,
+          "max_fraction": 0.11643835616438356,
+          "independent_fraction": 0.031173766185025334,
+          "same_fraction": 0.0
+        },
+        "identity": {
+          "n": 292,
+          "min_positive_pairs": 186,
+          "max_positive_pairs": 291,
+          "same_positive_pairs": 291,
+          "independent_positive_pairs": 70899,
+          "independent_pairs": 85264,
+          "tied_pairs": 0,
+          "min_fraction": 0.636986301369863,
+          "max_fraction": 0.9965753424657534,
+          "independent_fraction": 0.8315232689059862,
+          "same_fraction": 0.9965753424657534
+        }
+      }
+    }
+  }
+}

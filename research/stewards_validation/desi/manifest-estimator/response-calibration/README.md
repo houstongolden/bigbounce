@@ -19,3 +19,22 @@ The product degeneracy is established in quasar clustering. A DESI DR1 quasar an
 For the blind design, report the fitted response products and their joint uncertainty. Translate them to amplitudes under a separately justified regional calibration model, with explicit cross-region dependence. The signed-in Grok Bot application on the Pro, labeled You Bot (you.md), independently derived the rescaling and identified the need for external response information. Its underlying model was undisclosed. Its extra suggestion about equal signs of the denominators is unnecessary when both signed response calibrations are known.
 
 [Input fit and data lineage](../synthetic-fixture/receipt.json) · [Bandpower check](check.py) · [Numerical results](results.json).
+
+## What happens with published quasar response samples?
+
+The authors released 325 response samples near redshift 1.9 (mean 1.405) and 292 near 2.1 (mean 1.377). Their extended Press–Schechter model bounds p from above at 1.6. The opposite-shift example around 1.6 in the figure puts one region above that bound. The following check stays within the published empirical support for **both** regions. [Original Figure 4 and methods](https://arxiv.org/html/2602.12357v1#S5) · [Released values](https://doi.org/10.5281/zenodo.18469267)
+
+Suppose each region's effective response has the same empirical marginal as the published sample. Hold the fitted mock-1 biases and response products fixed. Entries below give the percentage of draws with a positive high-minus-low amplitude. The range allows every possible dependence between the two regions, while exactly preserving both discrete marginals.
+
+| Redshift sample | Fit | Identical regional p | Independent regional p | All couplings, min to max |
+|---|---|---:|---:|---:|
+| 1.9 | Joint covariance | 0% | 8.5% | 0–26.2% |
+| 2.1 | Joint covariance | 0% | 11.2% | 0–32.9% |
+| 1.9 | Cross-region blocks removed | 0% | 2.2% | 0–8.0% |
+| 2.1 | Cross-region blocks removed | 0% | 3.1% | 0–11.6% |
+| 1.9 | Equal weights | 100% | 87.3% | 69.2–100% |
+| 2.1 | Equal weights | 99.7% | 83.2% | 63.7–99.7% |
+
+These percentages describe a sensitivity experiment conditional on the chosen marginal and one fitted development realization. The source's redshifts refer to its weighting schemes. Its simulation samples do not measure the dependence between our latitude regions or the uncertainty on their effective mean responses. Apparent preference for a sign depends both on the assumed joint calibration and the covariance used in the original fit.
+
+All equally weighted couplings form the scaled doubly stochastic polytope. A binary assignment cost represents the strict sign condition, so minimum and maximum are attained by permutations. A separate sorted matching count verified both extrema in all six cases. The archive matched the publisher's checksum. Replay with `python coupling.py data_figures.tar` in the fit-dev environment. [Frozen test](coupling-protocol.md) · [Exact counts, extrema and source hashes](coupling-results.json).
