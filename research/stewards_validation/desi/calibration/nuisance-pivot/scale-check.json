@@ -1,0 +1,16 @@
+[
+  {
+    "n": 16,
+    "count": 16384,
+    "correct_fraction": 0.9761962890625,
+    "z": 0.9807849420561768,
+    "chi_square_only_fraction": 0.9156494140625
+  },
+  {
+    "n": 401,
+    "count": 16384,
+    "correct_fraction": 0.97589111328125,
+    "z": 0.7305847017357282,
+    "chi_square_only_fraction": 0.974365234375
+  }
+]
