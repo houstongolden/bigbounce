@@ -1,0 +1,56 @@
+{
+  "protocol": "59dabde8",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "operator_sha256": "766e509a26aa4a9bb251f731f8953fa2993790ec9eb65ea1d260a359586316b3",
+  "results": [
+    {
+      "truth": [
+        2.3,
+        2.6,
+        0,
+        0
+      ],
+      "expected_fraction_lower_bound": 0.03462572253155251,
+      "expected_count_lower_bound": 20.81005924146306,
+      "differences": 601
+    },
+    {
+      "truth": [
+        2.3,
+        2.6,
+        -50,
+        50
+      ],
+      "expected_fraction_lower_bound": 0.0385700791393312,
+      "expected_count_lower_bound": 23.180617562738053,
+      "differences": 601
+    },
+    {
+      "truth": [
+        1.6,
+        2.6,
+        -50,
+        50
+      ],
+      "expected_fraction_lower_bound": 0.48849098333427,
+      "expected_count_lower_bound": 293.5830809838962,
+      "differences": 601
+    },
+    {
+      "truth": [
+        1.6,
+        1.6,
+        0,
+        0
+      ],
+      "expected_fraction_lower_bound": 0.9499999989686435,
+      "expected_count_lower_bound": 570.9499993801547,
+      "differences": 601
+    }
+  ]
+}
