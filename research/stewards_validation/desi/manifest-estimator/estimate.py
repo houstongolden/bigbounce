@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sys
 import tempfile
+import time
 
 HERE = Path(__file__).resolve().parent
 FIT = HERE.parent / "fit-dev"
@@ -129,6 +130,7 @@ def publish(path, data):
 
 
 def main():
+    start = time.monotonic()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest",type=Path)
     parser.add_argument("--catalog-root",type=Path,required=True)
@@ -147,6 +149,13 @@ def main():
     if any(identity(path) != old for path,old in stats.items()):
         raise ValueError("input changed during reduction")
     publish(args.output, f"realization,high,low\n{name},{fits['high']['fnl']:.12g},{fits['low']['fnl']:.12g}\n".encode())
+    if args.check_mock1:
+        native_seconds = sum(row["load_wall_seconds"] + row["fft_wall_seconds"] for row in bands.values())
+        print(json.dumps(dict(input_bytes=sum(item[2] for item in stats.values()),
+                              native_wall_seconds=native_seconds, total_wall_seconds=time.monotonic()-start,
+                              peak_rss_bytes_macos=max(row["peak_rss_bytes_macos"] for row in bands.values()))),
+              file=sys.stderr)
+
 
 
 if __name__ == "__main__":
