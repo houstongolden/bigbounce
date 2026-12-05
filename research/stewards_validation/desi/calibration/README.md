@@ -8,6 +8,8 @@ A proposed allocation is 499 held-out realizations after reserving independent d
 
 No empirical null probability has been computed for the DESI measurement. The historical −41.55 is an exploratory result from a mismatched estimator. Use the revised estimator's observed difference only after the calibration protocol is locked.
 
+[Finite holdout analysis](finite-holdout.md) derives the distinct guarantees for the single rank test, a threshold reused after calibration, and a separate size audit across nuisance cells.
+
 ## What 1,000 listed realizations can support
 
 The December 4 release-index read found the contiguous directory names mock1 through mock1000. Only the parent directory listing was inspected. Directory count alone does not establish file completeness, statistically independent phases or adequate modeling of selection effects. The development fits provide 72 retained bandpowers when both latitude halves, both caps, two multipoles and nine bins are considered together. A joint linearization has four parameters if each latitude has its own bias and local fNL. [Release index](https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/) · [Fit inputs](../fit-dev/mock1-development-fit.json)
