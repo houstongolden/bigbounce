@@ -1,0 +1,31 @@
+{
+  "tensor_tail": 0.9992977994375064,
+  "dust_control": {
+    "w": 0.0,
+    "scalar_tilt": 1.0000000000000004,
+    "tilt_is_input": 1.0,
+    "plateau_slope": 26.959174554934897,
+    "MtB": 98075.25964012623,
+    "pivot_q": 3.000428806202179e-24,
+    "As": 2.0989000000000003e-09,
+    "rho_c_over_unreduced_mPl4": 2.1945227335911844e-13,
+    "tensor_to_plateau": 1.0001589614774649,
+    "conditional_r": 0.011010698400351049,
+    "efolds_exit_to_minus10": 105.97727031417502,
+    "max_log10_shear_fraction_at_exit_for_one_percent_at_minus10": -140.0760311138465
+  },
+  "quasi_dust": {
+    "w": -0.002899556392654459,
+    "scalar_tilt": 0.9649000000000001,
+    "tilt_is_input": 0.9649,
+    "plateau_slope": 26.95918993144588,
+    "MtB": 248981.78577729306,
+    "pivot_q": 4.8521464897466386e-24,
+    "As": 2.0988999999999994e-09,
+    "rho_c_over_unreduced_mPl4": 3.424885392959921e-14,
+    "tensor_to_plateau": 1.0001537569243486,
+    "conditional_r": 0.011010571247291141,
+    "efolds_exit_to_minus10": 105.95233738968831,
+    "max_log10_shear_fraction_at_exit_for_one_percent_at_minus10": -140.44381146676437
+  }
+}
