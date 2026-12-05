@@ -66,7 +66,7 @@ def check_controls(first, second, explicit):
     return answers
 
 
-def sample_data(qso, lrg, rng, identity):
+def sample_data(qso, lrg, rng, identity, sample_size):
     _, left, right = np.intersect1d(qso.ids, lrg.ids, assume_unique=True, return_indices=True)
     a, b = qso.coordinates[left], lrg.coordinates[right]
     weights = qso.weights[left] * lrg.weights[right]
@@ -76,7 +76,7 @@ def sample_data(qso, lrg, rng, identity):
             or not np.isfinite(weights).all() or weights.sum() <= 0):
         raise ValueError("Input pair metadata differs from native receipt")
     np.testing.assert_allclose(weights.sum(), identity["random"]["weight_product_shifted_redshift"], rtol=1e-13)
-    sample = rng.choice(len(left), SAMPLES, p=weights / weights.sum(), replace=True)
+    sample = rng.choice(len(left), sample_size, p=weights / weights.sum(), replace=True)
     angles = SkyCoord(a[sample, 0], a[sample, 1], unit="deg").cartesian.xyz.value.T
     radius_a, radius_b = [np.interp(c[sample, 2], GRID, CHI) for c in (a, b)]
     # Multiplying the unit-pair expectation by sum of weights restores the full total.
@@ -104,21 +104,25 @@ def run(args):
     _, lrg_paths = bind_lrg(args.catalog_dir, args.lrg_manifest)
     vectors, lengths, _, bins = modes()
     regions, closure = {}, None
-    generators = iter(np.random.SeedSequence(SEED).spawn(4))
+    generators = iter(np.random.SeedSequence(args.seed).spawn(4))
     for cap in CAPS:
+        if args.region != "all" and not args.region.startswith(cap + "_"):
+            continue
         left = read_selection(qso_paths[cap]["random"])
         right = read_selection(lrg_paths[cap]["random"])
         for side in SIDES:
             label = f"{cap}_{side}_96"
+            if args.region != "all" and args.region != f"{cap}_{side}":
+                continue
             direction, a, b, weight_scale, pair_count, unique = sample_data(
-                left[side], right[side], np.random.default_rng(next(generators)), reference["intake"][cap][side])
+                left[side], right[side], np.random.default_rng(next(generators)), reference["intake"][cap][side], args.sample)
             qso, lrg = direction * a[:, None], direction * b[:, None]
             point = point_shells(vectors, lengths, bins, direction, b-a).transpose(2, 0, 1)
             measured = []
             spectra = reference["regions"][label]["spectra"]
             for left_pos, right_pos, key in ((qso, lrg, "qso_lrg"), (lrg, qso, "lrg_qso")):
                 output = []
-                for i in range(SAMPLES):
+                for i in range(args.sample):
                     power, kmodes, counts = native(left_pos[i:i+1], right_pos[i:i+1])
                     np.testing.assert_array_equal(counts, spectra[key]["mode_counts"])
                     np.testing.assert_allclose(kmodes, spectra[key]["k"], rtol=1e-12)
@@ -142,7 +146,7 @@ def run(args):
                               "mesh_ordering_difference": summarize(mesh[0]-mesh[1], scale)}
             print(f"Verified {label}", file=sys.stderr, flush=True)
     return {"scope": "TSC and interlacing, 96 mesh, same-angle tagged mock-1 pair diagnostic",
-            "native_receipt_sha256": NATIVE_SHA256, "sample_per_region": SAMPLES, "seed": SEED,
+            "native_receipt_sha256": NATIVE_SHA256, "sample_per_region": args.sample, "seed": args.seed,
             "signed_isolation_controls": closure, "regions": regions}
 
 
@@ -150,5 +154,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ("catalog_dir", "lrg_manifest", "native_receipt", "output"):
         parser.add_argument(arg, type=Path)
+    parser.add_argument("--sample", type=int, default=SAMPLES)
+    parser.add_argument("--seed", type=int, default=SEED)
+    parser.add_argument("--region", default="all", choices=("all", *(f"{cap}_{side}" for cap in CAPS for side in SIDES)))
     args = parser.parse_args()
+    if args.sample < 4 or args.seed < 0:
+        parser.error("Expected at least four draws and a nonnegative seed")
     args.output.write_text(json.dumps(run(args), indent=2, allow_nan=False) + "\n")

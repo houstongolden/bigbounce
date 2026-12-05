@@ -1,0 +1,16 @@
+{
+  "seed": 2026120505,
+  "n": 128,
+  "selected_primary_k_bounds": [
+    0.018,
+    0.02
+  ],
+  "contrast_percent_native_peak": -0.010811176938801887,
+  "mc_se_percentage_points": 0.008059231241495546,
+  "approximate_mc_95_percent_interval": [
+    -0.026758941154160804,
+    0.0051365872765570305
+  ],
+  "under_target_mc_se": true,
+  "signed_pilot_worst_quadrupole_mc_se_percentage_points": 0.04112160144567956
+}

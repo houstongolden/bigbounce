@@ -13,6 +13,8 @@ The largest estimated change from reversing first-point tracer order was **0.043
 
 The largest sampled mesh-minus-point quadrupole difference in either order was **0.0236% of the corresponding native peak**. For context, the full prior mock reduction, which includes all pair terms, measured **28.1%–68.9%** peak-normalized quadrupole changes when reversing tracer order. The tagged-pair result isolates one contribution. These estimates do not certify an ensemble-wide bound, explain the other terms in the native order gap, or calibrate the physical estimator. [Full native mock reduction](https://github.com/houstongolden/bigbounce/blob/8f3321b5681581c2b9605762b5b3e25485d751a7/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-native.md)
 
+[The independent 128-draw confirmation](follow-up.md) reached the prespecified sampling precision in one southern bin and estimated a smaller signed effect.
+
 ## What was measured
 
 Each random pair shares a sky angle but has distinct assigned redshifts. Weighted sampling represents the 1,175,167 eligible identities across four regions. The calculation paints each sampled pair on the production-style 96³ mesh, with TSC, interlacing and compensation, under both first-point orders. It uses raw numerators, original random normalization factors and the same k bins. The mesh-based local line of sight can differ between the endpoints because it is evaluated on their respective grids. The axial point-pair calculation has exact reversal symmetry.
