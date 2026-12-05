@@ -1,0 +1,24 @@
+{
+  "frequency_label_Hz": 7730.333349127801,
+  "plateau_rms": 1.6993752275367436e-06,
+  "power": 2.887876163965559e-12,
+  "plane_cycle_mean": 2.4579999999999997,
+  "plane_analytic": 2.4580000000000006,
+  "dust_resolved_energy_ratio": 0.1771643928214645,
+  "rows": [
+    {
+      "model": "resolved",
+      "envelope": 0.21645922924447103,
+      "acoustic_energy_per_log_k": 2.706205530402333e-13,
+      "deposited_per_log_k_to_1TeV": 2.706197174970818e-13,
+      "remaining": 8.355431515072513e-19
+    },
+    {
+      "model": "fitted dust",
+      "envelope": 0.09110963940383063,
+      "acoustic_energy_per_log_k": 4.794432596438186e-14,
+      "deposited_per_log_k_to_1TeV": 4.794417792887097e-14,
+      "remaining": 1.4803551089276698e-19
+    }
+  ]
+}
