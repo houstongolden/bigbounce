@@ -1,0 +1,5 @@
+# Fix the covariance-weighted replay diagnostic before opening further mocks
+
+Keep the released mock 1, four archived windows and both existing bin cuts. Use the existing 384-vector synthetic covariance and scaled-identity control. Compare shell quadratures in the existing joint four-parameter fit. When omitting bins, subset the covariance before whitening. Construct the residual path at the radially averaged joint optimum.
+
+Differentiate the full joint objective in the coordinates (b_low,u_low,b_high,u_high). Transform its gradient with respect to data back to native bandpower coordinates before assigning contributions to caps, multipoles and bins. Require positive Hessian eigenvalues, interior multistart solutions, and agreement with refits at residual fractions ±0.001 to 0.03 in fNL per unit residual fraction. The scaled-identity control must recover the previously frozen per-bin contributions to 0.001. Record the realized contrast change, the local contributions, and the error from extrapolating the derivative. The independent covariance and holdout sets remain with the designated custody process.
