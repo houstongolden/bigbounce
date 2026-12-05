@@ -1,0 +1,125 @@
+{
+  "historical_energy_control": {
+    "initial": [
+      0.0198494466457938,
+      -0.002449381116891634
+    ],
+    "radiation": 0.9999333333333333,
+    "averaged_gradient": [
+      20.27106035228388,
+      -2.501407385869259
+    ],
+    "resolved_gradient": [
+      28.695768039562147,
+      11.956050994217646
+    ],
+    "ratio": 1.3228906009898413
+  },
+  "rate": 1.924693363427238e-09,
+  "initial": [
+    0.019753713413362215,
+    -0.002437567831818188
+  ],
+  "sigma_energy_over_3M2m2": 6.602515509199352e-05,
+  "fixed_radiation": 0.999933974844908,
+  "phase_at_exit_rad": -0.12277728626613728,
+  "entropy_direction": [
+    0.9875711934808827,
+    -0.121585163945956
+  ],
+  "legacy_derivative": 20.424811546579495,
+  "H_inverse_at_turns": [
+    14.813084949015574,
+    40.051074211090295,
+    102.90163299030901,
+    253.63260278080648,
+    630.3128156636159,
+    1257.8594861106437
+  ],
+  "raychaudhuri_relative_error": [
+    -4.796163466380676e-13,
+    -1.2264633753034104e-12,
+    -3.211653165635653e-12,
+    -8.122280625855183e-12,
+    -1.9724888389305306e-11,
+    -3.8997138851470936e-11
+  ],
+  "rows": [
+    {
+      "positive_maximum": 0,
+      "expansion_up_to_common_constant": 0.3016311011916396,
+      "gradient": [
+        20.286641632316055,
+        -2.5033300841594226
+      ],
+      "plateau_derivative": 20.338870687238696,
+      "required_plateau_rms": 2.2525219860038933e-06
+    },
+    {
+      "positive_maximum": 1,
+      "expansion_up_to_common_constant": 0.5121490631167648,
+      "gradient": [
+        28.7025231390077,
+        11.975350990228264
+      ],
+      "plateau_derivative": 26.889760018845216,
+      "required_plateau_rms": 1.7037620775115699e-06
+    },
+    {
+      "positive_maximum": 3,
+      "expansion_up_to_common_constant": 0.5148823314863341,
+      "gradient": [
+        28.76435466737936,
+        11.98547868887766
+      ],
+      "plateau_derivative": 26.949591677213284,
+      "required_plateau_rms": 1.699979500328839e-06
+    },
+    {
+      "positive_maximum": 8,
+      "expansion_up_to_common_constant": 0.5152556381875822,
+      "gradient": [
+        28.77293526517878,
+        11.988255862252261
+      ],
+      "plateau_derivative": 26.95772796534278,
+      "required_plateau_rms": 1.6994664184012117e-06
+    },
+    {
+      "positive_maximum": 20,
+      "expansion_up_to_common_constant": 0.5153114385292598,
+      "gradient": [
+        28.774227418866534,
+        11.988747467500438
+      ],
+      "plateau_derivative": 26.958944287197657,
+      "required_plateau_rms": 1.6993897426187957e-06
+    },
+    {
+      "positive_maximum": 50,
+      "expansion_up_to_common_constant": 0.5153206555518581,
+      "gradient": [
+        28.774441603971834,
+        11.988833565120675
+      ],
+      "plateau_derivative": 26.95914534204445,
+      "required_plateau_rms": 1.6993770689772537e-06
+    },
+    {
+      "positive_maximum": 100,
+      "expansion_up_to_common_constant": 0.5153219888983631,
+      "gradient": [
+        28.77447276199961,
+        11.988846378199051
+      ],
+      "plateau_derivative": 26.959174554934897,
+      "required_plateau_rms": 1.6993752275367436e-06
+    }
+  ],
+  "fine_gradient": [
+    28.774472668886364,
+    11.988846334300138
+  ],
+  "fine_N": 0.5153219891283625,
+  "linear_gain_ratio": 1.3255000717345633
+}
