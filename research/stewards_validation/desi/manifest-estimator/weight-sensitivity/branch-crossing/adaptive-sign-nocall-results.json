@@ -1,0 +1,3950 @@
+{
+  "windows": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "calibration_trials_per_cell": 64,
+  "evaluation_trials_per_cell": 64,
+  "thresholds": {
+    "normal": 1.9599639845400534,
+    "nominal_rank": 1.9323843564058838,
+    "grid_rank": 2.6419799398313075
+  },
+  "rank_cutoff_null_probability_bound": 0.046153846153846156,
+  "calibration": [
+    {
+      "nuisance": [
+        -0.4,
+        -0.4,
+        -40
+      ],
+      "cutoff": 1.1475932150828032,
+      "failures": {
+        "null optimum at parameter bound": 2,
+        "null multistart failed": 6
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        -0.4,
+        0
+      ],
+      "cutoff": 1.307624461745604,
+      "failures": {
+        "null optimum at parameter bound": 4,
+        "null multistart failed": 4
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        -0.4,
+        40
+      ],
+      "cutoff": 1.9342072227531137,
+      "failures": {
+        "null optimum at parameter bound": 3,
+        "null multistart failed": 3
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0,
+        -40
+      ],
+      "cutoff": 1.8851819403504866,
+      "failures": {
+        "null optimum at parameter bound": 1,
+        "null multistart failed": 1
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0,
+        0
+      ],
+      "cutoff": 1.8825223564758284,
+      "failures": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0,
+        40
+      ],
+      "cutoff": 1.651258678431368,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "cutoff": 1.771656285984098,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0.4,
+        0
+      ],
+      "cutoff": 1.8151382466612553,
+      "failures": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "nuisance": [
+        -0.4,
+        0.4,
+        40
+      ],
+      "cutoff": 1.6708179311800013,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        -0.4,
+        -40
+      ],
+      "cutoff": 2.419165605844979,
+      "failures": {
+        "null optimum at parameter bound": 1
+      }
+    },
+    {
+      "nuisance": [
+        0,
+        -0.4,
+        0
+      ],
+      "cutoff": 2.01241941792522,
+      "failures": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "nuisance": [
+        0,
+        -0.4,
+        40
+      ],
+      "cutoff": 2.4209101903903143,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0,
+        -40
+      ],
+      "cutoff": 2.0478358340652685,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0,
+        0
+      ],
+      "cutoff": 1.9323843564058838,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0,
+        40
+      ],
+      "cutoff": 2.0894027692627306,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0.4,
+        -40
+      ],
+      "cutoff": 1.9695773207244216,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0.4,
+        0
+      ],
+      "cutoff": 2.1260429918203174,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0,
+        0.4,
+        40
+      ],
+      "cutoff": 2.218407231381301,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        -0.4,
+        -40
+      ],
+      "cutoff": 2.6419799398313075,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        -0.4,
+        0
+      ],
+      "cutoff": 1.819352255552364,
+      "failures": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "nuisance": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "cutoff": 2.5173335969898787,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0,
+        -40
+      ],
+      "cutoff": 2.091674043377695,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0,
+        0
+      ],
+      "cutoff": 1.9532757038295676,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0,
+        40
+      ],
+      "cutoff": 2.026344213319838,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0.4,
+        -40
+      ],
+      "cutoff": 2.256720903577385,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0.4,
+        0
+      ],
+      "cutoff": 1.9814842761050697,
+      "failures": {}
+    },
+    {
+      "nuisance": [
+        0.4,
+        0.4,
+        40
+      ],
+      "cutoff": 1.9915491532973753,
+      "failures": {}
+    }
+  ],
+  "evaluation": [
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 3,
+        "null optimum at parameter bound": 2
+      },
+      "fixed_unthresholded": {
+        "positive": 31,
+        "negative": 33,
+        "no_call": 0,
+        "correct": 33,
+        "wrong": 31
+      },
+      "adaptive_unthresholded": {
+        "positive": 30,
+        "negative": 29,
+        "no_call": 5,
+        "correct": 29,
+        "wrong": 30
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 3
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 32,
+        "negative": 29,
+        "no_call": 3,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null optimum at parameter bound": 2,
+        "null multistart failed": 2
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": 33,
+        "wrong": 31
+      },
+      "adaptive_unthresholded": {
+        "positive": 33,
+        "negative": 27,
+        "no_call": 4,
+        "correct": 33,
+        "wrong": 27
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": 0,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": 0,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {
+        "null optimum at parameter bound": 2,
+        "null multistart failed": 2
+      },
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": 35,
+        "wrong": 29
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 29,
+        "no_call": 4,
+        "correct": 29,
+        "wrong": 31
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 2,
+        "null optimum at parameter bound": 2
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 29,
+        "no_call": 4,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 36,
+        "negative": 28,
+        "no_call": 0,
+        "correct": 36,
+        "wrong": 28
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 32,
+        "no_call": 1,
+        "correct": 31,
+        "wrong": 32
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 2,
+        "null optimum at parameter bound": 2
+      },
+      "fixed_unthresholded": {
+        "positive": 25,
+        "negative": 39,
+        "no_call": 0,
+        "correct": 39,
+        "wrong": 25
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 29,
+        "no_call": 4,
+        "correct": 29,
+        "wrong": 31
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 2,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 34,
+        "negative": 27,
+        "no_call": 3,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 40,
+        "negative": 24,
+        "no_call": 0,
+        "correct": 40,
+        "wrong": 24
+      },
+      "adaptive_unthresholded": {
+        "positive": 32,
+        "negative": 30,
+        "no_call": 2,
+        "correct": 32,
+        "wrong": 30
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": 25,
+        "wrong": 39
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 32,
+        "no_call": 1,
+        "correct": 32,
+        "wrong": 31
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": 1,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": 1,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {
+        "null optimum at parameter bound": 1,
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 32,
+        "negative": 30,
+        "no_call": 2,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null optimum at parameter bound": 1,
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": 29,
+        "wrong": 35
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 31,
+        "no_call": 2,
+        "correct": 31,
+        "wrong": 31
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 2,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 2,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {
+        "null optimum at parameter bound": 2,
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 26,
+        "negative": 38,
+        "no_call": 0,
+        "correct": 38,
+        "wrong": 26
+      },
+      "adaptive_unthresholded": {
+        "positive": 22,
+        "negative": 39,
+        "no_call": 3,
+        "correct": 39,
+        "wrong": 22
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 1,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 0,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null optimum at parameter bound": 1,
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 27,
+        "negative": 35,
+        "no_call": 2,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 43,
+        "negative": 21,
+        "no_call": 0,
+        "correct": 43,
+        "wrong": 21
+      },
+      "adaptive_unthresholded": {
+        "positive": 38,
+        "negative": 25,
+        "no_call": 1,
+        "correct": 38,
+        "wrong": 25
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 0,
+          "no_call": 61,
+          "correct": 3,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 31,
+        "negative": 33,
+        "no_call": 0,
+        "correct": 33,
+        "wrong": 31
+      },
+      "adaptive_unthresholded": {
+        "positive": 21,
+        "negative": 42,
+        "no_call": 1,
+        "correct": 42,
+        "wrong": 21
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 56,
+        "negative": 8,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 38,
+        "negative": 26,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 64,
+        "negative": 0,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 43,
+        "negative": 21,
+        "no_call": 0,
+        "correct": 43,
+        "wrong": 21
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 5,
+          "negative": 0,
+          "no_call": 59,
+          "correct": 5,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 6,
+          "negative": 0,
+          "no_call": 58,
+          "correct": 6,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 61,
+        "negative": 3,
+        "no_call": 0,
+        "correct": 3,
+        "wrong": 61
+      },
+      "adaptive_unthresholded": {
+        "positive": 28,
+        "negative": 36,
+        "no_call": 0,
+        "correct": 36,
+        "wrong": 28
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 3,
+          "negative": 5,
+          "no_call": 56,
+          "correct": 5,
+          "wrong": 3
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 5,
+          "no_call": 56,
+          "correct": 5,
+          "wrong": 3
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 30,
+        "negative": 34,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 3,
+          "negative": 3,
+          "no_call": 58,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 3,
+          "no_call": 58,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": 29,
+        "wrong": 35
+      },
+      "adaptive_unthresholded": {
+        "positive": 28,
+        "negative": 34,
+        "no_call": 2,
+        "correct": 28,
+        "wrong": 34
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 2,
+          "wrong": 3
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 2,
+          "wrong": 3
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 25,
+        "negative": 39,
+        "no_call": 0,
+        "correct": 39,
+        "wrong": 25
+      },
+      "adaptive_unthresholded": {
+        "positive": 19,
+        "negative": 43,
+        "no_call": 2,
+        "correct": 43,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 3,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 3,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 27,
+        "negative": 36,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 57,
+        "negative": 7,
+        "no_call": 0,
+        "correct": 57,
+        "wrong": 7
+      },
+      "adaptive_unthresholded": {
+        "positive": 41,
+        "negative": 22,
+        "no_call": 1,
+        "correct": 41,
+        "wrong": 22
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 4,
+          "negative": 0,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 4,
+          "negative": 0,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 40,
+        "negative": 24,
+        "no_call": 0,
+        "correct": 24,
+        "wrong": 40
+      },
+      "adaptive_unthresholded": {
+        "positive": 27,
+        "negative": 35,
+        "no_call": 2,
+        "correct": 35,
+        "wrong": 27
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 2,
+          "no_call": 60,
+          "correct": 2,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 2,
+          "no_call": 60,
+          "correct": 2,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 64,
+        "negative": 0,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 36,
+        "negative": 28,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 3,
+          "negative": 1,
+          "no_call": 60,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 1,
+          "no_call": 60,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": -0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 64,
+        "negative": 0,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 43,
+        "negative": 21,
+        "no_call": 0,
+        "correct": 43,
+        "wrong": 21
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 6,
+          "negative": 0,
+          "no_call": 58,
+          "correct": 6,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 6,
+          "negative": 0,
+          "no_call": 58,
+          "correct": 6,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": 31,
+        "wrong": 33
+      },
+      "adaptive_unthresholded": {
+        "positive": 33,
+        "negative": 30,
+        "no_call": 1,
+        "correct": 30,
+        "wrong": 33
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 36,
+        "negative": 27,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 2,
+        "null optimum at parameter bound": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 21,
+        "negative": 43,
+        "no_call": 0,
+        "correct": 21,
+        "wrong": 43
+      },
+      "adaptive_unthresholded": {
+        "positive": 40,
+        "negative": 21,
+        "no_call": 3,
+        "correct": 40,
+        "wrong": 21
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 19,
+        "negative": 45,
+        "no_call": 0,
+        "correct": 45,
+        "wrong": 19
+      },
+      "adaptive_unthresholded": {
+        "positive": 34,
+        "negative": 29,
+        "no_call": 1,
+        "correct": 29,
+        "wrong": 34
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": 1,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": 1,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 33,
+        "negative": 30,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": 39,
+        "wrong": 25
+      },
+      "adaptive_unthresholded": {
+        "positive": 38,
+        "negative": 25,
+        "no_call": 1,
+        "correct": 38,
+        "wrong": 25
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 29,
+        "negative": 34,
+        "no_call": 1,
+        "correct": 34,
+        "wrong": 29
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 10,
+        "negative": 54,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 35,
+        "negative": 28,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 2,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 2,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": 33,
+        "wrong": 31
+      },
+      "adaptive_unthresholded": {
+        "positive": 44,
+        "negative": 19,
+        "no_call": 1,
+        "correct": 44,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 40,
+        "negative": 24,
+        "no_call": 0,
+        "correct": 24,
+        "wrong": 40
+      },
+      "adaptive_unthresholded": {
+        "positive": 30,
+        "negative": 34,
+        "no_call": 0,
+        "correct": 34,
+        "wrong": 30
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 4,
+          "no_call": 59,
+          "correct": 4,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 36,
+        "negative": 28,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 17,
+        "negative": 47,
+        "no_call": 0,
+        "correct": 17,
+        "wrong": 47
+      },
+      "adaptive_unthresholded": {
+        "positive": 48,
+        "negative": 15,
+        "no_call": 1,
+        "correct": 48,
+        "wrong": 15
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 5,
+          "negative": 0,
+          "no_call": 59,
+          "correct": 5,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 5,
+          "negative": 0,
+          "no_call": 59,
+          "correct": 5,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 14,
+        "negative": 50,
+        "no_call": 0,
+        "correct": 50,
+        "wrong": 14
+      },
+      "adaptive_unthresholded": {
+        "positive": 25,
+        "negative": 39,
+        "no_call": 0,
+        "correct": 39,
+        "wrong": 25
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 1,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 1,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 30,
+        "negative": 34,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 47,
+        "negative": 17,
+        "no_call": 0,
+        "correct": 47,
+        "wrong": 17
+      },
+      "adaptive_unthresholded": {
+        "positive": 41,
+        "negative": 23,
+        "no_call": 0,
+        "correct": 41,
+        "wrong": 23
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 4,
+          "negative": 0,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 6,
+          "negative": 0,
+          "no_call": 58,
+          "correct": 6,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 15,
+        "negative": 48,
+        "no_call": 1,
+        "correct": 48,
+        "wrong": 15
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 5,
+          "negative": 6,
+          "no_call": 53,
+          "correct": 6,
+          "wrong": 5
+        },
+        "nominal_rank": {
+          "positive": 5,
+          "negative": 8,
+          "no_call": 51,
+          "correct": 8,
+          "wrong": 5
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": 1,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 63,
+        "negative": 1,
+        "no_call": 0,
+        "correct": 63,
+        "wrong": 1
+      },
+      "adaptive_unthresholded": {
+        "positive": 55,
+        "negative": 9,
+        "no_call": 0,
+        "correct": 55,
+        "wrong": 9
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 17,
+          "negative": 1,
+          "no_call": 46,
+          "correct": 17,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 17,
+          "negative": 1,
+          "no_call": 46,
+          "correct": 17,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 7,
+          "negative": 0,
+          "no_call": 57,
+          "correct": 7,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 61,
+        "negative": 3,
+        "no_call": 0,
+        "correct": 3,
+        "wrong": 61
+      },
+      "adaptive_unthresholded": {
+        "positive": 16,
+        "negative": 48,
+        "no_call": 0,
+        "correct": 48,
+        "wrong": 16
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 3,
+          "negative": 13,
+          "no_call": 48,
+          "correct": 13,
+          "wrong": 3
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 14,
+          "no_call": 47,
+          "correct": 14,
+          "wrong": 3
+        },
+        "grid_rank": {
+          "positive": 2,
+          "negative": 6,
+          "no_call": 56,
+          "correct": 6,
+          "wrong": 2
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 36,
+        "negative": 28,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 35,
+        "negative": 29,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 14,
+        "negative": 50,
+        "no_call": 0,
+        "correct": 14,
+        "wrong": 50
+      },
+      "adaptive_unthresholded": {
+        "positive": 39,
+        "negative": 24,
+        "no_call": 1,
+        "correct": 39,
+        "wrong": 24
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 8,
+          "negative": 0,
+          "no_call": 56,
+          "correct": 8,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 8,
+          "negative": 0,
+          "no_call": 56,
+          "correct": 8,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 4,
+          "negative": 0,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 13,
+        "negative": 51,
+        "no_call": 0,
+        "correct": 51,
+        "wrong": 13
+      },
+      "adaptive_unthresholded": {
+        "positive": 22,
+        "negative": 41,
+        "no_call": 1,
+        "correct": 41,
+        "wrong": 22
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 30,
+        "negative": 33,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 59,
+        "negative": 5,
+        "no_call": 0,
+        "correct": 59,
+        "wrong": 5
+      },
+      "adaptive_unthresholded": {
+        "positive": 45,
+        "negative": 19,
+        "no_call": 0,
+        "correct": 45,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 8,
+          "negative": 0,
+          "no_call": 56,
+          "correct": 8,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 9,
+          "negative": 0,
+          "no_call": 55,
+          "correct": 9,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 5,
+        "negative": 59,
+        "no_call": 0,
+        "correct": 59,
+        "wrong": 5
+      },
+      "adaptive_unthresholded": {
+        "positive": 15,
+        "negative": 49,
+        "no_call": 0,
+        "correct": 49,
+        "wrong": 15
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 5,
+          "negative": 24,
+          "no_call": 35,
+          "correct": 24,
+          "wrong": 5
+        },
+        "nominal_rank": {
+          "positive": 5,
+          "negative": 25,
+          "no_call": 34,
+          "correct": 25,
+          "wrong": 5
+        },
+        "grid_rank": {
+          "positive": 2,
+          "negative": 11,
+          "no_call": 51,
+          "correct": 11,
+          "wrong": 2
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 61,
+        "negative": 3,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 41,
+        "negative": 23,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 64,
+        "negative": 0,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 59,
+        "negative": 5,
+        "no_call": 0,
+        "correct": 59,
+        "wrong": 5
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 21,
+          "negative": 0,
+          "no_call": 43,
+          "correct": 21,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 21,
+          "negative": 0,
+          "no_call": 43,
+          "correct": 21,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 10,
+          "negative": 0,
+          "no_call": 54,
+          "correct": 10,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": 31,
+        "wrong": 33
+      },
+      "adaptive_unthresholded": {
+        "positive": 34,
+        "negative": 29,
+        "no_call": 1,
+        "correct": 29,
+        "wrong": 34
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 0,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 19,
+        "negative": 45,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 31,
+        "negative": 32,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 3,
+          "no_call": 61,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 3,
+          "no_call": 61,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 0,
+        "wrong": 64
+      },
+      "adaptive_unthresholded": {
+        "positive": 38,
+        "negative": 25,
+        "no_call": 1,
+        "correct": 38,
+        "wrong": 25
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 1,
+          "no_call": 61,
+          "correct": 2,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 1,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 9,
+        "negative": 55,
+        "no_call": 0,
+        "correct": 55,
+        "wrong": 9
+      },
+      "adaptive_unthresholded": {
+        "positive": 32,
+        "negative": 32,
+        "no_call": 0,
+        "correct": 32,
+        "wrong": 32
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 36,
+        "negative": 27,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": 39,
+        "wrong": 25
+      },
+      "adaptive_unthresholded": {
+        "positive": 41,
+        "negative": 22,
+        "no_call": 1,
+        "correct": 41,
+        "wrong": 22
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": 2,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 24,
+        "negative": 40,
+        "no_call": 0,
+        "correct": 40,
+        "wrong": 24
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 3,
+          "no_call": 61,
+          "correct": 3,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 3,
+          "no_call": 61,
+          "correct": 3,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 35,
+        "negative": 29,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 2,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 2,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": -0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 20,
+        "negative": 44,
+        "no_call": 0,
+        "correct": 20,
+        "wrong": 44
+      },
+      "adaptive_unthresholded": {
+        "positive": 45,
+        "negative": 19,
+        "no_call": 0,
+        "correct": 45,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 40,
+        "negative": 24,
+        "no_call": 0,
+        "correct": 24,
+        "wrong": 40
+      },
+      "adaptive_unthresholded": {
+        "positive": 36,
+        "negative": 28,
+        "no_call": 0,
+        "correct": 28,
+        "wrong": 36
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 3,
+          "no_call": 60,
+          "correct": 3,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 3,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 3,
+          "no_call": 61,
+          "correct": 3,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 19,
+        "negative": 45,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 37,
+        "negative": 26,
+        "no_call": 1,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 0,
+        "wrong": 64
+      },
+      "adaptive_unthresholded": {
+        "positive": 58,
+        "negative": 5,
+        "no_call": 1,
+        "correct": 58,
+        "wrong": 5
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 14,
+          "negative": 0,
+          "no_call": 50,
+          "correct": 14,
+          "wrong": 0
+        },
+        "nominal_rank": {
+          "positive": 15,
+          "negative": 0,
+          "no_call": 49,
+          "correct": 15,
+          "wrong": 0
+        },
+        "grid_rank": {
+          "positive": 5,
+          "negative": 0,
+          "no_call": 59,
+          "correct": 5,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 7,
+        "negative": 57,
+        "no_call": 0,
+        "correct": 57,
+        "wrong": 7
+      },
+      "adaptive_unthresholded": {
+        "positive": 19,
+        "negative": 45,
+        "no_call": 0,
+        "correct": 45,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 3,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 3,
+          "no_call": 59,
+          "correct": 3,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 29,
+        "negative": 35,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 3,
+          "negative": 2,
+          "no_call": 59,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 3,
+          "negative": 3,
+          "no_call": 58,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 48,
+        "negative": 16,
+        "no_call": 0,
+        "correct": 48,
+        "wrong": 16
+      },
+      "adaptive_unthresholded": {
+        "positive": 49,
+        "negative": 15,
+        "no_call": 0,
+        "correct": 49,
+        "wrong": 15
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 7,
+          "negative": 1,
+          "no_call": 56,
+          "correct": 7,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 7,
+          "negative": 1,
+          "no_call": 56,
+          "correct": 7,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 1,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 3,
+        "negative": 61,
+        "no_call": 0,
+        "correct": 61,
+        "wrong": 3
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 19,
+          "no_call": 43,
+          "correct": 19,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 19,
+          "no_call": 43,
+          "correct": 19,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 4,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 1,
+        "negative": 63,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 0,
+          "negative": 1,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 59,
+        "negative": 5,
+        "no_call": 0,
+        "correct": 59,
+        "wrong": 5
+      },
+      "adaptive_unthresholded": {
+        "positive": 60,
+        "negative": 4,
+        "no_call": 0,
+        "correct": 60,
+        "wrong": 4
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 38,
+          "negative": 1,
+          "no_call": 25,
+          "correct": 38,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 38,
+          "negative": 1,
+          "no_call": 25,
+          "correct": 38,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 18,
+          "negative": 1,
+          "no_call": 45,
+          "correct": 18,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 61,
+        "negative": 3,
+        "no_call": 0,
+        "correct": 3,
+        "wrong": 61
+      },
+      "adaptive_unthresholded": {
+        "positive": 19,
+        "negative": 45,
+        "no_call": 0,
+        "correct": 45,
+        "wrong": 19
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 14,
+          "negative": 30,
+          "no_call": 20,
+          "correct": 30,
+          "wrong": 14
+        },
+        "nominal_rank": {
+          "positive": 14,
+          "negative": 30,
+          "no_call": 20,
+          "correct": 30,
+          "wrong": 14
+        },
+        "grid_rank": {
+          "positive": 11,
+          "negative": 20,
+          "no_call": 33,
+          "correct": 20,
+          "wrong": 11
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 28,
+        "negative": 36,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 39,
+        "negative": 25,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 0,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": -40,
+      "injection": 40,
+      "failures": {
+        "null multistart failed": 1
+      },
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 0,
+        "wrong": 64
+      },
+      "adaptive_unthresholded": {
+        "positive": 58,
+        "negative": 5,
+        "no_call": 1,
+        "correct": 58,
+        "wrong": 5
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 48,
+          "negative": 4,
+          "no_call": 12,
+          "correct": 48,
+          "wrong": 4
+        },
+        "nominal_rank": {
+          "positive": 48,
+          "negative": 4,
+          "no_call": 12,
+          "correct": 48,
+          "wrong": 4
+        },
+        "grid_rank": {
+          "positive": 30,
+          "negative": 1,
+          "no_call": 33,
+          "correct": 30,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 6,
+        "negative": 58,
+        "no_call": 0,
+        "correct": 58,
+        "wrong": 6
+      },
+      "adaptive_unthresholded": {
+        "positive": 16,
+        "negative": 48,
+        "no_call": 0,
+        "correct": 48,
+        "wrong": 16
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 2,
+          "negative": 7,
+          "no_call": 55,
+          "correct": 7,
+          "wrong": 2
+        },
+        "nominal_rank": {
+          "positive": 2,
+          "negative": 8,
+          "no_call": 54,
+          "correct": 8,
+          "wrong": 2
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": 0,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 28,
+        "negative": 36,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 1,
+          "no_call": 62,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 0,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 59,
+        "negative": 5,
+        "no_call": 0,
+        "correct": 59,
+        "wrong": 5
+      },
+      "adaptive_unthresholded": {
+        "positive": 49,
+        "negative": 15,
+        "no_call": 0,
+        "correct": 49,
+        "wrong": 15
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 11,
+          "negative": 1,
+          "no_call": 52,
+          "correct": 11,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 11,
+          "negative": 1,
+          "no_call": 52,
+          "correct": 11,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 4,
+          "negative": 0,
+          "no_call": 60,
+          "correct": 4,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": -40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 0,
+        "negative": 64,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 7,
+        "negative": 57,
+        "no_call": 0,
+        "correct": 57,
+        "wrong": 7
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 6,
+          "negative": 52,
+          "no_call": 6,
+          "correct": 52,
+          "wrong": 6
+        },
+        "nominal_rank": {
+          "positive": 6,
+          "negative": 53,
+          "no_call": 5,
+          "correct": 53,
+          "wrong": 6
+        },
+        "grid_rank": {
+          "positive": 6,
+          "negative": 37,
+          "no_call": 21,
+          "correct": 37,
+          "wrong": 6
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 0,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 28,
+        "negative": 36,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_unthresholded": {
+        "positive": 33,
+        "negative": 31,
+        "no_call": 0,
+        "correct": null,
+        "wrong": null
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "nominal_rank": {
+          "positive": 1,
+          "negative": 0,
+          "no_call": 63,
+          "correct": null,
+          "wrong": null
+        },
+        "grid_rank": {
+          "positive": 0,
+          "negative": 0,
+          "no_call": 64,
+          "correct": null,
+          "wrong": null
+        }
+      }
+    },
+    {
+      "low_bias_shift": 0.4,
+      "high_bias_shift": 0.4,
+      "common_fnl": 40,
+      "injection": 40,
+      "failures": {},
+      "fixed_unthresholded": {
+        "positive": 64,
+        "negative": 0,
+        "no_call": 0,
+        "correct": 64,
+        "wrong": 0
+      },
+      "adaptive_unthresholded": {
+        "positive": 63,
+        "negative": 1,
+        "no_call": 0,
+        "correct": 63,
+        "wrong": 1
+      },
+      "adaptive_calibrated": {
+        "normal": {
+          "positive": 53,
+          "negative": 1,
+          "no_call": 10,
+          "correct": 53,
+          "wrong": 1
+        },
+        "nominal_rank": {
+          "positive": 53,
+          "negative": 1,
+          "no_call": 10,
+          "correct": 53,
+          "wrong": 1
+        },
+        "grid_rank": {
+          "positive": 38,
+          "negative": 1,
+          "no_call": 25,
+          "correct": 38,
+          "wrong": 1
+        }
+      }
+    }
+  ]
+}
