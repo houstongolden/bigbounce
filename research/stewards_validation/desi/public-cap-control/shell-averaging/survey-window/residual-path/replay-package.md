@@ -12,4 +12,15 @@ python replay_package.py /path/to/package/manifest.json /path/to/package/replaye
 
 Both cuts reproduced every output field from the direct mock 1 synthetic-covariance fit, including all retained native-coordinate contributions. The test rejected a covariance digest mismatch, a swapped latitude operator, a reference outside the package and a synthetic covariance submitted in custody mode. The development fixture's output SHA-256 was `02f1f2d0e8ee55822208e8a7e5e4f193d27330764a735996f07add56aca0fa48` on the Pro.
 
-Custody mode requires a native covariance package with acquisition lineage. It checks for reused IDs, tracer digests and exact power vectors through the existing covariance loader. Phase independence, the allocation and the operator's authority still require custody evidence. This replay consumes precomputed numerical windows and does not build new windows from raw catalogs. The existing window producer remains tied to the development files. The custody path has yet to be exercised with separately allocated DESI mocks.
+Custody mode requires a native covariance package with acquisition lineage. It checks for reused IDs, tracer digests and exact power vectors through the existing covariance loader. Phase independence, the allocation and the operator's authority still require custody evidence. The custody path has yet to be exercised with separately allocated DESI mocks.
+
+## Build the package from raw catalogs
+
+Use a checksum-pinned covariance-free catalog manifest with the same acquisition used by the native estimator. The builder computes the bandpowers and matched windows from the same selected rows. It checks all four input hashes before reduction and checks their file identities again before publishing the manifest. The destination must be a new directory. If an interrupted run leaves files behind, use a fresh directory. The manifest is the final output.
+
+```sh
+python build_replay_package.py catalog-manifest.json catalog-root covariance.json new-package --purpose development
+python replay_package.py new-package/manifest.json replayed.json
+```
+
+The Pro verified this path with four synthetic FITS inputs generated with PCG64 seed 492510, 4,000 tracers and 24,000 randoms per cap. Galactic longitude was uniform within 40 degrees of 75 and 255 degrees, and signed latitudes were uniform from 12 to 72 degrees north or south respectively. Redshift, weight and FKP weight were uniform on 0.85–2.05, 0.65–1.35 and 0.88–1.0. The builder's 72 bandpowers matched the native exporter byte for byte. Its random fixture failed the existing bounded fit, with no completed replay output. A separate power vector injected through the fitted shell operators at biases equal to the model fiducial and fNL values −6 and +9 recovered the contrast +15 in both cuts to within 10⁻⁶. The public mock 1 raw-catalog comparison remains pending transfer.

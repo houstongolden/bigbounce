@@ -30,6 +30,12 @@ def calculate(sample,cap,side,p,r,rw):
     p.save(str(ROOT/(stamp+"-reference.npy")))
     even = [(0,0),(2,0),(4,0)]
     inputs = even + PowerSpectrumOddWideAngleMatrix.propose_out(even,wa_orders=1)
+    q, qprojs, edges, expected = measure_geometry(p,r,rw)
+    q.save(str(ROOT/(stamp+"-geometry.npy")))
+    return build_matrix(stamp,p,q,start,parent,previous,qprojs,inputs,edges,expected)
+
+
+def measure_geometry(p,r,rw):
     qprojs = [(ell,0) for ell in (0,2,4,6)] + [(ell,1) for ell in (1,3,5,7)]
     edges = np.linspace(0,np.pi*96/9000,49)
     q = CatalogSmoothWindow(randoms_positions1=r,randoms_weights1=rw,position_type="pos",
@@ -37,8 +43,7 @@ def calculate(sample,cap,side,p,r,rw):
     expected = p.wnorm * (rw.sum()/p.attrs["sum_data_weights1"])**2
     np.testing.assert_allclose(q.wnorm,expected,rtol=1e-10)
     np.testing.assert_allclose(q.wnorm_ref,p.wnorm,rtol=1e-12)
-    q.save(str(ROOT/(stamp+"-geometry.npy")))
-    return build_matrix(stamp,p,q,start,parent,previous,qprojs,inputs,edges,expected)
+    return q,qprojs,edges,expected
 
 
 def build_matrix(stamp,p,q,start,parent,previous,qprojs,inputs,edges,expected):
