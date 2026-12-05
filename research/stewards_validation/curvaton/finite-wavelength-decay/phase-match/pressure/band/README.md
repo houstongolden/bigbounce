@@ -11,3 +11,22 @@ A secondary removal control held the initial modes, background, metric terms and
 The Pro reproduced the full 17-point sweep and convergence-control JSON byte for byte. First-party Claude Code OAuth (claude-opus-5-5) independently recommended checking handoff, solver and readout stability before treating an envelope residual as a property of the transfer. The late-readout control was frozen before the sweep output was read. The pressure removal comparison was added after seeing the primary result. [Protocol](protocol.md) · [Measured sweep](results.json) · [Control calculations](controls.json)
 
 Run `python measure.py` and then `python controls.py` in the parent fit environment, with `figure.py` in the plotting environment.
+
+## Where the curvature enters
+
+A three-wave-number intervention used the same endpoints and the already selected interior location q = 0.00948683298. Each trace was compared with the power law through its own endpoints. The full interior offset was 0.108683 dex.
+
+| Intervention or residual | Interior offset after intervention (dex) | Contribution to the full offset (dex) |
+|---|---:|---:|
+| Fix the inherited norm | 0.087395 | 0.021288 |
+| Also fix the inherited direction | 0.067173 | 0.020222 |
+| Also fix the mass-ramp output | 0.030803 | 0.036370 |
+| Subsequent evolution with the fixed input | 0.030803 | 0.030803 |
+
+The inherited state accounts for 0.041510 dex when its two terms are combined. Explicit finite-wavelength evolution through the mass ramp accounts for 0.036370 dex. The remaining 0.030803 dex survives when wave number varies only after that ramp. Fixing the earlier stages raises the amplitudes at both the interior and high endpoints. The high endpoint rises more, so the chord rises toward the interior amplitude.
+
+The three full amplitudes reproduced the original archived numbers. Rotating the full interior state by a common complex phase changed the outgoing norm by 1.12 × 10⁻¹⁰ relatively. The increments sum to the full residual by construction. This conditional decomposition uses one anchor and intervention order. It localizes the curvature along the chosen solution without resolving mixed effects, deriving a covariant mass-generating interaction or computing a cosmological observable.
+
+Run `python band/decompose.py` with NumPy and SciPy from the `pressure` directory. [Frozen protocol](decompose-protocol.md) · [Numerical results](decompose.json)
+
+An independent numerical check rebuilt the ramp's two-by-two propagator with midpoint matrix exponentials and Richardson extrapolation. The map agreed with the adaptive solver to relative matrix error below 5.8 × 10⁻¹² at all three wave numbers. Its determinant also matched the integrated friction identity within 5.3 × 10⁻¹³ relatively. These checks test the implemented background and ramp equation. [Independent solver](ramp-check.py) · [Matrix and determinant results](ramp-check.json)

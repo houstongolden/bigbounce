@@ -3,8 +3,8 @@ import json
 import numpy as np
 from evolve import A,D,early,evolve,onset,initial
 
-def measure(q,turn,tol,*,end_ratio=.02,pressure=True):
-    z=onset(q,initial(q))
+def measure(q,turn,tol,*,end_ratio=.02,pressure=True,state=None):
+    z=onset(q,initial(q)) if state is None else state
     wave=[]
     for direction in (z.real,z.imag):
         scale=max(abs(direction))
