@@ -1,0 +1,85 @@
+{
+  "scope": "homogeneous Bianchi I with dust and a negative stiff perfect fluid, no shear source",
+  "normalization": "K/K_iso(0) at fixed dust and negative stiff amplitudes",
+  "cases": [
+    {
+      "lambda": 0,
+      "curvature_at_volume_minimum": 1.0,
+      "peak_curvature": 1.0,
+      "peak_time_over_bounce_time": 0.0,
+      "grid_relative_discrepancy": 0.0
+    },
+    {
+      "lambda": 0.01,
+      "curvature_at_volume_minimum": 1.0482033961394448,
+      "peak_curvature": 1.0482040919810631,
+      "peak_time_over_bounce_time": 0.0003778818524450676,
+      "grid_relative_discrepancy": 6.638417304882634e-07
+    },
+    {
+      "lambda": 0.1,
+      "curvature_at_volume_minimum": 1.6613321140070112,
+      "peak_curvature": 1.6622163370908134,
+      "peak_time_over_bounce_time": 0.010876002962900538,
+      "grid_relative_discrepancy": 6.914209065730806e-08
+    },
+    {
+      "lambda": 0.25,
+      "curvature_at_volume_minimum": 4.148148148148148,
+      "peak_curvature": 4.168829458788829,
+      "peak_time_over_bounce_time": 0.03394948538936482,
+      "grid_relative_discrepancy": 1.098347658669188e-08
+    },
+    {
+      "lambda": 0.5,
+      "curvature_at_volume_minimum": 30.666666666666664,
+      "peak_curvature": 31.063304234563603,
+      "peak_time_over_bounce_time": 0.0555298916788709,
+      "grid_relative_discrepancy": 9.159411439084635e-07
+    },
+    {
+      "lambda": 0.75,
+      "curvature_at_volume_minimum": 720.0,
+      "peak_curvature": 727.4518698547323,
+      "peak_time_over_bounce_time": 0.05022980129772686,
+      "grid_relative_discrepancy": 2.1464663605038383e-07
+    },
+    {
+      "lambda": 0.9,
+      "curvature_at_volume_minimum": 34900.00000000004,
+      "peak_curvature": 35063.90724092832,
+      "peak_time_over_bounce_time": 0.03408808497021578,
+      "grid_relative_discrepancy": 3.12304940842627e-08
+    },
+    {
+      "lambda": 0.99,
+      "curvature_at_volume_minimum": 394689999.9999986,
+      "peak_curvature": 394884110.4972415,
+      "peak_time_over_bounce_time": 0.011082526275255203,
+      "grid_relative_discrepancy": 2.7259233513284666e-08
+    }
+  ],
+  "cutoffs": [
+    {
+      "cutoff_over_isotropic_curvature_scale": 1.25,
+      "max_shear_over_negative_stiff_amplitude": 0.1665398770280978
+    },
+    {
+      "cutoff_over_isotropic_curvature_scale": 1.5,
+      "max_shear_over_negative_stiff_amplitude": 0.27816915720203467
+    },
+    {
+      "cutoff_over_isotropic_curvature_scale": 2,
+      "max_shear_over_negative_stiff_amplitude": 0.42666335824200063
+    },
+    {
+      "cutoff_over_isotropic_curvature_scale": 4,
+      "max_shear_over_negative_stiff_amplitude": 0.6832917629104848
+    }
+  ],
+  "independent_trajectory": {
+    "max_background_state_error": 1.4440004747484636e-11,
+    "max_friedmann_constraint_residual": 3.6949332482549835e-12,
+    "max_curvature_relative_error": 1.6385733939901574e-09
+  }
+}
