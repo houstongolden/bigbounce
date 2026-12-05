@@ -1,0 +1,316 @@
+{
+  "provenance": {
+    "CLASS_source_commit": "3ad9caf3f9425cc7d6e17298e82c5b7b61f7bee3",
+    "ACT_DR6_lite_source_commit": "627aeafb88ae5ad1aa66b406bea2d65cfa66a27d",
+    "Cobaya": "3.6.2",
+    "SACC": "2.4",
+    "official_data_archive_sha256": "3f057c2569211ada03759530b74848b322edc3d68d66b6b8c2db0679547dbbd8"
+  },
+  "fixed_H0": {
+    "parameters": {
+      "h": 0.6736,
+      "omega_b": 0.02237,
+      "omega_cdm": 0.12,
+      "n_s": 0.9649,
+      "tau_reio": 0.0544,
+      "A_s": 2.0989E-9,
+      "N_ncdm": 1,
+      "m_ncdm": 0.06,
+      "YHe": 0.245,
+      "T_cmb": 2.72548,
+      "lensing": "yes",
+      "output": "tCl,pCl,lCl",
+      "non_linear": "halofit",
+      "l_max_scalars": 10000,
+      "idr_nature": "fluid",
+      "format": "class",
+      "headers": "yes"
+    },
+    "class_executable_sha256": "9d5142313ba523d5e465f067f56ca44b593e92ef3b2ecedb4b726f97b30331fc",
+    "data_sha256": "c887dc9178d81f5e5e0ce76eca0cd3c9f089056630ab78a1cc4bb28ff8751c29",
+    "likelihood": "ACT DR6 lite TT/TE/EE, conditional cosmology, calibration profiled",
+    "selected_bins": 135,
+    "results": [
+      {
+        "case": "lcdm",
+        "chi2_fixed_calibration": 163.99591644593772,
+        "chi2_profiled_calibration_plus_dipole_prior": 162.47479462609343,
+        "A_act": 0.9988408530829262,
+        "P_act": 1.002733934107641,
+        "hidden_fluid": 0.0,
+        "additional_free_streaming": 0.0,
+        "class_input_sha256": "540f0b2a675f424b886fd65ca7f9d468364519f2d0b90540e5ee8299e01b3d87",
+        "lensed_spectra_sha256": "753434892ec0ad4b95df50a900083d1ea6c65d27a4480b8e9717bbf6cb1af313",
+        "delta_chi2_profiled_vs_lcdm": 0.0
+      },
+      {
+        "case": "hidden_bath",
+        "chi2_fixed_calibration": 356.7566596449578,
+        "chi2_profiled_calibration_plus_dipole_prior": 348.2978732559217,
+        "A_act": 1.0025799294936972,
+        "P_act": 1.0038993041504334,
+        "hidden_fluid": 0.10712618483605083,
+        "additional_free_streaming": 0.0,
+        "class_input_sha256": "127e3037f3641ab560fae8d7b4b1b9ccd59ed75efacfb43f029b64e30c7892d7",
+        "lensed_spectra_sha256": "cc2c26437c4d3098d637dbe170f853447a85f736768a3067f9fb3a0fd24e291f",
+        "delta_chi2_profiled_vs_lcdm": 185.82307862982825
+      },
+      {
+        "case": "budget_mixing",
+        "chi2_fixed_calibration": 381.9214160707222,
+        "chi2_profiled_calibration_plus_dipole_prior": 372.48605223006547,
+        "A_act": 1.002763668800485,
+        "P_act": 1.0040348922965259,
+        "hidden_fluid": 0.11097733693545009,
+        "additional_free_streaming": 0.003022663059020214,
+        "class_input_sha256": "4fa844bb4953f5cc8701fbccf1a434ce24bf717ee3b3118ae4c8cb7ad507994c",
+        "lensed_spectra_sha256": "f757e69eee5ff1e6149bb4e51f93dab34d8e4f8079dc72f93bf1e70e96402a97",
+        "delta_chi2_profiled_vs_lcdm": 210.01125760397204
+      },
+      {
+        "case": "charge_1e9",
+        "chi2_fixed_calibration": 5554.115040078577,
+        "chi2_profiled_calibration_plus_dipole_prior": 4958.915470181243,
+        "A_act": 1.021730956018091,
+        "P_act": 1.0324300775286883,
+        "hidden_fluid": 0.3660264712816354,
+        "additional_free_streaming": 0.2041470112042787,
+        "class_input_sha256": "fa940b4a870b0f31f84a8e073596de10d8e91b1b405aec84aa662ec24e46066b",
+        "lensed_spectra_sha256": "fa87d1671de0786a462a3eb438f83b1a1978d479f8d8e39e267e4bb39bf77538",
+        "delta_chi2_profiled_vs_lcdm": 4796.44067555515
+      }
+    ]
+  },
+  "fixed_acoustic_scale": {
+    "parameters": {
+      "omega_b": 0.02237,
+      "omega_cdm": 0.12,
+      "n_s": 0.9649,
+      "tau_reio": 0.0544,
+      "A_s": 2.0989E-9,
+      "N_ncdm": 1,
+      "m_ncdm": 0.06,
+      "YHe": 0.245,
+      "T_cmb": 2.72548,
+      "lensing": "yes",
+      "output": "tCl,pCl,lCl",
+      "non_linear": "halofit",
+      "l_max_scalars": 10000,
+      "idr_nature": "fluid",
+      "format": "class",
+      "headers": "yes",
+      "100*theta_s": 1.0411
+    },
+    "class_executable_sha256": "9d5142313ba523d5e465f067f56ca44b593e92ef3b2ecedb4b726f97b30331fc",
+    "data_sha256": "c887dc9178d81f5e5e0ce76eca0cd3c9f089056630ab78a1cc4bb28ff8751c29",
+    "likelihood": "ACT DR6 lite TT/TE/EE, conditional cosmology, calibration profiled",
+    "selected_bins": 135,
+    "results": [
+      {
+        "case": "lcdm",
+        "chi2_fixed_calibration": 166.86110364595456,
+        "chi2_profiled_calibration_plus_dipole_prior": 165.93821355839862,
+        "A_act": 0.9993071288805739,
+        "P_act": 1.0023154273284418,
+        "hidden_fluid": 0.0,
+        "additional_free_streaming": 0.0,
+        "class_input_sha256": "6f866c156a979793cde361a5f91036e16f4476e22b48d70373cf58e6f0b6c51d",
+        "lensed_spectra_sha256": "973f35735be8507e390b7db93f918c7e93639d4254eb263ae1b7139a17c36acb",
+        "delta_chi2_profiled_vs_lcdm": 0.0
+      },
+      {
+        "case": "hidden_bath",
+        "chi2_fixed_calibration": 190.61501747231335,
+        "chi2_profiled_calibration_plus_dipole_prior": 186.50909911938325,
+        "A_act": 1.000577213435425,
+        "P_act": 1.0044638458778954,
+        "hidden_fluid": 0.10712618483605083,
+        "additional_free_streaming": 0.0,
+        "class_input_sha256": "b3f330164732830f4b1e7392192c45541c650586c2187f5e39b6e85e2f4d1241",
+        "lensed_spectra_sha256": "7e981e78079b8e15d805edb8570fe66089498399e5e6fc4377aea23b60bc4a9c",
+        "delta_chi2_profiled_vs_lcdm": 20.570885560984635
+      },
+      {
+        "case": "budget_mixing",
+        "chi2_fixed_calibration": 192.11397829622572,
+        "chi2_profiled_calibration_plus_dipole_prior": 187.80971597208045,
+        "A_act": 1.0005575395227808,
+        "P_act": 1.0046003641421628,
+        "hidden_fluid": 0.11097733693545009,
+        "additional_free_streaming": 0.003022663059020214,
+        "class_input_sha256": "e52b0d59452a2aae1f2c6e4102c51311cbcf73720869ee2104e1f1989cc9743e",
+        "lensed_spectra_sha256": "3f6827782aa65b94a9d5e607d0a4c875cc79de43a60599c7e9cba59cdf8e55d1",
+        "delta_chi2_profiled_vs_lcdm": 21.87150241368184
+      },
+      {
+        "case": "charge_1e9",
+        "chi2_fixed_calibration": 383.8396539728375,
+        "chi2_profiled_calibration_plus_dipole_prior": 353.153202450286,
+        "A_act": 0.999662362679537,
+        "P_act": 1.01348323111994,
+        "hidden_fluid": 0.3660264712816354,
+        "additional_free_streaming": 0.2041470112042787,
+        "class_input_sha256": "c2ad56a91ca9f20e3ec023e8d905e9a830d68ec76fc1e833e27273899933d626",
+        "lensed_spectra_sha256": "5809c5ae9311e53cdd6a3a36c46bfc40b09cecd753d18b890e86c1ceae26d694",
+        "delta_chi2_profiled_vs_lcdm": 187.2149888918874
+      }
+    ]
+  },
+  "local_profile_exact_readback": {
+    "likelihood": "ACT DR6 lite local cosmology response and exact readback",
+    "varied_coordinates": [
+      "omega_b",
+      "omega_cdm",
+      "n_s",
+      "100*theta_s",
+      "ln_A_s"
+    ],
+    "central_finite_difference_steps": [
+      0.0003,
+      0.003,
+      0.007,
+      0.0005,
+      0.015
+    ],
+    "tau_and_helium_held_fixed": true,
+    "selected_bins": 135,
+    "results": [
+      {
+        "case": "lcdm",
+        "chi2_local_response": 152.08400797884215,
+        "chi2_exact_at_profiled_cosmology": 151.9178132970048,
+        "calibration_A": 1.0000306956538607,
+        "calibration_P": 0.9997233760271008,
+        "local_scaled_offsets": [
+          0.5992860077054488,
+          1.2427580669228633,
+          0.1966215595808561,
+          0.8269040714277793,
+          0.3530050624457554
+        ],
+        "cosmology": {
+          "omega_b": 0.022549785802311637,
+          "omega_cdm": 0.12372827420076858,
+          "n_s": 0.966276350917066,
+          "tau_reio": 0.0544,
+          "A_s": 2.1100433111867953E-9,
+          "N_ncdm": 1,
+          "m_ncdm": 0.06,
+          "YHe": 0.245,
+          "T_cmb": 2.72548,
+          "lensing": "yes",
+          "output": "tCl,pCl,lCl",
+          "non_linear": "halofit",
+          "l_max_scalars": 10000,
+          "idr_nature": "fluid",
+          "format": "class",
+          "headers": "yes",
+          "100*theta_s": 1.0415134520357139
+        },
+        "delta_chi2_exact_readback_vs_lcdm": 0.0
+      },
+      {
+        "case": "hidden_bath",
+        "chi2_local_response": 153.26445299690874,
+        "chi2_exact_at_profiled_cosmology": 153.0042913689858,
+        "calibration_A": 1.0001500718992162,
+        "calibration_P": 0.9997676955236485,
+        "local_scaled_offsets": [
+          0.8438175705590936,
+          1.941779165486638,
+          0.8696334155151951,
+          1.0122956901612057,
+          0.07781895232666029
+        ],
+        "cosmology": {
+          "omega_b": 0.022623145271167728,
+          "omega_cdm": 0.1258253374964599,
+          "n_s": 0.9709874339086063,
+          "tau_reio": 0.0544,
+          "A_s": 2.1013514434729453E-9,
+          "N_ncdm": 1,
+          "m_ncdm": 0.06,
+          "YHe": 0.245,
+          "T_cmb": 2.72548,
+          "lensing": "yes",
+          "output": "tCl,pCl,lCl",
+          "non_linear": "halofit",
+          "l_max_scalars": 10000,
+          "idr_nature": "fluid",
+          "format": "class",
+          "headers": "yes",
+          "100*theta_s": 1.0416061478450804
+        },
+        "delta_chi2_exact_readback_vs_lcdm": 1.0864780719809914
+      },
+      {
+        "case": "budget_mixing",
+        "chi2_local_response": 153.26729032853487,
+        "chi2_exact_at_profiled_cosmology": 153.14012462493224,
+        "calibration_A": 1.0001619653117635,
+        "calibration_P": 0.9997939515416818,
+        "local_scaled_offsets": [
+          0.85792726996908,
+          1.9798369746365627,
+          0.913314643932087,
+          1.0097192082413622,
+          0.07476259327725904
+        ],
+        "cosmology": {
+          "omega_b": 0.022627378180990726,
+          "omega_cdm": 0.12593951092390968,
+          "n_s": 0.9712932025075246,
+          "tau_reio": 0.0544,
+          "A_s": 2.1012551084137176E-9,
+          "N_ncdm": 1,
+          "m_ncdm": 0.06,
+          "YHe": 0.245,
+          "T_cmb": 2.72548,
+          "lensing": "yes",
+          "output": "tCl,pCl,lCl",
+          "non_linear": "halofit",
+          "l_max_scalars": 10000,
+          "idr_nature": "fluid",
+          "format": "class",
+          "headers": "yes",
+          "100*theta_s": 1.0416048596041205
+        },
+        "delta_chi2_exact_readback_vs_lcdm": 1.2223113279274287
+      },
+      {
+        "case": "charge_1e9",
+        "chi2_local_response": 159.9696872432115,
+        "chi2_exact_at_profiled_cosmology": 160.3251650916976,
+        "calibration_A": 1.001251333030751,
+        "calibration_P": 1.000892976281066,
+        "local_scaled_offsets": [
+          1.7150736069235386,
+          4.511317087201684,
+          4.129455619203965,
+          0.7984562119488222,
+          -0.2580187081833074
+        ],
+        "cosmology": {
+          "omega_b": 0.02288452208207706,
+          "omega_cdm": 0.13353395126160506,
+          "n_s": 0.9938061893344278,
+          "tau_reio": 0.0544,
+          "A_s": 2.090792367527736E-9,
+          "N_ncdm": 1,
+          "m_ncdm": 0.06,
+          "YHe": 0.245,
+          "T_cmb": 2.72548,
+          "lensing": "yes",
+          "output": "tCl,pCl,lCl",
+          "non_linear": "halofit",
+          "l_max_scalars": 10000,
+          "idr_nature": "fluid",
+          "format": "class",
+          "headers": "yes",
+          "100*theta_s": 1.0414992281059743
+        },
+        "delta_chi2_exact_readback_vs_lcdm": 8.4073517946928
+      }
+    ]
+  }
+}

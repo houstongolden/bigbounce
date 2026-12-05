@@ -1,0 +1,670 @@
+{
+  "propagator": {
+    "visible_adjacent_mix": 0.01,
+    "dark_adjacent_mix": 0.01,
+    "rows": [
+      {
+        "momentum_GeV": 0.0023,
+        "effective_charge_over_e": 5.8812304138945276E-27
+      },
+      {
+        "momentum_GeV": 0.01,
+        "effective_charge_over_e": 1.1117637833449012E-25
+      },
+      {
+        "momentum_GeV": 1.0,
+        "effective_charge_over_e": 1.1117637833449014E-21
+      },
+      {
+        "momentum_GeV": 10000000.0,
+        "effective_charge_over_e": 1.1105301077873837E-7
+      }
+    ],
+    "relative_contact_amplitude_to_original_vector": 0.005306695701439192,
+    "photon_vector_muon_tau_threshold_magnitude": 0.00045601239073704103,
+    "dark_vector_one_log_coefficient": 0.00028001091874565277,
+    "gauge_only_four_loop_coupling_counting": 8.815559510178144E-19
+  },
+  "central": {
+    "momentum_nodes": 56,
+    "input_hidden_delta_N_eff": 0.10712618483605083,
+    "static_screening_multiplier": 1.0,
+    "elastic": true,
+    "annihilation_scale": 1.0,
+    "checks": {
+      "massless_energy_current_over_analytic": 0.9999999999999932,
+      "elastic_massless_over_geometric_temperature_analytic": 0.9999999999999998,
+      "no_mixing": {
+        "electric_charge_over_e": 0.0,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.1071261848360532,
+        "free_streaming_N_eff": 3.013643041457595,
+        "total_N_eff": 3.1207692262936484,
+        "expansion_from_start": 8.630687789679614,
+        "hidden_ratio_at_neutrino_split": 0.42919051003753667
+      }
+    },
+    "diagnostic_threshold": {
+      "electric_charge_over_e": 1.3560933465625522E-10,
+      "neutrino_split_GeV": 0.0023,
+      "hidden_delta_N_eff": 0.11097733693545009,
+      "free_streaming_N_eff": 3.0166657045166154,
+      "total_N_eff": 3.1276430414520657,
+      "expansion_from_start": 8.630423956148,
+      "hidden_ratio_at_neutrino_split": 0.42952172870951866,
+      "additional_free_streaming_radiation": 0.003022663059020214,
+      "excess_over_no_mixing": 0.00687381515841734,
+      "equivalent_direct_kinetic_mixing": 1.355297238174252E-10,
+      "diagnostic_target_total_N_eff": 3.1276430414575978
+    },
+    "charge_examples": [
+      {
+        "electric_charge_over_e": 0.0,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.1071261848360532,
+        "free_streaming_N_eff": 3.013643041457595,
+        "total_N_eff": 3.1207692262936484,
+        "expansion_from_start": 8.630687789679614,
+        "hidden_ratio_at_neutrino_split": 0.42919051003753667
+      },
+      {
+        "electric_charge_over_e": 1E-11,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.10714700711494693,
+        "free_streaming_N_eff": 3.0136593818640707,
+        "total_N_eff": 3.1208063889790174,
+        "expansion_from_start": 8.630686362331897,
+        "hidden_ratio_at_neutrino_split": 0.4291923125882089
+      },
+      {
+        "electric_charge_over_e": 1E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.10921489205880439,
+        "free_streaming_N_eff": 3.015282299217539,
+        "total_N_eff": 3.1244971912763435,
+        "expansion_from_start": 8.630544657496028,
+        "hidden_ratio_at_neutrino_split": 0.42937068604584966
+      },
+      {
+        "electric_charge_over_e": 3E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.126383312043453,
+        "free_streaming_N_eff": 3.0287657344919166,
+        "total_N_eff": 3.1551490465353695,
+        "expansion_from_start": 8.629371674009963,
+        "hidden_ratio_at_neutrino_split": 0.43080638009124295
+      },
+      {
+        "electric_charge_over_e": 1E-9,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.3660264712816354,
+        "free_streaming_N_eff": 3.217790052661874,
+        "total_N_eff": 3.583816523943509,
+        "expansion_from_start": 8.613571520727152,
+        "hidden_ratio_at_neutrino_split": 0.44646823423994547
+      }
+    ]
+  },
+  "controls": {
+    "refined": {
+      "momentum_nodes": 112,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 1.0,
+      "elastic": true,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 1.000000000000004,
+        "elastic_massless_over_geometric_temperature_analytic": 1.0000000000000002,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.3562628005772586E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.11097728522775441,
+        "free_streaming_N_eff": 3.0166657562242385,
+        "total_N_eff": 3.127643041451993,
+        "expansion_from_start": 8.630423947391009,
+        "hidden_ratio_at_neutrino_split": 0.4295218406986303,
+        "additional_free_streaming_radiation": 0.0030227147666432863,
+        "excess_over_no_mixing": 0.0068738151583445095,
+        "equivalent_direct_kinetic_mixing": 1.3554665927092562E-10,
+        "diagnostic_target_total_N_eff": 3.1276430414575978
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10714700168689122,
+          "free_streaming_N_eff": 3.0136593780954937,
+          "total_N_eff": 3.120806379782385,
+          "expansion_from_start": 8.630686362638173,
+          "hidden_ratio_at_neutrino_split": 0.42919231274752934
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1092143429848561,
+          "free_streaming_N_eff": 3.015281917951859,
+          "total_N_eff": 3.124496260936715,
+          "expansion_from_start": 8.630544688471982,
+          "hidden_ratio_at_neutrino_split": 0.42937070196866867
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.12637792664289915,
+          "free_streaming_N_eff": 3.028761990247971,
+          "total_N_eff": 3.15513991689087,
+          "expansion_from_start": 8.629371977321291,
+          "hidden_ratio_at_neutrino_split": 0.430806522730292
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.3659245658815046,
+          "free_streaming_N_eff": 3.217718409269889,
+          "total_N_eff": 3.5836429751513936,
+          "expansion_from_start": 8.613577019575825,
+          "hidden_ratio_at_neutrino_split": 0.4464697416614596
+        }
+      ]
+    },
+    "annihilation_only": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 1.0,
+      "elastic": false,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 0.9999999999999998,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 2.5769150672765584E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.11098271840400997,
+        "free_streaming_N_eff": 3.0166603230472786,
+        "total_N_eff": 3.1276430414512886,
+        "expansion_from_start": 8.63041969566808,
+        "hidden_ratio_at_neutrino_split": 0.42963954631065454,
+        "additional_free_streaming_radiation": 0.003017281589683396,
+        "excess_over_no_mixing": 0.006873815157640184,
+        "equivalent_direct_kinetic_mixing": 2.575402263083399E-10,
+        "diagnostic_target_total_N_eff": 3.1276430414575978
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10713199151820743,
+          "free_streaming_N_eff": 3.0136475849125333,
+          "total_N_eff": 3.1207795764307407,
+          "expansion_from_start": 8.630687385788898,
+          "hidden_ratio_at_neutrino_split": 0.4291911873278673
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10770686682819759,
+          "free_streaming_N_eff": 3.014097391574016,
+          "total_N_eff": 3.1218042584022134,
+          "expansion_from_start": 8.63064740306363,
+          "hidden_ratio_at_neutrino_split": 0.4292582228980485
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1123533211777206,
+          "free_streaming_N_eff": 3.0177325253828418,
+          "total_N_eff": 3.1300858465605623,
+          "expansion_from_start": 8.630324488860566,
+          "hidden_ratio_at_neutrino_split": 0.4297987534703756
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1653267451517379,
+          "free_streaming_N_eff": 3.0591193091322086,
+          "total_N_eff": 3.2244460542839466,
+          "expansion_from_start": 8.626673869411489,
+          "hidden_ratio_at_neutrino_split": 0.43580578539703135
+        }
+      ]
+    },
+    "annihilation_fd_floor": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 1.0,
+      "elastic": false,
+      "annihilation_scale": 0.0625,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 0.9999999999999998,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.0307660273741659E-9,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.11098271840748132,
+        "free_streaming_N_eff": 3.0166603230499787,
+        "total_N_eff": 3.12764304145746,
+        "expansion_from_start": 8.630419695667838,
+        "hidden_ratio_at_neutrino_split": 0.4296395463110582,
+        "additional_free_streaming_radiation": 0.0030172815923834584,
+        "excess_over_no_mixing": 0.006873815163811692,
+        "equivalent_direct_kinetic_mixing": 1.03016090569663E-9,
+        "diagnostic_target_total_N_eff": 3.1276430414575978
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10712654775360526,
+          "free_streaming_N_eff": 3.013643325423489,
+          "total_N_eff": 3.1207698731770943,
+          "expansion_from_start": 8.63068776443643,
+          "hidden_ratio_at_neutrino_split": 0.4291905523682759
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10716247664520234,
+          "free_streaming_N_eff": 3.013671438066372,
+          "total_N_eff": 3.1208339147115742,
+          "expansion_from_start": 8.630685265370767,
+          "hidden_ratio_at_neutrino_split": 0.4291947430484893
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1074528150327954,
+          "free_streaming_N_eff": 3.0138986122498874,
+          "total_N_eff": 3.1213514272826828,
+          "expansion_from_start": 8.63066507159764,
+          "hidden_ratio_at_neutrino_split": 0.4292286025409581
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.11075590278346026,
+          "free_streaming_N_eff": 3.016482881838738,
+          "total_N_eff": 3.127238784622198,
+          "expansion_from_start": 8.630435454762855,
+          "hidden_ratio_at_neutrino_split": 0.42961318061895093
+        }
+      ]
+    },
+    "half_screen": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 0.5,
+      "elastic": true,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 1.0,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.186270784802433E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.11097757906184047,
+        "free_streaming_N_eff": 3.0166654627061797,
+        "total_N_eff": 3.12764304176802,
+        "expansion_from_start": 8.630424047905674,
+        "hidden_ratio_at_neutrino_split": 0.42951993260106186,
+        "additional_free_streaming_radiation": 0.003022421248584539,
+        "excess_over_no_mixing": 0.006873815474371714,
+        "equivalent_direct_kinetic_mixing": 1.1855743724758257E-10,
+        "diagnostic_target_total_N_eff": 3.1276430414575978
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071533923333439,
+          "free_streaming_N_eff": 3.013664389295642,
+          "total_N_eff": 3.1208177816289857,
+          "expansion_from_start": 8.630685925416877,
+          "hidden_ratio_at_neutrino_split": 0.4291928527495121
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.10985835705419277,
+          "free_streaming_N_eff": 3.0157870393821176,
+          "total_N_eff": 3.1256453964363105,
+          "expansion_from_start": 8.630500659334796,
+          "hidden_ratio_at_neutrino_split": 0.42942465387877793
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1325186957814913,
+          "free_streaming_N_eff": 3.033586698389369,
+          "total_N_eff": 3.1661053941708603,
+          "expansion_from_start": 8.62895460179772,
+          "hidden_ratio_at_neutrino_split": 0.4312886126991124
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.4631080499894261,
+          "free_streaming_N_eff": 3.2946540987085164,
+          "total_N_eff": 3.7577621486979425,
+          "expansion_from_start": 8.607444439767322,
+          "hidden_ratio_at_neutrino_split": 0.45142962759214383
+        }
+      ]
+    },
+    "double_screen": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 2.0,
+      "elastic": true,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 1.0,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.5907163795917595E-10,
+        "neutrino_split_GeV": 0.0023,
+        "hidden_delta_N_eff": 0.11097742999008234,
+        "free_streaming_N_eff": 3.0166656114693065,
+        "total_N_eff": 3.1276430414593888,
+        "expansion_from_start": 8.630423720409096,
+        "hidden_ratio_at_neutrino_split": 0.4295278254012516,
+        "additional_free_streaming_radiation": 0.0030225700117112453,
+        "excess_over_no_mixing": 0.006873815165740371,
+        "equivalent_direct_kinetic_mixing": 1.589782533366196E-10,
+        "diagnostic_target_total_N_eff": 3.1276430414575978
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071413238661923,
+          "free_streaming_N_eff": 3.0136549215753456,
+          "total_N_eff": 3.120796245441538,
+          "expansion_from_start": 8.630686750995853,
+          "hidden_ratio_at_neutrino_split": 0.42919184428788354
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1086432810073132,
+          "free_streaming_N_eff": 3.014833615966335,
+          "total_N_eff": 3.1234768969736484,
+          "expansion_from_start": 8.630583727481989,
+          "hidden_ratio_at_neutrino_split": 0.42932388838663277
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.12100754660746968,
+          "free_streaming_N_eff": 3.0245407840840746,
+          "total_N_eff": 3.145548330691544,
+          "expansion_from_start": 8.629737500616333,
+          "hidden_ratio_at_neutrino_split": 0.4303875368582809
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.2849346945674899,
+          "free_streaming_N_eff": 3.153621543443621,
+          "total_N_eff": 3.438556238011111,
+          "expansion_from_start": 8.618800521968609,
+          "hidden_ratio_at_neutrino_split": 0.4420859895218239
+        }
+      ]
+    },
+    "low_split": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 1.0,
+      "elastic": true,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 0.9999999999999998,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.3652741946351025E-10,
+        "neutrino_split_GeV": 0.0018,
+        "hidden_delta_N_eff": 0.11102626032058532,
+        "free_streaming_N_eff": 3.0252520967882983,
+        "total_N_eff": 3.1362783571088837,
+        "expansion_from_start": 8.630074305704602,
+        "hidden_ratio_at_neutrino_split": 0.4293218897280109,
+        "additional_free_streaming_radiation": 0.002973739667447628,
+        "excess_over_no_mixing": 0.006873815151978935,
+        "equivalent_direct_kinetic_mixing": 1.3644726965365877E-10,
+        "diagnostic_target_total_N_eff": 3.136278357120854
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0018,
+          "hidden_delta_N_eff": 0.10712618483605396,
+          "free_streaming_N_eff": 3.0222783571208507,
+          "total_N_eff": 3.1294045419569048,
+          "expansion_from_start": 8.63033764361087,
+          "hidden_ratio_at_neutrino_split": 0.4288836080286283
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.0018,
+          "hidden_delta_N_eff": 0.10714698736980038,
+          "free_streaming_N_eff": 3.0222942141103992,
+          "total_N_eff": 3.1294412014801996,
+          "expansion_from_start": 8.6303362382329,
+          "hidden_ratio_at_neutrino_split": 0.4288859618779326
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.0018,
+          "hidden_delta_N_eff": 0.1092129116883097,
+          "free_streaming_N_eff": 3.0238692374206555,
+          "total_N_eff": 3.133082149108965,
+          "expansion_from_start": 8.63019670939953,
+          "hidden_ratio_at_neutrino_split": 0.42911885832253643
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.0018,
+          "hidden_delta_N_eff": 0.12636512365748234,
+          "free_streaming_N_eff": 3.036963020255769,
+          "total_N_eff": 3.1633281439132515,
+          "expansion_from_start": 8.629041377448155,
+          "hidden_ratio_at_neutrino_split": 0.43099114815056827
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.0018,
+          "hidden_delta_N_eff": 0.365838132024341,
+          "free_streaming_N_eff": 3.22118776605483,
+          "total_N_eff": 3.5870258980791707,
+          "expansion_from_start": 8.613445781401277,
+          "hidden_ratio_at_neutrino_split": 0.4511723814103381
+        }
+      ]
+    },
+    "high_split": {
+      "momentum_nodes": 56,
+      "input_hidden_delta_N_eff": 0.10712618483605083,
+      "static_screening_multiplier": 1.0,
+      "elastic": true,
+      "annihilation_scale": 1.0,
+      "checks": {
+        "massless_energy_current_over_analytic": 0.9999999999999932,
+        "elastic_massless_over_geometric_temperature_analytic": 0.9999999999999998,
+        "no_mixing": {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.0023,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.013643041457595,
+          "total_N_eff": 3.1207692262936484,
+          "expansion_from_start": 8.630687789679614,
+          "hidden_ratio_at_neutrino_split": 0.42919051003753667
+        }
+      },
+      "diagnostic_threshold": {
+        "electric_charge_over_e": 1.3483523077285053E-10,
+        "neutrino_split_GeV": 0.003,
+        "hidden_delta_N_eff": 0.11093601491329196,
+        "free_streaming_N_eff": 3.011082319120375,
+        "total_N_eff": 3.122018334033667,
+        "expansion_from_start": 8.630652010006239,
+        "hidden_ratio_at_neutrino_split": 0.42963320463827415,
+        "additional_free_streaming_radiation": 0.003063985083909593,
+        "excess_over_no_mixing": 0.006873815161148489,
+        "equivalent_direct_kinetic_mixing": 1.3475607437957664E-10,
+        "diagnostic_target_total_N_eff": 3.122018334036468
+      },
+      "charge_examples": [
+        {
+          "electric_charge_over_e": 0.0,
+          "neutrino_split_GeV": 0.003,
+          "hidden_delta_N_eff": 0.1071261848360532,
+          "free_streaming_N_eff": 3.0080183340364655,
+          "total_N_eff": 3.1151445188725186,
+          "expansion_from_start": 8.630916194182776,
+          "hidden_ratio_at_neutrino_split": 0.42939100583261486
+        },
+        {
+          "electric_charge_over_e": 1E-11,
+          "neutrino_split_GeV": 0.003,
+          "hidden_delta_N_eff": 0.10714702227173517,
+          "free_streaming_N_eff": 3.008035091569864,
+          "total_N_eff": 3.115182113841599,
+          "expansion_from_start": 8.630914748313696,
+          "hidden_ratio_at_neutrino_split": 0.4293923388100775
+        },
+        {
+          "electric_charge_over_e": 1E-10,
+          "neutrino_split_GeV": 0.003,
+          "hidden_delta_N_eff": 0.1092164112276856,
+          "free_streaming_N_eff": 3.0096993331738604,
+          "total_N_eff": 3.118915744401546,
+          "expansion_from_start": 8.630771209258782,
+          "hidden_ratio_at_neutrino_split": 0.4295242602857215
+        },
+        {
+          "electric_charge_over_e": 3E-10,
+          "neutrino_split_GeV": 0.003,
+          "hidden_delta_N_eff": 0.1263971881108247,
+          "free_streaming_N_eff": 3.023518810512916,
+          "total_N_eff": 3.1499159986237406,
+          "expansion_from_start": 8.62958336370512,
+          "hidden_ratio_at_neutrino_split": 0.43058716180585616
+        },
+        {
+          "electric_charge_over_e": 1E-9,
+          "neutrino_split_GeV": 0.003,
+          "hidden_delta_N_eff": 0.3661573364750998,
+          "free_streaming_N_eff": 3.216661093874093,
+          "total_N_eff": 3.582818430349193,
+          "expansion_from_start": 8.613612738525472,
+          "hidden_ratio_at_neutrino_split": 0.4423044890869254
+        }
+      ]
+    }
+  }
+}
