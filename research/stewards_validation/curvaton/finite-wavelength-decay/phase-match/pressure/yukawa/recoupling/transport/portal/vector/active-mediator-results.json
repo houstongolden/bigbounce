@@ -1,0 +1,1491 @@
+{
+  "handoff_controls": [
+    {
+      "handoff_H_over_reference": 100.0,
+      "start_N": 7.815938340345436,
+      "handoff_curvaton_fraction": 0.2860826384486187,
+      "handoff_temperature_ratio": 0.8680570267034078,
+      "prehandoff_comoving_condensate_loss": 0.0005871323933622774,
+      "fitted_y": 0.0003402060652022046,
+      "expansion_match_error": 2.1316282072803006E-14,
+      "late": {
+        "mass_GeV": 300000000.0,
+        "momentum_nodes": 64,
+        "stationary_initial": true,
+        "pole_half_widths": 80,
+        "delta_N_eff": 0.10712618033227655,
+        "initial_mediator_fraction": 0.010768748162389898,
+        "max_log_energy_audit_error": 5.391981972024951E-9,
+        "final_vector_fraction": -8.793768821551435E-21,
+        "final_hidden_to_visible_temperature": 0.9235545479678423,
+        "elapsed_expansion": 12.965069011937413,
+        "expansion_to_readout": 4.689645297457517,
+        "peak_mediator_fraction": 0.01866403566652461,
+        "minimum_momentum_cutoff_over_hottest_bath": 61.49179564517027,
+        "temperature_ratio_at_reference_decay": 1.3142745892509293
+      },
+      "initial_comoving_vector_population": "stationary",
+      "curvature_gradient": 27.128493102858265,
+      "curvature_second_derivative": -769.8032499513795,
+      "curvature_power_relative_to_original": 0.972384832153773,
+      "curvature_power_relative_to_no_mediator_storage": 0.999326920808111,
+      "local_f_NL_if_gaussian_input": -0.8716600715750049,
+      "hidden_visible_entropy_per_curvature": -0.000006070277535717034,
+      "initial_rms_for_reference_As": 0.0000016887688239737994,
+      "finite_difference_step": 0.00006
+    },
+    {
+      "handoff_H_over_reference": 300.0,
+      "start_N": 7.2328388110465,
+      "handoff_curvaton_fraction": 0.1828793089760213,
+      "handoff_temperature_ratio": 0.7781502290789784,
+      "prehandoff_comoving_condensate_loss": 0.00011560193468096447,
+      "fitted_y": 0.00034018175003631816,
+      "expansion_match_error": -1.4210854715202004E-14,
+      "late": {
+        "mass_GeV": 300000000.0,
+        "momentum_nodes": 64,
+        "stationary_initial": true,
+        "pole_half_widths": 80,
+        "delta_N_eff": 0.10712618009558078,
+        "initial_mediator_fraction": 0.010848560109992252,
+        "max_log_energy_audit_error": 4.969209044247691E-9,
+        "final_vector_fraction": -9.705963268570155E-21,
+        "final_hidden_to_visible_temperature": 0.9235545474576929,
+        "elapsed_expansion": 13.54816854122421,
+        "expansion_to_readout": 5.272744826756418,
+        "peak_mediator_fraction": 0.018664594567000092,
+        "minimum_momentum_cutoff_over_hottest_bath": 61.609887453457894,
+        "temperature_ratio_at_reference_decay": 1.3142528126793738
+      },
+      "initial_comoving_vector_population": "stationary",
+      "curvature_gradient": 27.128797451922733,
+      "curvature_second_derivative": -769.1444672110861,
+      "curvature_power_relative_to_original": 0.9724066502527672,
+      "curvature_power_relative_to_no_mediator_storage": 0.9993493434261577,
+      "local_f_NL_if_gaussian_input": -0.8708945808466425,
+      "hidden_visible_entropy_per_curvature": -0.000023499679487094273,
+      "initial_rms_for_reference_As": 0.0000016887498782312691,
+      "finite_difference_step": 0.00006
+    },
+    {
+      "handoff_H_over_reference": 1000.0,
+      "start_N": 6.608667888489083,
+      "handoff_curvaton_fraction": 0.10707095723186111,
+      "handoff_temperature_ratio": 0.6708855255079629,
+      "prehandoff_comoving_condensate_loss": 0.00001742258645520689,
+      "fitted_y": 0.00034016212499679365,
+      "expansion_match_error": -1.7763568394002505E-14,
+      "late": {
+        "mass_GeV": 300000000.0,
+        "momentum_nodes": 64,
+        "stationary_initial": true,
+        "pole_half_widths": 80,
+        "delta_N_eff": 0.10712617996856003,
+        "initial_mediator_fraction": 0.010515090750020085,
+        "max_log_energy_audit_error": 4.932331876261742E-9,
+        "final_vector_fraction": -1.9054943999667226E-21,
+        "final_hidden_to_visible_temperature": 0.9235545471839256,
+        "elapsed_expansion": 14.172339463890491,
+        "expansion_to_readout": 5.896915749313832,
+        "peak_mediator_fraction": 0.01866253241579111,
+        "minimum_momentum_cutoff_over_hottest_bath": 61.70875032582013,
+        "temperature_ratio_at_reference_decay": 1.3142353669229603
+      },
+      "initial_comoving_vector_population": "stationary",
+      "curvature_gradient": 27.129075446878183,
+      "curvature_second_derivative": -769.7060090529185,
+      "curvature_power_relative_to_original": 0.9724265792989352,
+      "curvature_power_relative_to_no_mediator_storage": 0.9993698246509601,
+      "local_f_NL_if_gaussian_input": -0.8715125477869804,
+      "hidden_visible_entropy_per_curvature": -2.0724847092290263E-7,
+      "initial_rms_for_reference_As": 0.000001688732573404642,
+      "finite_difference_step": 0.00006
+    },
+    {
+      "handoff_H_over_reference": 300.0,
+      "start_N": 7.232838812297096,
+      "handoff_curvaton_fraction": 0.1828793283973196,
+      "handoff_temperature_ratio": 0.7781499858562665,
+      "prehandoff_comoving_condensate_loss": 0.00011549199871085936,
+      "fitted_y": 0.00034001056483169267,
+      "expansion_match_error": -1.2434497875801753E-14,
+      "late": {
+        "mass_GeV": 300000000.0,
+        "momentum_nodes": 64,
+        "stationary_initial": false,
+        "pole_half_widths": 80,
+        "delta_N_eff": 0.10712618821951292,
+        "initial_mediator_fraction": 0.0,
+        "max_log_energy_audit_error": 6.062478519197612E-9,
+        "final_vector_fraction": 3.967011419173072E-21,
+        "final_hidden_to_visible_temperature": 0.9235545649671716,
+        "elapsed_expansion": 13.548168541617576,
+        "expansion_to_readout": 5.272744825505823,
+        "peak_mediator_fraction": 0.01866445370745527,
+        "minimum_momentum_cutoff_over_hottest_bath": 61.60988742298956,
+        "temperature_ratio_at_reference_decay": 1.3140990626622941
+      },
+      "initial_comoving_vector_population": "empty",
+      "curvature_gradient": 27.131174819183812,
+      "curvature_second_derivative": -769.6384358630766,
+      "curvature_power_relative_to_original": 0.9725770867811078,
+      "curvature_power_relative_to_no_mediator_storage": 0.9995245022783199,
+      "local_f_NL_if_gaussian_input": -0.8713011811264059,
+      "hidden_visible_entropy_per_curvature": 3.3902280986768454E-8,
+      "initial_rms_for_reference_As": 0.0000016886019016434723,
+      "finite_difference_step": 0.00006
+    },
+    {
+      "handoff_H_over_reference": 300.0,
+      "start_N": 7.2328388116436475,
+      "handoff_curvaton_fraction": 0.18287931095412727,
+      "handoff_temperature_ratio": 0.778150228833354,
+      "prehandoff_comoving_condensate_loss": 0.0001156018496812905,
+      "fitted_y": 0.0003401816173289648,
+      "expansion_match_error": 1.7763568394002505E-15,
+      "late": {
+        "mass_GeV": 300000000.0,
+        "momentum_nodes": 112,
+        "stationary_initial": true,
+        "pole_half_widths": 160,
+        "delta_N_eff": 0.10712618894856321,
+        "initial_mediator_fraction": 0.010848560079611554,
+        "max_log_energy_audit_error": 1.0545377904236375E-9,
+        "final_vector_fraction": -5.053347671248091E-21,
+        "final_hidden_to_visible_temperature": 0.9235545665384908,
+        "elapsed_expansion": 13.548168541834086,
+        "expansion_to_readout": 5.272744826159286,
+        "peak_mediator_fraction": 0.018664594434609775,
+        "minimum_momentum_cutoff_over_hottest_bath": 61.60988743551828,
+        "temperature_ratio_at_reference_decay": 1.314253581213436
+      },
+      "initial_comoving_vector_population": "stationary",
+      "curvature_gradient": 27.128825710735306,
+      "curvature_second_derivative": -769.7968116447015,
+      "curvature_power_relative_to_original": 0.9724086760758162,
+      "curvature_power_relative_to_no_mediator_storage": 0.9993514253791487,
+      "local_f_NL_if_gaussian_input": -0.8716314080415241,
+      "hidden_visible_entropy_per_curvature": 0.000022566265819091613,
+      "initial_rms_for_reference_As": 0.000001688748119140522,
+      "finite_difference_step": 0.00003
+    }
+  ],
+  "visible_mass_spread": {
+    "handoff_H_over_reference": 300.0,
+    "start_N": 7.232838811045514,
+    "handoff_curvaton_fraction": 0.1828793089606631,
+    "handoff_temperature_ratio": 0.7781502292713133,
+    "prehandoff_comoving_condensate_loss": 0.00011560202161320365,
+    "fitted_y": 0.00034018188537387616,
+    "expansion_match_error": -5.329070518200751E-15,
+    "late": {
+      "mass_GeV": 300000000.0,
+      "momentum_nodes": 64,
+      "stationary_initial": true,
+      "pole_half_widths": 80,
+      "delta_N_eff": 0.10714548235964802,
+      "initial_mediator_fraction": 0.010848560113129093,
+      "max_log_energy_audit_error": 4.959929356118664E-9,
+      "final_vector_fraction": -9.931647901992652E-21,
+      "final_hidden_to_visible_temperature": 0.92359614674123,
+      "elapsed_expansion": 13.548168326697644,
+      "expansion_to_readout": 5.272744826757412,
+      "peak_mediator_fraction": 0.018664595548151468,
+      "minimum_momentum_cutoff_over_hottest_bath": 61.61000127909535,
+      "temperature_ratio_at_reference_decay": 1.3142528451544364
+    },
+    "initial_comoving_vector_population": "stationary"
+  },
+  "visible_particle_screen": {
+    "assumptions": {
+      "visible_singlets": 32,
+      "mass_min_GeV": 8000000.0,
+      "mass_max_GeV": 12000000.0,
+      "higgs_quartic": 0.1,
+      "higgs_trilinear_GeV": 1000.0
+    },
+    "chemical_equilibration_GeV_MB_highT": 6170393207299.059,
+    "chemical_rate_over_H_at_1e11_GeV": 61.70393207299059,
+    "singlet_vacuum_widths_GeV": [
+      0.0049735919716217296,
+      0.003315727981081153
+    ],
+    "vacuum_decay_over_H_at_own_mass": [
+      47.57760934000833,
+      14.097069434076541
+    ],
+    "minimum_level_spacing_GeV": 129032.25806451614,
+    "equilibrium_charge_one_breaking_vev_GeV": 9495078252.219742,
+    "leading_highT_scalar_mass_curvature_zero_upper_GeV": 16445957954.686888
+  },
+  "central_history": [
+    {
+      "H_over_reference": 300.0000000000007,
+      "mediator_fraction": 0.010848560109992206,
+      "curvaton_fraction": 0.18287930897602056,
+      "cumulative_comoving_curvaton_loss": -0.0,
+      "hidden_to_visible_temperature": 0.7781502290789771
+    },
+    {
+      "H_over_reference": 283.69712529554005,
+      "mediator_fraction": 0.010789942443253235,
+      "curvaton_fraction": 0.18729553418325717,
+      "cumulative_comoving_curvaton_loss": 0.000010106524068298343,
+      "hidden_to_visible_temperature": 0.7829686374668583
+    },
+    {
+      "H_over_reference": 268.2977098371336,
+      "mediator_fraction": 0.01073032154705601,
+      "curvaton_fraction": 0.19179320055718793,
+      "cumulative_comoving_curvaton_loss": 0.000021055411955292233,
+      "hidden_to_visible_temperature": 0.7877594838146027
+    },
+    {
+      "H_over_reference": 253.7510599610181,
+      "mediator_fraction": 0.010669706338279038,
+      "curvaton_fraction": 0.1963725849080504,
+      "cumulative_comoving_curvaton_loss": 0.000032915707547189294,
+      "hidden_to_visible_temperature": 0.7925214835059157
+    },
+    {
+      "H_over_reference": 240.00934629483976,
+      "mediator_fraction": 0.010608108147087795,
+      "curvaton_fraction": 0.2010339007695473,
+      "cumulative_comoving_curvaton_loss": 0.00004576261549903992,
+      "hidden_to_visible_temperature": 0.7972533722119282
+    },
+    {
+      "H_over_reference": 227.02744119012598,
+      "mediator_fraction": 0.01054554061280167,
+      "curvaton_fraction": 0.20577729601867928,
+      "cumulative_comoving_curvaton_loss": 0.000059677120296165625,
+      "hidden_to_visible_temperature": 0.8019539043283059
+    },
+    {
+      "H_over_reference": 214.76276566032124,
+      "mediator_fraction": 0.010482020021031947,
+      "curvaton_fraction": 0.21060284982057542,
+      "cumulative_comoving_curvaton_loss": 0.00007474703113625015,
+      "hidden_to_visible_temperature": 0.8066218591874424
+    },
+    {
+      "H_over_reference": 203.1751448880081,
+      "mediator_fraction": 0.010417565466585963,
+      "curvaton_fraction": 0.21551056988326384,
+      "cumulative_comoving_curvaton_loss": 0.00009106747847355978,
+      "hidden_to_visible_temperature": 0.8112560461163675
+    },
+    {
+      "H_over_reference": 192.22667191254456,
+      "mediator_fraction": 0.010352198901606302,
+      "curvaton_fraction": 0.22050038988348086,
+      "cumulative_comoving_curvaton_loss": 0.00010874111073429327,
+      "hidden_to_visible_temperature": 0.8158553052918919
+    },
+    {
+      "H_over_reference": 181.8815791651419,
+      "mediator_fraction": 0.010285945496472012,
+      "curvaton_fraction": 0.22557216650539968,
+      "cumulative_comoving_curvaton_loss": 0.00012787925206121921,
+      "hidden_to_visible_temperature": 0.8204185136472963
+    },
+    {
+      "H_over_reference": 172.10611720749282,
+      "mediator_fraction": 0.010218833761516877,
+      "curvaton_fraction": 0.23072567685439968,
+      "cumulative_comoving_curvaton_loss": 0.00014860237904549075,
+      "hidden_to_visible_temperature": 0.8249445894767041
+    },
+    {
+      "H_over_reference": 162.86844037064367,
+      "mediator_fraction": 0.010150895670763601,
+      "curvaton_fraction": 0.23596061590588976,
+      "cumulative_comoving_curvaton_loss": 0.00017104065938574944,
+      "hidden_to_visible_temperature": 0.8294324972106419
+    },
+    {
+      "H_over_reference": 154.13849891937696,
+      "mediator_fraction": 0.010082166920629517,
+      "curvaton_fraction": 0.2412765938367869,
+      "cumulative_comoving_curvaton_loss": 0.0001953349333412439,
+      "hidden_to_visible_temperature": 0.833881251888108
+    },
+    {
+      "H_over_reference": 145.88793733358864,
+      "mediator_fraction": 0.010012687234566133,
+      "curvaton_fraction": 0.24667313337915125,
+      "cumulative_comoving_curvaton_loss": 0.00022163787689885705,
+      "hidden_to_visible_temperature": 0.8382899259626835
+    },
+    {
+      "H_over_reference": 138.089998319112,
+      "mediator_fraction": 0.009942500381337342,
+      "curvaton_fraction": 0.2521496675823754,
+      "cumulative_comoving_curvaton_loss": 0.0002501144209789347,
+      "hidden_to_visible_temperature": 0.8426576544744988
+    },
+    {
+      "H_over_reference": 130.7194323051884,
+      "mediator_fraction": 0.009871654366763091,
+      "curvaton_fraction": 0.25770553743461494,
+      "cumulative_comoving_curvaton_loss": 0.00028094274413329313,
+      "hidden_to_visible_temperature": 0.846983641379922
+    },
+    {
+      "H_over_reference": 123.7524121033793,
+      "mediator_fraction": 0.009800201895869333,
+      "curvaton_fraction": 0.2633399892486499,
+      "cumulative_comoving_curvaton_loss": 0.0003143161360329683,
+      "hidden_to_visible_temperature": 0.8512671686250733
+    },
+    {
+      "H_over_reference": 117.16645234440958,
+      "mediator_fraction": 0.009728200282093692,
+      "curvaton_fraction": 0.269052172782106,
+      "cumulative_comoving_curvaton_loss": 0.0003504433824668821,
+      "hidden_to_visible_temperature": 0.8555076007550368
+    },
+    {
+      "H_over_reference": 110.940333529655,
+      "mediator_fraction": 0.009655711659696012,
+      "curvaton_fraction": 0.2748411390850292,
+      "cumulative_comoving_curvaton_loss": 0.0003895501337480024,
+      "hidden_to_visible_temperature": 0.8597043950896045
+    },
+    {
+      "H_over_reference": 105.05403039447901,
+      "mediator_fraction": 0.009582803252345513,
+      "curvaton_fraction": 0.28070583836371316,
+      "cumulative_comoving_curvaton_loss": 0.00043188058504293157,
+      "hidden_to_visible_temperature": 0.8638571109174975
+    },
+    {
+      "H_over_reference": 99.48864432183446,
+      "mediator_fraction": 0.009509547476451734,
+      "curvaton_fraction": 0.28664511812643234,
+      "cumulative_comoving_curvaton_loss": 0.00047769884022818296,
+      "hidden_to_visible_temperature": 0.8679654177852243
+    },
+    {
+      "H_over_reference": 94.22633959291487,
+      "mediator_fraction": 0.009436022027109255,
+      "curvaton_fraction": 0.29265772143838104,
+      "cumulative_comoving_curvaton_loss": 0.0005272903956431686,
+      "hidden_to_visible_temperature": 0.872029106933032
+    },
+    {
+      "H_over_reference": 89.25028325904303,
+      "mediator_fraction": 0.00936230999773823,
+      "curvaton_fraction": 0.2987422852158061,
+      "cumulative_comoving_curvaton_loss": 0.0005809639332059462,
+      "hidden_to_visible_temperature": 0.8760481039471245
+    },
+    {
+      "H_over_reference": 84.54458842187549,
+      "mediator_fraction": 0.009288499931918678,
+      "curvaton_fraction": 0.3048973386808133,
+      "cumulative_comoving_curvaton_loss": 0.0006390531429125443,
+      "hidden_to_visible_temperature": 0.8800224793077037
+    },
+    {
+      "H_over_reference": 80.0942607311531,
+      "mediator_fraction": 0.009214685836518579,
+      "curvaton_fraction": 0.31112130193692844,
+      "cumulative_comoving_curvaton_loss": 0.000701918685889815,
+      "hidden_to_visible_temperature": 0.8839524621190163
+    },
+    {
+      "H_over_reference": 75.88514791700605,
+      "mediator_fraction": 0.009140967147983736,
+      "curvaton_fraction": 0.31741248466982314,
+      "cumulative_comoving_curvaton_loss": 0.0007699503000649742,
+      "hidden_to_visible_temperature": 0.8878384559603623
+    },
+    {
+      "H_over_reference": 71.90389218595408,
+      "mediator_fraction": 0.009067448675053054,
+      "curvaton_fraction": 0.3237690849218151,
+      "cumulative_comoving_curvaton_loss": 0.0008435691752744576,
+      "hidden_to_visible_temperature": 0.8916810555837152
+    },
+    {
+      "H_over_reference": 68.13788531432031,
+      "mediator_fraction": 0.008994240441652352,
+      "curvaton_fraction": 0.3301891880425443,
+      "cumulative_comoving_curvaton_loss": 0.0009232303658717507,
+      "hidden_to_visible_temperature": 0.8954810624372164
+    },
+    {
+      "H_over_reference": 64.57522628930352,
+      "mediator_fraction": 0.00892145748623273,
+      "curvaton_fraction": 0.33667076571440796,
+      "cumulative_comoving_curvaton_loss": 0.00100942548034403,
+      "hidden_to_visible_temperature": 0.8992395050178599
+    },
+    {
+      "H_over_reference": 61.20468135056709,
+      "mediator_fraction": 0.008849219563121237,
+      "curvaton_fraction": 0.34321167512722983,
+      "cumulative_comoving_curvaton_loss": 0.001102685479944254,
+      "hidden_to_visible_temperature": 0.9029576597472706
+    },
+    {
+      "H_over_reference": 58.015646297037186,
+      "mediator_fraction": 0.00877765076096083,
+      "curvaton_fraction": 0.3498096582700061,
+      "cumulative_comoving_curvaton_loss": 0.0012035836643747245,
+      "hidden_to_visible_temperature": 0.9066370729668404
+    },
+    {
+      "H_over_reference": 54.99811093212364,
+      "mediator_fraction": 0.008706879063206026,
+      "curvaton_fraction": 0.356462341245908,
+      "cumulative_comoving_curvaton_loss": 0.0013127390371642518,
+      "hidden_to_visible_temperature": 0.9102795851275041
+    },
+    {
+      "H_over_reference": 52.142625521590105,
+      "mediator_fraction": 0.008637035764331655,
+      "curvaton_fraction": 0.3631672337903278,
+      "cumulative_comoving_curvaton_loss": 0.0014308196629747095,
+      "hidden_to_visible_temperature": 0.9138873560539406
+    },
+    {
+      "H_over_reference": 49.440269154801655,
+      "mediator_fraction": 0.008568254831433688,
+      "curvaton_fraction": 0.36992172875879,
+      "cumulative_comoving_curvaton_loss": 0.0015585465006582812,
+      "hidden_to_visible_temperature": 0.9174628941873032
+    },
+    {
+      "H_over_reference": 46.882619897309944,
+      "mediator_fraction": 0.008500672132151714,
+      "curvaton_fraction": 0.3767231017559921,
+      "cumulative_comoving_curvaton_loss": 0.0016966973400472224,
+      "hidden_to_visible_temperature": 0.9210090865033065
+    },
+    {
+      "H_over_reference": 44.46172663470301,
+      "mediator_fraction": 0.008434424563185145,
+      "curvaton_fraction": 0.38356851082510407,
+      "cumulative_comoving_curvaton_loss": 0.001846111003838925,
+      "hidden_to_visible_temperature": 0.9245292298102605
+    },
+    {
+      "H_over_reference": 42.17008251239281,
+      "mediator_fraction": 0.00836964908926456,
+      "curvaton_fraction": 0.39045499613711127,
+      "cumulative_comoving_curvaton_loss": 0.0020076919124263665,
+      "hidden_to_visible_temperature": 0.9280270628095219
+    },
+    {
+      "H_over_reference": 40.0005998793364,
+      "mediator_fraction": 0.008306481677619989,
+      "curvaton_fraction": 0.3973794797478701,
+      "cumulative_comoving_curvaton_loss": 0.002182414860767052,
+      "hidden_to_visible_temperature": 0.9315068030528626
+    },
+    {
+      "H_over_reference": 37.94658665105865,
+      "mediator_fraction": 0.008245056153047313,
+      "curvaton_fraction": 0.4043387653690087,
+      "cumulative_comoving_curvaton_loss": 0.0023713300952993037,
+      "hidden_to_visible_temperature": 0.9349731848190451
+    },
+    {
+      "H_over_reference": 36.00172401195182,
+      "mediator_fraction": 0.008185502992376126,
+      "curvaton_fraction": 0.4113295380936444,
+      "cumulative_comoving_curvaton_loss": 0.002575568773068794,
+      "hidden_to_visible_temperature": 0.9384314940365106
+    },
+    {
+      "H_over_reference": 34.160045378591114,
+      "mediator_fraction": 0.008127948064214033,
+      "curvaton_fraction": 0.41834836423371446,
+      "cumulative_comoving_curvaton_loss": 0.0027963485059407426,
+      "hidden_to_visible_temperature": 0.9418876042106404
+    },
+    {
+      "H_over_reference": 32.415916556780324,
+      "mediator_fraction": 0.008072511372036089,
+      "curvaton_fraction": 0.4253916909238051,
+      "cumulative_comoving_curvaton_loss": 0.0030349795693633773,
+      "hidden_to_visible_temperature": 0.9453480190639914
+    },
+    {
+      "H_over_reference": 30.76401702034003,
+      "mediator_fraction": 0.008019305808292305,
+      "curvaton_fraction": 0.4324558457965234,
+      "cumulative_comoving_curvaton_loss": 0.0032928712098308464,
+      "hidden_to_visible_temperature": 0.9488199103749758
+    },
+    {
+      "H_over_reference": 29.19932224974559,
+      "mediator_fraction": 0.007968435976856267,
+      "curvaton_fraction": 0.43953703659182275,
+      "cumulative_comoving_curvaton_loss": 0.0035715382739510415,
+      "hidden_to_visible_temperature": 0.952311146647554
+    },
+    {
+      "H_over_reference": 27.71708707066934,
+      "mediator_fraction": 0.007919997132677761,
+      "curvaton_fraction": 0.44663135066499354,
+      "cumulative_comoving_curvaton_loss": 0.003872608188338138,
+      "hidden_to_visible_temperature": 0.9558303264104833
+    },
+    {
+      "H_over_reference": 26.31282993544774,
+      "mediator_fraction": 0.007874074297103389,
+      "curvaton_fraction": 0.45373475440361133,
+      "cumulative_comoving_curvaton_loss": 0.0041978282419318095,
+      "hidden_to_visible_temperature": 0.9593868117382136
+    },
+    {
+      "H_over_reference": 24.982318094271616,
+      "mediator_fraction": 0.00783074160968096,
+      "curvaton_fraction": 0.46084309250994915,
+      "cumulative_comoving_curvaton_loss": 0.004549073209459486,
+      "hidden_to_visible_temperature": 0.9629907462807299
+    },
+    {
+      "H_over_reference": 23.721553604350003,
+      "mediator_fraction": 0.007790061979163292,
+      "curvaton_fraction": 0.46795208729100823,
+      "cumulative_comoving_curvaton_loss": 0.004928353075940168,
+      "hidden_to_visible_temperature": 0.9666530621800276
+    },
+    {
+      "H_over_reference": 22.52676013373424,
+      "mediator_fraction": 0.007752087090235982,
+      "curvaton_fraction": 0.47505733743094464,
+      "cumulative_comoving_curvaton_loss": 0.005337821614052432,
+      "hidden_to_visible_temperature": 0.9703854908830722
+    },
+    {
+      "H_over_reference": 21.394370508639117,
+      "mediator_fraction": 0.007716857856112735,
+      "curvaton_fraction": 0.4821543169636528,
+      "cumulative_comoving_curvaton_loss": 0.005779784699246624,
+      "hidden_to_visible_temperature": 0.974200558446901
+    },
+    {
+      "H_over_reference": 20.32101496481415,
+      "mediator_fraction": 0.007684405355500113,
+      "curvaton_fraction": 0.4892383741804473,
+      "cumulative_comoving_curvaton_loss": 0.00625670876218815,
+      "hidden_to_visible_temperature": 0.9781115558190066
+    },
+    {
+      "H_over_reference": 19.303510065288314,
+      "mediator_fraction": 0.007654752292556134,
+      "curvaton_fraction": 0.49630473012144666,
+      "cumulative_comoving_curvaton_loss": 0.006771229848921069,
+      "hidden_to_visible_temperature": 0.9821324970206057
+    },
+    {
+      "H_over_reference": 18.338848243515123,
+      "mediator_fraction": 0.007627915014525056,
+      "curvaton_fraction": 0.5033484770966307,
+      "cumulative_comoving_curvaton_loss": 0.007326162613780316,
+      "hidden_to_visible_temperature": 0.9862780715772435
+    },
+    {
+      "H_over_reference": 17.424187941175454,
+      "mediator_fraction": 0.007603906136156934,
+      "curvaton_fraction": 0.510364576431734,
+      "cumulative_comoving_curvaton_loss": 0.007924510324358106,
+      "hidden_to_visible_temperature": 0.9905635649051517
+    },
+    {
+      "H_over_reference": 16.55684429719538,
+      "mediator_fraction": 0.007582737669804823,
+      "curvaton_fraction": 0.5173478571484252,
+      "cumulative_comoving_curvaton_loss": 0.00856947350686631,
+      "hidden_to_visible_temperature": 0.9950047538660518
+    },
+    {
+      "H_over_reference": 15.734280366823267,
+      "mediator_fraction": 0.007564424645738486,
+      "curvaton_fraction": 0.5242930138803349,
+      "cumulative_comoving_curvaton_loss": 0.009264459576264787,
+      "hidden_to_visible_temperature": 0.9996177865083483
+    },
+    {
+      "H_over_reference": 14.954098840395254,
+      "mediator_fraction": 0.007548989251525557,
+      "curvaton_fraction": 0.5311946038108125,
+      "cumulative_comoving_curvaton_loss": 0.010013093622138602,
+      "hidden_to_visible_temperature": 1.0044190397321833
+    },
+    {
+      "H_over_reference": 14.21403422312385,
+      "mediator_fraction": 0.0075364651323209094,
+      "curvaton_fraction": 0.5380470448399858,
+      "cumulative_comoving_curvaton_loss": 0.010819227427341987,
+      "hidden_to_visible_temperature": 1.0094249462803422
+    },
+    {
+      "H_over_reference": 13.511945459730693,
+      "mediator_fraction": 0.007526901839118648,
+      "curvaton_fraction": 0.5448446129866226,
+      "cumulative_comoving_curvaton_loss": 0.011686949379630244,
+      "hidden_to_visible_temperature": 1.0146518075591506
+    },
+    {
+      "H_over_reference": 12.84580898010873,
+      "mediator_fraction": 0.007520369426545771,
+      "curvaton_fraction": 0.551581438362526,
+      "cumulative_comoving_curvaton_loss": 0.012620595996413476,
+      "hidden_to_visible_temperature": 1.0201155826619301
+    },
+    {
+      "H_over_reference": 12.213712128747366,
+      "mediator_fraction": 0.00751696241582996,
+      "curvaton_fraction": 0.5582515031241978,
+      "cumulative_comoving_curvaton_loss": 0.01362476078197986,
+      "hidden_to_visible_temperature": 1.0258316553791649
+    },
+    {
+      "H_over_reference": 11.613846974091286,
+      "mediator_fraction": 0.007516803621354291,
+      "curvaton_fraction": 0.5648486367566362,
+      "cumulative_comoving_curvaton_loss": 0.014704306213316119,
+      "hidden_to_visible_temperature": 1.0318145918505928
+    },
+    {
+      "H_over_reference": 11.044504460904795,
+      "mediator_fraction": 0.007520046942900121,
+      "curvaton_fraction": 0.5713665126837012,
+      "cumulative_comoving_curvaton_loss": 0.015864373873053967,
+      "hidden_to_visible_temperature": 1.0380779057497496
+    },
+    {
+      "H_over_reference": 10.504068897046855,
+      "mediator_fraction": 0.007526879434253259,
+      "curvaton_fraction": 0.5777986431472396,
+      "cumulative_comoving_curvaton_loss": 0.017110396426911867,
+      "hidden_to_visible_temperature": 1.0446337932071112
+    },
+    {
+      "H_over_reference": 9.991012747386915,
+      "mediator_fraction": 0.007537521930139093,
+      "curvaton_fraction": 0.5841383746792737,
+      "cumulative_comoving_curvaton_loss": 0.018448108687438517,
+      "hidden_to_visible_temperature": 1.0514928644245687
+    },
+    {
+      "H_over_reference": 9.503891726168968,
+      "mediator_fraction": 0.007552228622638344,
+      "curvaton_fraction": 0.5903788813767685,
+      "cumulative_comoving_curvaton_loss": 0.019883560898867905,
+      "hidden_to_visible_temperature": 1.0586639065409746
+    },
+    {
+      "H_over_reference": 9.041340159318471,
+      "mediator_fraction": 0.00757128486303903,
+      "curvaton_fraction": 0.5965131596385476,
+      "cumulative_comoving_curvaton_loss": 0.021423130163793894,
+      "hidden_to_visible_temperature": 1.0661536704400572
+    },
+    {
+      "H_over_reference": 8.602066616595373,
+      "mediator_fraction": 0.007595003956519597,
+      "curvaton_fraction": 0.6025340191553166,
+      "cumulative_comoving_curvaton_loss": 0.0230735356097966,
+      "hidden_to_visible_temperature": 1.0739666154233554
+    },
+    {
+      "H_over_reference": 8.184849780954918,
+      "mediator_fraction": 0.00762372201208693,
+      "curvaton_fraction": 0.6084340759721686,
+      "cumulative_comoving_curvaton_loss": 0.024841851077126595,
+      "hidden_to_visible_temperature": 1.0821046948924595
+    },
+    {
+      "H_over_reference": 7.788534557335177,
+      "mediator_fraction": 0.007657791855157853,
+      "curvaton_fraction": 0.6142057420162986,
+      "cumulative_comoving_curvaton_loss": 0.026735521145435162,
+      "hidden_to_visible_temperature": 1.0905671892770101
+    },
+    {
+      "H_over_reference": 7.412028397482119,
+      "mediator_fraction": 0.0076975757622952,
+      "curvaton_fraction": 0.6198412144807611,
+      "cumulative_comoving_curvaton_loss": 0.028762376858437525,
+      "hidden_to_visible_temperature": 1.0993505420119887
+    },
+    {
+      "H_over_reference": 7.054297829215671,
+      "mediator_fraction": 0.007743437274939544,
+      "curvaton_fraction": 0.6253324648758076,
+      "cumulative_comoving_curvaton_loss": 0.03093065145585128,
+      "hidden_to_visible_temperature": 1.1084481947359763
+    },
+    {
+      "H_over_reference": 6.714365188463394,
+      "mediator_fraction": 0.007795732660973885,
+      "curvaton_fraction": 0.6306712234390779,
+      "cumulative_comoving_curvaton_loss": 0.03324900000462175,
+      "hidden_to_visible_temperature": 1.1178504517791115
+    },
+    {
+      "H_over_reference": 6.391305523816799,
+      "mediator_fraction": 0.007854801971303662,
+      "curvaton_fraction": 0.6358489668365737,
+      "cumulative_comoving_curvaton_loss": 0.03572651543574546,
+      "hidden_to_visible_temperature": 1.127544382968649
+    },
+    {
+      "H_over_reference": 6.084243686579886,
+      "mediator_fraction": 0.007920960440475239,
+      "curvaton_fraction": 0.640856899041781,
+      "cumulative_comoving_curvaton_loss": 0.038372750241522285,
+      "hidden_to_visible_temperature": 1.1375137030984213
+    },
+    {
+      "H_over_reference": 5.792351574079488,
+      "mediator_fraction": 0.007994490187034832,
+      "curvaton_fraction": 0.6456859352787369,
+      "cumulative_comoving_curvaton_loss": 0.041197734623440445,
+      "hidden_to_visible_temperature": 1.1477386935620266
+    },
+    {
+      "H_over_reference": 5.514845535945856,
+      "mediator_fraction": 0.008075632776426925,
+      "curvaton_fraction": 0.6503266800682731,
+      "cumulative_comoving_curvaton_loss": 0.044211999085771184,
+      "hidden_to_visible_temperature": 1.158196151768284
+    },
+    {
+      "H_over_reference": 5.25098391863094,
+      "mediator_fraction": 0.008164582839288854,
+      "curvaton_fraction": 0.6547694074695102,
+      "cumulative_comoving_curvaton_loss": 0.047426593948501024,
+      "hidden_to_visible_temperature": 1.1688593284816702
+    },
+    {
+      "H_over_reference": 5.000064755070812,
+      "mediator_fraction": 0.008261482518436107,
+      "curvaton_fraction": 0.6590040349176602,
+      "cumulative_comoving_curvaton_loss": 0.05085311345049393,
+      "hidden_to_visible_temperature": 1.1796978260075188
+    },
+    {
+      "H_over_reference": 4.761423575451343,
+      "mediator_fraction": 0.008366417198683545,
+      "curvaton_fraction": 0.6630201007275902,
+      "cumulative_comoving_curvaton_loss": 0.054503714957435105,
+      "hidden_to_visible_temperature": 1.1906776032995232
+    },
+    {
+      "H_over_reference": 4.5344313498222375,
+      "mediator_fraction": 0.008479412581903845,
+      "curvaton_fraction": 0.6668067331279933,
+      "cumulative_comoving_curvaton_loss": 0.058391144253912626,
+      "hidden_to_visible_temperature": 1.2017610007035902
+    },
+    {
+      "H_over_reference": 4.318492537097899,
+      "mediator_fraction": 0.008600433188400269,
+      "curvaton_fraction": 0.6703526245882425,
+      "cumulative_comoving_curvaton_loss": 0.06252875363222449,
+      "hidden_to_visible_temperature": 1.212906726937638
+    },
+    {
+      "H_over_reference": 4.1130432505007795,
+      "mediator_fraction": 0.008729381603372208,
+      "curvaton_fraction": 0.6736459980320946,
+      "cumulative_comoving_curvaton_loss": 0.06693052540884502,
+      "hidden_to_visible_temperature": 1.224069885752134
+    },
+    {
+      "H_over_reference": 3.917549521344139,
+      "mediator_fraction": 0.0088660989130546,
+      "curvaton_fraction": 0.6766745752793085,
+      "cumulative_comoving_curvaton_loss": 0.07161109044743397,
+      "hidden_to_visible_temperature": 1.2352020562023078
+    },
+    {
+      "H_over_reference": 3.7315056615461875,
+      "mediator_fraction": 0.009010366242346473,
+      "curvaton_fraction": 0.6794255438036888,
+      "cumulative_comoving_curvaton_loss": 0.07658574459737641,
+      "hidden_to_visible_temperature": 1.2462514330686711
+    },
+    {
+      "H_over_reference": 3.5544327183510775,
+      "mediator_fraction": 0.0091619069968058,
+      "curvaton_fraction": 0.6818855184374826,
+      "cumulative_comoving_curvaton_loss": 0.08187046752989441,
+      "hidden_to_visible_temperature": 1.2571629961269042
+    },
+    {
+      "H_over_reference": 3.3858770143081474,
+      "mediator_fraction": 0.009320390217337304,
+      "curvaton_fraction": 0.6840405074879878,
+      "cumulative_comoving_curvaton_loss": 0.08748193150952047,
+      "hidden_to_visible_temperature": 1.2678787631034292
+    },
+    {
+      "H_over_reference": 3.225408770704184,
+      "mediator_fraction": 0.009485434784949011,
+      "curvaton_fraction": 0.6858758745595663,
+      "cumulative_comoving_curvaton_loss": 0.0934375101549757,
+      "hidden_to_visible_temperature": 1.2783381457164118
+    },
+    {
+      "H_over_reference": 3.0726208053868413,
+      "mediator_fraction": 0.009656614303533963,
+      "curvaton_fraction": 0.6873762998406651,
+      "cumulative_comoving_curvaton_loss": 0.09975528385041425,
+      "hidden_to_visible_temperature": 1.2884783013727095
+    },
+    {
+      "H_over_reference": 2.927127307038978,
+      "mediator_fraction": 0.009833462060684542,
+      "curvaton_fraction": 0.6885257444721414,
+      "cumulative_comoving_curvaton_loss": 0.10645403318592983,
+      "hidden_to_visible_temperature": 1.2982345616406303
+    },
+    {
+      "H_over_reference": 2.788562676932484,
+      "mediator_fraction": 0.010015477012063989,
+      "curvaton_fraction": 0.6893074130948319,
+      "cumulative_comoving_curvaton_loss": 0.11355322897269872,
+      "hidden_to_visible_temperature": 1.307541082574789
+    },
+    {
+      "H_over_reference": 2.6565804309307626,
+      "mediator_fraction": 0.010202131283393416,
+      "curvaton_fraction": 0.6897037186064293,
+      "cumulative_comoving_curvaton_loss": 0.12107301540596267,
+      "hidden_to_visible_temperature": 1.3163315856153253
+    },
+    {
+      "H_over_reference": 2.530852174622504,
+      "mediator_fraction": 0.010392878212726572,
+      "curvaton_fraction": 0.6896962514278404,
+      "cumulative_comoving_curvaton_loss": 0.12903417249645538,
+      "hidden_to_visible_temperature": 1.324540078063575
+    },
+    {
+      "H_over_reference": 2.411066621526899,
+      "mediator_fraction": 0.01058716003910128,
+      "curvaton_fraction": 0.6892657500597749,
+      "cumulative_comoving_curvaton_loss": 0.13745807829500442,
+      "hidden_to_visible_temperature": 1.3321016930690746
+    },
+    {
+      "H_over_reference": 2.2969286783714105,
+      "mediator_fraction": 0.010784415974551662,
+      "curvaton_fraction": 0.6883920781982029,
+      "cumulative_comoving_curvaton_loss": 0.14636664622270773,
+      "hidden_to_visible_temperature": 1.3389535759702935
+    },
+    {
+      "H_over_reference": 2.1881585766304785,
+      "mediator_fraction": 0.010984091106783615,
+      "curvaton_fraction": 0.6870542075809782,
+      "cumulative_comoving_curvaton_loss": 0.15578224951233913,
+      "hidden_to_visible_temperature": 1.3450359654458437
+    },
+    {
+      "H_over_reference": 2.0844910530229144,
+      "mediator_fraction": 0.011185646433033169,
+      "curvaton_fraction": 0.6852302099874423,
+      "cumulative_comoving_curvaton_loss": 0.16572762468184055,
+      "hidden_to_visible_temperature": 1.3502932241589758
+    },
+    {
+      "H_over_reference": 1.9856745734724106,
+      "mediator_fraction": 0.01138856775142895,
+      "curvaton_fraction": 0.6828972601347019,
+      "cumulative_comoving_curvaton_loss": 0.17622575395247495,
+      "hidden_to_visible_temperature": 1.354674828605296
+    },
+    {
+      "H_over_reference": 1.8914706221637365,
+      "mediator_fraction": 0.01159237406361864,
+      "curvaton_fraction": 0.6800316473436172,
+      "cumulative_comoving_curvaton_loss": 0.18729970875001625,
+      "hidden_to_visible_temperature": 1.3581363451881374
+    },
+    {
+      "H_over_reference": 1.8016529819132512,
+      "mediator_fraction": 0.01179662540206093,
+      "curvaton_fraction": 0.6766088119482292,
+      "cumulative_comoving_curvaton_loss": 0.19897249400756783,
+      "hidden_to_visible_temperature": 1.3606403224994026
+    },
+    {
+      "H_over_reference": 1.7160071129344874,
+      "mediator_fraction": 0.012000928545622217,
+      "curvaton_fraction": 0.672603388767467,
+      "cumulative_comoving_curvaton_loss": 0.21126682481594583,
+      "hidden_to_visible_temperature": 1.3621570422035278
+    },
+    {
+      "H_over_reference": 1.6343295336400698,
+      "mediator_fraction": 0.012204943014189763,
+      "curvaton_fraction": 0.6679892787893137,
+      "cumulative_comoving_curvaton_loss": 0.22420488746365036,
+      "hidden_to_visible_temperature": 1.3626652211827353
+    },
+    {
+      "H_over_reference": 1.5564272503718435,
+      "mediator_fraction": 0.012408384981516108,
+      "curvaton_fraction": 0.6627397438004021,
+      "cumulative_comoving_curvaton_loss": 0.23780805167995941,
+      "hidden_to_visible_temperature": 1.3621524489033456
+    },
+    {
+      "H_over_reference": 1.48211719940335,
+      "mediator_fraction": 0.01261102914043153,
+      "curvaton_fraction": 0.6568275355097564,
+      "cumulative_comoving_curvaton_loss": 0.25209655422501226,
+      "hidden_to_visible_temperature": 1.3606154395979013
+    },
+    {
+      "H_over_reference": 1.4112257395481953,
+      "mediator_fraction": 0.012812707080042524,
+      "curvaton_fraction": 0.6502250538900629,
+      "cumulative_comoving_curvaton_loss": 0.26708912476905755,
+      "hidden_to_visible_temperature": 1.358059951004301
+    },
+    {
+      "H_over_reference": 1.3435881733734873,
+      "mediator_fraction": 0.013013302337790272,
+      "curvaton_fraction": 0.6429045439537127,
+      "cumulative_comoving_curvaton_loss": 0.2828025637267765,
+      "hidden_to_visible_temperature": 1.3545005632695823
+    },
+    {
+      "H_over_reference": 1.279048292148506,
+      "mediator_fraction": 0.013212747562948888,
+      "curvaton_fraction": 0.6348383389474872,
+      "cumulative_comoving_curvaton_loss": 0.2992512705900227,
+      "hidden_to_visible_temperature": 1.3499603963508915
+    },
+    {
+      "H_over_reference": 1.2174579470701667,
+      "mediator_fraction": 0.013411018302973355,
+      "curvaton_fraction": 0.6259991545113569,
+      "cumulative_comoving_curvaton_loss": 0.31644671896626153,
+      "hidden_to_visible_temperature": 1.3444704969554522
+    },
+    {
+      "H_over_reference": 1.1586766488934201,
+      "mediator_fraction": 0.013608123906777465,
+      "curvaton_fraction": 0.6163604407229958,
+      "cumulative_comoving_curvaton_loss": 0.33439687284293523,
+      "hidden_to_visible_temperature": 1.3380690436395812
+    },
+    {
+      "H_over_reference": 1.1025711616451728,
+      "mediator_fraction": 0.013804093574817575,
+      "curvaton_fraction": 0.6058967971167222,
+      "cumulative_comoving_curvaton_loss": 0.35310558436389256,
+      "hidden_to_visible_temperature": 1.330800314299523
+    },
+    {
+      "H_over_reference": 1.0490151694889704,
+      "mediator_fraction": 0.013998968331968765,
+      "curvaton_fraction": 0.5945844556368658,
+      "cumulative_comoving_curvaton_loss": 0.372571885834494,
+      "hidden_to_visible_temperature": 1.3227140369691204
+    },
+    {
+      "H_over_reference": 0.99788893976111,
+      "mediator_fraction": 0.014192793676788737,
+      "curvaton_fraction": 0.5824018507611206,
+      "cumulative_comoving_curvaton_loss": 0.39278925065931414,
+      "hidden_to_visible_temperature": 1.313864483088928
+    },
+    {
+      "H_over_reference": 0.9490789729528294,
+      "mediator_fraction": 0.014385608893892845,
+      "curvaton_fraction": 0.5693302691571814,
+      "cumulative_comoving_curvaton_loss": 0.4137448595167726,
+      "hidden_to_visible_temperature": 1.3043095324571043
+    },
+    {
+      "H_over_reference": 0.9024777270705024,
+      "mediator_fraction": 0.014577431570020631,
+      "curvaton_fraction": 0.5553545990191575,
+      "cumulative_comoving_curvaton_loss": 0.43541875954361775,
+      "hidden_to_visible_temperature": 1.2941095485943035
+    },
+    {
+      "H_over_reference": 0.8579833237671092,
+      "mediator_fraction": 0.014768246293958669,
+      "curvaton_fraction": 0.5404641752282513,
+      "cumulative_comoving_curvaton_loss": 0.4577830482055201,
+      "hidden_to_visible_temperature": 1.2833267647213915
+    },
+    {
+      "H_over_reference": 0.8154992651117102,
+      "mediator_fraction": 0.014958009561859675,
+      "curvaton_fraction": 0.5246537270053819,
+      "cumulative_comoving_curvaton_loss": 0.4808010615983163,
+      "hidden_to_visible_temperature": 1.27202505277456
+    },
+    {
+      "H_over_reference": 0.7749341987046952,
+      "mediator_fraction": 0.015146644659517152,
+      "curvaton_fraction": 0.5079244543947267,
+      "cumulative_comoving_curvaton_loss": 0.5044265145812109,
+      "hidden_to_visible_temperature": 1.2602693415796047
+    },
+    {
+      "H_over_reference": 0.7362016418468902,
+      "mediator_fraction": 0.015334027724068012,
+      "curvaton_fraction": 0.4902851712392376,
+      "cumulative_comoving_curvaton_loss": 0.5286027915956264,
+      "hidden_to_visible_temperature": 1.2481248304200483
+    },
+    {
+      "H_over_reference": 0.6992197813765985,
+      "mediator_fraction": 0.015519978463638692,
+      "curvaton_fraction": 0.4717535900984536,
+      "cumulative_comoving_curvaton_loss": 0.5532621898670803,
+      "hidden_to_visible_temperature": 1.2356567856683855
+    },
+    {
+      "H_over_reference": 0.6639112186480245,
+      "mediator_fraction": 0.01570427720973914,
+      "curvaton_fraction": 0.4523576358308824,
+      "cumulative_comoving_curvaton_loss": 0.5783254165276944,
+      "hidden_to_visible_temperature": 1.2229310071226245
+    },
+    {
+      "H_over_reference": 0.6302027669983368,
+      "mediator_fraction": 0.015886664265248537,
+      "curvaton_fraction": 0.4321368545702887,
+      "cumulative_comoving_curvaton_loss": 0.6037011593457198,
+      "hidden_to_visible_temperature": 1.2100136779234338
+    },
+    {
+      "H_over_reference": 0.5980252425989641,
+      "mediator_fraction": 0.01606682832468424,
+      "curvaton_fraction": 0.4111438217215911,
+      "cumulative_comoving_curvaton_loss": 0.6292859175656011,
+      "hidden_to_visible_temperature": 1.1969709685501049
+    },
+    {
+      "H_over_reference": 0.5673132622691938,
+      "mediator_fraction": 0.016244411166318678,
+      "curvaton_fraction": 0.389445508840129,
+      "cumulative_comoving_curvaton_loss": 0.6549641227171841,
+      "hidden_to_visible_temperature": 1.183869531547877
+    },
+    {
+      "H_over_reference": 0.5380050254362263,
+      "mediator_fraction": 0.01641903109026729,
+      "curvaton_fraction": 0.3671244956898021,
+      "cumulative_comoving_curvaton_loss": 0.6806086788425412,
+      "hidden_to_visible_temperature": 1.1707770816576057
+    },
+    {
+      "H_over_reference": 0.510042131617504,
+      "mediator_fraction": 0.016590277535274374,
+      "curvaton_fraction": 0.34428003746762165,
+      "cumulative_comoving_curvaton_loss": 0.7060818342569699,
+      "hidden_to_visible_temperature": 1.157762219005253
+    },
+    {
+      "H_over_reference": 0.48336937395554946,
+      "mediator_fraction": 0.0167576952320468,
+      "curvaton_fraction": 0.3210287436383877,
+      "cumulative_comoving_curvaton_loss": 0.7312366397721505,
+      "hidden_to_visible_temperature": 1.1448939017937318
+    },
+    {
+      "H_over_reference": 0.4579345356330417,
+      "mediator_fraction": 0.01692081349914721,
+      "curvaton_fraction": 0.29750478892681453,
+      "cumulative_comoving_curvaton_loss": 0.7559189638054175,
+      "hidden_to_visible_temperature": 1.1322423479815291
+    },
+    {
+      "H_over_reference": 0.43368818827722183,
+      "mediator_fraction": 0.01707916436805963,
+      "curvaton_fraction": 0.2738595328700272,
+      "cumulative_comoving_curvaton_loss": 0.779970083889142,
+      "hidden_to_visible_temperature": 1.1198790456915542
+    },
+    {
+      "H_over_reference": 0.4105834832108679,
+      "mediator_fraction": 0.017232270912733234,
+      "curvaton_fraction": 0.2502603490531572,
+      "cumulative_comoving_curvaton_loss": 0.8032299132010389,
+      "hidden_to_visible_temperature": 1.1078757471666894
+    },
+    {
+      "H_over_reference": 0.3885759382486233,
+      "mediator_fraction": 0.017379634183226956,
+      "curvaton_fraction": 0.22688849281539605,
+      "cumulative_comoving_curvaton_loss": 0.8255408467611521,
+      "hidden_to_visible_temperature": 1.0963034001714878
+    },
+    {
+      "H_over_reference": 0.36762322191799407,
+      "mediator_fraction": 0.01752077606891473,
+      "curvaton_fraction": 0.20393595248037255,
+      "cumulative_comoving_curvaton_loss": 0.8467520933983413,
+      "hidden_to_visible_temperature": 1.0852321954343664
+    },
+    {
+      "H_over_reference": 0.3476849334301935,
+      "mediator_fraction": 0.017655226287708253,
+      "curvaton_fraction": 0.1816011625522179,
+      "cumulative_comoving_curvaton_loss": 0.8667243994929194,
+      "hidden_to_visible_temperature": 1.0747295414602633
+    },
+    {
+      "H_over_reference": 0.3287223818286968,
+      "mediator_fraction": 0.017782497212158507,
+      "curvaton_fraction": 0.1600835962335824,
+      "cumulative_comoving_curvaton_loss": 0.8853349505492639,
+      "hidden_to_visible_temperature": 1.064857502731195
+    },
+    {
+      "H_over_reference": 0.3106983672245129,
+      "mediator_fraction": 0.017902142219026085,
+      "curvaton_fraction": 0.13957736867566523,
+      "cumulative_comoving_curvaton_loss": 0.9024821699403398,
+      "hidden_to_visible_temperature": 1.0556723812613718
+    },
+    {
+      "H_over_reference": 0.2935769674990636,
+      "mediator_fraction": 0.01801374201063511,
+      "curvaton_fraction": 0.12026410151154378,
+      "cumulative_comoving_curvaton_loss": 0.9180900895244457,
+      "hidden_to_visible_temperature": 1.047221644984067
+    },
+    {
+      "H_over_reference": 0.2773233394055071,
+      "mediator_fraction": 0.01811687482350507,
+      "curvaton_fraction": 0.10230539311300356,
+      "cumulative_comoving_curvaton_loss": 0.9321119630990595,
+      "hidden_to_visible_temperature": 1.0395405236952382
+    },
+    {
+      "H_over_reference": 0.26190353234120806,
+      "mediator_fraction": 0.018211162528140493,
+      "curvaton_fraction": 0.08583544607280183,
+      "cumulative_comoving_curvaton_loss": 0.944532746808447,
+      "hidden_to_visible_temperature": 1.0326509756329307
+    },
+    {
+      "H_over_reference": 0.2472843295434646,
+      "mediator_fraction": 0.018296317694092127,
+      "curvaton_fraction": 0.07095443897426025,
+      "cumulative_comoving_curvaton_loss": 0.955370148535791,
+      "hidden_to_visible_temperature": 1.0265607188189187
+    },
+    {
+      "H_over_reference": 0.23343311601867495,
+      "mediator_fraction": 0.01837213136222842,
+      "curvaton_fraction": 0.057723276955975705,
+      "cumulative_comoving_curvaton_loss": 0.9646740384792628,
+      "hidden_to_visible_temperature": 1.0212611370938198
+    },
+    {
+      "H_over_reference": 0.22031778084361178,
+      "mediator_fraction": 0.018438474696387597,
+      "curvaton_fraction": 0.0461603042462649,
+      "cumulative_comoving_curvaton_loss": 0.9725241435842884,
+      "hidden_to_visible_temperature": 1.0167266180208774
+    },
+    {
+      "H_over_reference": 0.2079066582807636,
+      "mediator_fraction": 0.01849537904767598,
+      "curvaton_fraction": 0.03624046501639378,
+      "cumulative_comoving_curvaton_loss": 0.9790260882720706,
+      "hidden_to_visible_temperature": 1.0129169591587164
+    },
+    {
+      "H_over_reference": 0.19616850407786438,
+      "mediator_fraction": 0.018543040525331865,
+      "curvaton_fraction": 0.027897162493510475,
+      "cumulative_comoving_curvaton_loss": 0.9843060281007386,
+      "hidden_to_visible_temperature": 1.0097787606644828
+    },
+    {
+      "H_over_reference": 0.18507251033238956,
+      "mediator_fraction": 0.018581802519701197,
+      "curvaton_fraction": 0.02102678638930067,
+      "cumulative_comoving_curvaton_loss": 0.9885042737843831,
+      "hidden_to_visible_temperature": 1.007247288069119
+    },
+    {
+      "H_over_reference": 0.1745883521087126,
+      "mediator_fraction": 0.01861217717740962,
+      "curvaton_fraction": 0.015495599716163684,
+      "cumulative_comoving_curvaton_loss": 0.9917684049349261,
+      "hidden_to_visible_temperature": 1.0052505717167528
+    },
+    {
+      "H_over_reference": 0.16468626055834112,
+      "mediator_fraction": 0.018634829473173343,
+      "curvaton_fraction": 0.011148379276971562,
+      "cumulative_comoving_curvaton_loss": 0.9942464359887779,
+      "hidden_to_visible_temperature": 1.003713069322997
+    },
+    {
+      "H_over_reference": 0.15533711370455147,
+      "mediator_fraction": 0.018650539962640326,
+      "curvaton_fraction": 0.007818007720963431,
+      "cumulative_comoving_curvaton_loss": 0.9960805743136641,
+      "hidden_to_visible_temperature": 1.0025591750510932
+    },
+    {
+      "H_over_reference": 0.1465125364493263,
+      "mediator_fraction": 0.018660156361223302,
+      "curvaton_fraction": 0.00533507780201977,
+      "cumulative_comoving_curvaton_loss": 0.9974020450990267,
+      "hidden_to_visible_temperature": 1.0017164008403476
+    },
+    {
+      "H_over_reference": 0.13818500125661473,
+      "mediator_fraction": 0.018664557030202054,
+      "curvaton_fraction": 0.003536627572355171,
+      "cumulative_comoving_curvaton_loss": 0.998327300918783,
+      "hidden_to_visible_temperature": 1.0011184745104962
+    },
+    {
+      "H_over_reference": 0.13032792049383865,
+      "mediator_fraction": 0.018664597504733406,
+      "curvaton_fraction": 0.002273252372209067,
+      "cumulative_comoving_curvaton_loss": 0.9989557736202246,
+      "hidden_to_visible_temperature": 1.0007071589981746
+    },
+    {
+      "H_over_reference": 0.12291572465476792,
+      "mediator_fraction": 0.01866106617572843,
+      "curvaton_fraction": 0.0014141045824903695,
+      "cumulative_comoving_curvaton_loss": 0.9993691386846933,
+      "hidden_to_visible_temperature": 1.0004333023830505
+    },
+    {
+      "H_over_reference": 0.11592392139077654,
+      "mediator_fraction": 0.018654654427677424,
+      "curvaton_fraction": 0.0008495994322020582,
+      "cumulative_comoving_curvaton_loss": 0.9996319022046772,
+      "hidden_to_visible_temperature": 1.000257169539206
+    },
+    {
+      "H_over_reference": 0.10932913413562291,
+      "mediator_fraction": 0.018645936606076937,
+      "curvaton_fraction": 0.0004919531275112593,
+      "cumulative_comoving_curvaton_loss": 0.9997930031111172,
+      "hidden_to_visible_temperature": 1.0001479621295462
+    },
+    {
+      "H_over_reference": 0.10310911947772906,
+      "mediator_fraction": 0.018635363210491022,
+      "curvaton_fraction": 0.00027393022697979924,
+      "cumulative_comoving_curvaton_loss": 0.9998880645142075,
+      "hidden_to_visible_temperature": 1.0000828144770015
+    },
+    {
+      "H_over_reference": 0.09724276555625457,
+      "mediator_fraction": 0.018623265917079333,
+      "curvaton_fraction": 0.00014633276501705667,
+      "cumulative_comoving_curvaton_loss": 0.9999419295413094,
+      "hidden_to_visible_temperature": 1.0000454914715433
+    },
+    {
+      "H_over_reference": 0.09171007407869668,
+      "mediator_fraction": 0.018609871211785225,
+      "curvaton_fraction": 0.00007480880950928703,
+      "cumulative_comoving_curvaton_loss": 0.9999711695576253,
+      "hidden_to_visible_temperature": 1.0000249925231561
+    },
+    {
+      "H_over_reference": 0.08649212991815315,
+      "mediator_fraction": 0.018595318237584105,
+      "curvaton_fraction": 0.000036503927861193205,
+      "cumulative_comoving_curvaton_loss": 0.999986337736555,
+      "hidden_to_visible_temperature": 1.000014210288642
+    },
+    {
+      "H_over_reference": 0.0815710615148271,
+      "mediator_fraction": 0.018579678069844202,
+      "curvaton_fraction": 0.00001695534335696888,
+      "cumulative_comoving_curvaton_loss": 0.9999938372565246,
+      "hidden_to_visible_temperature": 1.0000087743344523
+    },
+    {
+      "H_over_reference": 0.07692999528952202,
+      "mediator_fraction": 0.018562971849360104,
+      "curvaton_fraction": 0.000007474675636473185,
+      "cumulative_comoving_curvaton_loss": 0.9999973615769268,
+      "hidden_to_visible_temperature": 1.000006136222455
+    },
+    {
+      "H_over_reference": 0.07255300804670473,
+      "mediator_fraction": 0.018545185648534926,
+      "curvaton_fraction": 0.000003117925767598162,
+      "cumulative_comoving_curvaton_loss": 0.9999989311846307,
+      "hidden_to_visible_temperature": 1.0000048859238473
+    },
+    {
+      "H_over_reference": 0.06842507722595492,
+      "mediator_fraction": 0.018526282017935998,
+      "curvaton_fraction": 0.0000012266513412377512,
+      "cumulative_comoving_curvaton_loss": 0.9999995916399923,
+      "hidden_to_visible_temperature": 1.0000042879270554
+    },
+    {
+      "H_over_reference": 0.06453203263291407,
+      "mediator_fraction": 0.01850620790930183,
+      "curvaton_fraction": 4.53600413677068E-7,
+      "cumulative_comoving_curvaton_loss": 0.999999853350359,
+      "hidden_to_visible_temperature": 1.000003979423735
+    },
+    {
+      "H_over_reference": 0.06086050926081118,
+      "mediator_fraction": 0.018484899856428504,
+      "curvaton_fraction": 1.570917176434322E-7,
+      "cumulative_comoving_curvaton_loss": 0.9999999506773134,
+      "hidden_to_visible_temperature": 1.0000037926623861
+    },
+    {
+      "H_over_reference": 0.05739790209081212,
+      "mediator_fraction": 0.018462286985171668,
+      "curvaton_fraction": 5.0757637275845845E-8,
+      "cumulative_comoving_curvaton_loss": 0.9999999845232023,
+      "hidden_to_visible_temperature": 1.000003655104012
+    },
+    {
+      "H_over_reference": 0.054132323156536856,
+      "mediator_fraction": 0.01843829259897174,
+      "curvaton_fraction": 1.5239208220010642E-8,
+      "cumulative_comoving_curvaton_loss": 0.9999999954873796,
+      "hidden_to_visible_temperature": 1.0000035371732114
+    },
+    {
+      "H_over_reference": 0.051052560878758174,
+      "mediator_fraction": 0.018412834923422373,
+      "curvaton_fraction": 4.233296813599543E-9,
+      "cumulative_comoving_curvaton_loss": 0.9999999987826029,
+      "hidden_to_visible_temperature": 1.000003427705856
+    },
+    {
+      "H_over_reference": 0.048148041621170735,
+      "mediator_fraction": 0.01838582735315141,
+      "curvaton_fraction": 1.0831383554019226E-9,
+      "cumulative_comoving_curvaton_loss": 0.9999999996975002,
+      "hidden_to_visible_temperature": 1.000003322799832
+    },
+    {
+      "H_over_reference": 0.0454087934065664,
+      "mediator_fraction": 0.018357178436628614,
+      "curvaton_fraction": 2.54036247962888E-10,
+      "cumulative_comoving_curvaton_loss": 0.9999999999310991,
+      "hidden_to_visible_temperature": 1.00000322115019
+    },
+    {
+      "H_over_reference": 0.04282541168764165,
+      "mediator_fraction": 0.01832679176675901,
+      "curvaton_fraction": 5.433851160933434E-11,
+      "cumulative_comoving_curvaton_loss": 0.9999999999856871,
+      "hidden_to_visible_temperature": 1.000003122283745
+    },
+    {
+      "H_over_reference": 0.04038902706075273,
+      "mediator_fraction": 0.018294565821278773,
+      "curvaton_fraction": 1.0543432429500664E-11,
+      "cumulative_comoving_curvaton_loss": 0.9999999999973029,
+      "hidden_to_visible_temperature": 1.0000030260445036
+    },
+    {
+      "H_over_reference": 0.03809127481522147,
+      "mediator_fraction": 0.018260393781185155,
+      "curvaton_fraction": 1.845186760678528E-12,
+      "cumulative_comoving_curvaton_loss": 0.9999999999995416,
+      "hidden_to_visible_temperature": 1.0000029323973105
+    },
+    {
+      "H_over_reference": 0.0359242662151441,
+      "mediator_fraction": 0.018224163330697783,
+      "curvaton_fraction": 2.895044737365915E-13,
+      "cumulative_comoving_curvaton_loss": 0.9999999999999302,
+      "hidden_to_visible_temperature": 1.0000028412243742
+    },
+    {
+      "H_over_reference": 0.03388056141542802,
+      "mediator_fraction": 0.018185756489445114,
+      "curvaton_fraction": 4.04613242488293E-14,
+      "cumulative_comoving_curvaton_loss": 0.9999999999999906,
+      "hidden_to_visible_temperature": 1.0000027524643105
+    },
+    {
+      "H_over_reference": 0.03195314391866454,
+      "mediator_fraction": 0.018145049443589256,
+      "curvaton_fraction": 5.003098562916121E-15,
+      "cumulative_comoving_curvaton_loss": 0.9999999999999989,
+      "hidden_to_visible_temperature": 1.0000026660887322
+    },
+    {
+      "H_over_reference": 0.03013539648563416,
+      "mediator_fraction": 0.018101912365879998,
+      "curvaton_fraction": 5.433965446149847E-16,
+      "cumulative_comoving_curvaton_loss": 0.9999999999999999,
+      "hidden_to_visible_temperature": 1.0000025820340133
+    },
+    {
+      "H_over_reference": 0.028421078416673812,
+      "mediator_fraction": 0.018056209271063127,
+      "curvaton_fraction": 5.1445454092807286E-17,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000025002208879
+    },
+    {
+      "H_over_reference": 0.026804304125781855,
+      "mediator_fraction": 0.018007797883949392,
+      "curvaton_fraction": 4.211138656330507E-18,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.000002420602318
+    },
+    {
+      "H_over_reference": 0.025279522933757712,
+      "mediator_fraction": 0.017956529520732633,
+      "curvaton_fraction": 2.954807987038133E-19,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000023431587235
+    },
+    {
+      "H_over_reference": 0.023841500011390338,
+      "mediator_fraction": 0.017902248984062858,
+      "curvaton_fraction": 1.7610111008333805E-20,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000022677971403
+    },
+    {
+      "H_over_reference": 0.02248529840713046,
+      "mediator_fraction": 0.017844794506359143,
+      "curvaton_fraction": 8.828364392359423E-22,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000021944680675
+    },
+    {
+      "H_over_reference": 0.021206262097121623,
+      "mediator_fraction": 0.01778399771116055,
+      "curvaton_fraction": 3.684754371969399E-23,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000021231487497
+    },
+    {
+      "H_over_reference": 0.02000000000000005,
+      "mediator_fraction": 0.01771968360013511,
+      "curvaton_fraction": 1.2664805260161689E-24,
+      "cumulative_comoving_curvaton_loss": 1.0,
+      "hidden_to_visible_temperature": 1.0000020537758945
+    }
+  ]
+}

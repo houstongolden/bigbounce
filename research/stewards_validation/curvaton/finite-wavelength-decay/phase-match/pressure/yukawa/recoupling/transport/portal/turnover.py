@@ -43,15 +43,25 @@ CASES = (
 class VisibleEOS:
     """Equilibrium SM radiation plus a Bose gas at zero chemical potential."""
 
-    def __init__(self, degrees, series, grid):
-        log_t = np.linspace(log(FINAL_T/5), log(4e9), grid)
+    def __init__(self, degrees, series, grid, *, maximum_temperature=4e9, masses=None):
+        log_t = np.linspace(log(FINAL_T/5), log(maximum_temperature), grid)
         temp = np.exp(log_t)
-        mass_ratio = MASS_X / temp
         terms = np.arange(1, series+1)[:, None]
-        argument = terms * mass_ratio
-        prefactor = degrees * mass_ratio**2 / (2*pi*pi)
-        p_x = prefactor * np.sum(kv(2, argument)/terms**2, axis=0)
-        r_x = 3*p_x + prefactor * mass_ratio * np.sum(kv(1, argument)/terms, axis=0)
+        if masses is None:
+            populations = [(MASS_X, degrees)]
+        else:
+            if len(masses) != degrees:
+                raise ValueError("Expected one mass per real bosonic degree")
+            populations = [(mass, 1) for mass in masses]
+        p_x, r_x = np.zeros_like(temp), np.zeros_like(temp)
+        for mass, count in populations:
+            mass_ratio = mass / temp
+            argument = terms * mass_ratio
+            prefactor = count * mass_ratio**2 / (2*pi*pi)
+            partial_pressure = prefactor * np.sum(kv(2, argument)/terms**2, axis=0)
+            p_x += partial_pressure
+            r_x += (3*partial_pressure +
+                    prefactor * mass_ratio * np.sum(kv(1, argument)/terms, axis=0))
         pressure = temp**4 * (RADIATION*G_VISIBLE/3 + p_x)
         density = temp**4 * (RADIATION*G_VISIBLE + r_x)
         ln_s = np.log((density + pressure) / temp)

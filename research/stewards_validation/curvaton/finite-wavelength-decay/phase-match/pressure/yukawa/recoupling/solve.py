@@ -28,7 +28,7 @@ def portal_kernel(ratio, turnover):
 def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
            offset=0., trajectory=False, fermion_degrees=G_FERMION,
            transport_points=0, visible_degrees=G_VISIBLE, portal_turnover=0.,
-           portal_current=None):
+           portal_current=None, handoff_over_reference=None):
     r0 = R*(fermion_degrees*.1**4)/(visible_degrees+fermion_degrees*.1**4)
     s0,v0 = np.asarray(phase["initial"]) + offset*np.asarray(phase["entropy_direction"])
     vacuum_width = y*y/(8*np.pi)
@@ -96,10 +96,13 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
         event.terminal = terminal
         return event
 
+    events = [crossing(D,False),crossing(TARGET,True)]
+    if handoff_over_reference is not None:
+        events.append(crossing(handoff_over_reference*D,False))
     second = solve_ivp(late,(n0,END_N),[*np.log([cold,visible,fermion]),match_h*match_h],
                        rtol=tol,atol=tol*1e-10,method="Radau" if portal_current is not None else "DOP853",
                        max_step=.045,dense_output=True,
-                       events=[crossing(D,False),crossing(TARGET,True)])
+                       events=events)
     assert second.success and all(len(row)==1 for row in second.t_events)
     # With no independent H integration, the integrated H still tests conservation.
     measured = first.y[:,first.t <= center]
@@ -132,6 +135,10 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
                 early_raychaudhuri_relative_error=float(early_error),
                 late_raychaudhuri_relative_error=float(late_error),
                 reference_decay=snapshot(0),final=snapshot(1))
+    if handoff_over_reference is not None:
+        result["handoff"] = snapshot(2)
+        loss = 1 - np.exp(second.y_events[2][0][0] + 3*(result["handoff"]["N"]-n0))/cold
+        result["handoff"]["comoving_condensate_loss_since_averaging"] = float(loss)
     if trajectory:
         grid = np.linspace(0.,result["final"]["N"],241)
         early_grid = grid[grid<n0]
