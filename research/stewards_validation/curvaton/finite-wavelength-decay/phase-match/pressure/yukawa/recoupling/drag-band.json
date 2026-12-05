@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "q": 0.0003,
+      "envelope": 0.2038705710495088,
+      "visible_envelope": 0.20387925730888545,
+      "relative_density_amplitude": 0.0009979860733323334,
+      "relative_velocity_amplitude": 0.00010010521750957528,
+      "max_constraint": 3.301670162852667e-09,
+      "terminal_n": 12.50558363933114
+    },
+    {
+      "q": 0.009486832980505141,
+      "envelope": 0.006584668687110951,
+      "visible_envelope": 0.006584941870429007,
+      "relative_density_amplitude": 2.8451385733696618e-05,
+      "relative_velocity_amplitude": 4.5701865801050904e-06,
+      "max_constraint": 2.627108593653207e-09,
+      "terminal_n": 12.50558363926921
+    },
+    {
+      "q": 0.03,
+      "envelope": 0.001502139495834015,
+      "visible_envelope": 0.0015022018979634108,
+      "relative_density_amplitude": 7.338126686205461e-06,
+      "relative_velocity_amplitude": 6.034573291290981e-07,
+      "max_constraint": 1.3343297500044298e-09,
+      "terminal_n": 12.505583639272874
+    }
+  ],
+  "acoustic_per_large_scale_zeta": [
+    0.007396784122068574,
+    0.0002389034010312189,
+    5.450027198490994e-05
+  ],
+  "ratios_to_donor_frame": [
+    0.9509553562533162,
+    0.950887589137865,
+    0.9509019738127341
+  ],
+  "chord_deviation_dex": 0.10866259422551838
+}

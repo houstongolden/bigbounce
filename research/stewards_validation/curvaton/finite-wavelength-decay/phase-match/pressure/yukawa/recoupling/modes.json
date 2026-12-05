@@ -1,0 +1,72 @@
+{
+  "large_scale_zeta": 27.562055034329518,
+  "separate_universe_zeta": 27.56205209086815,
+  "large_scale_constraint": 3.3048666130771627e-09,
+  "rows": [
+    {
+      "q": 0.0003,
+      "envelope": 0.21438500736011584,
+      "visible_envelope": 0.2147238994029695,
+      "relative_density_amplitude": 0.0387632969755101,
+      "relative_velocity_amplitude": 0.004013801181063847,
+      "max_constraint": 3.2978302257798543e-09,
+      "terminal_n": 12.505583639333327
+    },
+    {
+      "q": 0.009486832980505141,
+      "envelope": 0.006924760363189753,
+      "visible_envelope": 0.006935713537723532,
+      "relative_density_amplitude": 0.001141269307242182,
+      "relative_velocity_amplitude": 0.00018303637382915744,
+      "max_constraint": 2.6133185845363417e-09,
+      "terminal_n": 12.505583639273071
+    },
+    {
+      "q": 0.03,
+      "envelope": 0.001579699629616963,
+      "visible_envelope": 0.001582198214159255,
+      "relative_density_amplitude": 0.00029381874511287987,
+      "relative_velocity_amplitude": 2.4162641826307183e-05,
+      "max_constraint": 1.265521632865809e-09,
+      "terminal_n": 12.505583639273567
+    }
+  ],
+  "normalized": [
+    0.007778266427996451,
+    0.0002512425272558493,
+    5.731429052185662e-05
+  ],
+  "ratios_to_constant": [
+    0.9687541467597854,
+    0.9686895239330797,
+    0.9686912059321471
+  ],
+  "chord_deviation_dex": 0.10867525903710318,
+  "refinement": {
+    "q": 0.009486832980505141,
+    "envelope": 0.006925185141768886,
+    "visible_envelope": 0.006936138990339208,
+    "relative_density_amplitude": 0.0011381435106051136,
+    "relative_velocity_amplitude": 0.00018428718846753215,
+    "max_constraint": 1.3529550416483219e-09,
+    "terminal_n": 12.50558398262831
+  },
+  "late_readout": {
+    "q": 0.009486832980505141,
+    "envelope": 0.0069247886747073745,
+    "visible_envelope": 0.006925477836562093,
+    "relative_density_amplitude": 8.090891753510241e-05,
+    "relative_velocity_amplitude": 7.848052198307796e-06,
+    "max_constraint": 2.6133185845363417e-09,
+    "terminal_n": 12.852157229553187
+  },
+  "extra_drag": {
+    "q": 0.009486832980505141,
+    "envelope": 0.006584668687110951,
+    "visible_envelope": 0.006584941870429007,
+    "relative_density_amplitude": 2.8451385733696618e-05,
+    "relative_velocity_amplitude": 4.5701865801050904e-06,
+    "max_constraint": 2.627108593653207e-09,
+    "terminal_n": 12.50558363926921
+  }
+}
