@@ -13,3 +13,5 @@ Each trial refits both regional biases and amplitudes with the canonical nine-st
 [Prespecified experiment](protocol.md) · [All trial outputs and window hashes](results.json) · [Public development mock inputs](../mock1.manifest.json)
 
 Run `experiment.py` with the existing fit-dev CAMB environment, one OpenMP thread and one BLAS thread. Only the released mock1 bandpowers and windows and deterministic synthetic draws are read.
+
+**Testing the positive tail.** At training size 384, we selected the lowest, sixth-lowest, lower-middle, sixth-highest and highest fitted contrasts. Three independently seeded differential-evolution searches over the full four-parameter box, followed by local refinement using a separate coefficient implementation, recovered all five canonical minima to within $2\times10^{-11}$ in the objective and 0.000072 in the contrast. This includes the extreme values −21.24 and +107.54. The check supports the positive tail on these trials; a finite stochastic search does not certify globality for every trial. [Alternative optimizer](optimizer_check.py) · [Search results](optimizer-check.json)
