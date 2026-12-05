@@ -265,6 +265,7 @@ export default async function ResearchPage() {
                     <li><a href="https://github.com/houstongolden/bigbounce/blob/3c5b59079a714d2217099b369500ee13441f108e/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/README.md">Covariance projection and assumptions</a></li>
                   </ul>
                   </details>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/0c78c7d4cce8445f4297356eb9cb1c7149e9283f/research/stewards_validation/desi/manifest-estimator/synthetic-fixture/receipt.json">Two-cap weighting check</a>{" · "}On one development mock, the fitted high-minus-low contrast was +10.28486 with identity weighting, −5.11459 with a joint synthetic covariance, and −10.86029 after dropping its cross-latitude blocks. These changes measure sensitivity to weighting in the mock.</p>
                 </figcaption>
               </figure>
             )}
@@ -300,6 +301,10 @@ export default async function ResearchPage() {
                   </table>
                   <p>The printed simplification changes the frequency pair when the field axes rotate. Retaining the mixed term from Eq. 63 restores rotation covariance. This classical algebra check is open for specialist review. The quantum bounce and its initial state remain separate questions.</p>
                   <p><a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/README.md">Read the field-rotation derivation</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/e66cb33256acb573c0c2c38a72254553c220dd62/research/stewards_validation/curvaton/fpv-field-rotation/check.py">Check the algebra</a></p>
+                  <h5>Does a 45° rotation change the total variance of two modes?</h5>
+                  <img src="/images/fpv-ensemble-variance.svg" width={520} height={270} alt="With the printed −9 coefficient the variance increases 134.17%, 29.42% and 0.000605% at K=0.1, 1 and 3. The −18 control agrees across bases." style={{width:"100%",height:"auto"}} />
+                  <p>Both independent modes start in the same canonically normalized isotropic Gaussian state in either basis. For two identical free fields, rotating the axes changes their summed variance by +134.17%, +29.42% and +0.000605% at K = 0.1, 1 and 3 (K = k tB/aB). With coefficient −18, the physical covariance agrees to 3.74 × 10⁻¹⁶. Independent cosmic-time and reduced integrations agree within 1.14 × 10⁻¹⁰. This finite-time preparation does not select a cosmological vacuum or predict the curvature spectrum of the interacting model.</p>
+                  <p><a href="https://github.com/houstongolden/bigbounce/blob/07ccf7542aaafa66ae12d32b20130f6865f5a04a/research/stewards_validation/curvaton/fpv-field-rotation/ensemble/README.md">Ensemble result and checks</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/07ccf7542aaafa66ae12d32b20130f6865f5a04a/research/stewards_validation/curvaton/fpv-field-rotation/ensemble/results.json">Unrounded variances</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/blob/07ccf7542aaafa66ae12d32b20130f6865f5a04a/research/stewards_validation/curvaton/fpv-field-rotation/ensemble/ensemble.py">Full and reduced evolution code</a></p>
                   <h5>How does the nearby homogeneous background respond?</h5>
                   <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
                     <caption>Final transverse field at 1,000 Planck times after the fiducial FPV bounce. The input scale, total bounce density and rolling branch are fixed.</caption>
