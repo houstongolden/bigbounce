@@ -1,0 +1,2427 @@
+{
+  "windows": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "summary": {
+    "0.25": {
+      "with_competitor": 4,
+      "with_opposite_sign": 0
+    },
+    "1": {
+      "with_competitor": 27,
+      "with_opposite_sign": 11
+    },
+    "4": {
+      "with_competitor": 115,
+      "with_opposite_sign": 76
+    }
+  },
+  "rows": [
+    {
+      "stream": 0,
+      "winner": -11.520788163527158,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 53.58255753956034,
+          "delta_chi2": 3.1975889856625628,
+          "min_curvature": 16.8461680527917
+        }
+      ]
+    },
+    {
+      "stream": 1,
+      "winner": -2.2009334994541945,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 80.9645317432762,
+          "delta_chi2": 6.476462495894353,
+          "min_curvature": 14.337255217436262
+        }
+      ]
+    },
+    {
+      "stream": 2,
+      "winner": -12.146711625724151,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 72.49056589983887,
+          "delta_chi2": 1.571072614883363,
+          "min_curvature": 15.544905626326434
+        }
+      ]
+    },
+    {
+      "stream": 3,
+      "winner": 3.175980168270243,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 93.88868098877748,
+          "delta_chi2": 4.032886889172829,
+          "min_curvature": 11.40779931451191
+        }
+      ]
+    },
+    {
+      "stream": 4,
+      "winner": -5.684167495851916,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 61.522224331957645,
+          "delta_chi2": 5.472916315260619,
+          "min_curvature": 14.675350274178768
+        }
+      ]
+    },
+    {
+      "stream": 5,
+      "winner": -6.150388977260725,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": -73.45811206690603,
+          "delta_chi2": 5.521352808595694,
+          "min_curvature": 12.1246980920412
+        },
+        {
+          "contrast": 79.07119887650647,
+          "delta_chi2": 5.792249671670689,
+          "min_curvature": 14.91959536191135
+        },
+        {
+          "contrast": 6.21992810449451,
+          "delta_chi2": 10.077073475522127,
+          "min_curvature": 10.25090245309469
+        }
+      ]
+    },
+    {
+      "stream": 6,
+      "winner": -5.928442756713132,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 7,
+      "winner": 6.417600161880067,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 64.98702873550299,
+          "delta_chi2": 1.1235257291266123,
+          "min_curvature": 17.775705593608425
+        }
+      ]
+    },
+    {
+      "stream": 8,
+      "winner": 0.4974768183807896,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 9,
+      "winner": -9.973619701410364,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 88.28291372642761,
+          "delta_chi2": 5.576782093424043,
+          "min_curvature": 12.856858320038869
+        },
+        {
+          "contrast": 28.566475893109576,
+          "delta_chi2": 7.941908400402781,
+          "min_curvature": 3.0993565222297232
+        }
+      ]
+    },
+    {
+      "stream": 10,
+      "winner": 2.160915032165512,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 59.61355304934358,
+          "delta_chi2": 0.27924129821724364,
+          "min_curvature": 14.716193127005663
+        }
+      ]
+    },
+    {
+      "stream": 11,
+      "winner": -11.184898406200876,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 33.94835559938492,
+          "delta_chi2": 2.2456576196425146,
+          "min_curvature": 12.950078173935076
+        }
+      ]
+    },
+    {
+      "stream": 12,
+      "winner": 7.287865437672558,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 13,
+      "winner": 4.372545200837003,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": -80.65157109341587,
+          "delta_chi2": 3.952177863913434,
+          "min_curvature": 6.997415954546886
+        },
+        {
+          "contrast": 84.0897838971404,
+          "delta_chi2": 4.906531523345464,
+          "min_curvature": 13.060033614749377
+        },
+        {
+          "contrast": -4.568757413077851,
+          "delta_chi2": 7.222127220197933,
+          "min_curvature": 6.3505998487621955
+        }
+      ]
+    },
+    {
+      "stream": 14,
+      "winner": 1.270692618533218,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 48.04926338616695,
+          "delta_chi2": 6.04526563508783,
+          "min_curvature": 5.609922822648863
+        }
+      ]
+    },
+    {
+      "stream": 15,
+      "winner": 12.331788646365148,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 60.166772334125305,
+          "delta_chi2": 0.4252761921952555,
+          "min_curvature": 15.924995261536802
+        }
+      ]
+    },
+    {
+      "stream": 16,
+      "winner": 1.3078780952436304,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 79.84495633334411,
+          "delta_chi2": 1.61529477260396,
+          "min_curvature": 9.770807305343858
+        }
+      ]
+    },
+    {
+      "stream": 17,
+      "winner": 1.8558016178628947,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 82.54902938580486,
+          "delta_chi2": 2.87365183412723,
+          "min_curvature": 12.789400820781646
+        }
+      ]
+    },
+    {
+      "stream": 18,
+      "winner": -5.889242686510244,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 77.09682359066367,
+          "delta_chi2": 2.5774399775326913,
+          "min_curvature": 9.948079057829297
+        }
+      ]
+    },
+    {
+      "stream": 19,
+      "winner": 3.2994305927279797,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 76.22501156250927,
+          "delta_chi2": 4.091288343396613,
+          "min_curvature": 11.25494214895612
+        }
+      ]
+    },
+    {
+      "stream": 20,
+      "winner": -9.346711815106055,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 87.22724491190881,
+          "delta_chi2": 5.0455609144830476,
+          "min_curvature": 11.373052182593563
+        }
+      ]
+    },
+    {
+      "stream": 21,
+      "winner": -3.3194477593767786,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 78.53683966053518,
+          "delta_chi2": 5.1138367301797985,
+          "min_curvature": 13.276254720654007
+        },
+        {
+          "contrast": 9.504935590596503,
+          "delta_chi2": 6.304993535955333,
+          "min_curvature": 5.991319058534668
+        }
+      ]
+    },
+    {
+      "stream": 22,
+      "winner": -8.782377057542213,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 43.56194827678937,
+          "delta_chi2": 4.5032080091992555,
+          "min_curvature": 17.629441149862462
+        }
+      ]
+    },
+    {
+      "stream": 23,
+      "winner": -16.06329378477241,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 38.573478157552074,
+          "delta_chi2": 1.2387506661709438,
+          "min_curvature": 9.36510925762302
+        }
+      ]
+    },
+    {
+      "stream": 24,
+      "winner": -13.189145942140946,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 72.30701107078117,
+          "delta_chi2": 4.385764690195913,
+          "min_curvature": 11.792413540061492
+        }
+      ]
+    },
+    {
+      "stream": 25,
+      "winner": -3.0739123832177384,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": -62.29600064668419,
+          "delta_chi2": 4.5287622861206245,
+          "min_curvature": 8.368031252634681
+        },
+        {
+          "contrast": 60.62989685334611,
+          "delta_chi2": 5.421663315895486,
+          "min_curvature": 14.12882220147276
+        }
+      ]
+    },
+    {
+      "stream": 26,
+      "winner": -7.109615530578296,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 67.06231849284853,
+          "delta_chi2": 3.466439554778958,
+          "min_curvature": 17.0846903654565
+        }
+      ]
+    },
+    {
+      "stream": 27,
+      "winner": -1.1786148880702498,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 28,
+      "winner": -2.259849673000055,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.95053585599683,
+          "delta_chi2": 4.756293630597,
+          "min_curvature": 17.489686514531133
+        }
+      ]
+    },
+    {
+      "stream": 29,
+      "winner": 7.9555036239366075,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 51.09216144604793,
+          "delta_chi2": 2.335319530398266,
+          "min_curvature": 3.2375835985972747
+        }
+      ]
+    },
+    {
+      "stream": 30,
+      "winner": 1.149652442462461,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 83.44364893500178,
+          "delta_chi2": 3.230448828600416,
+          "min_curvature": 12.433865464310813
+        }
+      ]
+    },
+    {
+      "stream": 31,
+      "winner": -8.455752098287654,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 72.45393578993223,
+          "delta_chi2": 0.8017361100488074,
+          "min_curvature": 11.734871026317142
+        }
+      ]
+    },
+    {
+      "stream": 32,
+      "winner": 1.0193330901666897,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 70.82632827633542,
+          "delta_chi2": 5.018660413692999,
+          "min_curvature": 17.908795849858663
+        }
+      ]
+    },
+    {
+      "stream": 33,
+      "winner": -4.192335595499202,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 64.48443142845433,
+          "delta_chi2": 2.1744270347860066,
+          "min_curvature": 10.075230454579273
+        }
+      ]
+    },
+    {
+      "stream": 34,
+      "winner": 102.88161784597091,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 0.40034923537662914,
+          "delta_chi2": 0.8124684834632205,
+          "min_curvature": 14.460870184724257
+        },
+        {
+          "contrast": 17.976681326004222,
+          "delta_chi2": 4.175223185880441,
+          "min_curvature": 5.669793061512223
+        }
+      ]
+    },
+    {
+      "stream": 35,
+      "winner": 8.029846513685541,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 64.43334128498685,
+          "delta_chi2": 1.5146753868955471,
+          "min_curvature": 10.513343869228006
+        }
+      ]
+    },
+    {
+      "stream": 36,
+      "winner": -9.932519824341036,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 76.02542967529948,
+          "delta_chi2": 3.7279539708287643,
+          "min_curvature": 11.474050587089499
+        }
+      ]
+    },
+    {
+      "stream": 37,
+      "winner": -21.23741257891554,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 75.93640795516934,
+          "delta_chi2": 2.9030830064342297,
+          "min_curvature": 13.63680475825154
+        }
+      ]
+    },
+    {
+      "stream": 38,
+      "winner": 7.14685631144642,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 85.77701906080749,
+          "delta_chi2": 1.2041942433624513,
+          "min_curvature": 5.670417275957336
+        }
+      ]
+    },
+    {
+      "stream": 39,
+      "winner": 6.550566236044908,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 69.64741803720254,
+          "delta_chi2": 3.9427413194510734,
+          "min_curvature": 12.400354870938925
+        }
+      ]
+    },
+    {
+      "stream": 40,
+      "winner": -5.484217888084515,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 67.65787612861487,
+          "delta_chi2": 2.8505526889059354,
+          "min_curvature": 15.795371989441943
+        }
+      ]
+    },
+    {
+      "stream": 41,
+      "winner": -7.2927936458459754,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": -78.75488436693445,
+          "delta_chi2": 2.5319510030551697,
+          "min_curvature": 12.763380865838075
+        }
+      ]
+    },
+    {
+      "stream": 42,
+      "winner": -1.0028848057150483,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 58.97331580418819,
+          "delta_chi2": 3.665634892135131,
+          "min_curvature": 18.033203618810553
+        }
+      ]
+    },
+    {
+      "stream": 43,
+      "winner": -7.13632439257735,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 48.285281061302584,
+          "delta_chi2": 0.9410003600169858,
+          "min_curvature": 17.870846202295915
+        }
+      ]
+    },
+    {
+      "stream": 44,
+      "winner": 107.53935129460399,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 3.110308087873792,
+          "delta_chi2": 0.1284481750557518,
+          "min_curvature": 10.317940632480589
+        }
+      ]
+    },
+    {
+      "stream": 45,
+      "winner": 9.674906825778415,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 46,
+      "winner": -1.7685962270531306,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 81.11794021790186,
+          "delta_chi2": 2.319016744309451,
+          "min_curvature": 13.71313648620459
+        },
+        {
+          "contrast": 10.093736889111648,
+          "delta_chi2": 6.388364771188364,
+          "min_curvature": 4.552139685460829
+        }
+      ]
+    },
+    {
+      "stream": 47,
+      "winner": -18.277583796829497,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 60.02791664914394,
+          "delta_chi2": 1.8055199224177159,
+          "min_curvature": 18.13180117655071
+        }
+      ]
+    },
+    {
+      "stream": 48,
+      "winner": 12.432990448834843,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": -62.694804056399825,
+          "delta_chi2": 3.666293025512914,
+          "min_curvature": 3.108099069363199
+        }
+      ]
+    },
+    {
+      "stream": 49,
+      "winner": -6.436333036348827,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.2886998739007,
+          "delta_chi2": 4.999076108972005,
+          "min_curvature": 10.582398539031358
+        }
+      ]
+    },
+    {
+      "stream": 50,
+      "winner": 2.710164255652458,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 71.81504394356479,
+          "delta_chi2": 1.835915145906597,
+          "min_curvature": 12.048542802952316
+        }
+      ]
+    },
+    {
+      "stream": 51,
+      "winner": -1.3468797940589923,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.2522297935861,
+          "delta_chi2": 2.9701451416243287,
+          "min_curvature": 13.496715034657287
+        }
+      ]
+    },
+    {
+      "stream": 52,
+      "winner": -11.579410331640005,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 55.2949542183077,
+          "delta_chi2": 1.1264396053060324,
+          "min_curvature": 11.180117304363957
+        }
+      ]
+    },
+    {
+      "stream": 53,
+      "winner": 4.2340741389641465,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 69.68146029834487,
+          "delta_chi2": 3.936265134442735,
+          "min_curvature": 11.98579208962161
+        }
+      ]
+    },
+    {
+      "stream": 54,
+      "winner": 7.122739370707762,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.7482942367722,
+          "delta_chi2": 2.4222980697936407,
+          "min_curvature": 14.70121605373782
+        }
+      ]
+    },
+    {
+      "stream": 55,
+      "winner": -15.476459553202389,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 60.438154800484256,
+          "delta_chi2": 2.7805067693595333,
+          "min_curvature": 6.478617433544862
+        }
+      ]
+    },
+    {
+      "stream": 56,
+      "winner": -12.459700740799306,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 75.54525969376094,
+          "delta_chi2": 5.612341216225261,
+          "min_curvature": 12.746194946474578
+        }
+      ]
+    },
+    {
+      "stream": 57,
+      "winner": 6.4134979633148745,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 83.56204557646643,
+          "delta_chi2": 4.217255990024967,
+          "min_curvature": 10.137010890507563
+        }
+      ]
+    },
+    {
+      "stream": 58,
+      "winner": -12.542400632118984,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 88.5375887718072,
+          "delta_chi2": 3.7202960671694,
+          "min_curvature": 8.633018174466665
+        }
+      ]
+    },
+    {
+      "stream": 59,
+      "winner": 2.436158002353409,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 60,
+      "winner": 4.799384965268381,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 61,
+      "winner": 6.2408143886107155,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 90.28037537409624,
+          "delta_chi2": 0.7426517964994162,
+          "min_curvature": 15.24573985318513
+        }
+      ]
+    },
+    {
+      "stream": 62,
+      "winner": -4.425751983694845,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 69.46692148237973,
+          "delta_chi2": 0.4488002990490969,
+          "min_curvature": 16.618043492027972
+        }
+      ]
+    },
+    {
+      "stream": 63,
+      "winner": 78.50942628094438,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 5.613495957873887,
+          "delta_chi2": 0.05986271207305549,
+          "min_curvature": 18.228289777810375
+        }
+      ]
+    },
+    {
+      "stream": 64,
+      "winner": 8.26285008724549,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 65,
+      "winner": -0.7616534776435628,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 66,
+      "winner": -9.69154468947687,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 67,
+      "winner": -15.936271733925238,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 68,
+      "winner": -1.6081756991322749,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 49.137070710472045,
+          "delta_chi2": 3.3799890489488575,
+          "min_curvature": 17.319294837308007
+        }
+      ]
+    },
+    {
+      "stream": 69,
+      "winner": -8.000599344959994,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 70,
+      "winner": 3.2986181130054817,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 38.444314577165564,
+          "delta_chi2": 0.3207491021617557,
+          "min_curvature": 5.382882730802485
+        }
+      ]
+    },
+    {
+      "stream": 71,
+      "winner": -0.8793825953345191,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 83.8720608700826,
+          "delta_chi2": 5.274608607149389,
+          "min_curvature": 10.676281365302264
+        }
+      ]
+    },
+    {
+      "stream": 72,
+      "winner": -15.481929874079277,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.68100094227508,
+          "delta_chi2": 1.6531205920702376,
+          "min_curvature": 12.767793898619402
+        }
+      ]
+    },
+    {
+      "stream": 73,
+      "winner": -9.168033639136809,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 64.37758656311318,
+          "delta_chi2": 2.448088611044824,
+          "min_curvature": 14.75728511853715
+        }
+      ]
+    },
+    {
+      "stream": 74,
+      "winner": -18.11384506916572,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 87.02269713459476,
+          "delta_chi2": 2.6787953966650235,
+          "min_curvature": 6.627045569060068
+        }
+      ]
+    },
+    {
+      "stream": 75,
+      "winner": -6.901846068131292,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 73.0048563270818,
+          "delta_chi2": 2.143138102836616,
+          "min_curvature": 15.237127329453537
+        }
+      ]
+    },
+    {
+      "stream": 76,
+      "winner": -17.03669321513599,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 82.72757414032539,
+          "delta_chi2": 3.4293523516187605,
+          "min_curvature": 11.697970672427703
+        }
+      ]
+    },
+    {
+      "stream": 77,
+      "winner": 3.6126155047388835,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 70.62087816737699,
+          "delta_chi2": 0.328706267901822,
+          "min_curvature": 13.722114768169009
+        }
+      ]
+    },
+    {
+      "stream": 78,
+      "winner": -3.821529609323079,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 70.52414966150238,
+          "delta_chi2": 3.2671319806064076,
+          "min_curvature": 16.32203938986631
+        }
+      ]
+    },
+    {
+      "stream": 79,
+      "winner": -18.88216140583549,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 48.78975916563423,
+          "delta_chi2": 4.514207971537104,
+          "min_curvature": 8.89104847451657
+        }
+      ]
+    },
+    {
+      "stream": 80,
+      "winner": 3.1917137897317076,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 71.55780823481966,
+          "delta_chi2": 5.6196404179778625,
+          "min_curvature": 15.783442116695722
+        }
+      ]
+    },
+    {
+      "stream": 81,
+      "winner": -4.7510963268948245,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 82,
+      "winner": 2.612447673113934,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 83,
+      "winner": -5.246443182715453,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 54.54379321383741,
+          "delta_chi2": 1.2707907274872667,
+          "min_curvature": 16.158094284327248
+        }
+      ]
+    },
+    {
+      "stream": 84,
+      "winner": -4.05877401057711,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 86.53620162033147,
+          "delta_chi2": 5.6242887375926784,
+          "min_curvature": 10.980961623955599
+        },
+        {
+          "contrast": 19.02097362059933,
+          "delta_chi2": 7.454005955400106,
+          "min_curvature": 2.7878330872202115
+        }
+      ]
+    },
+    {
+      "stream": 85,
+      "winner": -0.6604704779955455,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 78.90231725139769,
+          "delta_chi2": 3.2260393040105413,
+          "min_curvature": 17.27102105297381
+        }
+      ]
+    },
+    {
+      "stream": 86,
+      "winner": -13.501289429356845,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 76.52193302057191,
+          "delta_chi2": 0.771117587942868,
+          "min_curvature": 11.509871385045745
+        }
+      ]
+    },
+    {
+      "stream": 87,
+      "winner": 5.210880401421004,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 88,
+      "winner": -2.18033647873704,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 89,
+      "winner": 16.46441321246523,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 58.414233093029885,
+          "delta_chi2": 0.16419799953520453,
+          "min_curvature": 8.925028061936917
+        }
+      ]
+    },
+    {
+      "stream": 90,
+      "winner": -5.267538947505862,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 73.10118631942883,
+          "delta_chi2": 3.369351263483196,
+          "min_curvature": 17.19467659147304
+        }
+      ]
+    },
+    {
+      "stream": 91,
+      "winner": -4.919497937140129,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 40.44357679429285,
+          "delta_chi2": 1.7104908003011303,
+          "min_curvature": 7.441094987349495
+        }
+      ]
+    },
+    {
+      "stream": 92,
+      "winner": 3.4476074074674514,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.31811799455144,
+          "delta_chi2": 0.03413931647983759,
+          "min_curvature": 15.698421614003227
+        }
+      ]
+    },
+    {
+      "stream": 93,
+      "winner": -16.95253275408473,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 75.41779255894141,
+          "delta_chi2": 6.651853723877537,
+          "min_curvature": 9.956584653104205
+        }
+      ]
+    },
+    {
+      "stream": 94,
+      "winner": 67.48307486630807,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 12.38642175805374,
+          "delta_chi2": 0.4297383085929454,
+          "min_curvature": 15.74067931215114
+        }
+      ]
+    },
+    {
+      "stream": 95,
+      "winner": -3.5658327871819253,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 53.48063986079573,
+          "delta_chi2": 2.0860161296625677,
+          "min_curvature": 14.954586742351719
+        }
+      ]
+    },
+    {
+      "stream": 96,
+      "winner": -12.267947067854209,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 81.11873621205649,
+          "delta_chi2": 2.052917234440656,
+          "min_curvature": 15.82987600949083
+        }
+      ]
+    },
+    {
+      "stream": 97,
+      "winner": -4.207912728267409,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.38684039263187,
+          "delta_chi2": 2.6516491536730484,
+          "min_curvature": 18.434277796353406
+        }
+      ]
+    },
+    {
+      "stream": 98,
+      "winner": -0.6650586829553902,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 99,
+      "winner": -9.536863727452904,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 81.75504111249388,
+          "delta_chi2": 1.1209164181628068,
+          "min_curvature": 8.52091600136747
+        }
+      ]
+    },
+    {
+      "stream": 100,
+      "winner": 0.7134902371448959,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 62.50892339621156,
+          "delta_chi2": 3.887704696087667,
+          "min_curvature": 3.98280662307945
+        }
+      ]
+    },
+    {
+      "stream": 101,
+      "winner": -0.4876096258801468,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.3774991014864,
+          "delta_chi2": 2.666528047840387,
+          "min_curvature": 14.005884469644823
+        }
+      ]
+    },
+    {
+      "stream": 102,
+      "winner": -2.39766230120955,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 76.00075063094431,
+          "delta_chi2": 0.3213203008981651,
+          "min_curvature": 16.184469903162082
+        }
+      ]
+    },
+    {
+      "stream": 103,
+      "winner": 0.8002832932136101,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": 102.61152496528516,
+          "delta_chi2": 5.25399583313596,
+          "min_curvature": 12.08263847711545
+        },
+        {
+          "contrast": -84.62271338791795,
+          "delta_chi2": 6.552193899757469,
+          "min_curvature": 4.54448109986638
+        },
+        {
+          "contrast": 4.15707797535097,
+          "delta_chi2": 10.870154493593631,
+          "min_curvature": 5.570530617593159
+        }
+      ]
+    },
+    {
+      "stream": 104,
+      "winner": -14.492253930959038,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 105,
+      "winner": -6.349024089022215,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 106,
+      "winner": 7.887970348406803,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": -81.23424326287352,
+          "delta_chi2": 3.8586091085203407,
+          "min_curvature": 4.671480536304809
+        },
+        {
+          "contrast": 75.23036856647664,
+          "delta_chi2": 3.969125637778376,
+          "min_curvature": 7.516646298712608
+        },
+        {
+          "contrast": -12.600502100024155,
+          "delta_chi2": 6.584009763289004,
+          "min_curvature": 3.819637829801359
+        }
+      ]
+    },
+    {
+      "stream": 107,
+      "winner": -2.417075664641928,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 47.735596437523775,
+          "delta_chi2": 2.126081087177724,
+          "min_curvature": 8.708364081779791
+        }
+      ]
+    },
+    {
+      "stream": 108,
+      "winner": -3.599216263254611,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 109,
+      "winner": -2.5948951724192,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.7429353113392,
+          "delta_chi2": 3.205326641689055,
+          "min_curvature": 16.281200202183364
+        }
+      ]
+    },
+    {
+      "stream": 110,
+      "winner": -6.190895907207249,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 62.81208559768688,
+          "delta_chi2": 0.5135261127901742,
+          "min_curvature": 14.570210586229468
+        }
+      ]
+    },
+    {
+      "stream": 111,
+      "winner": -10.600430356379775,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 45.695905906215835,
+          "delta_chi2": 0.977113243715479,
+          "min_curvature": 17.151194899930545
+        }
+      ]
+    },
+    {
+      "stream": 112,
+      "winner": -1.3449786940696171,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 92.5770899540572,
+          "delta_chi2": 5.3923102705925885,
+          "min_curvature": 7.6838270252433825
+        }
+      ]
+    },
+    {
+      "stream": 113,
+      "winner": 9.848883287027583,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 114,
+      "winner": 1.1857753529819135,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 115,
+      "winner": -2.6798977554228856,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 58.86413499212526,
+          "delta_chi2": 4.42834067592554,
+          "min_curvature": 13.946877182064872
+        }
+      ]
+    },
+    {
+      "stream": 116,
+      "winner": -0.9347983877686303,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 51.35146493202263,
+          "delta_chi2": 2.188799562689354,
+          "min_curvature": 16.456493538280814
+        }
+      ]
+    },
+    {
+      "stream": 117,
+      "winner": 9.299938204469953,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 118,
+      "winner": 3.2322541882411358,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 59.48684661838247,
+          "delta_chi2": 0.9429033121999026,
+          "min_curvature": 19.229301061888656
+        }
+      ]
+    },
+    {
+      "stream": 119,
+      "winner": -1.6971403378144245,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 71.05491010411905,
+          "delta_chi2": 3.2324741127966803,
+          "min_curvature": 13.308884483317911
+        }
+      ]
+    },
+    {
+      "stream": 120,
+      "winner": 7.2908767490450614,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 45.91712914210503,
+          "delta_chi2": 1.3983638966134748,
+          "min_curvature": 8.07533882823591
+        }
+      ]
+    },
+    {
+      "stream": 121,
+      "winner": -5.940840798407038,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 56.945352016319674,
+          "delta_chi2": 2.979550553165083,
+          "min_curvature": 8.694800589204588
+        }
+      ]
+    },
+    {
+      "stream": 122,
+      "winner": -0.4942521448112771,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 76.7968338984611,
+          "delta_chi2": 4.381542488862067,
+          "min_curvature": 14.483257673909478
+        }
+      ]
+    },
+    {
+      "stream": 123,
+      "winner": 5.683273446973288,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 86.11825270659305,
+          "delta_chi2": 2.096007201810167,
+          "min_curvature": 12.454189283766981
+        }
+      ]
+    },
+    {
+      "stream": 124,
+      "winner": 13.347015300702175,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 125,
+      "winner": -5.586590288780151,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 67.19321907386606,
+          "delta_chi2": 4.881200696448104,
+          "min_curvature": 15.861811863705004
+        }
+      ]
+    },
+    {
+      "stream": 126,
+      "winner": 3.6372407755480083,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 78.10101366716233,
+          "delta_chi2": 4.971214855478863,
+          "min_curvature": 11.510977735211721
+        },
+        {
+          "contrast": -3.1376899102038616,
+          "delta_chi2": 6.358135617166113,
+          "min_curvature": 4.98488006895299
+        }
+      ]
+    },
+    {
+      "stream": 127,
+      "winner": 8.313177779538087,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": -125.96952738476728,
+          "delta_chi2": 5.447888071175711,
+          "min_curvature": 4.557617220068472
+        },
+        {
+          "contrast": 123.97074254691789,
+          "delta_chi2": 7.873828469946389,
+          "min_curvature": 7.1165616104567215
+        },
+        {
+          "contrast": -12.71935960042805,
+          "delta_chi2": 11.184788630430063,
+          "min_curvature": 2.9622963863579654
+        }
+      ]
+    },
+    {
+      "stream": 128,
+      "winner": -20.014853332776283,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 53.19932224489755,
+          "delta_chi2": 5.683359748925312,
+          "min_curvature": 15.822730349891915
+        }
+      ]
+    },
+    {
+      "stream": 129,
+      "winner": -6.129313349480746,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.94475837275469,
+          "delta_chi2": 2.0608116182170164,
+          "min_curvature": 5.483796709995505
+        }
+      ]
+    },
+    {
+      "stream": 130,
+      "winner": 0.9660415171180929,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 87.57996339844244,
+          "delta_chi2": 3.462358083267162,
+          "min_curvature": 8.36302919270589
+        }
+      ]
+    },
+    {
+      "stream": 131,
+      "winner": -17.329545924609747,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 102.25609962311997,
+          "delta_chi2": 4.862002232564123,
+          "min_curvature": 7.90822374352686
+        }
+      ]
+    },
+    {
+      "stream": 132,
+      "winner": -2.2552144427096366,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 56.71142998400293,
+          "delta_chi2": 1.4070483060336443,
+          "min_curvature": 16.49213173337974
+        }
+      ]
+    },
+    {
+      "stream": 133,
+      "winner": -0.027556629063127502,
+      "archived_difference": 0.0,
+      "interior_minima": 4,
+      "material_competitors": [
+        {
+          "contrast": 74.27566190071232,
+          "delta_chi2": 0.9974522454553778,
+          "min_curvature": 12.948052156426254
+        },
+        {
+          "contrast": -1.3203128977870626,
+          "delta_chi2": 3.62870534453738,
+          "min_curvature": 8.547926138790544
+        },
+        {
+          "contrast": -62.735648471241845,
+          "delta_chi2": 4.032423388351532,
+          "min_curvature": 7.90111015160179
+        }
+      ]
+    },
+    {
+      "stream": 134,
+      "winner": 2.822412192745716,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 56.997839970788824,
+          "delta_chi2": 4.329871512728388,
+          "min_curvature": 11.75256962176438
+        },
+        {
+          "contrast": -4.882360204677331,
+          "delta_chi2": 7.144209023323228,
+          "min_curvature": 0.5646029167217945
+        }
+      ]
+    },
+    {
+      "stream": 135,
+      "winner": -16.58772043962343,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 41.20049582633003,
+          "delta_chi2": 0.9286444516197321,
+          "min_curvature": 17.09802516863637
+        }
+      ]
+    },
+    {
+      "stream": 136,
+      "winner": -10.378840289511572,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.82413396298182,
+          "delta_chi2": 7.359066850565867,
+          "min_curvature": 14.923468952014586
+        }
+      ]
+    },
+    {
+      "stream": 137,
+      "winner": -1.0260177047362404,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 52.79623403865587,
+          "delta_chi2": 2.6139501098372477,
+          "min_curvature": 10.411603072942562
+        }
+      ]
+    },
+    {
+      "stream": 138,
+      "winner": -15.186356228669993,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.91315847684487,
+          "delta_chi2": 2.3811236639388795,
+          "min_curvature": 9.42722094822698
+        }
+      ]
+    },
+    {
+      "stream": 139,
+      "winner": -2.421120199239354,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 97.23485338669646,
+          "delta_chi2": 1.5240469542837047,
+          "min_curvature": 6.199748541610438
+        }
+      ]
+    },
+    {
+      "stream": 140,
+      "winner": -9.2160058292001,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 57.14222869000884,
+          "delta_chi2": 4.57752481268848,
+          "min_curvature": 14.154642012561185
+        }
+      ]
+    },
+    {
+      "stream": 141,
+      "winner": 13.186234325500031,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 142,
+      "winner": -12.568684433048116,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 48.56636903941681,
+          "delta_chi2": 3.3638939296152017,
+          "min_curvature": 16.179667963211447
+        }
+      ]
+    },
+    {
+      "stream": 143,
+      "winner": -4.936038537537243,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 85.22382415634344,
+          "delta_chi2": 2.875101824592761,
+          "min_curvature": 14.17554791784195
+        }
+      ]
+    },
+    {
+      "stream": 144,
+      "winner": -9.660944719249365,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.31794201197808,
+          "delta_chi2": 4.7951513914633495,
+          "min_curvature": 14.230600196251581
+        }
+      ]
+    },
+    {
+      "stream": 145,
+      "winner": -8.93045629240764,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 77.53219338740902,
+          "delta_chi2": 3.4080448730572073,
+          "min_curvature": 12.971647152434116
+        }
+      ]
+    },
+    {
+      "stream": 146,
+      "winner": -12.821307246692658,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 46.04450159205311,
+          "delta_chi2": 4.389227150906464,
+          "min_curvature": 20.676645504411848
+        }
+      ]
+    },
+    {
+      "stream": 147,
+      "winner": -7.004113691919521,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 48.54862640993098,
+          "delta_chi2": 2.690418301591805,
+          "min_curvature": 16.46420760952067
+        }
+      ]
+    },
+    {
+      "stream": 148,
+      "winner": -6.800809831314091,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 49.72785528253619,
+          "delta_chi2": 4.239859498272338,
+          "min_curvature": 18.18918904887017
+        }
+      ]
+    },
+    {
+      "stream": 149,
+      "winner": -10.20366661086613,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 64.17323941301358,
+          "delta_chi2": 0.9559771233251411,
+          "min_curvature": 11.15095181461481
+        }
+      ]
+    },
+    {
+      "stream": 150,
+      "winner": -0.7425406574514142,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 61.90554476031526,
+          "delta_chi2": 1.7823050968189733,
+          "min_curvature": 10.950657132788423
+        }
+      ]
+    },
+    {
+      "stream": 151,
+      "winner": 3.191155132258075,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 88.32986716501861,
+          "delta_chi2": 4.9283354611093415,
+          "min_curvature": 8.863519451486868
+        }
+      ]
+    },
+    {
+      "stream": 152,
+      "winner": 11.890974117638613,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.03448393654796,
+          "delta_chi2": 2.4057689647388116,
+          "min_curvature": 8.80717942495489
+        }
+      ]
+    },
+    {
+      "stream": 153,
+      "winner": -2.3128612601944383,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 53.999406216236046,
+          "delta_chi2": 5.9183943551430644,
+          "min_curvature": 13.437814249125768
+        }
+      ]
+    },
+    {
+      "stream": 154,
+      "winner": -13.318803533910916,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 59.834372948324344,
+          "delta_chi2": 3.4167489516405283,
+          "min_curvature": 16.4128942760405
+        }
+      ]
+    },
+    {
+      "stream": 155,
+      "winner": 25.999703726309313,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 112.77236459035554,
+          "delta_chi2": 4.206342654588795,
+          "min_curvature": 4.38923467610429
+        }
+      ]
+    },
+    {
+      "stream": 156,
+      "winner": -14.182833612243005,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 157,
+      "winner": 4.924866807339896,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 69.92042725726199,
+          "delta_chi2": 2.3513784073193733,
+          "min_curvature": 10.78090135767749
+        }
+      ]
+    },
+    {
+      "stream": 158,
+      "winner": -1.0536658902904037,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 54.800061130549814,
+          "delta_chi2": 5.918234031317581,
+          "min_curvature": 6.733258657991796
+        }
+      ]
+    },
+    {
+      "stream": 159,
+      "winner": 3.531231804494574,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 74.61182266377322,
+          "delta_chi2": 0.7928004351562663,
+          "min_curvature": 15.85860184847286
+        }
+      ]
+    },
+    {
+      "stream": 160,
+      "winner": -13.990080989189224,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 55.80298909188441,
+          "delta_chi2": 1.6197785017936752,
+          "min_curvature": 15.326572993714004
+        }
+      ]
+    },
+    {
+      "stream": 161,
+      "winner": -10.707437511566631,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 60.1975825105943,
+          "delta_chi2": 1.5738724629300407,
+          "min_curvature": 15.166410858133188
+        }
+      ]
+    },
+    {
+      "stream": 162,
+      "winner": 3.2434227870759997,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 71.74302063963307,
+          "delta_chi2": 6.051180431143962,
+          "min_curvature": 7.894045217271604
+        }
+      ]
+    },
+    {
+      "stream": 163,
+      "winner": -1.0477372531595606,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 58.044957475165134,
+          "delta_chi2": 3.4861826897838455,
+          "min_curvature": 10.35055932891804
+        }
+      ]
+    },
+    {
+      "stream": 164,
+      "winner": -10.372944382435904,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.98042371172459,
+          "delta_chi2": 4.703962497764849,
+          "min_curvature": 18.593908159818213
+        }
+      ]
+    },
+    {
+      "stream": 165,
+      "winner": 77.83666596765556,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 10.653281320888725,
+          "delta_chi2": 1.6103102838894756,
+          "min_curvature": 15.418379853088442
+        }
+      ]
+    },
+    {
+      "stream": 166,
+      "winner": 9.635658887936124,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 78.68437997912244,
+          "delta_chi2": 1.97032953242433,
+          "min_curvature": 9.22719677864902
+        }
+      ]
+    },
+    {
+      "stream": 167,
+      "winner": 9.04950888858464,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 168,
+      "winner": -15.485545583419608,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 92.51053505126019,
+          "delta_chi2": 3.943636733771939,
+          "min_curvature": 9.528665820774567
+        }
+      ]
+    },
+    {
+      "stream": 169,
+      "winner": 3.551803622341083,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 61.05449797945146,
+          "delta_chi2": 1.3292175180153265,
+          "min_curvature": 17.139182932074615
+        }
+      ]
+    },
+    {
+      "stream": 170,
+      "winner": -6.873014228565818,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 171,
+      "winner": -7.939791653339128,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 70.34929763341502,
+          "delta_chi2": 1.7809603680115629,
+          "min_curvature": 18.11774827861882
+        }
+      ]
+    },
+    {
+      "stream": 172,
+      "winner": 14.36280483720973,
+      "archived_difference": 0.0,
+      "interior_minima": 3,
+      "material_competitors": [
+        {
+          "contrast": 75.05870660317831,
+          "delta_chi2": 0.9977044459347439,
+          "min_curvature": 15.55199174479611
+        },
+        {
+          "contrast": -10.716852007445658,
+          "delta_chi2": 5.557552681114927,
+          "min_curvature": 5.129248183135007
+        }
+      ]
+    },
+    {
+      "stream": 173,
+      "winner": -10.562703707231506,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 92.41976757274664,
+          "delta_chi2": 2.4975122506921963,
+          "min_curvature": 9.231007960703941
+        }
+      ]
+    },
+    {
+      "stream": 174,
+      "winner": 2.7492129479778455,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 75.95939580085077,
+          "delta_chi2": 0.9212804799914238,
+          "min_curvature": 10.512134384614683
+        }
+      ]
+    },
+    {
+      "stream": 175,
+      "winner": -3.5751282742964747,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 50.474567362876655,
+          "delta_chi2": 3.4958255777409875,
+          "min_curvature": 3.627724074821641
+        }
+      ]
+    },
+    {
+      "stream": 176,
+      "winner": 1.9863479188808526,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 63.14409219960637,
+          "delta_chi2": 2.669244151089657,
+          "min_curvature": 6.6799910215720155
+        }
+      ]
+    },
+    {
+      "stream": 177,
+      "winner": -7.112080452792931,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 68.42101128415507,
+          "delta_chi2": 5.0751378176080095,
+          "min_curvature": 8.821287166133272
+        }
+      ]
+    },
+    {
+      "stream": 178,
+      "winner": -16.099065102693345,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 179,
+      "winner": -0.0066066580930268515,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 180,
+      "winner": -15.231723197473727,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 181,
+      "winner": -0.08682135166587557,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 56.681314214376265,
+          "delta_chi2": 2.849357217952658,
+          "min_curvature": 13.41143231573813
+        }
+      ]
+    },
+    {
+      "stream": 182,
+      "winner": -4.1230511981693425,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 41.999171923406735,
+          "delta_chi2": 3.194768157053005,
+          "min_curvature": 10.083113525988946
+        }
+      ]
+    },
+    {
+      "stream": 183,
+      "winner": 10.38417927469736,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 184,
+      "winner": 72.5414140681821,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": -21.542734551072108,
+          "delta_chi2": 1.2228173632452979,
+          "min_curvature": 19.203240747142942
+        }
+      ]
+    },
+    {
+      "stream": 185,
+      "winner": -6.610806447874715,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 71.28189559557008,
+          "delta_chi2": 0.4111334355691838,
+          "min_curvature": 13.414484693978755
+        }
+      ]
+    },
+    {
+      "stream": 186,
+      "winner": 5.103951589722861,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 55.682407664948094,
+          "delta_chi2": 1.490757317964082,
+          "min_curvature": 18.62482443810751
+        }
+      ]
+    },
+    {
+      "stream": 187,
+      "winner": -3.2987650168463034,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 53.186495444937584,
+          "delta_chi2": 1.1158676495011406,
+          "min_curvature": 10.887686880976272
+        }
+      ]
+    },
+    {
+      "stream": 188,
+      "winner": 4.91670315800085,
+      "archived_difference": 0.0,
+      "interior_minima": 1,
+      "material_competitors": []
+    },
+    {
+      "stream": 189,
+      "winner": -16.25940830229817,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 55.68792519010417,
+          "delta_chi2": 2.7837952654132465,
+          "min_curvature": 15.163986100960276
+        }
+      ]
+    },
+    {
+      "stream": 190,
+      "winner": 11.874320549933572,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 65.10195353363048,
+          "delta_chi2": 0.508686903603234,
+          "min_curvature": 15.459559355813642
+        }
+      ]
+    },
+    {
+      "stream": 191,
+      "winner": -20.326013136472216,
+      "archived_difference": 0.0,
+      "interior_minima": 2,
+      "material_competitors": [
+        {
+          "contrast": 49.8434171007383,
+          "delta_chi2": 2.5001070507919962,
+          "min_curvature": 13.197340141246652
+        }
+      ]
+    }
+  ]
+}

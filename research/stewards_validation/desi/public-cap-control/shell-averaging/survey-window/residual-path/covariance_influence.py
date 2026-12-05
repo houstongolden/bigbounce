@@ -46,9 +46,10 @@ def native_influence(bases, fit, baseline, residual, factor):
     return residual * (weighted_jacobian @ np.linalg.solve(hessian, gradient))
 
 
-def compare(bases, observed, covariance, labels):
+def compare(bases, observed, covariance, labels, *, include_competing_minima=False):
     factor = cho_factor(covariance)
-    fitted = {method: solve(tables, observed, covariance) for method, tables in bases.items()}
+    fitted = {method: solve(tables, observed, covariance, include_competing_minima=include_competing_minima)
+              for method, tables in bases.items()}
     baseline = fitted_data(bases["averaged"], fitted["averaged"])
     residual = observed - baseline
     terms, validation, shifts = {}, {}, {}
@@ -66,9 +67,12 @@ def compare(bases, observed, covariance, labels):
     for index, name in ((1, "cap"), (2, "multipole"), (3, "bin")):
         groups = [label.split(".")[index] for label in labels]
         output[name] = {group: float(signed[np.array(groups) == group].sum()) for group in dict.fromkeys(groups)}
-    return dict(contrasts=shifts, contributions=output, derivative=float(signed.sum()),
+    report = dict(contrasts=shifts, contributions=output, derivative=float(signed.sum()),
                 effective_derivative_by_refit=validation,
                 per_coordinate=dict(zip(labels, signed.tolist())))
+    if include_competing_minima:
+        report["competing_minima"] = {method: fit["competing_minima"] for method, fit in fitted.items()}
+    return report
 
 
 def main():

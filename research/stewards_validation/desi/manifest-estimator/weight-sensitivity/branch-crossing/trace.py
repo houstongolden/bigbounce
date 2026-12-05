@@ -123,9 +123,7 @@ def trace(basis, powers, population, sample):
     ))
 
 
-def main():
-    tables, powers, _, windows = load_model()
-    basis = block_diag(*(tab.T for tab in tables))
+def ensemble_covariances():
     corr = toeplitz(.55**np.arange(9))
     for r in (-.15, .20, .45):
         corr = np.kron([[1, r], [r, 1]], corr)
@@ -133,12 +131,21 @@ def main():
     population = corr*np.outer(sigmas, sigmas)
     factor = np.linalg.cholesky(population)
     streams = np.random.SeedSequence(20261205).spawn(192)
+    for child in streams:
+        training = np.random.default_rng(child).normal(size=(768, 72)) @ factor.T
+        yield population, np.cov(training[:384], rowvar=False)
+
+
+def main():
+    tables, powers, _, windows = load_model()
+    basis = block_diag(*(tab.T for tab in tables))
     archive = json.loads((ROOT/"optimizer-check.json").read_text())
     results = []
+    covariances = list(ensemble_covariances())
     for record in archive:
         index = record["stream"]
-        training = np.random.default_rng(streams[index]).normal(size=(768, 72)) @ factor.T
-        result = trace(basis, powers, population, np.cov(training[:384], rowvar=False))
+        population, covariance = covariances[index]
+        result = trace(basis, powers, population, covariance)
         np.testing.assert_allclose(result["path"][-1]["winner"], record["independent_contrast"], atol=2e-4, rtol=0)
         results.append(dict(stream=index, **result))
     return dict(windows=windows, results=results)

@@ -73,7 +73,7 @@ def bound_inputs(manifest, raw):
     return spec, row, values, covariance, decode(acquisition), windows
 
 
-def replay(manifest, raw):
+def replay(manifest, raw, *, include_competing_minima=False):
     spec, row, values, covariance, policy, windows = bound_inputs(manifest, raw)
     # The original nine shell edges match catalog_reduction.py's scalar step.
     edges = policy["edge_start"] + policy["edge_step"] * np.arange(10)
@@ -95,7 +95,8 @@ def replay(manifest, raw):
         keep = np.tile(np.arange(len(modes)) >= cut, 4)
         joint = np.tile(keep, 2)
         bases = {method: [v[:, keep] for v in full[method]] for method in METHODS}
-        result = compare(bases, values[joint], covariance[np.ix_(joint, joint)], np.asarray(ORDER)[joint])
+        result = compare(bases, values[joint], covariance[np.ix_(joint, joint)], np.asarray(ORDER)[joint],
+                         include_competing_minima=include_competing_minima)
         fits.append(dict(excluded=cut, **result))
     return dict(purpose=spec["purpose"], realization=row["realization"], manifest_sha256=hashlib.sha256(raw).hexdigest(),
                 covariance_sha256=spec["covariance"]["sha256"], fits=fits)
@@ -105,5 +106,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--competing-minima", action="store_true")
     args = parser.parse_args()
-    publish(args.output, (json.dumps(replay(args.manifest, args.manifest.read_bytes()), indent=2, allow_nan=False)+"\n").encode())
+    receipt = replay(args.manifest, args.manifest.read_bytes(), include_competing_minima=args.competing_minima)
+    publish(args.output, (json.dumps(receipt, indent=2, allow_nan=False)+"\n").encode())

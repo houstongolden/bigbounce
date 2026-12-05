@@ -14,3 +14,15 @@ Each pair has positive local Hessian curvature and agrees in χ² within 10⁻¹
 The demonstrated crossings concern minima reached by continuation and nine starts on two selected synthetic covariance paths. They do not certify globality or prevalence. Report competing optima and objective gaps during blinded calibration, including on the covariance-trained data likelihood. Neither the switch probabilities nor the inferred latitude dependence in the sky follow from this example. The [DESI DR1 analysis](https://doi.org/10.1088/1475-7516/2025/06/029) uses a separate published analysis.
 
 Pro Codex reproduced the JSON byte for byte. First-party Claude Code OAuth (claude-opus-5-5), given the protocol before seeing the results, independently checked what the interior curvature, objective ordering and multistart evidence can support. Run `python trace.py` in the established fit environment with one OpenMP and BLAS thread, and `python figure.py` in the figure environment. [Frozen protocol](protocol.md) · [Full continuation and refits](results.json)
+
+## How often did competing minima appear in the frozen synthetic ensemble?
+
+The same nine starts found a distinct, positive-curvature interior minimum in addition to the best fit in 159 of 192 draws. We counted alternatives whose fitted contrast differed from the best fit by at least one fNL unit. Retaining all 192 archived winning fits gives the following descriptive counts.
+
+| Maximum objective gap Δχ² | Draws with a materially different fit | Draws with an opposite-sign fit |
+|---:|---:|---:|
+| 0.25 | 4 | 0 |
+| 1 | 27 | 11 |
+| 4 | 115 | 76 |
+
+The existing analytic-whitening fit and the separate continuation implementation agreed on all candidate counts and objectives to a tolerance of 10⁻⁸. The draws vary covariance estimates for one fixed mock and one synthetic population. The thresholds describe objective gaps rather than calibrated confidence levels. [Frozen ensemble test](ensemble-protocol.md) · [Ensemble results](ensemble-results.json)
