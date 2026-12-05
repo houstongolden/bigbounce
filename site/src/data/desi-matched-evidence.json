@@ -159,5 +159,49 @@
     },
     "report": "https://github.com/houstongolden/bigbounce/blob/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-catalog-injection.md",
     "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-catalog-injection-results.json"
+  },
+  {
+    "id": "desi-tagged-pair-lattice",
+    "title": "Does the Fourier lattice change the same-angle DESI pair term?",
+    "result": "The largest simultaneous 95% upper bounds were 0.0662% of the monopole peak and 0.6951% of the quadrupole peak. Both cleared the preset 1% threshold in the 16,384-draw confirmation.",
+    "scope": "Public LRG–QSO development mock 1. These bounds compare the point-level Fourier lattice with angular averaging for shared-angle random pairs. Mesh assignment and held-out ensemble covariance remain separate.",
+    "figure": {
+      "src": "/images/desi-tagged-lattice.png",
+      "width": 1632,
+      "height": 640,
+      "alt": "All confirmation bounds fall below one percent. Two northern quadrupole pilot bounds exceed one percent."
+    },
+    "table": {
+      "caption": "Confirmation upper bounds, as percentages of the corresponding native peak.",
+      "columns": [
+        "Region",
+        "Monopole",
+        "Quadrupole"
+      ],
+      "rows": [
+        [
+          "North, low latitude",
+          "0.037%",
+          "0.695%"
+        ],
+        [
+          "North, high latitude",
+          "0.039%",
+          "0.542%"
+        ],
+        [
+          "South, low latitude",
+          "0.066%",
+          "0.348%"
+        ],
+        [
+          "South, high latitude",
+          "0.046%",
+          "0.420%"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/tree/main/research/desi_tagged_lattice_20261205",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/main/research/desi_tagged_lattice_20261205/confirmation.json"
   }
 ]
