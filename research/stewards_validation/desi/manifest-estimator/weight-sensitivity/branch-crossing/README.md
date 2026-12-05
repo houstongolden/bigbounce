@@ -26,3 +26,11 @@ The same nine starts found a distinct, positive-curvature interior minimum in ad
 | 4 | 115 | 76 |
 
 The existing analytic-whitening fit and the separate continuation implementation agreed on all candidate counts and objectives to a tolerance of 10⁻⁸. The draws vary covariance estimates for one fixed mock and one synthetic population. The thresholds describe objective gaps rather than calibrated confidence levels. [Frozen ensemble test](ensemble-protocol.md) · [Ensemble results](ensemble-results.json)
+
+## Independent review of the calibration plan
+
+On December 5 the Pro sent a methods-only prompt to the signed-in Grok Bot app, whose visible responder was You Bot (you.md). The app did not identify the underlying model. The reviewer distinguished changing the weights of fixed data from repeating the data-generating process and recommended tracking both local minima, reporting their objective gaps, and measuring coverage under known injected contrasts of either sign.
+
+Use separate accounting for covariance-training replicates and independently generated data replicates. A close opposite-sign minimum at one weight is a diagnostic of ambiguity. A change of objective ordering across weights establishes a branch switch for those tracked minima. Coverage of a reported set requires its own prospective test. Sign stability is an output to report, not a condition for unblinding that can be selected after inspecting fits.
+
+The signed-in Antigravity picker showed Gemini 4 Neon unavailable on the current plan and Gemini 4 Hydrogen Extra High at its quota limit until December 10, 2026, 5:47 p.m. Pacific. Antigravity did not contribute to this round.
