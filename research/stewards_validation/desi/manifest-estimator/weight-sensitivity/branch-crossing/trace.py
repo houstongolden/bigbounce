@@ -123,12 +123,16 @@ def trace(basis, powers, population, sample):
     ))
 
 
-def ensemble_covariances():
+def population_covariance():
     corr = toeplitz(.55**np.arange(9))
     for r in (-.15, .20, .45):
         corr = np.kron([[1, r], [r, 1]], corr)
     sigmas = 1e4*np.tile(np.linspace(1.6, .9, 9), 8)
-    population = corr*np.outer(sigmas, sigmas)
+    return corr*np.outer(sigmas, sigmas)
+
+
+def ensemble_covariances():
+    population = population_covariance()
     factor = np.linalg.cholesky(population)
     streams = np.random.SeedSequence(20261205).spawn(192)
     for child in streams:

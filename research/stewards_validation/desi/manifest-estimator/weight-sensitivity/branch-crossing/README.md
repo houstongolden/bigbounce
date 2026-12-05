@@ -34,3 +34,15 @@ On December 5 the Pro sent a methods-only prompt to the signed-in Grok Bot app, 
 Use separate accounting for covariance-training replicates and independently generated data replicates. A close opposite-sign minimum at one weight is a diagnostic of ambiguity. A change of objective ordering across weights establishes a branch switch for those tracked minima. Coverage of a reported set requires its own prospective test. Sign stability is an output to report, not a condition for unblinding that can be selected after inspecting fits.
 
 The signed-in Antigravity picker showed Gemini 4 Neon unavailable on the current plan and Gemini 4 Hydrogen Extra High at its quota limit until December 10, 2026, 5:47 p.m. Pacific. Antigravity did not contribute to this round.
+
+## What changes when the data vary and the covariance is fixed?
+
+We held the Gaussian population covariance fixed and reused the same 192 independent Gaussian perturbations at three injected contrasts. The frequency of a close opposite-sign minimum was 36–38 out of 192 trials across these injections, compared with 11 out of 192 when only synthetic covariance training varied on the fixed development mock. These counts concern different sources of variation. Their difference does not isolate a causal share of sky uncertainty.
+
+| Injected contrast | Successful fits | Positive best fit | Correct sign, including failed fits in the denominator | Close opposite-sign minimum |
+|---:|---:|---:|---:|---:|
+| −40 | 189/192 | 63 | 126/192 | 38/192 |
+| 0 | 191/192 | 100 | Undefined | 36/192 |
+| +40 | 191/192 | 133 | 133/192 | 37/192 |
+
+Five fits triggered the existing convergence, boundary or joint/null consistency checks. Three came from the same noise perturbation reused across injection settings. The failure reasons and trial IDs are retained. We did not replace them with outcomes from an altered search. This pointwise sign exercise does not define confidence-set coverage. [Preregistered setup](data-replicate-protocol.md) · [Realizations and failure IDs](data-replicate-results.json)
