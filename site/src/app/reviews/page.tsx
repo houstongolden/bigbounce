@@ -22,8 +22,6 @@ import {
 } from "@/components/primitives";
 import "./reviews.css";
 
-export const revalidate = 60;
-
 export const metadata: Metadata = {
   title: "Review Activity",
   description:
@@ -72,8 +70,8 @@ export default async function ReviewsPage() {
         <PageHeader
           eyebrow="Review activity"
           title="A gate on readiness, not a product"
-          lead="Automated multi-model review is a gate on publication readiness, not a product. Rounds stop when the remaining findings are genre or venue (directives R2, P). Raw machine events (dispatches, closures) stream at /activity — this page is the curated review-loop story."
-          actions={[{ label: "Raw activity feed →", href: "/activity" }]}
+          lead="Automated multi-model review is a gate on publication readiness, not a product. Rounds stop when the remaining findings are genre or venue (directives R2, P). See recorded dispatches and closures in the research activity timeline."
+          actions={[{ label: "Research activity →", href: "/activity" }]}
         />
       </Band>
 

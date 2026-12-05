@@ -106,7 +106,6 @@ export async function readSqlPaperStates(
   const url = rest.replace(/\/$/, "") + "/rpc/public_portfolio_snapshot";
   const response = await request(url, {
     headers: { apikey: anon },
-    cache: "no-store",
   });
   if (!response.ok)
     throw new Error("Public portfolio snapshot failed: " + response.status);
