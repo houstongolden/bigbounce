@@ -1,0 +1,7 @@
+{
+  "quadrature": "512-node Gauss-Legendre",
+  "normalization": "maximum possible monopole integral in each top hat",
+  "kernel_count": 20,
+  "separation_count": 33,
+  "worst_normalized_error": 1.0390411501325702e-11
+}
