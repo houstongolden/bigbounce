@@ -1,0 +1,20 @@
+{
+  "receipt_sha256": "82317e6be06c302aae8a14c4451a1e22f39fb005a79545acb0056ce1b38c6f00",
+  "planned_reused_noise_draws": 192,
+  "complete_triplets": 189,
+  "excluded_draw_ids": [
+    41,
+    65,
+    125
+  ],
+  "injected_endpoint_change": 80,
+  "fitted_endpoint_change_median": 34.7810287962493,
+  "fitted_endpoint_change_interquartile_interval": [
+    17.478794169885468,
+    60.44667726884636
+  ],
+  "positive_endpoint_change": 181,
+  "same_sign_endpoint_fits": 117,
+  "both_injected_signs_recovered": 70,
+  "all_three_fits_in_injection_order": 152
+}
