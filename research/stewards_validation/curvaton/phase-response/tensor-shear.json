@@ -1,0 +1,25 @@
+{
+  "k_pivot_Mpc_inverse": 0.05,
+  "restricted_band_Mpc_inverse": [
+    0.0002,
+    0.005
+  ],
+  "full_band_Mpc_inverse": [
+    0.0002,
+    0.2
+  ],
+  "abs_t_exit_over_tB": 6.6650187082869256e+69,
+  "k_over_aH_restricted_at_exit": [
+    0.004,
+    0.09999999999999999
+  ],
+  "k_over_aH_full_at_minus10": [
+    6.267516203435634e-26,
+    6.267516203435633e-23
+  ],
+  "exit_tensor_shear_over_3H2_restricted": 2.8246144766361936e-153,
+  "minus10_tensor_shear_over_3H2_restricted": 7.91077248587182e-15,
+  "minus10_tensor_shear_over_3H2_full": 1.5942916710916303e-14,
+  "gradient_free_transport_vs_longwave_at_minus10": 0.0020124710566831183,
+  "restricted_exit_ratio_to_inherited_one_percent_budget": 7.848210580728267e-13
+}
