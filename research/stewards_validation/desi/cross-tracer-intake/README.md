@@ -19,6 +19,8 @@ The DESI/NERSC primary file endpoint established TLS but returned no bytes withi
 
 Pro Codex ran the verified QSO control locally and reproduced the receipt byte for byte. For the next LRG check, recover the same-generation FFA catalogs and their randoms for the already open mock-1 identity. Match the 0.8–1.1 cross-selection, preserve shared realization and window provenance, and estimate the paired covariance only with a separately allocated ensemble. No independent or reserved realization was opened. Reproduce the control with `qso_overlap.py CATALOG_DIRECTORY` in the fit-dev environment with one BLAS thread and render with `plot_overlap.py` in the figure environment.
 
+The [paired FITS intake runner](paired-fits-intake.md) is ready for the two verified LRG caps and has been exercised end to end with the public QSO inputs and labeled synthetic peer files.
+
 ### Transfer scope for the public development files
 
 On December 5 the public file request returned no bytes on the regular DESI hostname and on all seven of its currently advertised NERSC addresses when resolved explicitly with the same TLS hostname. Two candidate paths on the NERSC portal returned HTTP 404. This tests the named HTTPS object and paths. It does not determine whether the DESI Globus collection can serve the catalogs.

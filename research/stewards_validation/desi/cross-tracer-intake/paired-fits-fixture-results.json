@@ -1,0 +1,64 @@
+{
+  "scope": "public mock-1 QSO bytes plus synthetic same-identity peers",
+  "classes": [
+    "coincident_3d",
+    "same_angle_shifted_redshift",
+    "conflicting_angles"
+  ],
+  "results": {
+    "NGC": {
+      "low": {
+        "data": [
+          1,
+          1,
+          1
+        ],
+        "random": [
+          1,
+          1,
+          1
+        ]
+      },
+      "high": {
+        "data": [
+          1,
+          1,
+          1
+        ],
+        "random": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "SGC": {
+      "low": {
+        "data": [
+          1,
+          1,
+          1
+        ],
+        "random": [
+          1,
+          1,
+          1
+        ]
+      },
+      "high": {
+        "data": [
+          1,
+          1,
+          1
+        ],
+        "random": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "bad_digest_rejected": true,
+  "out_of_scope_realization_rejected": true
+}
