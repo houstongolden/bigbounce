@@ -32,3 +32,5 @@ These are signed derivative contributions evaluated at the zero-residual baselin
 The exact Hessian includes the residual term of the nonlinear least-squares objective. All four fit pairs had positive local curvature. Refitting at residual fractions ±0.001 matched each derivative within 0.00009 fNL. Run `python influence.py` in the same environment used for `evaluate.py`. [Frozen protocol](influence-protocol.md) · [Full signed contributions](influence.json)
 
 Pro Codex ran the calculation twice and reproduced the JSON byte for byte. First-party Claude Code OAuth (`claude-opus-5-5`) independently derived the implicit derivative from the general least-squares objective before seeing numerical results. It identified the same full-Hessian term, coordinate decomposition and limits on extrapolation.
+
+[Joint covariance replay](covariance-influence.md) extends the same diagnostic to correlated residuals, including a synthetic covariance stress test and a scaled-identity control.
