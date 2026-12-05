@@ -1,0 +1,471 @@
+{
+  "realization": "mock1",
+  "input_digests": {
+    "NGC": {
+      "tracer": {
+        "path": "QSO_ffa_NGC_clustering.dat.fits",
+        "sha256": "8a0f3edba4a3f0f946217448b32fcd464ea9b177ac29c8d87bf510a53598d4c6"
+      },
+      "random": {
+        "path": "QSO_ffa_NGC_0_clustering.ran.fits",
+        "sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969"
+      }
+    },
+    "SGC": {
+      "tracer": {
+        "path": "QSO_ffa_SGC_clustering.dat.fits",
+        "sha256": "8685ea30f9ed3f5e77ef7d437c1545a049db3c2a845e286be585547745a18d8a"
+      },
+      "random": {
+        "path": "QSO_ffa_SGC_0_clustering.ran.fits",
+        "sha256": "5a92ee67e3f359a71ee2d2f22e21872b2f00556a4fb5fec7d1d95434b90d8a9b"
+      }
+    }
+  },
+  "integer_modes": [
+    [
+      10,
+      1,
+      -5
+    ],
+    [
+      5,
+      7,
+      -5
+    ],
+    [
+      11,
+      0,
+      1
+    ],
+    [
+      1,
+      11,
+      3
+    ],
+    [
+      8,
+      6,
+      -4
+    ],
+    [
+      1,
+      8,
+      3
+    ],
+    [
+      4,
+      -6,
+      -7
+    ],
+    [
+      1,
+      -5,
+      10
+    ],
+    [
+      5,
+      -2,
+      -12
+    ],
+    [
+      9,
+      -8,
+      1
+    ],
+    [
+      5,
+      -7,
+      8
+    ],
+    [
+      7,
+      2,
+      -11
+    ],
+    [
+      4,
+      11,
+      -7
+    ],
+    [
+      5,
+      3,
+      -13
+    ],
+    [
+      12,
+      -4,
+      -3
+    ],
+    [
+      8,
+      8,
+      -5
+    ],
+    [
+      11,
+      -4,
+      -11
+    ],
+    [
+      2,
+      15,
+      -8
+    ],
+    [
+      6,
+      11,
+      -9
+    ],
+    [
+      11,
+      4,
+      -10
+    ],
+    [
+      4,
+      6,
+      -14
+    ],
+    [
+      1,
+      -14,
+      -4
+    ],
+    [
+      0,
+      11,
+      -12
+    ],
+    [
+      10,
+      -2,
+      13
+    ],
+    [
+      15,
+      -5,
+      -8
+    ],
+    [
+      3,
+      14,
+      11
+    ],
+    [
+      17,
+      -6,
+      -4
+    ],
+    [
+      13,
+      -10,
+      -8
+    ],
+    [
+      3,
+      13,
+      -14
+    ],
+    [
+      7,
+      -14,
+      -9
+    ],
+    [
+      2,
+      17,
+      -4
+    ],
+    [
+      11,
+      -14,
+      -8
+    ],
+    [
+      13,
+      -14,
+      -8
+    ],
+    [
+      11,
+      -2,
+      20
+    ],
+    [
+      22,
+      1,
+      2
+    ],
+    [
+      1,
+      21,
+      -6
+    ],
+    [
+      7,
+      19,
+      -2
+    ],
+    [
+      7,
+      0,
+      -21
+    ],
+    [
+      5,
+      -22,
+      1
+    ],
+    [
+      16,
+      -9,
+      12
+    ],
+    [
+      18,
+      -3,
+      16
+    ],
+    [
+      15,
+      -16,
+      9
+    ],
+    [
+      23,
+      10,
+      0
+    ],
+    [
+      8,
+      -21,
+      9
+    ],
+    [
+      17,
+      -1,
+      19
+    ],
+    [
+      19,
+      13,
+      -2
+    ],
+    [
+      3,
+      -17,
+      19
+    ],
+    [
+      24,
+      3,
+      -6
+    ],
+    [
+      23,
+      8,
+      -10
+    ],
+    [
+      22,
+      1,
+      -18
+    ],
+    [
+      4,
+      16,
+      -20
+    ],
+    [
+      10,
+      -25,
+      -3
+    ],
+    [
+      1,
+      26,
+      -10
+    ],
+    [
+      8,
+      -5,
+      -25
+    ],
+    [
+      20,
+      20,
+      -2
+    ],
+    [
+      6,
+      -10,
+      26
+    ]
+  ],
+  "k_edges": [
+    0.006,
+    0.008,
+    0.01,
+    0.012,
+    0.014,
+    0.016,
+    0.018000000000000002,
+    0.02
+  ],
+  "receipts": {
+    "NGC_low": {
+      "data_weight_fraction_in_overlap": 0.168979965647407,
+      "random_weight_fraction_in_overlap": 0.16892605855331772,
+      "near_and_far_tracer": [
+        {
+          "objects": 35732,
+          "sum_weights": 30798.40848170479,
+          "effective_objects": 34891.39545794133
+        },
+        {
+          "objects": 177442,
+          "sum_weights": 151462.30132319947,
+          "effective_objects": 173088.11355735746
+        }
+      ],
+      "near_and_far_random": [
+        {
+          "objects": 749839,
+          "sum_weights": 671045.0663293601,
+          "effective_objects": 710487.7972802504
+        },
+        {
+          "objects": 3726901,
+          "sum_weights": 3301373.825558541,
+          "effective_objects": 3530078.1189537877
+        }
+      ],
+      "near_far_real_coherence": [
+        0.06930496807076776,
+        0.24308975300071367,
+        -0.3320306210019674,
+        -0.015806414156530484,
+        -0.15326448237376628,
+        -0.03996730534009235,
+        -0.19202649978735284
+      ],
+      "largest_full_redshift_reconstruction_residual": 4.2475280626807116e-16
+    },
+    "NGC_high": {
+      "data_weight_fraction_in_overlap": 0.169445690484641,
+      "random_weight_fraction_in_overlap": 0.16904565383186515,
+      "near_and_far_tracer": [
+        {
+          "objects": 57902,
+          "sum_weights": 49826.074114858566,
+          "effective_objects": 56688.670168234894
+        },
+        {
+          "objects": 286727,
+          "sum_weights": 244227.2828772732,
+          "effective_objects": 280503.6881190436
+        }
+      ],
+      "near_and_far_random": [
+        {
+          "objects": 1196172,
+          "sum_weights": 1083522.979344425,
+          "effective_objects": 1133921.4919666394
+        },
+        {
+          "objects": 5939523,
+          "sum_weights": 5326124.088080997,
+          "effective_objects": 5626046.130879529
+        }
+      ],
+      "near_far_real_coherence": [
+        0.05092682512030187,
+        -0.14272536040117964,
+        0.08224042632449817,
+        -0.1619527105297128,
+        -0.1334970082103812,
+        -0.06854363868132393,
+        -0.167362917537349
+      ],
+      "largest_full_redshift_reconstruction_residual": 5.573003347213037e-16
+    },
+    "SGC_low": {
+      "data_weight_fraction_in_overlap": 0.16682347405103395,
+      "random_weight_fraction_in_overlap": 0.16891553656264444,
+      "near_and_far_tracer": [
+        {
+          "objects": 15269,
+          "sum_weights": 13272.827139024348,
+          "effective_objects": 14772.950597917157
+        },
+        {
+          "objects": 77135,
+          "sum_weights": 66289.2801394991,
+          "effective_objects": 74604.79822549481
+        }
+      ],
+      "near_and_far_random": [
+        {
+          "objects": 336651,
+          "sum_weights": 290708.86919908895,
+          "effective_objects": 319324.9493478219
+        },
+        {
+          "objects": 1671756,
+          "sum_weights": 1430322.0976076585,
+          "effective_objects": 1584115.368005729
+        }
+      ],
+      "near_far_real_coherence": [
+        0.5810019566577097,
+        0.6267210837935738,
+        0.25768678945017287,
+        0.22237142533309712,
+        0.7377869549655084,
+        0.030137944022374987,
+        0.2824451889730351
+      ],
+      "largest_full_redshift_reconstruction_residual": 6.134385711247439e-16
+    },
+    "SGC_high": {
+      "data_weight_fraction_in_overlap": 0.16811360435874514,
+      "random_weight_fraction_in_overlap": 0.168118837603051,
+      "near_and_far_tracer": [
+        {
+          "objects": 34459,
+          "sum_weights": 29902.71210062685,
+          "effective_objects": 33355.96878037728
+        },
+        {
+          "objects": 172312,
+          "sum_weights": 147969.34182795376,
+          "effective_objects": 166752.13021315425
+        }
+      ],
+      "near_and_far_random": [
+        {
+          "objects": 751284,
+          "sum_weights": 649841.5102765932,
+          "effective_objects": 711897.3278317696
+        },
+        {
+          "objects": 3754159,
+          "sum_weights": 3215528.4836020633,
+          "effective_objects": 3555219.4612389295
+        }
+      ],
+      "near_far_real_coherence": [
+        0.33611387853454705,
+        0.17516254138459703,
+        -0.2628484242876432,
+        -0.28716740720244555,
+        0.20425644388709474,
+        -0.371009826402574,
+        0.37332244991527874
+      ],
+      "largest_full_redshift_reconstruction_residual": 2.502602663053511e-16
+    }
+  }
+}

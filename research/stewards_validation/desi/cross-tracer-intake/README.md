@@ -1,0 +1,17 @@
+# Intake checks for the DESI LRG × QSO extension
+
+The published DR1 cross-tracer study measures LRG × QSO in 0.8 < z < 1.1. Its QSO auto-spectrum covariance uses a different, non-FFA suite extending to z = 3.1. Its cross spectra use the FFA mocks. It omits the cross-covariance between the QSO auto-spectrum and the other measurements. The reported posterior width for a common amplitude falls from 9.33 to 8.54 when the cross-spectrum is added, an 8.47% reduction computed from the reported values. The width is a published common-amplitude benchmark. A regional contrast requires paired full-sample QSO and overlap-cross measurements and their own cross-covariance. [Published sample and covariance choices](https://arxiv.org/html/2604.05213v1#S2.SS3) · [Reported DR1 fits](https://arxiv.org/html/2604.05213v1#S4.SS2)
+
+## The overlap in the released QSO development mock
+
+![Weighted QSO sample fraction in the LRG redshift range](qso-overlap.png)
+
+The four checksum-pinned QSO files give **143,362** tracer rows in the overlap out of **856,978** within the QSO analysis cuts. Released weighted fractions range from **16.68% to 16.94%** across the four latitude/cap regions, and **16.81% to 16.90%** in the corresponding random catalogs. These are sample-weight fractions. They do not measure the fraction of contrast information in the slice.
+
+The disjoint-redshift Fourier control checked 56 exact nonuniform modes per region. Each block had zero mean after subtracting its own normalized random catalog. Swapping the two fields preserved the real cross inner product. A redshift recombination that accounted for the unequal data and random overlap weights recovered the directly computed full-band coefficient to within 6.2 × 10⁻¹⁶. The real normalized inner products ranged from −0.371 to +0.738 across the selected mode bins. These finite-mode values describe one realization. They cannot establish a covariance or the significance of redshift coherence. [Frozen protocol](protocol.md) · [Catalog digests, selected modes and measured counts](qso-overlap-results.json)
+
+## Status of the LRG input
+
+The DESI/NERSC primary file endpoint established TLS but returned no bytes within the bounded requests from Pro. The listed European mirror responded at the DR1 catalog parent and returned 404 for the mocks directory and requested LRG file. The public AWS bucket listed LSS and QSO under the matching parent with zero results for the EZmock mock-1 prefix. The paper points to a future Zenodo deposit, and a title lookup of the Zenodo record API returned no match during this check. These are access observations for the tested routes. The published DESI docs list Globus as an alternative. [DESI access routes](https://data.desi.lbl.gov/doc/access/) · [AWS bucket](https://desidata.s3.us-west-2.amazonaws.com/index.html) · [Paper availability statement](https://arxiv.org/html/2604.05213v1#S6)
+
+Pro Codex ran the verified QSO control locally and reproduced the receipt byte for byte. For the next LRG check, recover the same-generation FFA catalogs and their randoms for the already open mock-1 identity. Match the 0.8–1.1 cross-selection, preserve shared realization and window provenance, and estimate the paired covariance only with a separately allocated ensemble. No independent or reserved realization was opened. Reproduce the control with `qso_overlap.py CATALOG_DIRECTORY` in the fit-dev environment with one BLAS thread and render with `plot_overlap.py` in the figure environment.
