@@ -13,6 +13,19 @@ def phi(x):
     return (1.0 + erf(x / sqrt(2.0))) / 2.0
 
 
+def frozen_score(design, factor):
+    j = solve_triangular(factor, jacobian(design, [B, 0, B, 0]), lower=True)
+    nuisance = np.column_stack((j[:, 0], j[:, 2], j[:, 1] + j[:, 3]))
+    q, r = np.linalg.qr(nuisance)
+    assert np.min(np.abs(np.diag(r))) > 1e-10
+    contrast_derivative = (j[:, 3] - j[:, 1]) / 200
+    projected = contrast_derivative - q @ (q.T @ contrast_derivative)
+    scale = float(np.linalg.norm(projected))
+    score_direction = projected / scale
+    np.testing.assert_allclose(score_direction @ q, 0, atol=1e-12)
+    return score_direction, scale
+
+
 def run():
     source = (HERE / "data-replicate-results.json").read_bytes()
     receipt = json.loads(source)
@@ -35,15 +48,7 @@ def run():
     separation = white(means[40] - means[-40])
     distance = float(np.linalg.norm(separation))
 
-    j = white(jacobian(design, parameters(0)))
-    nuisance = np.column_stack((j[:, 0], j[:, 2], j[:, 1] + j[:, 3]))
-    q, r = np.linalg.qr(nuisance)
-    assert np.min(np.abs(np.diag(r))) > 1e-10
-    contrast_derivative = (j[:, 3] - j[:, 1]) / 200
-    projected = contrast_derivative - q @ (q.T @ contrast_derivative)
-    scale = float(np.linalg.norm(projected))
-    score_direction = projected / scale
-    np.testing.assert_allclose(score_direction @ q, 0, atol=1e-12)
+    score_direction, scale = frozen_score(design, factor)
 
     precision = np.linalg.solve(covariance, np.eye(len(design)))
     cases = {}
