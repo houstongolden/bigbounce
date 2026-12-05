@@ -12,7 +12,7 @@ from benchmark import A,D,R,phase,quantities
 TURN=[20,50,100,200]
 
 
-def early(k,tol,direction=None):
+def early(k,tol,direction=None,*,decay=None):
     s,v=phase["initial"]; u,w=phase["entropy_direction"] if direction is None else direction
     delta=(s*u+v*w)/3
     ur=(-delta/3-v*u/3)*3/(4*R)
@@ -22,10 +22,12 @@ def early(k,tol,direction=None):
         l2=(k/(A*np.exp(N)))**2
         phid=-h*phi+v*u/2+2*rad*ur/h
         hdot=-2*rad-v*v/2
-        source=D/(3*rad)
-        return [v,-(3*h+D)*v-s,-4*h*rad+D*v*v/3,h,
-                w+v*phi,-(3*h+D)*w-(1+l2)*u+3*v*phid-(s+D*v)*phi,
-                -4*l2*ur/(3*h)+4*phid+source*(2*v*w+v*v*(phi-dr)),
+        rate,beta=(D,0.) if decay is None else decay(rad)
+        rate_delta=beta*dr
+        source=rate/(3*rad)
+        return [v,-(3*h+rate)*v-s,-4*h*rad+rate*v*v/3,h,
+                w+v*phi,-(3*h+rate)*w-(1+l2)*u+3*v*phid-(s+rate*v)*phi-rate*rate_delta*v,
+                -4*l2*ur/(3*h)+4*phid+source*(2*v*w+v*v*(phi-dr+rate_delta)),
                 (h+hdot/h)*ur+h*(dr/4+phi)+source*(.75*h*v*u-v*v*ur),phid]
     def maximum(t,y): return y[1]
     maximum.direction=-1

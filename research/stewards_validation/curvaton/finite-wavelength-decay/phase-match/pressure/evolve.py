@@ -11,7 +11,7 @@ from inherited_mode import A,early,late,onset,initial
 from match import D
 
 
-def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02),window=False):
+def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02),window=False,*,decay=None):
     t=sol.t_events[0][turn-1]
     n0=sol.sol(t)[3]
     nodes,weights=roots_legendre(64)
@@ -27,12 +27,14 @@ def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02),window=False):
     def rhs(n,y):
         lc,lr,dc,dr,uc,ur,phi=y
         c=exp(lc); r=exp(lr); total=c+r
-        h=sqrt(total); d=D/h; ratio=d*c/r; ell=1-(3*c+4*r)/(2*total)
+        h=sqrt(total); rate,beta=(D,0.) if decay is None else decay(r)
+        d=rate/h; ratio=d*c/r; ell=1-(3*c+4*r)/(2*total)
+        rate_delta=beta*dr
         x=q/(A*exp(n)); K=x*x/total
         p=x*x/(4+x*x)*(dc+(3+d)*uc) if pressure else 0.
         pn=-phi+1.5*(c*uc+4*r*ur/3)/total
-        return [-3-d,-4+ratio,-K*uc+3*pn-d*phi-(3+d)*p,
-                -4*K*ur/3+4*pn+ratio*(dc-dr+phi+p),
+        return [-3-d,-4+ratio,-K*uc+3*pn-d*(phi+rate_delta)-(3+d)*p,
+                -4*K*ur/3+4*pn+ratio*(dc-dr+phi+p+rate_delta),
                 (ell-1)*uc+phi+p,ell*ur+dr/4+phi+ratio*(.75*uc-ur),pn]
     def event(target):
         def cross(n,y):return sqrt(exp(y[0])+exp(y[1]))/D-target
