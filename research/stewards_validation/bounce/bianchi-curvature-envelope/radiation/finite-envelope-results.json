@@ -1,0 +1,875 @@
+{
+  "fixed_cutoff_isotropic_turning_exclusions": [
+    {
+      "factor": 1.25,
+      "radiation_threshold": 0.27590052816739735
+    },
+    {
+      "factor": 1.5,
+      "radiation_threshold": 0.516020177330368
+    },
+    {
+      "factor": 2.0,
+      "radiation_threshold": 0.9303300488418725
+    },
+    {
+      "factor": 4.0,
+      "radiation_threshold": 2.189165310421019
+    }
+  ],
+  "factor_two_visualization_grid": [
+    {
+      "radiation": 0.0,
+      "fixed": 0.4266633582421471,
+      "normalized": 0.4266633582421471
+    },
+    {
+      "radiation": 0.01,
+      "fixed": 0.42140428539306674,
+      "normalized": 0.42529799828405696
+    },
+    {
+      "radiation": 0.02,
+      "fixed": 0.4161658682154995,
+      "normalized": 0.4239504471547378
+    },
+    {
+      "radiation": 0.03,
+      "fixed": 0.41094796872438344,
+      "normalized": 0.4226204441701987
+    },
+    {
+      "radiation": 0.04,
+      "fixed": 0.4057504468841955,
+      "normalized": 0.421307732411969
+    },
+    {
+      "radiation": 0.05,
+      "fixed": 0.40057316058203707,
+      "normalized": 0.4200120586840125
+    },
+    {
+      "radiation": 0.06,
+      "fixed": 0.3954159656004273,
+      "normalized": 0.4187331734698091
+    },
+    {
+      "radiation": 0.07,
+      "fixed": 0.3902787155896331,
+      "normalized": 0.41747083088944287
+    },
+    {
+      "radiation": 0.08,
+      "fixed": 0.38516126204053497,
+      "normalized": 0.4162247886567554
+    },
+    {
+      "radiation": 0.09,
+      "fixed": 0.38006345425309784,
+      "normalized": 0.41499480803655403
+    },
+    {
+      "radiation": 0.1,
+      "fixed": 0.3749851393110774,
+      "normalized": 0.41378065380191037
+    },
+    {
+      "radiation": 0.11,
+      "fixed": 0.36992616205012174,
+      "normalized": 0.41258209419155284
+    },
+    {
+      "radiation": 0.12,
+      "fixed": 0.3648863650283837,
+      "normalized": 0.4113989008673845
+    },
+    {
+      "radiation": 0.13,
+      "fixed": 0.359865588495875,
+      "normalized": 0.41023084887212474
+    },
+    {
+      "radiation": 0.14,
+      "fixed": 0.35486367036338246,
+      "normalized": 0.40907771658710657
+    },
+    {
+      "radiation": 0.15,
+      "fixed": 0.34988044617078273,
+      "normalized": 0.4079392856902347
+    },
+    {
+      "radiation": 0.16,
+      "fixed": 0.34491574905483613,
+      "normalized": 0.40681534111412154
+    },
+    {
+      "radiation": 0.17,
+      "fixed": 0.3399694097163916,
+      "normalized": 0.40570567100441285
+    },
+    {
+      "radiation": 0.18,
+      "fixed": 0.3350412563870034,
+      "normalized": 0.40461006667832006
+    },
+    {
+      "radiation": 0.19,
+      "fixed": 0.3301311147949328,
+      "normalized": 0.40352832258336924
+    },
+    {
+      "radiation": 0.2,
+      "fixed": 0.3252388081305315,
+      "normalized": 0.4024602362563751
+    },
+    {
+      "radiation": 0.21,
+      "fixed": 0.32036415701097204,
+      "normalized": 0.40140560828265964
+    },
+    {
+      "radiation": 0.22,
+      "fixed": 0.3155069794443201,
+      "normalized": 0.4003642422555196
+    },
+    {
+      "radiation": 0.23,
+      "fixed": 0.31066709079292215,
+      "normalized": 0.3993359447359537
+    },
+    {
+      "radiation": 0.24,
+      "fixed": 0.3058443037360874,
+      "normalized": 0.3983205252126646
+    },
+    {
+      "radiation": 0.25,
+      "fixed": 0.30103842823204735,
+      "normalized": 0.3973177960623348
+    },
+    {
+      "radiation": 0.26,
+      "fixed": 0.2962492714789851,
+      "normalized": 0.3963275725102036
+    },
+    {
+      "radiation": 0.27,
+      "fixed": 0.2914766378763325,
+      "normalized": 0.3953496725909229
+    },
+    {
+      "radiation": 0.28,
+      "fixed": 0.28672032898271566,
+      "normalized": 0.39438391710973586
+    },
+    {
+      "radiation": 0.29,
+      "fixed": 0.2819801434764007,
+      "normalized": 0.3934301296039599
+    },
+    {
+      "radiation": 0.3,
+      "fixed": 0.27725587711248423,
+      "normalized": 0.3924881363047875
+    },
+    {
+      "radiation": 0.31,
+      "fixed": 0.2725473226800893,
+      "normalized": 0.39155776609941806
+    },
+    {
+      "radiation": 0.32,
+      "fixed": 0.2678542699585297,
+      "normalized": 0.3906388504945171
+    },
+    {
+      "radiation": 0.33,
+      "fixed": 0.2631765056722925,
+      "normalized": 0.3897312235750154
+    },
+    {
+      "radiation": 0.34,
+      "fixed": 0.258513813446176,
+      "normalized": 0.38883472197325114
+    },
+    {
+      "radiation": 0.35000000000000003,
+      "fixed": 0.2538659737576687,
+      "normalized": 0.387949184828456
+    },
+    {
+      "radiation": 0.36,
+      "fixed": 0.24923276388826254,
+      "normalized": 0.38707445375175065
+    },
+    {
+      "radiation": 0.37,
+      "fixed": 0.24461395787665904,
+      "normalized": 0.3862103727899549
+    },
+    {
+      "radiation": 0.38,
+      "fixed": 0.2400093264672465,
+      "normalized": 0.38535678839041926
+    },
+    {
+      "radiation": 0.39,
+      "fixed": 0.23541863705919983,
+      "normalized": 0.38451354936594184
+    },
+    {
+      "radiation": 0.4,
+      "fixed": 0.23084165365401157,
+      "normalized": 0.3836805068600101
+    },
+    {
+      "radiation": 0.41000000000000003,
+      "fixed": 0.22627813680174605,
+      "normalized": 0.38285751431245546
+    },
+    {
+      "radiation": 0.42,
+      "fixed": 0.22172784354597594,
+      "normalized": 0.3820444274254751
+    },
+    {
+      "radiation": 0.43,
+      "fixed": 0.21719052736733094,
+      "normalized": 0.381241104130031
+    },
+    {
+      "radiation": 0.44,
+      "fixed": 0.21266593812562054,
+      "normalized": 0.3804474045526165
+    },
+    {
+      "radiation": 0.45,
+      "fixed": 0.20815382200046054,
+      "normalized": 0.3796631909824063
+    },
+    {
+      "radiation": 0.46,
+      "fixed": 0.20365392143034353,
+      "normalized": 0.3788883278387783
+    },
+    {
+      "radiation": 0.47000000000000003,
+      "fixed": 0.19916597504992214,
+      "normalized": 0.3781226816392144
+    },
+    {
+      "radiation": 0.48,
+      "fixed": 0.1946897176262019,
+      "normalized": 0.3773661209675807
+    },
+    {
+      "radiation": 0.49,
+      "fixed": 0.1902248799920681,
+      "normalized": 0.37661851644278843
+    },
+    {
+      "radiation": 0.5,
+      "fixed": 0.1857711889786342,
+      "normalized": 0.3758797406878269
+    },
+    {
+      "radiation": 0.51,
+      "fixed": 0.1813283673454668,
+      "normalized": 0.37514966829918467
+    },
+    {
+      "radiation": 0.52,
+      "fixed": 0.17689613370880686,
+      "normalized": 0.3744281758166417
+    },
+    {
+      "radiation": 0.53,
+      "fixed": 0.17247420246770914,
+      "normalized": 0.3737151416934441
+    },
+    {
+      "radiation": 0.54,
+      "fixed": 0.16806228372799897,
+      "normalized": 0.3730104462668526
+    },
+    {
+      "radiation": 0.55,
+      "fixed": 0.16366008322394987,
+      "normalized": 0.3723139717290733
+    },
+    {
+      "radiation": 0.56,
+      "fixed": 0.15926730223758054,
+      "normalized": 0.3716256020985569
+    },
+    {
+      "radiation": 0.5700000000000001,
+      "fixed": 0.154883637515475,
+      "normalized": 0.37094522319167633
+    },
+    {
+      "radiation": 0.58,
+      "fixed": 0.15050878118297528,
+      "normalized": 0.3702727225947751
+    },
+    {
+      "radiation": 0.59,
+      "fixed": 0.1461424206557005,
+      "normalized": 0.3696079896365896
+    },
+    {
+      "radiation": 0.6,
+      "fixed": 0.14178423854787714,
+      "normalized": 0.36895091536103586
+    },
+    {
+      "radiation": 0.61,
+      "fixed": 0.13743391257961218,
+      "normalized": 0.3683013925003695
+    },
+    {
+      "radiation": 0.62,
+      "fixed": 0.13309111547641964,
+      "normalized": 0.3676593154490285
+    },
+    {
+      "radiation": 0.63,
+      "fixed": 0.1287555148715265,
+      "normalized": 0.36702458023626455
+    },
+    {
+      "radiation": 0.64,
+      "fixed": 0.124426773200488,
+      "normalized": 0.3663970845022269
+    },
+    {
+      "radiation": 0.65,
+      "fixed": 0.12010454759383143,
+      "normalized": 0.36577672747137374
+    },
+    {
+      "radiation": 0.66,
+      "fixed": 0.11578848976597253,
+      "normalized": 0.36516340992772256
+    },
+    {
+      "radiation": 0.67,
+      "fixed": 0.11147824589912117,
+      "normalized": 0.3645570341891719
+    },
+    {
+      "radiation": 0.68,
+      "fixed": 0.10717345652639398,
+      "normalized": 0.3639575040871627
+    },
+    {
+      "radiation": 0.6900000000000001,
+      "fixed": 0.10287375640556179,
+      "normalized": 0.36336472493669636
+    },
+    {
+      "radiation": 0.7000000000000001,
+      "fixed": 0.09857877439316283,
+      "normalized": 0.3627786035166953
+    },
+    {
+      "radiation": 0.71,
+      "fixed": 0.09428813331142054,
+      "normalized": 0.362199048045703
+    },
+    {
+      "radiation": 0.72,
+      "fixed": 0.09000144981104122,
+      "normalized": 0.3616259681589313
+    },
+    {
+      "radiation": 0.73,
+      "fixed": 0.08571833422891019,
+      "normalized": 0.3610592748856344
+    },
+    {
+      "radiation": 0.74,
+      "fixed": 0.08143839044051282,
+      "normalized": 0.36049888062682595
+    },
+    {
+      "radiation": 0.75,
+      "fixed": 0.07716121570706394,
+      "normalized": 0.35994469913331745
+    },
+    {
+      "radiation": 0.76,
+      "fixed": 0.07288640051537632,
+      "normalized": 0.35939664548407485
+    },
+    {
+      "radiation": 0.77,
+      "fixed": 0.06861352841601202,
+      "normalized": 0.358854636064904
+    },
+    {
+      "radiation": 0.78,
+      "fixed": 0.06434217584840442,
+      "normalized": 0.35831858854757836
+    },
+    {
+      "radiation": 0.79,
+      "fixed": 0.06007191196559316,
+      "normalized": 0.3577884218690263
+    },
+    {
+      "radiation": 0.8,
+      "fixed": 0.05580229844885454,
+      "normalized": 0.3572640562110283
+    },
+    {
+      "radiation": 0.81,
+      "fixed": 0.05153288931598112,
+      "normalized": 0.35674541298017176
+    },
+    {
+      "radiation": 0.8200000000000001,
+      "fixed": 0.04726323072204027,
+      "normalized": 0.3562324147881117
+    },
+    {
+      "radiation": 0.8300000000000001,
+      "fixed": 0.04299286075228059,
+      "normalized": 0.35572498543213726
+    },
+    {
+      "radiation": 0.84,
+      "fixed": 0.038721309206419766,
+      "normalized": 0.35522304987603626
+    },
+    {
+      "radiation": 0.85,
+      "fixed": 0.03444809737701267,
+      "normalized": 0.3547265342312543
+    },
+    {
+      "radiation": 0.86,
+      "fixed": 0.0301727378125792,
+      "normalized": 0.35423536573835335
+    },
+    {
+      "radiation": 0.87,
+      "fixed": 0.025894734079379048,
+      "normalized": 0.35374947274875057
+    },
+    {
+      "radiation": 0.88,
+      "fixed": 0.021613580508020418,
+      "normalized": 0.35326878470675155
+    },
+    {
+      "radiation": 0.89,
+      "fixed": 0.01732876193161987,
+      "normalized": 0.35279323213186037
+    },
+    {
+      "radiation": 0.9,
+      "fixed": 0.013039753413690314,
+      "normalized": 0.35232274660137025
+    },
+    {
+      "radiation": 0.91,
+      "fixed": 0.008746019963547623,
+      "normalized": 0.3518572607332301
+    },
+    {
+      "radiation": 0.92,
+      "fixed": 0.004447016242311111,
+      "normalized": 0.3513967081691807
+    },
+    {
+      "radiation": 0.93,
+      "fixed": 0.00014218625474966582,
+      "normalized": 0.3509410235581626
+    },
+    {
+      "radiation": 0.9400000000000001,
+      "fixed": null,
+      "normalized": 0.3504901425399849
+    },
+    {
+      "radiation": 0.9500000000000001,
+      "fixed": null,
+      "normalized": 0.3500440017292564
+    },
+    {
+      "radiation": 0.96,
+      "fixed": null,
+      "normalized": 0.3496025386995767
+    },
+    {
+      "radiation": 0.97,
+      "fixed": null,
+      "normalized": 0.3491656919679786
+    },
+    {
+      "radiation": 0.98,
+      "fixed": null,
+      "normalized": 0.34873340097962235
+    },
+    {
+      "radiation": 0.99,
+      "fixed": null,
+      "normalized": 0.34830560609273586
+    },
+    {
+      "radiation": 1.0,
+      "fixed": null,
+      "normalized": 0.3478822485638035
+    }
+  ],
+  "scope": "A=B=M=1, diagonal Bianchi I, conserved fluids with no shear source",
+  "peak": "global over both time branches and all shear orientations",
+  "maximum_direct_grid_relative_gap": 6.264630613563543e-08,
+  "runs": [
+    {
+      "radiation": 0.0,
+      "isotropic_curvature_scale_over_dust": 1.0,
+      "isotropic_radiation_to_dust_density": 0.0,
+      "cutoffs": [
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.25,
+          "shear_limit": 0.16653987702809755,
+          "peak_over_turning": 1.001998378650352,
+          "peak_radial_offset": 0.00015103967732617787,
+          "direct_grid_relative_gap": 4.566366745469473e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2781691572020345,
+          "peak_over_turning": 1.0061382956533567,
+          "peak_radial_offset": 0.0004751899901553141,
+          "direct_grid_relative_gap": 1.5098252999914894e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 2.0,
+          "shear_limit": 0.4266633582421471,
+          "peak_over_turning": 1.011496446878721,
+          "peak_radial_offset": 0.0009066158932747888,
+          "direct_grid_relative_gap": 7.333892012193905e-10
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6832917629104852,
+          "peak_over_turning": 1.012048122609016,
+          "peak_radial_offset": 0.0009720220476522941,
+          "direct_grid_relative_gap": 4.80165773808496e-09
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.25,
+          "shear_limit": 0.16653987702809755,
+          "peak_over_turning": 1.001998378650352,
+          "peak_radial_offset": 0.00015103967732617787,
+          "direct_grid_relative_gap": 4.566366745469473e-09
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2781691572020345,
+          "peak_over_turning": 1.0061382956533567,
+          "peak_radial_offset": 0.0004751899901553141,
+          "direct_grid_relative_gap": 1.5098252999914894e-09
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 2.0,
+          "shear_limit": 0.4266633582421471,
+          "peak_over_turning": 1.011496446878721,
+          "peak_radial_offset": 0.0009066158932747888,
+          "direct_grid_relative_gap": 7.333892012193905e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6832917629104852,
+          "peak_over_turning": 1.012048122609016,
+          "peak_radial_offset": 0.0009720220476522941,
+          "direct_grid_relative_gap": 4.80165773808496e-09
+        }
+      ]
+    },
+    {
+      "radiation": 0.01,
+      "isotropic_curvature_scale_over_dust": 1.0083597244373421,
+      "isotropic_radiation_to_dust_density": 0.01003333321028806,
+      "cutoffs": [
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.25,
+          "shear_limit": 0.16040259992690079,
+          "peak_over_turning": 1.001834351766043,
+          "peak_radial_offset": 0.00013831849583737665,
+          "direct_grid_relative_gap": 3.5910498506106635e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2724360275488025,
+          "peak_over_turning": 1.0059281359237855,
+          "peak_radial_offset": 0.0004582338443505092,
+          "direct_grid_relative_gap": 6.630259651778566e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 2.0,
+          "shear_limit": 0.42140428539306674,
+          "peak_over_turning": 1.0113760785314019,
+          "peak_radial_offset": 0.0008963224572926702,
+          "direct_grid_relative_gap": 1.0102837085431338e-10
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6792500688973627,
+          "peak_over_turning": 1.0121064111003548,
+          "peak_radial_offset": 0.0009762194932175035,
+          "direct_grid_relative_gap": 2.770193363588189e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.25,
+          "shear_limit": 0.16590302529810771,
+          "peak_over_turning": 1.0019924350512113,
+          "peak_radial_offset": 0.00015046488254689497,
+          "direct_grid_relative_gap": 3.062495798322258e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2771797270629407,
+          "peak_over_turning": 1.006123991679231,
+          "peak_radial_offset": 0.00047375398559834853,
+          "direct_grid_relative_gap": 2.4674589897700677e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 2.0,
+          "shear_limit": 0.42529799828405696,
+          "peak_over_turning": 1.011480583868408,
+          "peak_radial_offset": 0.0009049035845397155,
+          "direct_grid_relative_gap": 1.6374433643352722e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6816153256092574,
+          "peak_over_turning": 1.0120581344659856,
+          "peak_radial_offset": 0.0009725405054712583,
+          "direct_grid_relative_gap": 1.6128254047978499e-09
+        }
+      ]
+    },
+    {
+      "radiation": 0.1,
+      "isotropic_curvature_scale_over_dust": 1.0859735665217813,
+      "isotropic_radiation_to_dust_density": 0.10333213985926482,
+      "cutoffs": [
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.25,
+          "shear_limit": 0.10573811645074216,
+          "peak_over_turning": 1.000664172473725,
+          "peak_radial_offset": 4.89382074181357e-05,
+          "direct_grid_relative_gap": 1.2671355458830177e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.5,
+          "shear_limit": 0.22174385891102427,
+          "peak_over_turning": 1.0040765332282449,
+          "peak_radial_offset": 0.0003104776061728782,
+          "direct_grid_relative_gap": 1.6912601477499884e-08
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 2.0,
+          "shear_limit": 0.3749851393110774,
+          "peak_over_turning": 1.0101559358546897,
+          "peak_radial_offset": 0.0007934146606934604,
+          "direct_grid_relative_gap": 5.760392873809983e-08
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6433626294053054,
+          "peak_over_turning": 1.0125668770976792,
+          "peak_radial_offset": 0.0010085970831769872,
+          "direct_grid_relative_gap": 6.564655485865889e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.25,
+          "shear_limit": 0.1605391538295622,
+          "peak_over_turning": 1.0019416845892959,
+          "peak_radial_offset": 0.00014557787658576603,
+          "direct_grid_relative_gap": 9.584431277189855e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2688405096010854,
+          "peak_over_turning": 1.0060013748998249,
+          "peak_radial_offset": 0.0004614902279774805,
+          "direct_grid_relative_gap": 3.666571050859722e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 2.0,
+          "shear_limit": 0.41378065380191037,
+          "peak_over_turning": 1.011343401588671,
+          "peak_radial_offset": 0.0008901568549361239,
+          "direct_grid_relative_gap": 6.049989203961254e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6674479738539826,
+          "peak_over_turning": 1.0121408862105414,
+          "peak_radial_offset": 0.000976710299129201,
+          "direct_grid_relative_gap": 3.771223452307521e-08
+        }
+      ]
+    },
+    {
+      "radiation": 0.33,
+      "isotropic_curvature_scale_over_dust": 1.3037136078504785,
+      "isotropic_radiation_to_dust_density": 0.3661694703655823,
+      "cutoffs": [
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.25,
+          "shear_limit": null
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.5,
+          "shear_limit": 0.09785488592988077,
+          "peak_over_turning": 1.0006184646990597,
+          "peak_radial_offset": 4.4784895022328675e-05,
+          "direct_grid_relative_gap": 2.1951904948580963e-09
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 2.0,
+          "shear_limit": 0.2631765056722925,
+          "peak_over_turning": 1.0062365613517203,
+          "peak_radial_offset": 0.0004743580208432418,
+          "direct_grid_relative_gap": 1.1715540537717182e-08
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 4.0,
+          "shear_limit": 0.5555605383459582,
+          "peak_over_turning": 1.013174731860943,
+          "peak_radial_offset": 0.0010442917421216312,
+          "direct_grid_relative_gap": 2.5222786822117407e-12
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.25,
+          "shear_limit": 0.14938928468847357,
+          "peak_over_turning": 1.0018321183349288,
+          "peak_radial_offset": 0.00013515748277474093,
+          "direct_grid_relative_gap": 2.7338115557845073e-09
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.5,
+          "shear_limit": 0.2514703890034876,
+          "peak_over_turning": 1.0057336466096678,
+          "peak_radial_offset": 0.0004350019080909788,
+          "direct_grid_relative_gap": 2.9269923472609086e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 2.0,
+          "shear_limit": 0.3897312235750154,
+          "peak_over_turning": 1.011036339483292,
+          "peak_radial_offset": 0.0008575350699476903,
+          "direct_grid_relative_gap": 1.7336304514926272e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 4.0,
+          "shear_limit": 0.6377065854993259,
+          "peak_over_turning": 1.012302595919391,
+          "peak_radial_offset": 0.000984123725722979,
+          "direct_grid_relative_gap": 1.2152414266732584e-09
+        }
+      ]
+    },
+    {
+      "radiation": 1.0,
+      "isotropic_curvature_scale_over_dust": 2.0923149156470315,
+      "isotropic_radiation_to_dust_density": 1.3247179572447463,
+      "cutoffs": [
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.25,
+          "shear_limit": null
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 1.5,
+          "shear_limit": null
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 2.0,
+          "shear_limit": null
+        },
+        {
+          "reference": "fixed_dust_reference",
+          "factor": 4.0,
+          "shear_limit": 0.3292466669773506,
+          "peak_over_turning": 1.0097850791779062,
+          "peak_radial_offset": 0.0007425713546977114,
+          "direct_grid_relative_gap": 8.270440628640126e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.25,
+          "shear_limit": 0.1301735853336171,
+          "peak_over_turning": 1.001629601854273,
+          "peak_radial_offset": 0.00011638438871585969,
+          "direct_grid_relative_gap": 1.4203195716628909e-10
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 1.5,
+          "shear_limit": 0.22140341333545466,
+          "peak_over_turning": 1.005227274122273,
+          "peak_radial_offset": 0.00038601226512126595,
+          "direct_grid_relative_gap": 7.612025473101755e-09
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 2.0,
+          "shear_limit": 0.3478822485638035,
+          "peak_over_turning": 1.0104267608569706,
+          "peak_radial_offset": 0.0007942700774773302,
+          "direct_grid_relative_gap": 3.543366707040119e-08
+        },
+        {
+          "reference": "same_radiation_reference",
+          "factor": 4.0,
+          "shear_limit": 0.5853730965572209,
+          "peak_over_turning": 1.0125380795388916,
+          "peak_radial_offset": 0.0009919108509385396,
+          "direct_grid_relative_gap": 6.264630613563543e-08
+        }
+      ]
+    }
+  ]
+}
