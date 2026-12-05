@@ -1,0 +1,130 @@
+{
+  "mock": 1,
+  "spectrum_sha256": "74b738a5af7d35d1af1894e1cb04f77c00639d02652d72119db009cb455e0d1e",
+  "windows": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "fits": [
+    {
+      "latitude": "low",
+      "excluded": 0,
+      "centered": {
+        "b": 2.243675476718882,
+        "fnl": -50.856373431058955,
+        "rms_power_residual": 15212.962228920289,
+        "independent_profile": {
+          "b": 2.2436754796252467,
+          "fnl": -50.856378129507185,
+          "rms_power_residual": 15212.962228920276,
+          "interior_basins": 1
+        }
+      },
+      "averaged": {
+        "b": 2.2685457076272435,
+        "fnl": -59.13063819300963,
+        "rms_power_residual": 15057.512991698182,
+        "independent_profile": {
+          "b": 2.268545699880786,
+          "fnl": -59.13063870429755,
+          "rms_power_residual": 15057.512991698182,
+          "interior_basins": 1
+        }
+      }
+    },
+    {
+      "latitude": "low",
+      "excluded": 1,
+      "centered": {
+        "b": 2.395006023450936,
+        "fnl": -82.50479513975547,
+        "rms_power_residual": 12709.157833215175,
+        "independent_profile": {
+          "b": 2.3950060151272257,
+          "fnl": -82.50479685999302,
+          "rms_power_residual": 12709.157833215171,
+          "interior_basins": 1
+        }
+      },
+      "averaged": {
+        "b": 2.429537395367201,
+        "fnl": -93.26120041579196,
+        "rms_power_residual": 12423.291972694393,
+        "independent_profile": {
+          "b": 2.429537404292162,
+          "fnl": -93.261195929009,
+          "rms_power_residual": 12423.291972694398,
+          "interior_basins": 1
+        }
+      }
+    },
+    {
+      "latitude": "high",
+      "excluded": 0,
+      "centered": {
+        "b": 2.4779128424053933,
+        "fnl": -40.571511291159844,
+        "rms_power_residual": 10540.315727240395,
+        "independent_profile": {
+          "b": 2.477912840888007,
+          "fnl": -40.571510427588215,
+          "rms_power_residual": 10540.315727240397,
+          "interior_basins": 1
+        }
+      },
+      "averaged": {
+        "b": 2.4775095256012403,
+        "fnl": -39.88605860524281,
+        "rms_power_residual": 10580.095403271978,
+        "independent_profile": {
+          "b": 2.4775095297310306,
+          "fnl": -39.88606079728925,
+          "rms_power_residual": 10580.095403271976,
+          "interior_basins": 1
+        }
+      }
+    },
+    {
+      "latitude": "high",
+      "excluded": 1,
+      "centered": {
+        "b": 2.4391387558204043,
+        "fnl": -27.799969104164212,
+        "rms_power_residual": 8951.97527510913,
+        "independent_profile": {
+          "b": 2.4391387063898806,
+          "fnl": -27.799957309159964,
+          "rms_power_residual": 8951.975275109096,
+          "interior_basins": 1
+        }
+      },
+      "averaged": {
+        "b": 2.433117428544846,
+        "fnl": -25.95118335924096,
+        "rms_power_residual": 8954.501508362846,
+        "independent_profile": {
+          "b": 2.4331174672874845,
+          "fnl": -25.951192523233363,
+          "rms_power_residual": 8954.50150836283,
+          "interior_basins": 1
+        }
+      }
+    }
+  ],
+  "high_minus_low": [
+    {
+      "excluded": 0,
+      "average_minus_center": 8.95971744786771,
+      "centered": 10.284862139899111,
+      "averaged": 19.24457958776682
+    },
+    {
+      "excluded": 1,
+      "average_minus_center": 12.605191020959744,
+      "centered": 54.70482603559126,
+      "averaged": 67.310017056551
+    }
+  ]
+}

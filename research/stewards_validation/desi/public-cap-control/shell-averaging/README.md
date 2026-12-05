@@ -29,3 +29,5 @@ Run the parent release reader to obtain the three checksum-pinned public HDF5 su
 [Geometry protocol](protocol.md) · [Physical-response protocol](response-protocol.md) · [Cap-control inputs](../README.md) · [Development model](../../fit-dev/matched_response.py) · [DESI data release](https://data.desi.lbl.gov/doc/releases/dr1/vac/full-shape-bao-clustering/)
 
 The originally proposed 10,000 Mpc/h cube fails nine of the eighteen released native-bin count checks. The inferred 10,008 Mpc/h candidate matches all eighteen mean wave numbers within 3.5×10⁻¹⁸ h/Mpc. Assigning each enumerated mode its native shell's published mean power independently reproduces the regrouping. Equal-weight fine-bin averages give RMS differences of 1,311.63 and 906.23 (Mpc/h)³ for the combined monopole and quadrupole. [Original proposed-box protocol](../../public-cap-shells/protocol.md) · [Candidate tests and bin-center differences](box-results.json)
+
+The [four-window extension and released mock-1 fit](survey-window/README.md) carries the comparison through the actual development window matrices and refits the same measured spectrum. Its all-bin high-minus-low shift is +8.96 in fNL.
