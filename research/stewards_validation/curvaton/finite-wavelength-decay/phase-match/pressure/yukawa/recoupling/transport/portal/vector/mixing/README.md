@@ -43,7 +43,7 @@ The local CLASS run maps hidden radiation into a perfect fluid and adds the phot
 | Charge that uses the diagnostic radiation budget | 210.01 | 21.87 | 1.22 |
 | Charge $10^{-9}e$ | 4796.44 | 187.21 | 8.41 |
 
-The two smallest-charge cases differ by only 0.14 in this local ACT-only evaluation. Fixing the cosmology would greatly overstate that difference. These are conditional likelihood values, not a posterior or a confidence bound. Planck spectra, lensing, BAO, BBN consistency, modified neutrino transport, and a fully nonlinear joint fit are separate work. The reference includes pinned CLASS and ACT-lite source revisions, data hashes, and spectra hashes. See [ACT likelihood receipt](act-results.json).
+The two smallest-charge cases differ by only 0.14 in this local ACT-only evaluation. Fixing the cosmology would greatly overstate that difference. These are conditional likelihood values, not a posterior or a confidence bound. A [joint radiation analysis](joint-likelihood.md) adds Planck spectra, ACT and Planck lensing, and DESI DR1 BAO. BBN consistency, modified neutrino transport, and a fully nonlinear joint fit remain open. The reference includes pinned CLASS and ACT-lite source revisions, data hashes, and spectra hashes. See [ACT likelihood receipt](act-results.json).
 
 [Machine-readable thermal results](mixing-results.json). Run `python mev.py` for the default calculation, `python propagator.py` for the pole and threshold checks, or `python mev.py --annihilation-only` to remove elastic transfer. All runs used the MacBook Pro CPU.
 

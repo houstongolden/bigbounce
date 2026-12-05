@@ -1,0 +1,31 @@
+{
+  "class_source_git_revision": "3ad9caf3f9425cc7d6e17298e82c5b7b61f7bee3",
+  "act_lite_source_git_revision": "627aeafb88ae5ad1aa66b406bea2d65cfa66a27d",
+  "benchmark_slice_sha256": "616ef8461637788b94ef3a82d4af2e572700160a0747a5f6f67253994a402a63",
+  "data_entries": {
+    "act_dr6_lite": {
+      "files": 1,
+      "tree_sha256": "e1e874f7c2587d5db4e483e45c9499771448f85ac440496a027e801bbb0bee6e"
+    },
+    "planck_low_t": {
+      "files": 6,
+      "tree_sha256": "35b8dc6ff83cec7ac6c71be72a10da20fd01643d5809e7b0df4fc5a92b51dbb9"
+    },
+    "planck_sroll2_low_e": {
+      "files": 2,
+      "tree_sha256": "c9deb570a952ddc2085b17597bca18fe89933796ba3d3a0c5c7e4833523ddc33"
+    },
+    "planck_cut_plik_lite": {
+      "files": 7,
+      "tree_sha256": "813eb3eb9f32abf9968187a20b997006b3ff4f073b3cfdd897678dc11e339cc7"
+    },
+    "act_planck_lensing": {
+      "files": 31,
+      "tree_sha256": "f166e0e899e3adb65ad2d9055e4bcdcbd65f2cf538e7781e7f34f3c81504fbed"
+    },
+    "desi_dr1_bao": {
+      "files": 2,
+      "tree_sha256": "85ed06cfbc8dea5a9386a850483c2699ac8a6cc6146f7dce5c4fd7e443659702"
+    }
+  }
+}
