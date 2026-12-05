@@ -37,3 +37,24 @@ The latter amplitude, up to a common phase, is (2r/c_s) times the integral of ex
 This is a spectrum at specified wavenumbers, not a fitted normalization or integrated energy-density bound. Eq. 87 retains a growing-mode approximation even at early times when the band contains subhorizon modes. The calculation does not test a replacement transfer history, other gauges, the bounce or the paper's full instability conclusion.
 
 [Finite-start spectra and convergence](integrated-results.json) · [Integration code](integrate.py) · [Paper Eqs. 81–87 and 113–120](https://arxiv.org/html/2409.09458v3).
+
+## Integrated energy and perturbative threshold
+
+Equation 131 gives δV = ∫r P_G(r) dr /(6 c_s²) for r=k/kmax. Two scalar legs each in [1/g,1] can sum to external r arbitrarily near zero or as high as 2. For g=10⁴ and the same scalar transfer and amplitude, the dimensionless ratios are:
+
+| c_s | r interval | Printed doubled-direct | Printed both Wick terms | Eq. 114 both terms |
+|---:|---|---:|---:|---:|
+| 1 | (0,1) | 1.01611×10⁻¹⁰ | 5.08054×10⁻¹¹ | 1.23293×10⁻¹⁸ |
+| 1 | (1,2) | 1.84943×10⁻¹⁴ | 9.24102×10⁻¹⁵ | 1.74768×10⁻²⁰ |
+| 1 | Full | 1.01629×10⁻¹⁰ | 5.08146×10⁻¹¹ | **1.25041×10⁻¹⁸** |
+| 0.002 | (0,1) | 3.96917×10¹¹ | 1.98458×10¹¹ | 2759.71 |
+| 0.002 | (1,2) | 7.22313×10⁷ | 3.60949×10⁷ | 63.3772 |
+| 0.002 | Full | 3.96989×10¹¹ | 1.98494×10¹¹ | **2823.09** |
+
+Table 1 reports 6.8×10⁻¹¹ and 2.7×10¹¹, respectively, from a fitted power law at r<1 via Eqs. 121–122. Our printed doubled-direct integrals over **that same interval** are 1.49 and 1.47 times the reported rounded values. Extending beyond 1 adds about 0.018% to the doubled-direct total. A fit is not an exact spectral integral, and this comparison does not isolate the full cause of the numerical difference.
+
+**Integration checks.** We integrate in ordered scalar lengths v=p/kmax≤w=q/kmax and R=r² between (w−v)² and (w+v)², splitting at R=1. The phase frequency is 2(v+w), independent of R. The variable change absorbs the soft-region cancellation via the triangle factor [(w+v)²−R][R−(w−v)²]/(4v²w²). There is no external infrared cutoff; the exactly equal-leg diagonal has zero measure. Refinement from 128 to 192 nodes in each scalar coordinate at 80 R nodes changed each integral by <3.4×10⁻¹⁰ fractionally. Doubling R nodes from 40 to 80 at 128 scalar nodes changed results by <1.1×10⁻¹⁴. Reversing the integration order, integrating r down to zero and directly squaring each kernel at c_s=1, 0.1 and 0.002 agrees within 1.5×10⁻⁹. The two codes share the time primitive and assumptions.
+
+At fixed g and dimensionless scalar band, Eq. 114 gives exactly δV=C₄/c_s⁴+C₆/c_s⁶+C₈/c_s⁸ within this model, because its source is affine in 1/c_s², the time amplitude scales as 1/c_s and Eq. 131 contributes another 1/c_s². The full-domain coefficients are (2.8370650, 2.4399586, 7.2270939)×10⁻¹⁹. Their unique positive unit-energy threshold is **c_s=0.00539971697**, where direct numerical squaring yields 1.00000000063. The [separate uniform-field benchmark](../mode-exchange/energy.json) reports 0.00162014 under its own source approximation. A formal prediction above unity flags breakdown of perturbative self-consistency. It cannot give the ensuing nonlinear energy density or establish a general bounce exclusion.
+
+[Integrated coefficients, split domains and refinements](energy-results.json) · [Radial-first checks and threshold](energy-crosscheck.json) · [Scalar-leg-first code](energy.py) · [Radial-first code](energy_crosscheck.py) · [Zhu & Chen Eqs. 121–122 and 130–133](https://arxiv.org/html/2409.09458v3).
