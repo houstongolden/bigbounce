@@ -1,0 +1,5 @@
+# Tagged LRG–QSO random pairs in the public development mock
+
+The FITS intake identified same-angle random IDs with different assigned redshifts. Preserve only these tagged pairs in the same region and with the same FKP weights as the native comparison. Evaluate the even continuum response averaged over the magnitudes of the native Fourier lattice shells using j0(k|Δχ|) and −5 j2(k|Δχ|). Scale by the two FKP random normalizations and the sum of pair-weight products. Keep the continuum diagnostic separate from the ordered native spectra.
+
+Use a distance histogram with 0.1 h⁻¹ Mpc bins for the shell averages and validate against unbinned sums at the native shell mean k. The absolute per-total-pair-weight error allowance is 0.001 for the monopole and 0.005 for the quadrupole, from half-step times maximum k and the angular Legendre bound. Record a weighted radial RMS and the ratio of the diagnostic numerator to the largest raw LRG–QSO numerator in that multipole and region. This comparison measures the potential scale of the tagged term. It does not establish an exact discrete-mesh correction or the contribution of untagged random correlations.
