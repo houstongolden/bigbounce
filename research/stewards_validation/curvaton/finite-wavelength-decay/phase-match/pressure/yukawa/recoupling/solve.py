@@ -20,15 +20,16 @@ FRACTION = G_FERMION/(G_VISIBLE+G_FERMION)
 END_N = 15.
 
 
-def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, offset=0., trajectory=False):
-    r0 = R*(G_FERMION*.1**4)/(G_VISIBLE+G_FERMION*.1**4)
+def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, offset=0., trajectory=False, fermion_degrees=G_FERMION, transport_points=0):
+    r0 = R*(fermion_degrees*.1**4)/(G_VISIBLE+fermion_degrees*.1**4)
     s0,v0 = np.asarray(phase["initial"]) + offset*np.asarray(phase["entropy_direction"])
     vacuum_width = y*y/(8*np.pi)
     h0 = np.sqrt(R+(s0*s0+v0*v0)/6)
     # Near equal temperatures, the fractional bath-temperature difference relaxes
     # at exchange * H_ref at T_ref, with both heat capacities included.
     reference_rad = REFERENCE["decay_radiation_density_over_3Mp2m2"]
-    gamma_mix = exchange * D * reference_rad * FRACTION*(1-FRACTION) * .8
+    fraction = fermion_degrees/(G_VISIBLE+fermion_degrees)
+    gamma_mix = exchange * D * reference_rad * fraction*(1-fraction) * .8
     nodes, weights = roots_legendre(order)
     angle = np.pi*(nodes+1)/4
     angular_weight = weights*np.sin(angle)**2
@@ -43,7 +44,7 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, of
     def early(t,state):
         s,v,visible,fermion,n,comoving_h2 = state
         h = np.sqrt(comoving_h2)*np.exp(-2*n) if raychaudhuri else np.sqrt(visible+fermion+(s*s+v*v)/6)
-        tv,tf = temperature(visible,G_VISIBLE),temperature(fermion,G_FERMION)
+        tv,tf = temperature(visible,G_VISIBLE),temperature(fermion,fermion_degrees)
         j = transfer(tv,tf)
         deposit = decay(tf,s)*v*v/3
         return [v,-3*h*v-s-decay(tf,s)*v,-4*h*visible-j,-4*h*fermion+j+deposit,
@@ -68,7 +69,7 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, of
     def late(n,state):
         cold,visible,fermion = np.exp(state[:3])
         h = np.sqrt(state[3])*np.exp(-2*(n-n0)) if raychaudhuri else np.sqrt(cold+visible+fermion)
-        tv,tf = temperature(visible,G_VISIBLE),temperature(fermion,G_FERMION)
+        tv,tf = temperature(visible,G_VISIBLE),temperature(fermion,fermion_degrees)
         j = transfer(tv,tf)
         # 4/pi times the integral of sin²(angle) * width over the quadrant.
         width = angular_weight@decay(tf,np.sqrt(6*cold)*np.cos(angle))
@@ -93,15 +94,15 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, of
     early_error = max(abs(np.sqrt(h_check)*np.exp(-2*n)/h_exact-1))
     late_h_check = np.sqrt(second.y[3])*np.exp(-2*(second.t-n0))
     late_error = max(abs(late_h_check/np.sqrt(np.exp(second.y[:3]).sum(axis=0))-1))
-    t_ferm = temperature(ferm,G_FERMION)
+    t_ferm = temperature(ferm,fermion_degrees)
     z = abs(y*s)/(MASS*t_ferm)
     late_c,late_v,late_f = np.exp(second.y[:3])
-    late_tf = temperature(late_f,G_FERMION)
+    late_tf = temperature(late_f,fermion_degrees)
 
     def snapshot(index):
         n = second.t_events[index][0]
         c,v,f = np.exp(second.y_events[index][0][:3])
-        tv,tf = temperature(v,G_VISIBLE),temperature(f,G_FERMION)
+        tv,tf = temperature(v,G_VISIBLE),temperature(f,fermion_degrees)
         return dict(N=float(n), fermion_to_visible_temperature=float(tf/tv),
                     curvaton_fraction=float(c/(c+v+f)), fermion_fraction=float(f/(c+v+f)),
                     peak_daughter_mass_over_temperature=float(y*np.sqrt(6*c)/(MASS*tf)))
@@ -127,9 +128,20 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False, of
         v_all,f_all = np.r_[v_bath,v_late], np.r_[f_bath,f_late]
         result["trajectory"] = dict(
             N=grid.tolist(),
-            temperature_ratio=(temperature(f_all,G_FERMION)/temperature(v_all,G_VISIBLE)).tolist(),
+            temperature_ratio=(temperature(f_all,fermion_degrees)/temperature(v_all,G_VISIBLE)).tolist(),
             condensate_fraction=(c_all/(c_all+v_all+f_all)).tolist(),
-            thermal_force_bound=((y*temperature(f_all,G_FERMION))**2/6).tolist(),
+            thermal_force_bound=((y*temperature(f_all,fermion_degrees))**2/6).tolist(),
+        )
+    if transport_points:
+        grid = np.linspace(n0,result["final"]["N"],transport_points)
+        c_all,v_all,f_all = np.exp(second.sol(grid)[:3])
+        result["transport"] = dict(
+            N=grid, H_over_m=np.sqrt(c_all+v_all+f_all),
+            visible_temperature_over_m=temperature(v_all,G_VISIBLE),
+            fermion_temperature_over_m=temperature(f_all,fermion_degrees),
+            condensate_fraction=c_all/(c_all+v_all+f_all),
+            hidden_fraction=f_all/(c_all+v_all+f_all),
+            exchange_prefactor=gamma_mix,
         )
     return result
 

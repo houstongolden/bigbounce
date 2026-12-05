@@ -1,0 +1,567 @@
+{
+  "reference_fermion_only": {
+    "vacuum_width_over_m": 6.507427440322224e-09,
+    "y": 0.00040441252443795486,
+    "exchange": 1.0,
+    "early": {
+      "max_thermal_force_bound": 0.03515950472714169,
+      "max_fermion_fraction_while_daughters_heavier_than_temperature": 1.578748406806592e-05
+    },
+    "late_max_thermal_force_bound": 6.361907279933077e-05,
+    "early_raychaudhuri_relative_error": 2.4560797839967563e-11,
+    "late_raychaudhuri_relative_error": 3.219646771412954e-14,
+    "reference_decay": {
+      "N": 10.478687248233928,
+      "fermion_to_visible_temperature": 2.1997650579858408,
+      "curvaton_fraction": 0.5811723855641041,
+      "fermion_fraction": 0.18189723739870559,
+      "peak_daughter_mass_over_temperature": 0.0008388696527197549
+    },
+    "final": {
+      "N": 12.505583637781841,
+      "fermion_to_visible_temperature": 1.004574657828305,
+      "curvaton_fraction": 6.760536440412784e-33,
+      "fermion_fraction": 0.032312039489383194,
+      "peak_daughter_mass_over_temperature": 1.9708928233466763e-20
+    }
+  },
+  "reference_diagnostics": [
+    {
+      "q": 0.0003,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106447371074733,
+          "k_over_aH": 44.929546895129334,
+          "k_over_aT_visible": 6.874545537431149e-07,
+          "k_over_aT_hidden": 6.703867163850711e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.011849892135682152,
+          "visible_temperature_over_m": 1.257910072164003,
+          "hidden_temperature_over_m": 1.2899360714834884,
+          "condensate_fraction": 0.5790578169299141,
+          "hidden_fraction": 0.014727536405296235
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478687241191377,
+          "k_over_aH": 113.91366776881056,
+          "k_over_aT_visible": 6.30698062001758e-07,
+          "k_over_aT_hidden": 2.8671155397509864e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.02724906468788065,
+          "visible_temperature_over_m": 0.3476289108332055,
+          "hidden_temperature_over_m": 0.7647019358603413,
+          "condensate_fraction": 0.581172374240762,
+          "hidden_fraction": 0.18189724062717844
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.700863633789076,
+          "k_over_aH": 335.5763702383566,
+          "k_over_aT_visible": 4.209365698232596e-07,
+          "k_over_aT_hidden": 3.0973381649236213e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.025452824753685026,
+          "visible_temperature_over_m": 0.1534391780196138,
+          "hidden_temperature_over_m": 0.2085279612136553,
+          "condensate_fraction": 0.00012418161532221726,
+          "hidden_fraction": 0.10058067189415333
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637781841,
+          "k_over_aH": 750.3707892749021,
+          "k_over_aT_visible": 4.132928858734014e-07,
+          "k_over_aT_hidden": 4.1141082213527097e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.019321628831186374,
+          "visible_temperature_over_m": 0.06988911387501863,
+          "hidden_temperature_over_m": 0.07020883265692027,
+          "condensate_fraction": 6.760536440412784e-33,
+          "hidden_fraction": 0.032312039489383194
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        145464.1611660159,
+        149167.6334806131
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        918.7474540518871,
+        991.1711513146994
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        0.0001146784300660233,
+        0.00010629901356397937
+      ]
+    },
+    {
+      "q": 0.009486832980505141,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106447371074733,
+          "k_over_aH": 1420.7970242795514,
+          "k_over_aT_visible": 2.173922177682876e-05,
+          "k_over_aT_hidden": 2.119948936898147e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.00037472649176072614,
+          "visible_temperature_over_m": 1.257910072164003,
+          "hidden_temperature_over_m": 1.2899360714834884,
+          "condensate_fraction": 0.5790578169299141,
+          "hidden_fraction": 0.014727536405296235
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478687241191377,
+          "k_over_aH": 3602.2664677315256,
+          "k_over_aT_visible": 1.9944423917796517e-05,
+          "k_over_aT_hidden": 9.066615420476154e-06,
+          "heat_relaxation_over_acoustic_frequency": 0.0008616910852296799,
+          "visible_temperature_over_m": 0.3476289108332055,
+          "hidden_temperature_over_m": 0.7647019358603413,
+          "condensate_fraction": 0.581172374240762,
+          "hidden_fraction": 0.18189724062717844
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.700863633789076,
+          "k_over_aH": 10611.856588851486,
+          "k_over_aT_visible": 1.3311183111000016e-05,
+          "k_over_aT_hidden": 9.794643284924896e-06,
+          "heat_relaxation_over_acoustic_frequency": 0.0008048889910675886,
+          "visible_temperature_over_m": 0.1534391780196138,
+          "hidden_temperature_over_m": 0.2085279612136553,
+          "condensate_fraction": 0.00012418161532221726,
+          "hidden_fraction": 0.10058067189415333
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637781841,
+          "k_over_aH": 23728.807837669385,
+          "k_over_aT_visible": 1.3069468601039773e-05,
+          "k_over_aT_hidden": 1.3009952519898744e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0006110035521092592,
+          "visible_temperature_over_m": 0.06988911387501863,
+          "hidden_temperature_over_m": 0.07020883265692027,
+          "condensate_fraction": 6.760536440412784e-33,
+          "hidden_fraction": 0.032312039489383194
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        4599.980672104245,
+        4717.094749759272
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        0.9187474540518861,
+        0.9911711513146988
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        0.11467843006602342,
+        0.10629901356397943
+      ]
+    },
+    {
+      "q": 0.03,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106447371074733,
+          "k_over_aH": 4492.954689512934,
+          "k_over_aT_visible": 6.87454553743115e-05,
+          "k_over_aT_hidden": 6.703867163850712e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0001184989213568215,
+          "visible_temperature_over_m": 1.257910072164003,
+          "hidden_temperature_over_m": 1.2899360714834884,
+          "condensate_fraction": 0.5790578169299141,
+          "hidden_fraction": 0.014727536405296235
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478687241191377,
+          "k_over_aH": 11391.366776881056,
+          "k_over_aT_visible": 6.30698062001758e-05,
+          "k_over_aT_hidden": 2.8671155397509863e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.00027249064687880656,
+          "visible_temperature_over_m": 0.3476289108332055,
+          "hidden_temperature_over_m": 0.7647019358603413,
+          "condensate_fraction": 0.581172374240762,
+          "hidden_fraction": 0.18189724062717844
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.700863633789076,
+          "k_over_aH": 33557.63702383566,
+          "k_over_aT_visible": 4.2093656982325955e-05,
+          "k_over_aT_hidden": 3.097338164923621e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0002545282475368503,
+          "visible_temperature_over_m": 0.1534391780196138,
+          "hidden_temperature_over_m": 0.2085279612136553,
+          "condensate_fraction": 0.00012418161532221726,
+          "hidden_fraction": 0.10058067189415333
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637781841,
+          "k_over_aH": 75037.07892749022,
+          "k_over_aT_visible": 4.132928858734014e-05,
+          "k_over_aT_hidden": 4.11410822135271e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.00019321628831186374,
+          "visible_temperature_over_m": 0.06988911387501863,
+          "hidden_temperature_over_m": 0.07020883265692027,
+          "condensate_fraction": 6.760536440412784e-33,
+          "hidden_fraction": 0.032312039489383194
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        1454.641611660159,
+        1491.6763348061309
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        0.09187474540518867,
+        0.09911711513146994
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        1.1467843006602334,
+        1.0629901356397937
+      ]
+    }
+  ],
+  "gauge_boson_background": {
+    "vacuum_width_over_m": 5.956598528722768e-09,
+    "y": 0.00038691814305580677,
+    "exchange": 1.0,
+    "early": {
+      "max_thermal_force_bound": 0.03218335661235139,
+      "max_fermion_fraction_while_daughters_heavier_than_temperature": 2.2869746217059973e-05
+    },
+    "late_max_thermal_force_bound": 5.724621146077853e-05,
+    "early_raychaudhuri_relative_error": 2.457123393639904e-11,
+    "late_raychaudhuri_relative_error": 1.6209256159527285e-14,
+    "reference_decay": {
+      "N": 10.478655645826617,
+      "fermion_to_visible_temperature": 2.008267069851238,
+      "curvaton_fraction": 0.5799471801992686,
+      "fermion_fraction": 0.19152362749268542,
+      "peak_daughter_mass_over_temperature": 0.0008861460663038487
+    },
+    "final": {
+      "N": 12.505583637802932,
+      "fermion_to_visible_temperature": 1.0040928923504284,
+      "curvaton_fraction": 2.1999728026303496e-30,
+      "fermion_fraction": 0.04976471597978521,
+      "peak_daughter_mass_over_temperature": 3.418691832082544e-19
+    }
+  },
+  "gauge_diagnostics": [
+    {
+      "q": 0.0003,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106504323908224,
+          "k_over_aH": 44.92698810299216,
+          "k_over_aT_visible": 6.882454973892431e-07,
+          "k_over_aT_hidden": 7.309968185565108e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.010714669763901168,
+          "visible_temperature_over_m": 1.2563929029483836,
+          "hidden_temperature_over_m": 1.1829145304811992,
+          "condensate_fraction": 0.5793746935197143,
+          "hidden_fraction": 0.016366863750431157
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478655638733194,
+          "k_over_aH": 113.91726777761669,
+          "k_over_aT_visible": 6.364363651335976e-07,
+          "k_over_aT_hidden": 3.1690822920360785e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.02403387713158414,
+          "visible_temperature_over_m": 0.3445054702763841,
+          "hidden_temperature_over_m": 0.6918589959696965,
+          "condensate_fraction": 0.5799471689679498,
+          "hidden_fraction": 0.19152363076721068
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.70086310305337,
+          "k_over_aH": 335.5765483407655,
+          "k_over_aT_visible": 4.2442278080642784e-07,
+          "k_over_aT_hidden": 3.254207640961435e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.023721215606120807,
+          "visible_temperature_over_m": 0.1521789085604875,
+          "hidden_temperature_over_m": 0.19847595076092636,
+          "condensate_fraction": 0.00017518799255114722,
+          "hidden_fraction": 0.12971301535825436
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637802932,
+          "k_over_aH": 750.3707892590744,
+          "k_over_aT_visible": 4.1517765922809953e-07,
+          "k_over_aT_hidden": 4.134853083724474e-07,
+          "heat_relaxation_over_acoustic_frequency": 0.018881115653900354,
+          "visible_temperature_over_m": 0.06957183972190258,
+          "hidden_temperature_over_m": 0.06985658977250558,
+          "condensate_fraction": 2.1999728026303492e-30,
+          "hidden_fraction": 0.04976471597978521
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        145291.06301619532,
+        136799.50098479036
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        913.8156176706059,
+        975.8161068821851
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        0.0001152973462265826,
+        0.00010797169150493122
+      ],
+      "u1_hidden_scan": [
+        {
+          "gauge_coupling": 0.1,
+          "eta_over_s": 174966.31351245116,
+          "eta_over_s_leading_log": 339108.8992138054,
+          "max_hidden_transport_ratio_since_10_widths": 0.12789981853216284,
+          "max_hidden_transport_ratio_on_late_interval": 0.07234600009748618,
+          "isolated_hidden_amplitude_exponent_if_valid": 18.891408826321456,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.06918589959696965
+        },
+        {
+          "gauge_coupling": 0.2,
+          "eta_over_s": 12946.185170823657,
+          "eta_over_s_leading_log": 30322.197046204023,
+          "max_hidden_transport_ratio_since_10_widths": 0.009463620172315572,
+          "max_hidden_transport_ratio_on_late_interval": 0.0053530573676048255,
+          "isolated_hidden_amplitude_exponent_if_valid": 1.3978215114298873,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.1383717991939393
+        },
+        {
+          "gauge_coupling": 0.303,
+          "eta_over_s": 2761.8485998391657,
+          "eta_over_s_leading_log": 7758.394533515,
+          "max_hidden_transport_ratio_since_10_widths": 0.002018902539817184,
+          "max_hidden_transport_ratio_on_late_interval": 0.0011419838199825095,
+          "isolated_hidden_amplitude_exponent_if_valid": 0.29820146500516065,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.20963327577881802
+        },
+        {
+          "gauge_coupling": 0.5,
+          "eta_over_s": 437.85357986675945,
+          "eta_over_s_leading_log": 1802.392607239468,
+          "max_hidden_transport_ratio_since_10_widths": 0.0003200695738761803,
+          "max_hidden_transport_ratio_on_late_interval": 0.00018104602249318706,
+          "isolated_hidden_amplitude_exponent_if_valid": 0.04727579164970352,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.34592949798484823
+        }
+      ]
+    },
+    {
+      "q": 0.009486832980505141,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106504323908224,
+          "k_over_aH": 1420.7161081674271,
+          "k_over_aT_visible": 2.176423361105479e-05,
+          "k_over_aT_hidden": 2.311614908975413e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0003388276083046625,
+          "visible_temperature_over_m": 1.2563929029483836,
+          "hidden_temperature_over_m": 1.1829145304811992,
+          "condensate_fraction": 0.5793746935197143,
+          "hidden_fraction": 0.016366863750431157
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478655638733194,
+          "k_over_aH": 3602.380310005766,
+          "k_over_aT_visible": 2.0125884995807426e-05,
+          "k_over_aT_hidden": 1.0021518135340901e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0007600179274044017,
+          "visible_temperature_over_m": 0.3445054702763841,
+          "hidden_temperature_over_m": 0.6918589959696965,
+          "condensate_fraction": 0.5799471689679498,
+          "hidden_fraction": 0.19152363076721068
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.70086310305337,
+          "k_over_aH": 10611.862220944173,
+          "k_over_aT_visible": 1.342142678210708e-05,
+          "k_over_aT_hidden": 1.029070812456159e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0007501307018327333,
+          "visible_temperature_over_m": 0.1521789085604875,
+          "hidden_temperature_over_m": 0.19847595076092636,
+          "condensate_fraction": 0.00017518799255114722,
+          "hidden_fraction": 0.12971301535825436
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637802932,
+          "k_over_aH": 23728.807837168875,
+          "k_over_aT_visible": 1.31290703677802e-05,
+          "k_over_aT_hidden": 1.3075553534740245e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0005970733023138453,
+          "visible_temperature_over_m": 0.06957183972190258,
+          "hidden_temperature_over_m": 0.06985658977250558,
+          "condensate_fraction": 2.1999728026303492e-30,
+          "hidden_fraction": 0.04976471597978521
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        4594.506827982304,
+        4325.980058863845
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        0.913815617670605,
+        0.9758161068821843
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        0.1152973462265827,
+        0.1079716915049313
+      ],
+      "u1_hidden_scan": [
+        {
+          "gauge_coupling": 0.1,
+          "eta_over_s": 174966.31351245116,
+          "eta_over_s_leading_log": 339108.8992138054,
+          "max_hidden_transport_ratio_since_10_widths": 4.044547388838484,
+          "max_hidden_transport_ratio_on_late_interval": 2.2877813991082006,
+          "isolated_hidden_amplitude_exponent_if_valid": null,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.06918589959696965
+        },
+        {
+          "gauge_coupling": 0.2,
+          "eta_over_s": 12946.185170823657,
+          "eta_over_s_leading_log": 30322.197046204023,
+          "max_hidden_transport_ratio_since_10_widths": 0.2992659465523237,
+          "max_hidden_transport_ratio_on_late_interval": 0.169278537271765,
+          "isolated_hidden_amplitude_exponent_if_valid": null,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.1383717991939393
+        },
+        {
+          "gauge_coupling": 0.303,
+          "eta_over_s": 2761.8485998391657,
+          "eta_over_s_leading_log": 7758.394533515,
+          "max_hidden_transport_ratio_since_10_widths": 0.06384330399721085,
+          "max_hidden_transport_ratio_on_late_interval": 0.0361126992220444,
+          "isolated_hidden_amplitude_exponent_if_valid": 298.20146500516086,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.20963327577881802
+        },
+        {
+          "gauge_coupling": 0.5,
+          "eta_over_s": 437.85357986675945,
+          "eta_over_s_leading_log": 1802.392607239468,
+          "max_hidden_transport_ratio_since_10_widths": 0.01012148863168258,
+          "max_hidden_transport_ratio_on_late_interval": 0.005725177923925477,
+          "isolated_hidden_amplitude_exponent_if_valid": 47.27579164970355,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.34592949798484823
+        }
+      ]
+    },
+    {
+      "q": 0.03,
+      "epochs": [
+        {
+          "H_over_reference_width": 10.0,
+          "N": 9.106504323908224,
+          "k_over_aH": 4492.698810299216,
+          "k_over_aT_visible": 6.882454973892431e-05,
+          "k_over_aT_hidden": 7.309968185565108e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.00010714669763901166,
+          "visible_temperature_over_m": 1.2563929029483836,
+          "hidden_temperature_over_m": 1.1829145304811992,
+          "condensate_fraction": 0.5793746935197143,
+          "hidden_fraction": 0.016366863750431157
+        },
+        {
+          "H_over_reference_width": 1.0,
+          "N": 10.478655638733194,
+          "k_over_aH": 11391.726777761669,
+          "k_over_aT_visible": 6.364363651335977e-05,
+          "k_over_aT_hidden": 3.169082292036079e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0002403387713158414,
+          "visible_temperature_over_m": 0.3445054702763841,
+          "hidden_temperature_over_m": 0.6918589959696965,
+          "condensate_fraction": 0.5799471689679498,
+          "hidden_fraction": 0.19152363076721068
+        },
+        {
+          "H_over_reference_width": 0.1,
+          "N": 11.70086310305337,
+          "k_over_aH": 33557.65483407655,
+          "k_over_aT_visible": 4.2442278080642787e-05,
+          "k_over_aT_hidden": 3.254207640961435e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.00023721215606120806,
+          "visible_temperature_over_m": 0.1521789085604875,
+          "hidden_temperature_over_m": 0.19847595076092636,
+          "condensate_fraction": 0.00017518799255114722,
+          "hidden_fraction": 0.12971301535825436
+        },
+        {
+          "H_over_reference_width": 0.02,
+          "N": 12.505583637802932,
+          "k_over_aH": 75037.07892590745,
+          "k_over_aT_visible": 4.151776592280996e-05,
+          "k_over_aT_hidden": 4.1348530837244744e-05,
+          "heat_relaxation_over_acoustic_frequency": 0.0001888111565390035,
+          "visible_temperature_over_m": 0.06957183972190258,
+          "hidden_temperature_over_m": 0.06985658977250558,
+          "condensate_fraction": 2.1999728026303492e-30,
+          "hidden_fraction": 0.04976471597978521
+        }
+      ],
+      "eta_over_s_limit_for_local_gate_both_baths": [
+        1452.9106301619531,
+        1367.9950098479032
+      ],
+      "eta_over_s_limit_for_ten_percent_isolated_late_attenuation": [
+        0.09138156176706058,
+        0.0975816106882185
+      ],
+      "isolated_late_exponent_per_unit_eta_over_s": [
+        1.152973462265826,
+        1.0797169150493124
+      ],
+      "u1_hidden_scan": [
+        {
+          "gauge_coupling": 0.1,
+          "eta_over_s": 174966.31351245116,
+          "eta_over_s_leading_log": 339108.8992138054,
+          "max_hidden_transport_ratio_since_10_widths": 12.789981853216284,
+          "max_hidden_transport_ratio_on_late_interval": 7.234600009748618,
+          "isolated_hidden_amplitude_exponent_if_valid": null,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.06918589959696965
+        },
+        {
+          "gauge_coupling": 0.2,
+          "eta_over_s": 12946.185170823657,
+          "eta_over_s_leading_log": 30322.197046204023,
+          "max_hidden_transport_ratio_since_10_widths": 0.9463620172315572,
+          "max_hidden_transport_ratio_on_late_interval": 0.5353057367604827,
+          "isolated_hidden_amplitude_exponent_if_valid": null,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.1383717991939393
+        },
+        {
+          "gauge_coupling": 0.303,
+          "eta_over_s": 2761.8485998391657,
+          "eta_over_s_leading_log": 7758.394533515,
+          "max_hidden_transport_ratio_since_10_widths": 0.20189025398171842,
+          "max_hidden_transport_ratio_on_late_interval": 0.11419838199825096,
+          "isolated_hidden_amplitude_exponent_if_valid": null,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.20963327577881802
+        },
+        {
+          "gauge_coupling": 0.5,
+          "eta_over_s": 437.85357986675945,
+          "eta_over_s_leading_log": 1802.392607239468,
+          "max_hidden_transport_ratio_since_10_widths": 0.03200695738761803,
+          "max_hidden_transport_ratio_on_late_interval": 0.01810460224931871,
+          "isolated_hidden_amplitude_exponent_if_valid": 472.75791649703524,
+          "approximate_hard_fermion_pair_threshold_at_reference_decay": 0.34592949798484823
+        }
+      ]
+    }
+  ],
+  "hidden_reference_charge": 0.303,
+  "diagnostic_viscosity_order": [
+    "visible",
+    "hidden"
+  ]
+}
