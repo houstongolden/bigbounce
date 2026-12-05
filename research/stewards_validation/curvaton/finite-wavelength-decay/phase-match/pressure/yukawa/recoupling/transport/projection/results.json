@@ -1,0 +1,119 @@
+{
+  "endpoint_temperature_GeV": 383848668.7268697,
+  "endpoint_scale_factor": 2.031850788927968e-22,
+  "endpoint_hidden_to_visible_temperature": 1.0040928923504284,
+  "early_energy_count": 112.34059794998,
+  "modes": [
+    {
+      "q": 0.0003,
+      "k_today_Mpc_inverse": 5.063489358980142e+18,
+      "wavelength_today_m": 38289.57200894561,
+      "light_equivalent_frequency_Hz": 7829.611099595456,
+      "k_over_aT_visible": 4.1517765922809953e-07,
+      "amplitude_depth_at_1e5_GeV": 5.935488102215868,
+      "amplitude_depth_at_1e4_GeV": 62.387271760653256,
+      "amplitude_depth_at_160_GeV": 4248.996536748475,
+      "minimum_viscosity_bound_depth_at_160_GeV": 3143.2963827648978,
+      "coherent_rms_at_readout": 2.4843375130775117e-07,
+      "coherent_log10_rms_at_1e5_GeV": -9.182539133009954,
+      "preexisting_gross_count_log10_rms_at_1e5_GeV": -14.037487706602217,
+      "unit_depth_temperature_GeV": 570552.7468238513,
+      "unit_depth_redshift": 7.315498909554996e+18,
+      "maximum_visible_relaxation_proxy": 0.00036725232087469215
+    },
+    {
+      "q": 0.009486832980505141,
+      "k_today_Mpc_inverse": 1.6012159282403217e+20,
+      "wavelength_today_m": 1210.8225818129713,
+      "light_equivalent_frequency_Hz": 247594.04268057094,
+      "k_over_aT_visible": 1.3129070367780199e-05,
+      "amplitude_depth_at_1e5_GeV": 5935.488102215873,
+      "amplitude_depth_at_1e4_GeV": 62387.27176065331,
+      "amplitude_depth_at_160_GeV": 4248996.536748479,
+      "minimum_viscosity_bound_depth_at_160_GeV": 3143296.3827649006,
+      "coherent_rms_at_readout": 1.3179669299072695e-09,
+      "coherent_log10_rms_at_1e5_GeV": -2586.6298256815703,
+      "preexisting_gross_count_log10_rms_at_1e5_GeV": -2586.7867684352905,
+      "unit_depth_temperature_GeV": 218390256.4008286,
+      "unit_depth_redshift": 2.800150716040529e+21,
+      "maximum_visible_relaxation_proxy": 0.01161353809947029
+    },
+    {
+      "q": 0.03,
+      "k_today_Mpc_inverse": 5.063489358980142e+20,
+      "wavelength_today_m": 382.89572008945606,
+      "light_equivalent_frequency_Hz": 782961.1099595455,
+      "k_over_aT_visible": 4.151776592280995e-05,
+      "amplitude_depth_at_1e5_GeV": 59354.881022158675,
+      "amplitude_depth_at_1e4_GeV": 623872.7176065325,
+      "amplitude_depth_at_160_GeV": 42489965.36748475,
+      "minimum_viscosity_bound_depth_at_160_GeV": 31432963.82764897,
+      "coherent_rms_at_readout": 1.9482689368500547e-16,
+      "coherent_log10_rms_at_1e5_GeV": -25793.207653041354,
+      "preexisting_gross_count_log10_rms_at_1e5_GeV": -25785.79142291197,
+      "unit_depth_temperature_GeV": 356652168.9675681,
+      "unit_depth_redshift": 4.5729138413528343e+21,
+      "maximum_visible_relaxation_proxy": 0.03672523208746922
+    }
+  ],
+  "q_at_CMB_pivot": 2.9623840274093533e-24,
+  "dark_radiation": {
+    "degrees": 5.5,
+    "pivot_shear_gradient_proxy": 1.1276648759587016e-23,
+    "primordial_entropy_at_immediate_cutoff": {
+      "d_zeta_d_initial_entropy": 27.511002332437783,
+      "d_hidden_visible_entropy_d_initial_entropy": 0.1389276392744705,
+      "hidden_visible_entropy_per_zeta": 0.005049893769616062,
+      "relative_power_for_one_primordial_source": 2.5501427084407118e-05,
+      "coarse_d_hidden_visible_entropy_d_initial_entropy": 0.1389276452699164
+    },
+    "immediate_decoupling_delta_N_eff": 0.14967214623848693,
+    "early_common_equilibrium_delta_N_eff": 0.14724664725973066,
+    "hidden_entropy_dump_into_two_polarizations": {
+      "energy_density_multiplier": 1.4010196653276936,
+      "immediate_cutoff_delta_N_eff": 0.2096936202319226
+    },
+    "common_equilibrium_grid": [
+      {
+        "visible_entropy_count": 106.75,
+        "delta_N_eff": 0.14724664725973066
+      },
+      {
+        "visible_entropy_count": 86.25,
+        "delta_N_eff": 0.19566979416402175
+      },
+      {
+        "visible_entropy_count": 61.75,
+        "delta_N_eff": 0.30550616406265146
+      },
+      {
+        "visible_entropy_count": 17.25,
+        "delta_N_eff": 1.6729532075582874
+      },
+      {
+        "visible_entropy_count": 10.75,
+        "delta_N_eff": 3.142857142857143
+      }
+    ],
+    "sidr_comparison": [
+      {
+        "limit_95": 0.114,
+        "max_temperature_ratio_at_standard_entropy": 0.9380259630408232,
+        "max_hidden_degrees_at_equal_temperature": 4.258161470352699,
+        "required_visible_entropy_count_at_equal_temperature": 129.33715580887215
+      },
+      {
+        "limit_95": 0.134,
+        "max_temperature_ratio_at_standard_entropy": 0.9767082269807654,
+        "max_hidden_degrees_at_equal_temperature": 5.005207342344402,
+        "required_visible_entropy_count_at_equal_temperature": 114.57064184227826
+      }
+    ]
+  },
+  "portal": {
+    "mixing_over_H_at_readout": 8.179804884127611,
+    "mixing_over_H_at_1e5_GeV_if_massless": 31398.072152179302,
+    "mixing_over_H_at_160_GeV_if_massless": 19623795.095112063,
+    "dim6_rate_example_crossing_GeV": 190507637.16687545
+  }
+}
