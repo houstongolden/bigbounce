@@ -1,0 +1,48 @@
+{
+  "start_GeV": 87233887.72530976,
+  "end_GeV": 1000.0,
+  "rows": [
+    {
+      "free_wave_Hz": 7730.333349127801,
+      "k_phys_over_T": 4.099132975249953e-07,
+      "coefficient": 79.72126513685834,
+      "proper_time_quadrature": 79.72126513685829,
+      "eta_s_one_efold": 0.012543704597302733,
+      "eta_s_half_amplitude": 0.008694633475397213,
+      "example_optical_depth": 6.344016708035294,
+      "example_log10_amplitude_ratio": -2.755171449401761,
+      "sound_over_H_at_start": 1930.7789590621794,
+      "sound_over_H_at_end": 168429354.9372206,
+      "example_damping_rate_over_sound": 3.766617425719335e-08,
+      "envelope_temperatures_GeV": [
+        388778509.62935805,
+        158543419.1986743
+      ],
+      "extra_depth_before_common_start": [
+        5.640705231847512e-05,
+        3.271021747574843e-05
+      ]
+    },
+    {
+      "free_wave_Hz": 773033.3349127801,
+      "k_phys_over_T": 4.099132975249953e-05,
+      "coefficient": 797212.6513685834,
+      "proper_time_quadrature": 797212.6513685829,
+      "eta_s_one_efold": 1.2543704597302732e-06,
+      "eta_s_half_amplitude": 8.694633475397213e-07,
+      "example_optical_depth": 63440.16708035295,
+      "example_log10_amplitude_ratio": -27551.714494017615,
+      "sound_over_H_at_start": 193077.89590621795,
+      "sound_over_H_at_end": 16842935493.72206,
+      "example_damping_rate_over_sound": 3.7666174257193356e-06,
+      "envelope_temperatures_GeV": [
+        388778509.62935805,
+        158543419.1986743
+      ],
+      "extra_depth_before_common_start": [
+        0.5640705231779841,
+        0.32710217475867853
+      ]
+    }
+  ]
+}
