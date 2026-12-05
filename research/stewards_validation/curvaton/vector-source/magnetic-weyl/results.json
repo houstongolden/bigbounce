@@ -1,0 +1,202 @@
+[
+  {
+    "n": 16,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": false,
+    "theory": {
+      "mean_B2": 0.00012656249999999994,
+      "projected_cosine_amplitude": -0.011249999999999996,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 0.00012130129152946852,
+      "projected_cosine_amplitude": -0.011013599062200603,
+      "max_tensor_error": 0.000237642855600741
+    },
+    "dual_riemann": {
+      "mean_B2": 0.00012656250000000005,
+      "projected_cosine_amplitude": -0.01125,
+      "max_tensor_error": 1.3010426069826053e-16
+    }
+  },
+  {
+    "n": 32,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": false,
+    "theory": {
+      "mean_B2": 0.0001265625,
+      "projected_cosine_amplitude": -0.011249999999999996,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 0.00012620986983534775,
+      "projected_cosine_amplitude": -0.011234316232509794,
+      "max_tensor_error": 1.5767642756136374e-05
+    },
+    "dual_riemann": {
+      "mean_B2": 0.00012656250000000002,
+      "projected_cosine_amplitude": -0.01125,
+      "max_tensor_error": 5.650861722994449e-16
+    }
+  },
+  {
+    "n": 64,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": false,
+    "theory": {
+      "mean_B2": 0.00012656249999999994,
+      "projected_cosine_amplitude": -0.011249999999999996,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 0.00012654013445623653,
+      "projected_cosine_amplitude": -0.0112490059303708,
+      "max_tensor_error": 9.9939851202005e-07
+    },
+    "dual_riemann": {
+      "mean_B2": 0.00012656250000000002,
+      "projected_cosine_amplitude": -0.01125,
+      "max_tensor_error": 2.253731055945618e-15
+    }
+  },
+  {
+    "n": 16,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": true,
+    "theory": {
+      "mean_B2": 0.0,
+      "projected_cosine_amplitude": 0.0,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 1.4824988351191695e-09,
+      "projected_cosine_amplitude": 3.652714942473546e-05,
+      "max_tensor_error": 3.62561048165835e-05
+    },
+    "dual_riemann": {
+      "mean_B2": 3.826449626761146e-33,
+      "projected_cosine_amplitude": -2.1260713610535114e-20,
+      "max_tensor_error": 1.0256552551712872e-16
+    }
+  },
+  {
+    "n": 32,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": true,
+    "theory": {
+      "mean_B2": 0.0,
+      "projected_cosine_amplitude": 0.0,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 6.6333193104148686e-12,
+      "projected_cosine_amplitude": 2.4433556977246882e-06,
+      "max_tensor_error": 2.428029597707597e-06
+    },
+    "dual_riemann": {
+      "mean_B2": 4.1847666605382144e-32,
+      "projected_cosine_amplitude": 1.4140475031902786e-20,
+      "max_tensor_error": 4.538894086387151e-16
+    }
+  },
+  {
+    "n": 64,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 2,
+    "scalar": true,
+    "theory": {
+      "mean_B2": 0.0,
+      "projected_cosine_amplitude": 0.0,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 2.6706955663484928e-14,
+      "projected_cosine_amplitude": 1.5503631862265114e-07,
+      "max_tensor_error": 1.540755410391753e-07
+    },
+    "dual_riemann": {
+      "mean_B2": 1.1371659911457814e-30,
+      "projected_cosine_amplitude": -3.983413685705393e-21,
+      "max_tensor_error": 3.0852057020247514e-15
+    }
+  },
+  {
+    "n": 32,
+    "k": [
+      2,
+      4,
+      4
+    ],
+    "a": 2,
+    "scalar": false,
+    "theory": {
+      "mean_B2": 0.002025,
+      "projected_cosine_amplitude": -0.044999999999999984,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 0.0019408206644714963,
+      "projected_cosine_amplitude": -0.04405439624880242,
+      "max_tensor_error": 0.0009505714224032208
+    },
+    "dual_riemann": {
+      "mean_B2": 0.0020250000000000008,
+      "projected_cosine_amplitude": -0.045,
+      "max_tensor_error": 1.457167719820518e-15
+    }
+  },
+  {
+    "n": 32,
+    "k": [
+      1,
+      2,
+      2
+    ],
+    "a": 4,
+    "scalar": false,
+    "theory": {
+      "mean_B2": 7.91015625e-06,
+      "projected_cosine_amplitude": -0.002812499999999999,
+      "max_tensor_error": 0.0
+    },
+    "adm_fd4": {
+      "mean_B2": 7.888116864709234e-06,
+      "projected_cosine_amplitude": -0.0028085790581274485,
+      "max_tensor_error": 3.9419106890340935e-06
+    },
+    "dual_riemann": {
+      "mean_B2": 7.910156250000001e-06,
+      "projected_cosine_amplitude": -0.0028125,
+      "max_tensor_error": 1.4127154307486123e-16
+    }
+  }
+]
