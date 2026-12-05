@@ -49,7 +49,7 @@ class Moments:
                 - np.outer(center, mean) + np.outer(center, center))
 
 
-def tracer_moments(record):
+def tracer_moments(record, on_region=None):
     result = {key: Moments() for key in ('low', 'high')}
     digest = hashlib.sha256()
     req = Request(record['url'], headers={'Accept-Encoding': 'identity'})
@@ -83,6 +83,8 @@ def tracer_moments(record):
             w = rows['WEIGHT'][take].astype(float) * rows['WEIGHT_FKP'][take].astype(float)
             for region, keep in [('low', ~high), ('high', high)]:
                 result[region].add(xyz[keep], w[keep], radius[keep])
+                if on_region is not None:
+                    on_region(region, start + np.flatnonzero(take)[keep], xyz[keep], w[keep])
         tail = response.read(2881)
         assert len(tail) < 2880 and not response.read(1)
         digest.update(tail)
