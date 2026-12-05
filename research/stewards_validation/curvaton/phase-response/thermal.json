@@ -1,0 +1,15 @@
+{
+  "thermalization": "one Standard Model bath through decay, subsequent conserved comoving entropy",
+  "entropy_growth": 4.692734623393467,
+  "hot_g_rho_and_g_s": 106.75,
+  "aosc_today_one": 7.434364939645188e-28,
+  "aB_today_one": 4.2922311684148206e-30,
+  "osc_temperature_GeV": 62661286841216.92,
+  "final_temperature_GeV": 87233887.72530976,
+  "pivot_q": 3.0004288062021978e-24,
+  "pivot_k_over_aH_at_decay": 1.1529827091949418e-18,
+  "protocol_band_equivalent_frequencies_Hz": [
+    7730.333349127801,
+    773033.3349127801
+  ]
+}
