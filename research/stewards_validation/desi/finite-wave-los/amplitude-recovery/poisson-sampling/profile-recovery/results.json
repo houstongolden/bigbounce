@@ -1,0 +1,211 @@
+{
+  "report": {
+    "0_field": {
+      "native": {
+        "mean_contrast": -0.08579640161848978,
+        "rmse": 69.958662188979,
+        "mean_error_ci": [
+          -16.587211649190913,
+          17.519226322330315
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "support": {
+        "mean_contrast": -0.4331573579062802,
+        "rmse": 73.63769785505448,
+        "mean_error_ci": [
+          -18.770858434984735,
+          17.499839729395084
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "continuous": {
+        "mean_contrast": -8.540068487777544,
+        "rmse": 21.884104721953626,
+        "mean_error_ci": [
+          -13.456490126222693,
+          -3.4704473939553324
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "paired": {
+        "mean_difference": 0.3473609562877886,
+        "mean_ci": [
+          -26.655070614645375,
+          29.521288041290962
+        ],
+        "rmse_difference": -3.679035666075478,
+        "rmse_difference_ci": [
+          -17.42883317012466,
+          10.709782299620791
+        ],
+        "rmse_ratio": 0.9500386925007196,
+        "rmse_ratio_ci": [
+          0.7762911658385975,
+          1.1619008093367345
+        ],
+        "comparable": false
+      }
+    },
+    "0_comparator": {
+      "native": {
+        "mean_contrast": -1.1013636941591782,
+        "rmse": 70.5818735188252,
+        "mean_error_ci": [
+          -17.985954837231166,
+          16.93741255761639
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "support": {
+        "mean_contrast": 1.2232658208138094,
+        "rmse": 75.87753104649688,
+        "mean_error_ci": [
+          -17.692985064830417,
+          19.710082358492087
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "continuous": {
+        "mean_contrast": -8.543064241224773,
+        "rmse": 21.718886542691397,
+        "mean_error_ci": [
+          -13.431202195466916,
+          -3.5304641637563985
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "paired": {
+        "mean_difference": -2.324629514972985,
+        "mean_ci": [
+          -30.687130849567712,
+          28.0941338139664
+        ],
+        "rmse_difference": -5.295657527671679,
+        "rmse_difference_ci": [
+          -19.03546146783446,
+          9.09108399475608
+        ],
+        "rmse_ratio": 0.9302078302412533,
+        "rmse_ratio_ci": [
+          0.765419611983056,
+          1.1339747698862275
+        ],
+        "comparable": false
+      }
+    },
+    "100_field": {
+      "native": {
+        "mean_contrast": 102.72692686321935,
+        "rmse": 67.27667241782451,
+        "mean_error_ci": [
+          -14.208141720446658,
+          18.80630795278351
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "support": {
+        "mean_contrast": 101.51092418738736,
+        "rmse": 64.83801937779462,
+        "mean_error_ci": [
+          -14.498328216215702,
+          17.185335927395947
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "continuous": {
+        "mean_contrast": 93.49119140598629,
+        "rmse": 23.68567234057468,
+        "mean_error_ci": [
+          -12.168861125658244,
+          -0.8326043242239224
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "paired": {
+        "mean_difference": 1.216002675831985,
+        "mean_ci": [
+          -22.9466615966279,
+          24.548712336563078
+        ],
+        "rmse_difference": 2.438653040029891,
+        "rmse_difference_ci": [
+          -14.15931266335511,
+          20.409084487491715
+        ],
+        "rmse_ratio": 1.0376114672137111,
+        "rmse_ratio_ci": [
+          0.7998722773419059,
+          1.3488741333863932
+        ],
+        "comparable": false
+      }
+    },
+    "100_comparator": {
+      "native": {
+        "mean_contrast": 105.28512668760126,
+        "rmse": 67.95689126009714,
+        "mean_error_ci": [
+          -11.752591778367488,
+          21.640520946908122
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": false
+      },
+      "support": {
+        "mean_contrast": 103.24434091058995,
+        "rmse": 67.46152034332768,
+        "mean_error_ci": [
+          -13.018307520676291,
+          19.87723046274926
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "continuous": {
+        "mean_contrast": 93.31791868271542,
+        "rmse": 24.033630203417353,
+        "mean_error_ci": [
+          -12.41314720570554,
+          -0.834225267775832
+        ],
+        "bound_hits_of_128": 0,
+        "recovery": true
+      },
+      "paired": {
+        "mean_difference": 2.0407857770113087,
+        "mean_ci": [
+          -23.441698525027498,
+          26.176883700026508
+        ],
+        "rmse_difference": 0.49537091676945977,
+        "rmse_difference_ci": [
+          -15.969098096218834,
+          17.98134722427429
+        ],
+        "rmse_ratio": 1.0073430144213826,
+        "rmse_ratio_ci": [
+          0.7823390529332365,
+          1.294026117180079
+        ],
+        "comparable": false
+      }
+    }
+  },
+  "max_zero_noise_error": 1.4516847592673322e-14,
+  "conditional_oracle_error": 2.1265510253816712e-16,
+  "minimum_intensity": 0.5204484877028921,
+  "n": 64,
+  "seconds": 138.2892758329981,
+  "cpu_seconds": 136.606743,
+  "peak_rss_macos_bytes": 927170560
+}
