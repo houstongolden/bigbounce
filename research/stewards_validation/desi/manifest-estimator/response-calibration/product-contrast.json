@@ -1,0 +1,56 @@
+{
+  "n": 384,
+  "training": "independent synthetic Gaussian vectors",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "same_weight_comparison": {
+    "equal_weight_physical_products": [
+      -32.73500115744985,
+      -35.61825316363191
+    ],
+    "physical_chi2": 123.31169114704798,
+    "relaxed_chi2": 72.57518834711706,
+    "physical_contrast": -2.8832520061820617
+  },
+  "design_condition": 8.85279341031027,
+  "joint_product_covariance": [
+    [
+      98078.30100283012,
+      27881.151749845536
+    ],
+    [
+      27881.151749845532,
+      48855.43080567554
+    ]
+  ],
+  "intervals": {
+    "low": {
+      "estimate": -830.8396986406515,
+      "noise_sd": 313.1745535685013,
+      "conditional_95": [
+        -1446.5963627145543,
+        -215.08303456674867
+      ]
+    },
+    "high": {
+      "estimate": 89.09081215949473,
+      "noise_sd": 221.0326464703247,
+      "conditional_95": [
+        -345.49853582922526,
+        523.6801601482147
+      ]
+    },
+    "high_minus_low": {
+      "estimate": 919.9305108001462,
+      "noise_sd": 301.9460685433983,
+      "conditional_95": [
+        326.2510378737319,
+        1513.6099837265606
+      ]
+    }
+  }
+}
