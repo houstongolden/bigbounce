@@ -1,0 +1,3 @@
+# Selected-mode reproducibility across disjoint rows
+
+This secondary check was planned after seeing the primary matrices. Within each latitude region, assign native rows to equal-probability halves by the low bit of SplitMix64 of the zero-based global FITS row plus seed 49171. Keep the original support mean and matrix fixed. In each half select the lowest and highest generalized eigenvector; evaluate the same two vectors on the other half. Report selected and out-of-half variance ratios in both directions. Verify counts and the weighted union of the half matrices against the primary receipt. The test measures row-sampling sensitivity within the same mask and realization. It cannot test cosmic variance, spatial holdout generalization or the independent-mock hypothesis.
