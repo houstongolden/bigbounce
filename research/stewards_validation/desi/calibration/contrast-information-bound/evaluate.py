@@ -80,7 +80,7 @@ def evaluate():
     np.testing.assert_allclose(summary[-1]['expected_fraction_lower_bound'], .95, atol=1e-8)
     assert summary[2]['expected_count_lower_bound'] >= (.95-1e-8)*301
     with (HERE/'witnesses.csv').open('w', newline='') as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(['case','contrast','f_low','f_high','b_low','b_high','distance','inclusion_floor'])
         writer.writerows(records)
     return dict(protocol='59dabde8',window_sha256=windows,operator_sha256=operator,results=summary)
