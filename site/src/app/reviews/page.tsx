@@ -13,6 +13,7 @@ import { PublicationStatusWidget } from "@/components/PublicationStatusWidget";
 import { PublicationReviewEvidenceTable } from "@/components/PublicationReviewEvidenceTable";
 import { getPublicationReviewEvidence } from "@/lib/publicationReviewEvidence";
 import { getPublicationStatus } from "@/lib/publicationStatus";
+import { getReadinessArchive } from "@/lib/liveReadiness";
 import { getLivePapers } from "@/lib/livePapers";
 import {
   Band,
@@ -62,7 +63,7 @@ function timelineEntries(): TimelineEntry[] {
 
 export default async function ReviewsPage() {
   const legacy = process.env.DATA_SOURCE === "convex";
-  const livePapers = await getLivePapers();
+  const [livePapers, archive] = await Promise.all([getLivePapers(), getReadinessArchive()]);
   const publicationStatus = legacy ? await getPublicationStatus() : null;
   const publicationEvidence = legacy ? null : await getPublicationReviewEvidence(livePapers);
 
@@ -124,6 +125,52 @@ export default async function ReviewsPage() {
             <SkillsGrowthChart />
           </ChartShell>
         </div>
+      </Band>
+
+      <Band id="historical-review-waves">
+        <details className="progress-panel" data-readiness-source={archive ? "supabase" : "unavailable"}>
+          <summary className="progress-summary">Historical readiness waves</summary>
+          <div className="progress-body">
+            {archive ? (
+              <>
+                <p className="row-purpose">
+                  {archive.waveCount} archived wave records across {archive.papers.length} papers
+                  ({archive.firstWaveDate} to {archive.lastWaveDate}). Failed reviewer legs are recorded as gaps.
+                </p>
+                <div style={{ overflowX: "auto" }}>
+                  <table style={{ width: "100%", textAlign: "left", fontVariantNumeric: "tabular-nums" }}>
+                    <thead><tr>
+                      <th scope="col">Paper</th><th scope="col">Last wave</th><th scope="col">Wave records</th>
+                      <th scope="col">Verdicts</th><th scope="col">Gaps</th>
+                    </tr></thead>
+                    <tbody>
+                      {archive.papers.map((paper) => (
+                        <tr key={paper.slug}>
+                          <th scope="row"><Link href={`/papers/${paper.slug}`}>{paper.slug}</Link></th>
+                          <td>{paper.lastWaveDate}</td><td>{paper.waveCount}</td>
+                          <td>{paper.recordedVerdicts}</td><td>{paper.failedLegs}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <ul>
+                  {archive.events.map((event) => (
+                    <li key={`${event.date_iso}:${event.label}`}>
+                      <time dateTime={event.date_iso}>{event.date_iso}</time> · <strong>{event.label}</strong>
+                      <p>{event.description}</p>
+                    </li>
+                  ))}
+                </ul>
+                <p className="row-purpose">
+                  <a href="https://github.com/Hubify-Projects/bigbounce/tree/main/research/readiness_archive_parity_20261205">
+                    Source verification
+                  </a>
+                </p>
+              </>
+            ) : <p className="row-purpose">The historical archive is temporarily unavailable.</p>}
+          </div>
+        </details>
       </Band>
 
       <Band id="timeline">

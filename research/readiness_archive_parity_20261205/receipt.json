@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-12-05T22:36:09.819Z",
+  "waves": {
+    "convexCount": 510,
+    "supabaseCount": 510,
+    "sharedCount": 510,
+    "equalProjections": 510,
+    "leftOnly": 0,
+    "rightOnly": 0,
+    "mismatches": {
+      "paperSlug": 0,
+      "paperId": 0,
+      "waveLabel": 0,
+      "dateISO": 0,
+      "seq": 0,
+      "genuinelyNewCount": 0,
+      "cleanWaveStreak": 0,
+      "openComputeCount": 0,
+      "openVenueCount": 0,
+      "verdicts": 0,
+      "note": 0
+    },
+    "sameOrder": true,
+    "convexSha256": "af2d7d9a6c551cb3605a657303b67c63faed09c905a7e9475d193cef39c2f0c6",
+    "supabaseSha256": "af2d7d9a6c551cb3605a657303b67c63faed09c905a7e9475d193cef39c2f0c6",
+    "convexOrderSha256": "cc86e405f463fec9d44e979b4a9c41d711246cee9b8b1bed51a35f0e8042c143",
+    "supabaseOrderSha256": "cc86e405f463fec9d44e979b4a9c41d711246cee9b8b1bed51a35f0e8042c143",
+    "latestDate": "2026-07-16"
+  },
+  "rigor": {
+    "convexCount": 6,
+    "supabaseCount": 6,
+    "sharedCount": 6,
+    "equalProjections": 6,
+    "leftOnly": 0,
+    "rightOnly": 0,
+    "mismatches": {
+      "label": 0,
+      "dateISO": 0,
+      "description": 0,
+      "source": 0
+    },
+    "sameOrder": true,
+    "convexSha256": "8f937e646705db178d4a3e1141d97471094bffe78f92c0d4a75d5a0a3dd00a7b",
+    "supabaseSha256": "8f937e646705db178d4a3e1141d97471094bffe78f92c0d4a75d5a0a3dd00a7b",
+    "convexOrderSha256": "890872b8a9593aab4f1db4b619e8e6a17b13ab17ff24f74c0f9dd74b4d9aefd6",
+    "supabaseOrderSha256": "890872b8a9593aab4f1db4b619e8e6a17b13ab17ff24f74c0f9dd74b4d9aefd6",
+    "latestDate": "2026-07-10"
+  }
+}
