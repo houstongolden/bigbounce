@@ -27,7 +27,8 @@ def portal_kernel(ratio, turnover):
 
 def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
            offset=0., trajectory=False, fermion_degrees=G_FERMION,
-           transport_points=0, visible_degrees=G_VISIBLE, portal_turnover=0.):
+           transport_points=0, visible_degrees=G_VISIBLE, portal_turnover=0.,
+           portal_current=None):
     r0 = R*(fermion_degrees*.1**4)/(visible_degrees+fermion_degrees*.1**4)
     s0,v0 = np.asarray(phase["initial"]) + offset*np.asarray(phase["entropy_direction"])
     vacuum_width = y*y/(8*np.pi)
@@ -42,6 +43,8 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
     angular_weight = weights*np.sin(angle)**2
 
     def transfer(tv, tf):
+        if portal_current is not None:
+            return gamma_mix * portal_current(tv/REFERENCE_T, tf/REFERENCE_T)
         return gamma_mix*(
             portal_kernel(tv/REFERENCE_T, portal_turnover)
             - portal_kernel(tf/REFERENCE_T, portal_turnover)
@@ -94,7 +97,8 @@ def evolve(y, exchange, *, turn=200, tol=3e-10, order=64, raychaudhuri=False,
         return event
 
     second = solve_ivp(late,(n0,END_N),[*np.log([cold,visible,fermion]),match_h*match_h],
-                       rtol=tol,atol=tol*1e-10,method="DOP853",max_step=.045,dense_output=True,
+                       rtol=tol,atol=tol*1e-10,method="Radau" if portal_current is not None else "DOP853",
+                       max_step=.045,dense_output=True,
                        events=[crossing(D,False),crossing(TARGET,True)])
     assert second.success and all(len(row)==1 for row in second.t_events)
     # With no independent H integration, the integrated H still tests conservation.

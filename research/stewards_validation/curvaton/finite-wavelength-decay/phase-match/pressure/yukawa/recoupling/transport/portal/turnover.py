@@ -115,9 +115,9 @@ def massless_portal_control(early):
     )
 
 
-def entropy_history(early, turnover, degrees, eos, tolerance, *, energy_control=False):
+def entropy_history(early, turnover, degrees, eos, tolerance, *, energy_control=False, portal_current=None):
     """Evolve to a common radiation-density slice with independent state choices."""
-    if turnover == 0 and degrees == 0:
+    if turnover == 0 and degrees == 0 and portal_current is None:
         return massless_portal_control(early)
 
     g_initial = G_VISIBLE + degrees
@@ -129,6 +129,8 @@ def entropy_history(early, turnover, degrees, eos, tolerance, *, energy_control=
     rho_final = RADIATION * (G_VISIBLE + DEGREES_U1) * FINAL_T**4
 
     def current(tv, th):
+        if portal_current is not None:
+            return coefficient * portal_current(tv/reference_temp, th/reference_temp)
         return coefficient * (
             portal_kernel(tv/reference_temp, turnover_ratio)
             - portal_kernel(th/reference_temp, turnover_ratio)

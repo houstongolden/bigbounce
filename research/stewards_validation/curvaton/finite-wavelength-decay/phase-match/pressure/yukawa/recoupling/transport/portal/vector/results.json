@@ -1,0 +1,291 @@
+{
+  "g_visible": 0.03159531622921239,
+  "g_hidden": 0.05472469299020137,
+  "gamma_over_mass": 0.00015887865132407423,
+  "high_temperature_coefficient": 4.88464179820626E-9,
+  "integration_checks": {
+    "annihilation_over_inverse_decay_at_M_over_T_3": 0.9999476585359474,
+    "elastic_direct_over_reduced": 1.0000043559605074
+  },
+  "cases": [
+    {
+      "mass_GeV": 100000000.0,
+      "mass_over_prior_turnover": 0.3333333333333333,
+      "include_elastic": true,
+      "refitted_y": 0.0003573071929609672,
+      "hidden_to_visible_at_decay": 1.5662252760897566,
+      "hidden_to_visible_at_readout": 1.000000000009424,
+      "max_thermal_force_ratio": 0.02407378458563861,
+      "mixing_over_H_at_readout": 700.8167446465263,
+      "mixing_over_H_at_extra_species_mass": 134791.09576888225,
+      "late": {
+        "elapsed_expansion": 8.273973502017204,
+        "hidden_to_visible_temperature": 0.9603833996312066,
+        "delta_N_eff": 0.12526334168177755,
+        "visible_start_temperature": 360593267.72387373,
+        "entropy_count_start": 138.7453624205569,
+        "visible_comoving_entropy_change": -0.005714445401895363,
+        "hidden_comoving_entropy_change": 0.1447104715100831
+      },
+      "energy_control_delta_N_eff": 0.12526334150470417,
+      "curvature_gradient": 27.325410176241384,
+      "relative_curvature_power": 0.9865525279216798,
+      "hidden_visible_entropy_per_zeta": -4.851286909978943E-9,
+      "conditional_initial_rms_for_As": 0.0000016765989274455228,
+      "stationary_mediator_diagnostics": [
+        {
+          "visible_temperature_GeV": 2440586302.8067207,
+          "hidden_temperature_GeV": 3822507955.9343343,
+          "mediator_density_over_two_baths": 0.05659101162271393,
+          "time_dilated_decay_over_H": 19.545188975337425
+        },
+        {
+          "visible_temperature_GeV": 360593267.72387373,
+          "hidden_temperature_GeV": 360593267.727272,
+          "mediator_density_over_two_baths": 0.019089787353687895,
+          "time_dilated_decay_over_H": 9785.74297360052
+        },
+        {
+          "visible_temperature_GeV": 10000000.0,
+          "hidden_temperature_GeV": 10000000.0,
+          "mediator_density_over_two_baths": 0.00008240252912514828,
+          "time_dilated_decay_over_H": 85381047.93640353
+        }
+      ]
+    },
+    {
+      "mass_GeV": 300000000.0,
+      "mass_over_prior_turnover": 1.0,
+      "include_elastic": true,
+      "refitted_y": 0.00034073060297800485,
+      "hidden_to_visible_at_decay": 1.3098881803810807,
+      "hidden_to_visible_at_readout": 1.000000000001006,
+      "max_thermal_force_ratio": 0.021891883863878258,
+      "mixing_over_H_at_readout": 5756.62744191438,
+      "mixing_over_H_at_extra_species_mass": 0.29230624842774044,
+      "late": {
+        "elapsed_expansion": 8.274057136946801,
+        "hidden_to_visible_temperature": 0.9235538288432853,
+        "delta_N_eff": 0.10712584667801792,
+        "visible_start_temperature": 360593267.72398883,
+        "entropy_count_start": 138.74536242055711,
+        "visible_comoving_entropy_change": -0.0009056724839474617,
+        "hidden_comoving_entropy_change": 0.022924839481149206
+      },
+      "energy_control_delta_N_eff": 0.10712584570964619,
+      "curvature_gradient": 27.137627526367204,
+      "relative_curvature_power": 0.9730397649724564,
+      "hidden_visible_entropy_per_zeta": 4.727660961778896E-7,
+      "conditional_initial_rms_for_As": 0.000001688200390729888,
+      "stationary_mediator_diagnostics": [
+        {
+          "visible_temperature_GeV": 2504591821.556608,
+          "hidden_temperature_GeV": 3280735223.7361217,
+          "mediator_density_over_two_baths": 0.03524860552083062,
+          "time_dilated_decay_over_H": 203.05698731463798
+        },
+        {
+          "visible_temperature_GeV": 360593267.72398883,
+          "hidden_temperature_GeV": 360593267.72435164,
+          "mediator_density_over_two_baths": 0.01804962136858486,
+          "time_dilated_decay_over_H": 73154.8786537761
+        },
+        {
+          "visible_temperature_GeV": 10000000.0,
+          "hidden_temperature_GeV": 10000000.0,
+          "mediator_density_over_two_baths": 2.1231690235604064E-12,
+          "time_dilated_decay_over_H": 281263306.9747168
+        }
+      ]
+    },
+    {
+      "mass_GeV": 1000000000.0,
+      "mass_over_prior_turnover": 3.3333333333333335,
+      "include_elastic": true,
+      "refitted_y": 0.0003197700044393342,
+      "hidden_to_visible_at_decay": 1.0432373896754001,
+      "hidden_to_visible_at_readout": 1.0000000000000895,
+      "max_thermal_force_ratio": 0.019281299375257643,
+      "mixing_over_H_at_readout": 34361.52321747633,
+      "mixing_over_H_at_extra_species_mass": 0.0018165229664520804,
+      "late": {
+        "elapsed_expansion": 8.274077505514468,
+        "hidden_to_visible_temperature": 0.9169381735298918,
+        "delta_N_eff": 0.10408918992816785,
+        "visible_start_temperature": 360593267.72400165,
+        "entropy_count_start": 138.74536242055714,
+        "visible_comoving_entropy_change": -0.00007646777260428284,
+        "hidden_comoving_entropy_change": 0.0019303714201337474
+      },
+      "energy_control_delta_N_eff": 0.10408918625939217,
+      "curvature_gradient": 26.68591689491961,
+      "relative_curvature_power": 0.940916517740344,
+      "hidden_visible_entropy_per_zeta": -2.0128800796919074E-8,
+      "conditional_initial_rms_for_As": 0.000001716776439569036,
+      "stationary_mediator_diagnostics": [
+        {
+          "visible_temperature_GeV": 2545301253.1888347,
+          "hidden_temperature_GeV": 2655353435.3142447,
+          "mediator_density_over_two_baths": 0.02057648966730459,
+          "time_dilated_decay_over_H": 2576.0170159363665
+        },
+        {
+          "visible_temperature_GeV": 360593267.72400165,
+          "hidden_temperature_GeV": 360593267.7240339,
+          "mediator_density_over_two_baths": 0.0097615403053144,
+          "time_dilated_decay_over_H": 474249.48215417267
+        },
+        {
+          "visible_temperature_GeV": 10000000.0,
+          "hidden_temperature_GeV": 10000000.0,
+          "mediator_density_over_two_baths": 1.5830577505515432E-41,
+          "time_dilated_decay_over_H": 970210553.7003932
+        }
+      ]
+    },
+    {
+      "mass_GeV": 3000000000.0,
+      "mass_over_prior_turnover": 10.0,
+      "include_elastic": true,
+      "refitted_y": 0.0003156012765858215,
+      "hidden_to_visible_at_decay": 1.0058968942301698,
+      "hidden_to_visible_at_readout": 1.0000000000033862,
+      "max_thermal_force_ratio": 0.0187818494221491,
+      "mixing_over_H_at_readout": 9251.818274850497,
+      "mixing_over_H_at_extra_species_mass": 0.000022203495680094674,
+      "late": {
+        "elapsed_expansion": 8.274079372081069,
+        "hidden_to_visible_temperature": 0.9163756578250188,
+        "delta_N_eff": 0.10383400174670479,
+        "visible_start_temperature": 360593267.7239565,
+        "entropy_count_start": 138.74536242055598,
+        "visible_comoving_entropy_change": -0.000006252962823749542,
+        "hidden_comoving_entropy_change": 0.0001577606647715779
+      },
+      "energy_control_delta_N_eff": 0.10383399999495467,
+      "curvature_gradient": 26.524780199584555,
+      "relative_curvature_power": 0.9295878135885749,
+      "hidden_visible_entropy_per_zeta": 4.5904527281601666E-8,
+      "conditional_initial_rms_for_As": 0.0000017272057694266147,
+      "stationary_mediator_diagnostics": [
+        {
+          "visible_temperature_GeV": 2549187614.5269074,
+          "hidden_temperature_GeV": 2564219904.2626314,
+          "mediator_density_over_two_baths": 0.01711814789065453,
+          "time_dilated_decay_over_H": 18411.629055774818
+        },
+        {
+          "visible_temperature_GeV": 360593267.7239565,
+          "hidden_temperature_GeV": 360593267.7251776,
+          "mediator_density_over_two_baths": 0.00029086983038944213,
+          "time_dilated_decay_over_H": 1893632.621323092
+        },
+        {
+          "visible_temperature_GeV": 10000000.0,
+          "hidden_temperature_GeV": 10000000.0,
+          "mediator_density_over_two_baths": 3.3391847371222702E-127,
+          "time_dilated_decay_over_H": 2939688556.4702754
+        }
+      ]
+    }
+  ],
+  "refined_case": {
+    "mass_GeV": 300000000.0,
+    "mass_over_prior_turnover": 1.0,
+    "include_elastic": true,
+    "refitted_y": 0.00034073059945010595,
+    "hidden_to_visible_at_decay": 1.3098886370297644,
+    "hidden_to_visible_at_readout": 0.9999999999996223,
+    "max_thermal_force_ratio": 0.021891883410544436,
+    "mixing_over_H_at_readout": 5758.235074593414,
+    "mixing_over_H_at_extra_species_mass": 0.28755283047237656,
+    "late": {
+      "elapsed_expansion": 8.274057134548306,
+      "hidden_to_visible_temperature": 0.9235545397252757,
+      "delta_N_eff": 0.10712617650794513,
+      "visible_start_temperature": 360593267.7240082,
+      "entropy_count_start": 138.74536242055746,
+      "visible_comoving_entropy_change": -0.0009057630269598826,
+      "hidden_comoving_entropy_change": 0.0229271088952141
+    },
+    "energy_control_delta_N_eff": 0.10712617768134419,
+    "curvature_gradient": 27.13762919294519,
+    "relative_curvature_power": 0.9730398844852399,
+    "hidden_visible_entropy_per_zeta": 4.3613771167114433E-7,
+    "conditional_initial_rms_for_As": 0.0000016882002870540073,
+    "stationary_mediator_diagnostics": [
+      {
+        "visible_temperature_GeV": 2504591730.3102264,
+        "hidden_temperature_GeV": 3280736247.9320817,
+        "mediator_density_over_two_baths": 0.03524863708988654,
+        "time_dilated_decay_over_H": 203.0569250113747
+      },
+      {
+        "visible_temperature_GeV": 360593267.7240082,
+        "hidden_temperature_GeV": 360593267.723872,
+        "mediator_density_over_two_baths": 0.018049621368537255,
+        "time_dilated_decay_over_H": 73154.87865382612
+      },
+      {
+        "visible_temperature_GeV": 10000000.0,
+        "hidden_temperature_GeV": 10000000.0,
+        "mediator_density_over_two_baths": 2.1231690235604064E-12,
+        "time_dilated_decay_over_H": 281263306.9747168
+      }
+    ]
+  },
+  "storage": [
+    {
+      "mass_GeV": 300000000.0,
+      "momentum_nodes": 48,
+      "stationary_initial": true,
+      "pole_half_widths": 80,
+      "delta_N_eff": 0.10712618278756735,
+      "initial_mediator_fraction": 0.017719552040820326,
+      "max_log_energy_audit_error": 1.8343968122280785E-8,
+      "final_vector_fraction": -7.752053100191178E-22,
+      "final_hidden_to_visible_temperature": 0.9235545532597209,
+      "elapsed_expansion": 8.275423719278791,
+      "pole_to_inverse_decay_ratio_at_M_over_T_3": 0.9920422599396443
+    },
+    {
+      "mass_GeV": 300000000.0,
+      "momentum_nodes": 48,
+      "stationary_initial": false,
+      "pole_half_widths": 80,
+      "delta_N_eff": 0.10712619671313735,
+      "initial_mediator_fraction": 0.0,
+      "max_log_energy_audit_error": 1.809011962450313E-8,
+      "final_vector_fraction": 1.0994754071847902E-21,
+      "final_hidden_to_visible_temperature": 0.9235545832734455,
+      "elapsed_expansion": 8.275423710613603,
+      "pole_to_inverse_decay_ratio_at_M_over_T_3": 0.9920422599396443
+    },
+    {
+      "mass_GeV": 300000000.0,
+      "momentum_nodes": 96,
+      "stationary_initial": true,
+      "pole_half_widths": 160,
+      "delta_N_eff": 0.10712619238746365,
+      "initial_mediator_fraction": 0.01771955204204962,
+      "max_log_energy_audit_error": 2.38018671439022E-8,
+      "final_vector_fraction": 3.187728172733097E-22,
+      "final_hidden_to_visible_temperature": 0.9235545739503388,
+      "elapsed_expansion": 8.275423721123738,
+      "pole_to_inverse_decay_ratio_at_M_over_T_3": 0.9960203555507553
+    },
+    {
+      "mass_GeV": 1000000000.0,
+      "momentum_nodes": 48,
+      "stationary_initial": true,
+      "pole_half_widths": 80,
+      "delta_N_eff": 0.10408924791331606,
+      "initial_mediator_fraction": 0.009638257213721612,
+      "max_log_energy_audit_error": 1.270829841359955E-8,
+      "final_vector_fraction": 1.0869326253811349E-23,
+      "final_hidden_to_visible_temperature": 0.9169383012299556,
+      "elapsed_expansion": 8.274587062730765,
+      "pole_to_inverse_decay_ratio_at_M_over_T_3": 0.9920422599396443
+    }
+  ]
+}
