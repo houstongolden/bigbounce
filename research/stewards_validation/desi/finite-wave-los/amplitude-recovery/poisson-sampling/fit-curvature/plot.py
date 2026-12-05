@@ -66,3 +66,11 @@ title = 'Largest interior switch on native tracer positions, +100 injection' if 
 fig.suptitle(title,fontsize=15)
 fig.savefig(HERE/('matched-interior-switch.png' if matched else 'interior-switch.png'),dpi=155)
 print('Independent grid minima:',fine[mins].tolist(),'loss difference:',np.diff(midloss[mins]).item())
+
+# Resolve whether the co-minimum persists for the actual noisy endpoint.
+if matched:
+    lower = end_loss[1:-1] < end_loss[:-2]
+    upper = end_loss[1:-1] < end_loss[2:]
+    local_minima = np.flatnonzero(lower & upper) + 1
+    print('Endpoint interior minima and loss gaps:',
+          list(zip(fine[local_minima].tolist(), (end_loss[local_minima]-end_loss.min()).tolist())))
