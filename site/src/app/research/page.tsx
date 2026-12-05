@@ -243,6 +243,15 @@ export default async function ResearchPage() {
                     <li><a href="https://github.com/houstongolden/bigbounce/blob/a75ae3ac9c54d954edc77e2dcf328492393466a6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/README.md">Paired Poisson recovery and code</a></li>
                     <li><a href="https://github.com/houstongolden/bigbounce/blob/a75ae3ac9c54d954edc77e2dcf328492393466a6/research/stewards_validation/desi/fit-dev/fft-full.json">Native mock 1 estimator and input checksums</a></li>
                   </ul>
+                  <h5>Does matching total shot noise match every direction?</h5>
+                  <img src="/images/desi-projected-noise.svg" width={520} height={326} alt="Northern-cap variance ranges: low, Individual   0.974–1.058. low, All combinations   0.944–1.102. high, Individual   0.977–1.026. high, All combinations   0.963–1.130." style={{width:"100%",height:"auto"}} />
+                  <p>After matching total data-only Poisson noise, the largest high-latitude combination has 13.0% more native variance than the synthetic support predicts. The ranges cover 12 fixed sine and cosine features along three axes at 0.001 and 0.006 h/Mpc. They describe one development mock’s projected count noise. Survey bandpower covariance remains unmeasured.</p>
+                  <p>Selecting the high-latitude direction on one half of the quasar rows and testing on the disjoint half gave 12.7% and 12.9% excess variance when the halves exchanged roles. Using the full support gave 13.1%. These checks share one mock realization.</p>
+                  <ul>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/25f43174bee53f8511bcb64a407c688e90e1aeb1/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/results.json">Noise matrices and variance ratios</a></li>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/25f43174bee53f8511bcb64a407c688e90e1aeb1/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/protocol.md">Frozen feature definitions</a></li>
+                    <li><a href="https://github.com/houstongolden/bigbounce/blob/f3a1845704d9586c4f0f4346927e1d3b414252c4/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/README.md">Disjoint-row verification</a></li>
+                  </ul>
                 </figcaption>
               </figure>
             )}
