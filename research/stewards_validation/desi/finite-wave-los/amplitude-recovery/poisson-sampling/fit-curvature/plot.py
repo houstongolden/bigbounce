@@ -1,5 +1,6 @@
 """Plot the first registered interior fit switch with a direct loss-grid check."""
 from pathlib import Path
+import argparse
 import json
 
 import matplotlib
@@ -9,14 +10,24 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 
-arch = np.load(HERE.parent/'draws.npz',allow_pickle=False)
-ties = json.loads((HERE/'results.json').read_text())['cross_1']['interior_ties']
-tie = ties[0]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--matched',action='store_true',help='Plot the largest native +100 switch')
+matched = parser.parse_args().matched
+if matched:
+    arch = np.load(HERE.parent/'profile-recovery/fits.npz',allow_pickle=False)
+    report = json.loads((HERE/'matched-results.json').read_text())
+    tie = max(report['1_native']['interior_ties'],key=lambda v: v['jump_in_f'])
+else:
+    arch = np.load(HERE.parent/'draws.npz',allow_pickle=False)
+    tie = json.loads((HERE/'results.json').read_text())['cross_1']['interior_ties'][0]
 idx = list(arch['seeds']).index(tie['seed'])
 reg = ['low','high'].index(tie['region'])
 train = np.load(HERE.parents[1]/'powers.npz',allow_pickle=False)['coeff'][:64,reg,0].reshape(64,3,18)
-initial, final = [arch['observations'][list(arch['names']).index(label),idx,reg,0].ravel()
-                  for label in ['clipped','cross_1']]
+if matched:
+    initial, final = [arch['powers'][idx,1,g,reg,0].ravel() for g in [2,0]]
+else:
+    initial, final = [arch['observations'][list(arch['names']).index(label),idx,reg,0].ravel()
+                      for label in ['clipped','cross_1']]
 a,b,c = train.mean(axis=0)
 sd = train[:,0].std(axis=0,ddof=1)
 def observations(t):
@@ -44,13 +55,14 @@ for bounds,color in zip([(0,t0-1e-7),(t0+1e-7,1)],colors):
         assert direct == f
 left.axvline(t0,color='#777',lw=1,ls=':')
 left.set(xlabel='Fraction of count perturbation added',ylabel='Best-fit amplitude',title='Global minimum along the input path')
-left.text(.03,.06,'82.9-unit jump at t = 0.931',transform=left.transAxes)
+left.text(.03,.06,f"{tie['jump_in_f']:.1f}-unit jump at t = {t0:.3f}",transform=left.transAxes)
 lo,hi=fine[mins[0]]-28,fine[mins[1]]+28
 use=(fine>lo)&(fine<hi)
 right.plot(fine[use],midloss[use]-midloss[mins].min(),color='#283849',lw=2.4)
-right.scatter(fine[mins],midloss[mins]-midloss[mins].min(),c=colors[::-1],s=42,zorder=3)
+right.scatter(fine[mins],midloss[mins]-midloss[mins].min(),c=colors if fit[0]>fine[mins].mean() else colors[::-1],s=42,zorder=3)
 right.set(xlabel='Trial amplitude',ylabel='Weighted loss above minimum',title='Equal-depth minima at the switch')
 for ax in axes:ax.spines[['top','right']].set_visible(False)
-fig.suptitle('Two interior fits exchange rank in one development phase',fontsize=15)
-fig.savefig(HERE/'interior-switch.png',dpi=155)
+title = 'Largest interior switch on native tracer positions, +100 injection' if matched else 'Two interior fits exchange rank in one development phase'
+fig.suptitle(title,fontsize=15)
+fig.savefig(HERE/('matched-interior-switch.png' if matched else 'interior-switch.png'),dpi=155)
 print('Independent grid minima:',fine[mins].tolist(),'loss difference:',np.diff(midloss[mins]).item())

@@ -1,0 +1,126 @@
+{
+  "0_native": {
+    "regional_targets": [
+      0,
+      0
+    ],
+    "endpoint_hits": 0,
+    "regional_paths": 128,
+    "interior_ties": [
+      {
+        "seed": 472041,
+        "region": "low",
+        "path_fraction": 0.49532301028610576,
+        "jump_in_f": 90.63893427361556
+      },
+      {
+        "seed": 472052,
+        "region": "high",
+        "path_fraction": 0.8689417302198086,
+        "jump_in_f": 124.06127035654183
+      }
+    ],
+    "realized_contrast_change_rms": 72.01528254312034,
+    "tangent_prediction_error_rms": 41.54915533567877,
+    "clipped_tangent_prediction_error_rms": 41.54915533567877
+  },
+  "0_support": {
+    "regional_targets": [
+      0,
+      0
+    ],
+    "endpoint_hits": 0,
+    "regional_paths": 128,
+    "interior_ties": [
+      {
+        "seed": 472030,
+        "region": "low",
+        "path_fraction": 0.9550006232244612,
+        "jump_in_f": 109.41872316587995
+      },
+      {
+        "seed": 472043,
+        "region": "low",
+        "path_fraction": 0.9047493729044906,
+        "jump_in_f": 145.75499606943873
+      },
+      {
+        "seed": 472011,
+        "region": "high",
+        "path_fraction": 0.8014589498906407,
+        "jump_in_f": 92.74149527034086
+      },
+      {
+        "seed": 472049,
+        "region": "high",
+        "path_fraction": 0.9973441829526615,
+        "jump_in_f": 185.85457516954415
+      }
+    ],
+    "realized_contrast_change_rms": 70.0001538482445,
+    "tangent_prediction_error_rms": 42.6828783738063,
+    "clipped_tangent_prediction_error_rms": 42.6828783738063
+  },
+  "1_native": {
+    "regional_targets": [
+      -30,
+      70
+    ],
+    "endpoint_hits": 0,
+    "regional_paths": 128,
+    "interior_ties": [
+      {
+        "seed": 472024,
+        "region": "low",
+        "path_fraction": 0.7549306928761411,
+        "jump_in_f": 129.68171518874246
+      },
+      {
+        "seed": 472056,
+        "region": "low",
+        "path_fraction": 0.570062761746978,
+        "jump_in_f": 109.51244367256527
+      },
+      {
+        "seed": 472062,
+        "region": "low",
+        "path_fraction": 0.900111916456761,
+        "jump_in_f": 95.51189508330309
+      },
+      {
+        "seed": 472063,
+        "region": "low",
+        "path_fraction": 0.6155661813426871,
+        "jump_in_f": 135.83056873226658
+      },
+      {
+        "seed": 472061,
+        "region": "high",
+        "path_fraction": 0.9240341006463809,
+        "jump_in_f": 250.62002764830459
+      }
+    ],
+    "realized_contrast_change_rms": 72.46043413054285,
+    "tangent_prediction_error_rms": 55.42968648114775,
+    "clipped_tangent_prediction_error_rms": 55.42968648114775
+  },
+  "1_support": {
+    "regional_targets": [
+      -30,
+      70
+    ],
+    "endpoint_hits": 0,
+    "regional_paths": 128,
+    "interior_ties": [
+      {
+        "seed": 472000,
+        "region": "low",
+        "path_fraction": 0.8513947560011266,
+        "jump_in_f": 97.14996442153559
+      }
+    ],
+    "realized_contrast_change_rms": 62.1140149701629,
+    "tangent_prediction_error_rms": 34.57541993706649,
+    "clipped_tangent_prediction_error_rms": 34.57541993706649
+  }
+}

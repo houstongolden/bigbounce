@@ -22,3 +22,20 @@ At lower occupancy the three verified jumps spanned 173.70–211.25 units. The l
 The loss is a quartic with fixed leading coefficient A = c·c. Shifting the origin to m = −(b·c)/(2A) eliminates the cubic term. Two distinct interior minima can tie only when the shifted quartic is even. Solve L′(m) = 0 for t, then require L″(m) < 0. The two minima are m ± √[−L″(m)/(4A)]. The calculation checks that both are strictly inside the bounds and that the original global fit selects opposite minima on the two sides. It counts only verified interior switches. The bootstrap resamples phases with low and high latitude together and keeps the training set fixed.
 
 [Prespecified test](protocol.md) · [Results and phase IDs](results.json) · [Exact replay](check.py) · [Independent loss-grid figure](plot.py) · [Source counting experiment](../README.md). Run `python check.py` with NumPy and SciPy and `python plot.py` with NumPy and Matplotlib.
+
+## Does this happen on the native tracer positions?
+
+Yes. All 512 regional fit paths in the [matched native-position experiment](../profile-recovery) finished inside the bounds. Twelve paths nevertheless crossed a pair of equal-depth interior minima. These are paired simulations on one northern mock geometry. The same phase is reused across selections and noise models.
+
+| Input high-minus-low contrast | Site distribution | Interior switches / regional paths | Largest jump in fitted amplitude | RMS error of local contrast prediction |
+|---|---|---:|---:|---:|
+| 0 | Native tracer positions | 2 / 128 | 124.06 | 41.55 |
+| 0 | Selection support | 4 / 128 | 185.85 | 42.68 |
+| +100 | Native tracer positions | 5 / 128 | 250.62 | 55.43 |
+| +100 | Selection support | 1 / 128 | 97.15 | 34.58 |
+
+![On the high-latitude native mask for one injected phase the best fit jumps from about +61 to −189 as the counting perturbation increases.](matched-interior-switch.png)
+
+For the largest of the five native +100 switches, high-latitude phase 472061, the analytic tie occurred at t = 0.924034. An independent scan of the original objective on a 0.01-unit amplitude grid found minima at −189.40 and +61.22, differing in weighted loss by 3.2×10⁻⁹. This diagnostic explains how the mean over phases can recover the injection while individual estimates move discontinuously. The measured aggregate switch counts do not establish a difference in population rates between geometries. These are numerical transitions along a specified interpolation between mock spectra, not jumps in the physical sky.
+
+[Transfer protocol](matched-protocol.md) · [Every detected switch](matched-results.json) · [Replay](matched.py). Run `python matched.py` and `python plot.py --matched`.
