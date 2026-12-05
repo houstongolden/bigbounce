@@ -1,0 +1,7 @@
+# Temperature-dependent gauge breaking and curvaton transfer
+
+Test the $3\times10^8$ GeV vector with a charge-one equilibrium mean-field order parameter, $M_V^2(T_v)=M_{V,0}^2[1-(T_v/T_0)^2]_+$, smoothed across a small interval for derivatives. The prescribed $T_0$ is a leading thermal-curvature scale rather than a computed transition time. Scan $T_0=10^9,\ 3\times10^9,\ 10^{10},\ 1.5\times10^{10}$ GeV. Keep the 32 visible entropy carriers so this test compares the portal's symmetry history with the previous fixed-mass run.
+
+Use the massless annihilation kernel when restored, the finite-mass pole below the transition, and the momentum-transfer integral with static electric Debye screening in the elastic channel. Couple the actual real vector distribution to both baths on redshifting momenta, include mass-change work in the continuity budget, and vary the restored-phase initial population. While fully restored, bracket the missing production and longitudinal-mode physics by initializing an empty or stationary three-degree population. Three continuous degrees and a prescribed order parameter are effective closures, not a calculation of the thermal spectral functions or radial Higgs population. Test a factor-of-two range around the screening prescription and refine the smoothing and quadrature.
+
+Retain the fixed original expansion target on the readout density slice and compute the perturbed curvature conversion on the same final slice. Test the fixed-mass recovery limit and repeat the real-vector total energy audit.
