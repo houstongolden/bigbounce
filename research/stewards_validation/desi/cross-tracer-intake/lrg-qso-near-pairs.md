@@ -1,0 +1,9 @@
+# Close-pair bound for the DESI LRG–QSO cross spectrum
+
+In the public mock-1 overlap, there are **462 cross-tracer pairs within 0.1 h⁻¹ Mpc**, summed over all four Galactic regions and the four data/random role combinations. There are 42 within 0.01 h⁻¹ Mpc and six within 0.001 h⁻¹ Mpc. The input coordinates use the same distance conversion as the registered cross spectra. [Registered protocol](lrg-qso-near-pair-protocol.md) · [Pair counts, signed weights, and bounds](lrg-qso-near-pair-results.json)
+
+The largest sum of absolute FKP weight products for the 0.1 h⁻¹ Mpc selections is only **3.74×10⁻⁶ of the peak raw cross monopole** in its region. Replacing this close-pair contribution by its zero-separation value gives a maximum real monopole error bounded by **7.47×10⁻¹²** of the corresponding native peak. For the quadrupole the maximum bound is **9.47×10⁻¹¹** of the corresponding peak.
+
+For any mode k≤0.02 h Mpc⁻¹ and separation s≤0.1 h⁻¹ Mpc, |cos(k·s)−1|≤(ks)²/2. The absolute pair weights give a bound even when signed FKP terms cancel. The first-point quadrupole adds a factor at most five, since |L₂|≤1. At zero separation its complete radial Fourier shell average is zero by cubic symmetry. These are bounds for the selected close pairs. They do not quantify larger-separation structure, survey covariance or a fitted residual shot-noise parameter.
+
+A direct distance-matrix fixture checked tree pair enumeration including repeated points. The [exact-coordinate audit](lrg-qso-coordinate.md) is separate and finds zero pairs at exactly equal released coordinates. Two runs of `python lrg_qso_near_pairs.py CATALOG_DIRECTORY mock1-lrg-official.json lrg-qso-native-results.json lrg-qso-near-pair-results.json` in the [native environment](lrg-qso-native.md#replay) reproduced the receipt byte for byte on the Pro CPU.

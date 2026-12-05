@@ -1,0 +1,435 @@
+{
+  "realization": "mock1",
+  "upper_k": 0.02,
+  "fixture_pairs": 5,
+  "regions": {
+    "NGC_low_96": {
+      "results": [
+        {
+          "radius": 0.001,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 3,
+              "signed_numerator": 0.008953527510342889,
+              "absolute_weight_sum": 0.008953527510342889
+            }
+          },
+          "pair_count": 3,
+          "signed_numerator": 0.008953527510342889,
+          "absolute_weight_sum": 0.008953527510342889,
+          "absolute_weight_over_peak_p0": 1.058471992625694e-07,
+          "deviation_bound_over_native_peak": [
+            2.1169439852513884e-17,
+            3.989076982025174e-16
+          ]
+        },
+        {
+          "radius": 0.01,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 11,
+              "signed_numerator": 0.0264921420543564,
+              "absolute_weight_sum": 0.0264921420543564
+            }
+          },
+          "pair_count": 11,
+          "signed_numerator": 0.0264921420543564,
+          "absolute_weight_sum": 0.0264921420543564,
+          "absolute_weight_over_peak_p0": 3.131859522049281e-07,
+          "deviation_bound_over_native_peak": [
+            6.263719044098562e-15,
+            1.180307917203541e-13
+          ]
+        },
+        {
+          "radius": 0.1,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 1,
+              "signed_numerator": -0.020003701305028265,
+              "absolute_weight_sum": 0.020003701305028265
+            },
+            "random_random": {
+              "pairs": 101,
+              "signed_numerator": 0.19246432466171176,
+              "absolute_weight_sum": 0.19246432466171176
+            }
+          },
+          "pair_count": 102,
+          "signed_numerator": 0.1724606233566835,
+          "absolute_weight_sum": 0.21246802596674003,
+          "absolute_weight_over_peak_p0": 2.5117637104981703e-06,
+          "deviation_bound_over_native_peak": [
+            5.023527420996341e-12,
+            9.466116129326451e-11
+          ]
+        }
+      ],
+      "peak_raw_cross": [
+        84589.17734925002,
+        22445.110863208676
+      ]
+    },
+    "NGC_high_96": {
+      "results": [
+        {
+          "radius": 0.001,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            }
+          },
+          "pair_count": 0,
+          "signed_numerator": 0.0,
+          "absolute_weight_sum": 0.0,
+          "absolute_weight_over_peak_p0": 0.0,
+          "deviation_bound_over_native_peak": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "radius": 0.01,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 17,
+              "signed_numerator": 0.028398967734419734,
+              "absolute_weight_sum": 0.028398967734419734
+            }
+          },
+          "pair_count": 17,
+          "signed_numerator": 0.028398967734419734,
+          "absolute_weight_sum": 0.028398967734419734,
+          "absolute_weight_over_peak_p0": 2.0711961722075447e-07,
+          "deviation_bound_over_native_peak": [
+            4.14239234441509e-15,
+            5.777612210627367e-14
+          ]
+        },
+        {
+          "radius": 0.1,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 186,
+              "signed_numerator": 0.33628781483525083,
+              "absolute_weight_sum": 0.33628781483525083
+            }
+          },
+          "pair_count": 186,
+          "signed_numerator": 0.33628781483525083,
+          "absolute_weight_sum": 0.33628781483525083,
+          "absolute_weight_over_peak_p0": 2.4526174379311214e-06,
+          "deviation_bound_over_native_peak": [
+            4.9052348758622426e-12,
+            6.841588762828459e-11
+          ]
+        }
+      ],
+      "peak_raw_cross": [
+        137113.84810136666,
+        49153.46807489527
+      ]
+    },
+    "SGC_low_96": {
+      "results": [
+        {
+          "radius": 0.001,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 1,
+              "signed_numerator": 0.00054520785300651,
+              "absolute_weight_sum": 0.00054520785300651
+            }
+          },
+          "pair_count": 1,
+          "signed_numerator": 0.00054520785300651,
+          "absolute_weight_sum": 0.00054520785300651,
+          "absolute_weight_over_peak_p0": 2.8981418797854718e-08,
+          "deviation_bound_over_native_peak": [
+            5.796283759570945e-18,
+            3.05022072580233e-17
+          ]
+        },
+        {
+          "radius": 0.01,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 4,
+              "signed_numerator": 0.005686931721019495,
+              "absolute_weight_sum": 0.005686931721019495
+            }
+          },
+          "pair_count": 4,
+          "signed_numerator": 0.005686931721019495,
+          "absolute_weight_sum": 0.005686931721019495,
+          "absolute_weight_over_peak_p0": 3.022981950329735e-07,
+          "deviation_bound_over_native_peak": [
+            6.045963900659469e-15,
+            3.181611729548814e-14
+          ]
+        },
+        {
+          "radius": 0.1,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 49,
+              "signed_numerator": 0.07025922363720348,
+              "absolute_weight_sum": 0.07025922363720348
+            }
+          },
+          "pair_count": 49,
+          "signed_numerator": 0.07025922363720348,
+          "absolute_weight_sum": 0.07025922363720348,
+          "absolute_weight_over_peak_p0": 3.7347444161220005e-06,
+          "deviation_bound_over_native_peak": [
+            7.469488832244001e-12,
+            3.930723648516855e-11
+          ]
+        }
+      ],
+      "peak_raw_cross": [
+        18812.32443481572,
+        17874.37375906947
+      ]
+    },
+    "SGC_high_96": {
+      "results": [
+        {
+          "radius": 0.001,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 2,
+              "signed_numerator": 0.0028913927973372726,
+              "absolute_weight_sum": 0.0028913927973372726
+            }
+          },
+          "pair_count": 2,
+          "signed_numerator": 0.0028913927973372726,
+          "absolute_weight_sum": 0.0028913927973372726,
+          "absolute_weight_over_peak_p0": 4.6175698097837294e-08,
+          "deviation_bound_over_native_peak": [
+            9.23513961956746e-18,
+            8.394169558975722e-17
+          ]
+        },
+        {
+          "radius": 0.01,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_random": {
+              "pairs": 10,
+              "signed_numerator": 0.014814407790763052,
+              "absolute_weight_sum": 0.014814407790763052
+            }
+          },
+          "pair_count": 10,
+          "signed_numerator": 0.014814407790763052,
+          "absolute_weight_sum": 0.014814407790763052,
+          "absolute_weight_over_peak_p0": 2.365868872172919e-07,
+          "deviation_bound_over_native_peak": [
+            4.731737744345838e-15,
+            4.3008563563551816e-14
+          ]
+        },
+        {
+          "radius": 0.1,
+          "terms": {
+            "tracer_tracer": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "tracer_random": {
+              "pairs": 0,
+              "signed_numerator": 0.0,
+              "absolute_weight_sum": 0.0
+            },
+            "random_tracer": {
+              "pairs": 1,
+              "signed_numerator": -0.022528812658812913,
+              "absolute_weight_sum": 0.022528812658812913
+            },
+            "random_random": {
+              "pairs": 124,
+              "signed_numerator": 0.1866219520823164,
+              "absolute_weight_sum": 0.1866219520823164
+            }
+          },
+          "pair_count": 125,
+          "signed_numerator": 0.1640931394235035,
+          "absolute_weight_sum": 0.2091507647411293,
+          "absolute_weight_over_peak_p0": 3.3401489339366435e-06,
+          "deviation_bound_over_native_peak": [
+            6.680297867873286e-12,
+            6.07197674505962e-11
+          ]
+        }
+      ],
+      "peak_raw_cross": [
+        62617.197280070905,
+        34445.25127855635
+      ]
+    }
+  }
+}
