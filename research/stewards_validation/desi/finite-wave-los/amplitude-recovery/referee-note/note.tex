@@ -53,4 +53,47 @@ The quadratic power response follows from \href{https://arxiv.org/abs/2411.17623
 {\small\href{https://github.com/houstongolden/bigbounce/tree/81e20e4e/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/joint-count-projection}{Joint count projection}\quad
 \href{https://github.com/houstongolden/bigbounce/tree/7e8a5bd6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/profile-recovery}{Native-position fits}\quad
 \href{https://github.com/houstongolden/bigbounce/tree/19126b880cae7125ec531f79553d6bd992bab312/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/fit-curvature}{Loss paths, figure and numerical checks}}
+
+\newpage
+{\small TECHNICAL REFEREE NOTE\quad /\quad MEASURED DEVELOPMENT MOCK}\par
+{\LARGE\bfseries Where the response-product estimates disagree}\par
+Each latitude contributes 36 bandpowers from two sky caps, two multipoles and nine wavenumber bins. The physical model ties its five polynomial coefficients to two quantities, the density bias $b$ and response product $u=\fn(b-p)$. A linear fit can estimate the coefficient of $u$ while allowing the other coefficients to vary independently. Both fits here use the same 72 bands from mock 1 and equal weights.
+
+The relaxed fit gives $u_H-u_L=+919.93$. The physical fit gives $-2.88$. Their difference of $+922.81$ decomposes exactly into the individual physical residuals multiplied by the linear contrast weights. Two low-latitude northern quadrupole bins contribute $+369.86$ and $+303.42$.
+
+\begin{center}\includegraphics[width=.82\linewidth]{../../../manifest-estimator/response-calibration/adequacy/band-influence.png}\end{center}
+{\small Each heatmap cell is a signed contribution to the full fit. The lower panel refits both models after omitting the indicated bin across all regions and multipoles. Wavenumbers are given in $h\,\mathrm{Mpc}^{-1}$.}\par
+
+An independent particle-line-of-sight computation gave $P_2=-52{,}085.87$ and $-37{,}415.49\,(\mathrm{Mpc}/h)^3$ in those bins, within 0.13\% of the archived mesh values. The computation used the same selected catalogue and all 658 and 1,850 signed modes. \href{https://github.com/houstongolden/bigbounce/tree/e11aab57/research/stewards_validation/desi/fit-dev/quadrupole-oracle}{Independent quadrupole check}\par
+
+The discrepancy remained positive in southern-only ($+585.01$) and northern-only ($+950.71$) refits. In 512 independent Gaussian simulations at each of three physical means, the absolute gap exceeded the observed value 0, 3 and 3 times. The improvement in total squared residuals exceeded the observed 50.74 in 36, 40 and 25 trials. These counts use an assumed noise law and a diagnostic selected in development. They motivate a prospectively scored mock test.
+
+{\small\href{https://github.com/houstongolden/bigbounce/tree/0707b7d3/research/stewards_validation/desi/manifest-estimator/response-calibration/adequacy}{Full 72-band decomposition, omitted-band refits and Gaussian checks}}
+
+\newpage
+{\small TECHNICAL REFEREE NOTE\quad /\quad CALIBRATION AND IDENTIFIABILITY}\par
+{\LARGE\bfseries What fixes the sign of an amplitude contrast?}\par
+The measured products permit different amplitudes at the same predicted bandpowers. For a chosen regional response $p_i$, write $\fn^{(i)}=u_i/(b_i-p_i)$. In the joint synthetic-covariance fit to development mock 1, a common $p=1.6$ gave a high-minus-low amplitude of $-5.115$. This conversion requires assumptions about how quasar populations trace the gravitational potential in each region.
+
+\textbf{Published sample check.} The DESI quasar assembly-bias study released 325 simulated response values near redshift 1.9 and 292 near redshift 2.1. As a sensitivity test, give each region the same empirical marginal distribution and hold its fitted product and density bias fixed. The fraction of positive contrasts depends on how the two regional response draws are paired. Allowing all pairings gives sharp bounds for this discrete experiment.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Sample and fit & Shared $p$ & Independent $p$ & All couplings\\ \midrule
+$z\simeq1.9$, joint covariance & 0\% & 8.5\% & 0--26.2\%\\
+$z\simeq2.1$, joint covariance & 0\% & 11.2\% & 0--32.9\%\\
+$z\simeq2.1$, equal weights & 99.7\% & 83.2\% & 63.7--99.7\%\\ \bottomrule
+\end{tabular}
+\end{center}
+The released simulations provide marginal samples for particular quasar selections. They do not measure the dependence between the two effective latitude responses in our analysis, or supply a survey posterior for the signs in this table.
+
+\textbf{An information limit.} For a confidence set with 95\% coverage at every allowed pair of amplitudes and biases, an alternative giving contrast $d$ constrains how often a valid set must include $d$ at a reference mean. If the two Gaussian means differ by whitened distance $r$ and share the same covariance, that inclusion probability is at least $\Phi[\Phi^{-1}(0.95)-r]$. Summing over the 601 tested differences bounds their expected retained fraction.
+
+\begin{center}\includegraphics[width=.88\linewidth]{../../../calibration/contrast-information-bound/information-bound.png}\end{center}
+{\small When the low region has zero tracer response, the bound is 48.84\% on the tested reference. Both regions unresponsive gives 95\% exactly. Information from independent covariance training alone cannot lift this degeneracy.}\par
+
+{\small\href{https://doi.org/10.1088/1475-7516/2026/06/062}{Assembly-bias study}\quad
+\href{https://doi.org/10.5281/zenodo.18469267}{Released calibration samples}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/0094fa7d/research/stewards_validation/desi/manifest-estimator/response-calibration}{Transport calculation}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/1b9b9924/research/stewards_validation/desi/calibration/contrast-information-bound}{Information bound}}
 \end{document}
