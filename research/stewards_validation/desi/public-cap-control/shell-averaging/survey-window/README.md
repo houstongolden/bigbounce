@@ -22,3 +22,5 @@ The lowest-bin monopole derivative changes by 0.36%–2.00% across the four mask
 ## Reproduction
 
 Use the [fit environment](../../../fit-dev/building.md) with CAMB, pypower and its MPI library. Run `python calculate.py` and `python measured.py`. Both readers load the supplied numerical window geometries with pickle disabled, reconstruct and compare the original matrices to the committed portable arrays, then compute the averaged predictions. The optional geometry exporter is for trusted, locally generated pypower outputs. Do not use it on untrusted pickle files. [Noiseless protocol](protocol.md) · [Measured protocol](measured-protocol.md) · [Noiseless results](noiseless.json) · [Measured results and profile checks](measured.json) · [Parent shell geometry](../README.md)
+
+A [paired residual-path test](residual-path/README.md) separates the noiseless fitted-spectrum contribution from the additional shift when the actual mock residual is restored. It uses the same two-cap estimator at every step.
