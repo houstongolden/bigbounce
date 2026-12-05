@@ -1,0 +1,14 @@
+# A matched total and radial noise profile leave a directional residual
+
+In DESI development mock1, the native quasar catalogue and the globally rescaled synthetic support assign almost identical fractions of squared weight to three broad redshift shells. After subtracting the same mask mean, their predicted independent-count noise differs across directions. The strongest high-latitude combination in the frozen 12-dimensional space has 13.0% more native variance than the support predicts. The table reports variance ratios, not amplitude ratios.
+
+| Northern cap region | Native / support, individual features | Native / support, all linear combinations | Shell total variation | Support matrix condition number |
+|---|---:|---:|---:|---:|
+| Low latitude | 0.974–1.058 | 0.944–1.102 | 0.183% | 21.0 |
+| High latitude | 0.977–1.026 | 0.963–1.130 | 0.034% | 16.0 |
+
+The largest native-minus-support shell-share difference is 0.183 percentage points for low latitude and 0.034 for high latitude. The features are sine and cosine plane waves along the three Cartesian axes, at 0.001 and 0.006 h/Mpc. They include one scale below the published pilot fit's first band. For each object, subtract the support's first-weighted feature mean. The normalized sum of the resulting outer products weighted by the squared object weights estimates the shape of the data-only Poisson noise matrix. The extrema are generalized eigenvalues and bound every variance ratio in this particular feature space.
+
+One 232,058,880-byte public quasar FITS stream matched its archived SHA-256. The catalogue counts and first two native weight sums matched the original northern-cap measurements in both regions. The two support files passed their frozen hashes. This is a plug-in measurement on one development realization. It leaves the actual multipole bandpower covariance, the cross-half estimator variance, and the held-out cosmological contrast open.
+
+Run `OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python profile_noise.py` with NumPy, SciPy, Astropy and the two existing geometry files. [Frozen protocol](protocol.md) · [All matrices, eigenvalues and shell fractions](results.json) · [Source catalogue index](https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/)
