@@ -22,7 +22,10 @@ POLE_WIDTHS = 80
 
 
 def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff=None,
-            eos=None, current=None, tolerance=5e-8, record_history=False, phase=None):
+            eos=None, current=None, tolerance=5e-8, record_history=False, phase=None,
+            radial=None, radial_stationary=True):
+    if radial is not None and phase is None:
+        raise ValueError("The radial mode needs a thermal gauge phase")
     if record_history and handoff is None:
         raise ValueError("The active history needs a curvaton handoff")
     mass = case["mass_GeV"]
@@ -49,6 +52,11 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
     momentum_nodes, weights = roots_legendre(nodes)
     q = max_q/2*(momentum_nodes+1)
     weights = max_q/2*weights*q*q*3/(2*pi*pi)
+    if radial is not None:
+        q = np.r_[q,q]
+        weights = np.r_[weights,weights/3]
+    vector = slice(0,nodes)
+    scalar = slice(nodes,None)
     if eos is None:
         eos = VisibleEOS(VISIBLE_EXTRA, 96, 3073)
     if current is None:
@@ -56,8 +64,29 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
     coefficient = exchange_coefficient(G_VISIBLE+VISIBLE_EXTRA)
     partial_width_ratio = GAMMA_TO_MASS*atan(widths)/pi
 
+    def vector_mass(visible_temperature):
+        return (mass**2,0.) if phase is None else phase.mass_squared(visible_temperature)
+
     def mass_law(visible_temperature):
-        return (mass**2, 0.) if phase is None else phase.mass_squared(visible_temperature)
+        vector_squared, vector_derivative = vector_mass(visible_temperature)
+        if radial is None:
+            return vector_squared, vector_derivative
+        radial_squared, radial_derivative = radial.mass_squared(visible_temperature)
+        return (
+            np.repeat([vector_squared,radial_squared],nodes),
+            np.repeat([vector_derivative,radial_derivative],nodes),
+        )
+
+    def collision_rates(visible_temperature, hubble, mass_squared, energy):
+        if radial is None:
+            ratio = mass_squared*partial_width_ratio/(hubble*energy)
+            return ratio, ratio
+        vector_rate = mass_squared[0]*partial_width_ratio/(hubble*energy[vector])
+        visible_rate, hidden_rate, quartic_rate = radial.rates(visible_temperature,mass_squared[nodes])
+        return (
+            np.r_[vector_rate,(visible_rate/energy[scalar]+quartic_rate)/hubble],
+            np.r_[vector_rate,hidden_rate/(hubble*energy[scalar])],
+        )
 
     def occupation(energy, temperature):
         return np.exp(-energy/temperature)
@@ -74,9 +103,13 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
     def initial_distribution(tv):
         mass_squared, _ = mass_law(tv)
         energy = np.sqrt(mass_squared+(initial_scale*q)**2)
-        if not stationary:
-            return np.zeros(nodes)
-        return .5*(occupation(energy,tv)+occupation(energy,r_initial*tv))
+        distribution = np.zeros_like(energy)
+        if stationary:
+            distribution[vector] = .5*(occupation(energy[vector],tv)+
+                                        occupation(energy[vector],r_initial*tv))
+        if radial is not None and radial_stationary:
+            distribution[scalar] = occupation(energy[scalar],tv)
+        return distribution
 
     def initial_state(tv):
         distribution = initial_distribution(tv)
@@ -90,7 +123,15 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
         lambda tv: sum(initial_state(tv)[:3])+initial_condensate-rho_start,
         initial_scale*.85, initial_scale*1.02,
     )
-    rv0, rh0, rvec0, f0 = initial_state(tv0)
+    rv0, rh0, _, f0 = initial_state(tv0)
+
+    def species_densities(n, population, temperature):
+        mass_squared, _ = mass_law(temperature)
+        energy, factor, _, _ = momentum_state(n,population,mass_squared)
+        element = factor*weights*energy*population
+        return float(element[vector].sum()), float(element[scalar].sum())
+
+    rvec0, rrad0 = species_densities(0,f0,tv0)
 
     def curvaton(rho, hidden_temperature, hubble):
         if handoff is None:
@@ -122,27 +163,29 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
          h, mass_squared, work_factor, _) = thermal_state(n,y)
         v_diff = occupation(energy, tv)-f
         h_diff = occupation(energy, th)-f
-        coupling = mass_squared*partial_width_ratio/h
-        v_to_vector = coupling*factor*(weights @ v_diff)
-        h_to_vector = coupling*factor*(weights @ h_diff)
+        v_rate, h_rate = collision_rates(tv,h,mass_squared,energy)
+        energy_weights = factor*weights*energy
+        v_to_particles = energy_weights @ (v_rate*v_diff)
+        h_to_particles = energy_weights @ (h_rate*h_diff)
         v_to_h = coefficient*current(tv/REFERENCE_GEV, th/REFERENCE_GEV)/h
         width_over_h = curvaton(cold, th, h)
         return np.r_[
-            (-3*(1+p_v/rv)-(v_to_h+v_to_vector)/rv)/work_factor,
-            -4+(v_to_h-h_to_vector+width_over_h*cold)/rh,
+            (-3*(1+p_v/rv)-(v_to_h+v_to_particles)/rv)/work_factor,
+            -4+(v_to_h-h_to_particles+width_over_h*cold)/rh,
             -3-width_over_h,
             -3*(1+(p_v+rh/3+pressure)/total),
-            coupling*(v_diff+h_diff)/energy,
+            v_rate*v_diff+h_rate*h_diff,
         ]
 
     def jacobian(n, y):
-        (rv, rh, _, _, p_v, f, energy, factor, pressure, _, total,
+        (rv, rh, tv, _, p_v, f, energy, factor, pressure, _, total,
          h, mass_squared, work_factor, work_gradient) = thermal_state(n,y)
         density_weights = factor*weights*energy
         pressure_weights = factor*weights*(energy-mass_squared/energy)/3
         dlog_coupling = -.5*density_weights/total
-        coupling = mass_squared*partial_width_ratio/h
-        transfer_weights = coupling*factor*weights
+        v_rate, h_rate = collision_rates(tv,h,mass_squared,energy)
+        visible_transfer_weights = v_rate*density_weights
+        hidden_transfer_weights = h_rate*density_weights
         p_total = p_v+rh/3+pressure
         rate = rhs(n, y)
         matrix = np.zeros((len(y), len(y)))
@@ -150,13 +193,13 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
             shift = np.zeros_like(y)
             shift[index] = 2e-5
             matrix[:, index] = (rhs(n,y+shift)-rhs(n,y-shift))/(4e-5)
-        exchange_gradient = (rate[0]*work_factor+3*(1+p_v/rv))*dlog_coupling+transfer_weights/rv
+        exchange_gradient = (rate[0]*work_factor+3*(1+p_v/rv))*dlog_coupling+visible_transfer_weights/rv
         matrix[0, 4:] = (exchange_gradient-rate[0]*work_gradient)/work_factor
-        matrix[1, 4:] = (rate[1]+4)*dlog_coupling+transfer_weights/rh
+        matrix[1, 4:] = (rate[1]+4)*dlog_coupling+hidden_transfer_weights/rh
         matrix[2, 4:] = (rate[2]+3)*dlog_coupling
         matrix[3, 4:] = -3*(pressure_weights-p_total*density_weights/total)/total
         matrix[4:, 4:] = np.outer(rate[4:], dlog_coupling)
-        matrix[4:, 4:] -= np.diag(2*coupling/energy)
+        matrix[4:, 4:] -= np.diag(v_rate+h_rate)
         return matrix
 
     def moments(n, y):
@@ -187,22 +230,24 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
     rv, rh = np.exp(state[:2])
     tv = exp(eos.log_temp_from_rho(state[0]))
     th = (rh/(RADIATION*DEGREES_U1))**.25
-    log_rho_error, mediator_fractions, momentum_cutoffs, mass_work = [], [], [], []
+    log_rho_error, mediator_fractions, radial_fractions, momentum_cutoffs, mass_work = [], [], [], [], []
     for n_audit in np.linspace(0,n,151):
         stamp = solution.sol(n_audit)
-        _, _, mediator, _ = moments(n_audit,stamp)
-        total = total_density(n_audit, stamp)
+        total = total_density(n_audit,stamp)
+        tv_audit = exp(eos.log_temp_from_rho(stamp[0]))
+        mediator, rscalar = species_densities(n_audit,stamp[4:],tv_audit)
         log_rho_error.append(abs(log(total)-stamp[3]))
-        mediator_fractions.append(float(mediator/total))
-        hottest = max(exp(eos.log_temp_from_rho(stamp[0])),
+        mediator_fractions.append(mediator/total)
+        radial_fractions.append(rscalar/total)
+        hottest = max(tv_audit,
                      (exp(stamp[1])/(RADIATION*DEGREES_U1))**.25)
         momentum_cutoffs.append(initial_scale*max_q*exp(-n_audit)/hottest)
         if phase is not None:
             mass_work.append(abs(thermal_state(n_audit,stamp)[-2]-1))
     assert max(log_rho_error) < 5e-6
     assert min(momentum_cutoffs) > 24
-    _, _, mediator, _ = moments(n,state)
-    assert abs(mediator/rho_final) < 1e-8
+    mediator, rscalar = species_densities(n,state[4:],tv)
+    assert max(abs(mediator/rho_final),abs(rscalar/rho_final)) < 1e-8
     result = dict(
         mass_GeV=mass, momentum_nodes=nodes, stationary_initial=stationary,
         pole_half_widths=widths, delta_N_eff=delta_neff(G_VISIBLE, th/tv),
@@ -222,18 +267,29 @@ def storage(case, *, nodes, stationary, widths=POLE_WIDTHS, samples=401, handoff
         )
     if phase is not None:
         result["mass_work_max_visible_heat_capacity_fraction"] = max(mass_work)
-        result["handoff_vector_mass_GeV"] = sqrt(mass_law(tv0)[0])
+        result["handoff_vector_mass_GeV"] = sqrt(vector_mass(tv0)[0])
+    if radial is not None:
+        visible_entropy_ratio = exp(eos.log_s(log(tv))-eos.log_s(log(tv0))+3*n)
+        result["radial"] = dict(
+            stationary_initial=radial_stationary,
+            initial_fraction=rrad0/rho_start, peak_fraction=max(radial_fractions),
+            final_fraction=rscalar/rho_final, visible_comoving_entropy_ratio=visible_entropy_ratio,
+        )
     if record_history:
         history = []
-        for position in np.linspace(0,solution.t_events[1][0],181):
+        history_end = n if radial is not None else solution.t_events[1][0]
+        for position in np.linspace(0,history_end,181):
             sample = solution.sol(position)
-            _, _, mediator, _ = moments(position,sample)
+            tv_sample = exp(eos.log_temp_from_rho(sample[0]))
+            mediator, rscalar = species_densities(position,sample[4:],tv_sample)
             total = total_density(position, sample)
             cold = initial_condensate*exp(sample[2])
             history.append(dict(
                 H_over_reference=float(.02*sqrt(total/(FRIEDMANN*TARGET_H**2))),
                 mediator_fraction=float(mediator/total),
-                vector_mass_GeV=sqrt(mass_law(exp(eos.log_temp_from_rho(sample[0])))[0]),
+                radial_fraction=float(rscalar/total),
+                visible_temperature_GeV=tv_sample,
+                vector_mass_GeV=sqrt(vector_mass(tv_sample)[0]),
                 curvaton_fraction=float(cold/total),
                 cumulative_comoving_curvaton_loss=float(-np.expm1(sample[2]+3*position)),
                 hidden_to_visible_temperature=float(

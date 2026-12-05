@@ -11,12 +11,14 @@ from scipy.optimize import brentq
 from mediator_storage import storage
 from vector_portal import Current, DEGREES_U1, G_VISIBLE, G_V_SQUARED, RADIATION, VISIBLE_EXTRA, VisibleEOS, evolve, source
 from symmetry import ScreenedCurrent, ThermalPhase
+from radial import Radial,width_checks
 
 HERE = Path(__file__).resolve().parent
 
 
 def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=True,
-             visible_masses=None, record_history=False, transition=None, screening=1.):
+             visible_masses=None, record_history=False, transition=None, screening=1.,
+             higgs_thermal=None, radial_stationary=True, radial_leakage_scale=1.):
     case = json.loads((HERE/"results.json").read_text())["cases"][1]
     source_mass = case["mass_GeV"]
     reference_y = case["refitted_y"]
@@ -34,6 +36,11 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
         phase = ThermalPhase(source_mass,transition,.01 if refine else .02,screening)
         prefix = ScreenedCurrent(phase,table)
         current = ScreenedCurrent(phase,table,excluded_widths=window)
+    radial = None
+    if higgs_thermal is not None:
+        if phase is None or transition <= 0 or higgs_thermal < 0 or radial_leakage_scale < 0:
+            raise ValueError("The radial test requires a positive thermal-curvature scale and nonnegative rates")
+        radial = Radial(phase,higgs_thermal,leakage_scale=radial_leakage_scale)
     options = dict(
         exchange=1., visible_degrees=G_VISIBLE+VISIBLE_EXTRA,
         fermion_degrees=DEGREES_U1, portal_current=prefix,
@@ -50,7 +57,8 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
         late = storage(
             case, nodes=nodes, stationary=stationary, widths=window, handoff=handoff,
             eos=eos, current=current, tolerance=1.2e-9 if refine else 6e-9,
-            record_history=history, phase=phase,
+            record_history=history, phase=phase, radial=radial,
+            radial_stationary=radial_stationary,
         )
         return handoff, late
 
@@ -84,6 +92,13 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
                     quartic*vacuum_vev**4/(4*RADIATION*total_degrees*transition**4)
                 ),
             )
+    if radial is not None:
+        result["radial_model"] = dict(
+            higgs_thermal_mass_over_T=higgs_thermal, leakage_scale=radial_leakage_scale,
+            radial_vacuum_mass_GeV=radial.vacuum_mass,
+            higgs_two_body_opening_scale_GeV=radial.threshold_temperature(),
+            **width_checks(radial),
+        )
     if not fold_offsets:
         return result
     step = 3e-5 if refine else 6e-5
@@ -121,11 +136,16 @@ def main():
     parser.add_argument("--history", action="store_true")
     parser.add_argument("--transition", type=float)
     parser.add_argument("--screening", type=float, default=1.)
+    parser.add_argument("--higgs-thermal", type=float)
+    parser.add_argument("--radial-empty", action="store_true")
+    parser.add_argument("--radial-leakage-scale", type=float, default=1.)
     args = parser.parse_args()
     result = evaluate(args.start, args.nodes, not args.empty,
                       refine=args.refine, fold_offsets=not args.background_only,
                       visible_masses=np.linspace(8e6,12e6,32) if args.split_visible_masses else None,
-                      record_history=args.history, transition=args.transition, screening=args.screening)
+                      record_history=args.history, transition=args.transition, screening=args.screening,
+                      higgs_thermal=args.higgs_thermal, radial_stationary=not args.radial_empty,
+                      radial_leakage_scale=args.radial_leakage_scale)
     print(json.dumps(result, indent=2, allow_nan=False))
 
 
