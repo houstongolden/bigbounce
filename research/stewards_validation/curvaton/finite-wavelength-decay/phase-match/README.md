@@ -21,3 +21,21 @@ The Einstein energy constraint uses δρσ/(3M²m²)=(su+vw)/3. The momentum con
 Moving the match from 100 to 200 oscillations changed the lower-edge results by 0.000198, 0.000021 and 0.000010 at the three epochs. Tightening both solvers fivefold changed them by less than 7×10⁻⁷. The mode starts at k/(aH)=0.00779. Dust averaging at the late handoff assumes m≫H, k/a≪m and a slowly varying envelope; convergence with matching time tests these approximations on the modes shown. The k=10⁻⁹ control stays superhorizon and gives 26.959196 at the last epoch. This is a finite-wavelength transfer on the specified expanding radiation/curvaton system. The incoming covariance and a cosmological pivot mapping remain separate inputs.
 
 [Code](match.py) · [Both constraint residuals, density and velocity handoffs, all epochs and tolerance checks](results.json).
+
+## Finite-wavelength incoming state through the mass turn-on
+
+At the lower protocol edge, replacing the limiting k→0 direction with the finite-k positive-frequency state reduces the three curvature transfer **amplitudes by 24.6 parts per million**. The signed imaginary coefficients at H/Γ=(1,0.1,0.02) become (126.527814, 5.855147, −0.204534). The small real components are retained in the power. The substantial time evolution seen at this edge therefore persists when the initial spectator state carries its calculated finite-k phase.
+
+Use q=k t_B/a_B. The upstream [dust solver](../../vector-source/dust_bounce_transfer.py) returns g and ∂g/∂y, y=asinh(t/t_B). In units of the asymptotic rms plateau, the radiation-start state at U=1000 is (g, g_y/[√(1+U²) H₀t_B])/π. The limiting position has phase +i in this convention. Evolve the linear test field on the specified radiation background with τ=H₀(t−t_exit), a/a₀=√(1+2τ), m∞/H₀=1/3 and the same quintic turn-on as the homogeneous solution. The extra squared frequency in H₀ units is [q/(a₀ H₀t_B/a_B)]²/(1+2τ). At τ=1, divide ∂s/∂τ by m∞/H₀ to obtain the proper velocity in the decay solver's units. An independent fourth-order time difference of the field agrees with the ODE velocity to 2×10⁻¹⁰ in H₀ units.
+
+| q | Position at H=m, real + imaginary | Proper velocity at H=m, real + imaginary |
+|---:|---|---|
+| 0 | 0 + 0.9875711935i | 0 − 0.1215851639i |
+| 0.0003 | −7.6396×10⁻¹¹ + 0.9875562167i | 9.4287×10⁻¹² − 0.1216044987i |
+| 0.03 | −6.4968×10⁻⁵ + 0.8455170008i | 2.2665×10⁻⁵ − 0.2946397494i |
+
+The check follows both incoming quadratures, including their correlation. The initial canonical antisymmetric product in these normalized coordinates is 18q³/(π² a₀³ H₀), with t_B=a_B=1. Propagation to H=m multiplies it by 3⁻³ᐟ²/(m∞/H₀). The measured ratio to this prediction is unity within 3×10⁻¹⁰ for all tested nonzero q. The symmetric phase-space covariance is Re(X X†); projecting it with independent unit field and velocity transfer rows reproduces |ζ|². A direct solve for each scaled incoming quadrature agrees with that linear combination within 4.0×10⁻⁹ in complex amplitude. q=10⁻⁶ reproduces the limiting complex state to 3×10⁻¹⁰.
+
+The radiation transition is a prescribed uniform clock with continuous test field and proper velocity, continuous background a,H and no surface impulse. Metric and radiation perturbations during mass generation and gravitational matching across that transition were not derived. At H=m we impose the same flat, fixed-radiation perturbed slice, Φ=0 and radiation momentum fixed by the Einstein constraints for each quadrature. This supplies a consistent *conditional* post-onset initial state. At the upper edge q=0.03 the onset calculation is well-defined on the chosen test metric, but k/(am)=0.779 at H=m. Only its field and velocity are reported; its subsequent wave-pressure effects and metric/radiation junction need a separately validated transfer before applying the lower-edge dust handoff.
+
+[Mode propagation and independent checks](inherited_mode.py) · [Complex states, covariance and decay response](inherited-results.json).

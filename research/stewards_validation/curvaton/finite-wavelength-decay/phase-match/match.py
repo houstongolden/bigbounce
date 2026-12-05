@@ -12,8 +12,8 @@ from benchmark import A,D,R,phase,quantities
 TURN=[20,50,100,200]
 
 
-def early(k,tol):
-    s,v=phase["initial"]; u,w=phase["entropy_direction"]
+def early(k,tol,direction=None):
+    s,v=phase["initial"]; u,w=phase["entropy_direction"] if direction is None else direction
     delta=(s*u+v*w)/3
     ur=(-delta/3-v*u/3)*3/(4*R)
     def rhs(t,Y):
