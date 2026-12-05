@@ -33,11 +33,13 @@ def identity(path):
     return s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns
 
 
-def inputs(manifest, root):
-    doc = json.loads(manifest.read_text(), object_pairs_hook=unique)
+def inputs(manifest, root, doc=None):
+    if doc is None:
+        doc = json.loads(manifest.read_text(), object_pairs_hook=unique)
     name = doc["realization"]
-    if (set(doc) != {"version","realization","policy_sha256","caps"} or
-        doc["version"] != "two-cap-local/v1" or doc["policy_sha256"] != POLICY or
+    keys = {"version","realization","policy_sha256","caps"}
+    versions = {"two-cap-local/v1": keys, "two-cap-joint-development/v1": keys | {"covariance"}}
+    if (set(doc) != versions.get(doc["version"]) or doc["policy_sha256"] != POLICY or
         checksum(HERE/"development-policy.json") != POLICY or set(doc["caps"]) != set(CAPS) or
         not isinstance(name,str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,63}", name)):
         raise ValueError("invalid manifest header")
@@ -72,12 +74,12 @@ def inputs(manifest, root):
     return name, files, stats
 
 
-def fit_bands(bands):
+def fit_bands(bands, covariance=None, training_hashes=()):
     import numpy as np
     from matched_response import background, kernel, forward_basis, fit
     _, rate = background()
     policy = json.loads((HERE/"development-policy.json").read_text())
-    fits = {}
+    fits, bases, targets = {}, [], []
     for side in ("low","high"):
         operators, target = [], []
         for cap in CAPS:
@@ -91,7 +93,19 @@ def fit_bands(bands):
             operators.append(forward_basis(kin,matrix,rate))
             target.extend([band["P0"],band["P2"]])
         target = np.asarray(target).ravel()
-        fits[side] = fit(np.concatenate(operators,axis=1),target,np.ones(target.size,dtype=bool))
+        basis = np.concatenate(operators,axis=1)
+        if covariance is None:
+            fits[side] = fit(basis,target,np.ones(target.size,dtype=bool))
+        else:
+            bases.append(basis)
+            targets.append(target)
+    if covariance is not None:
+        from joint_gls import solve
+        from covariance_package import vector_hash
+        target = np.concatenate(targets)
+        if vector_hash(target) in training_hashes:
+            raise ValueError("fit bandpowers overlap a training row")
+        return solve(bases,target,covariance)
     return fits
 
 
@@ -137,13 +151,22 @@ def main():
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--check-mock1",action="store_true")
     args = parser.parse_args()
-    name, files, stats = inputs(args.manifest,args.catalog_root)
+    doc = json.loads(args.manifest.read_text(),object_pairs_hook=unique)
+    name, files, stats = inputs(args.manifest,args.catalog_root,doc)
+    covariance, training_hashes = None, ()
+    if doc["version"] == "two-cap-joint-development/v1":
+        from covariance_package import load
+        covariance, training_hashes = load(args.manifest.parent,doc["covariance"],name)
+        if args.check_mock1:
+            raise ValueError("archived fits require the original equal-weight policy")
     if args.check_mock1 and name != "mock1":
         raise ValueError("archive check requires released mock1")
     from catalog_reduction import reduce_catalogs
     bands = {f"{cap}_{side}":reduce_catalogs(files[cap,"tracer"],files[cap,"random"],side)
              for cap in CAPS for side in ("low","high")}
-    fits = fit_bands(bands)
+    fits = fit_bands(bands,covariance,training_hashes)
+    if covariance is not None:
+        print(json.dumps(dict(covariance_sha256=doc["covariance"]["sha256"],fits=fits)),file=sys.stderr)
     if args.check_mock1:
         verify_mock1(bands,fits)
     if any(identity(path) != old for path,old in stats.items()):

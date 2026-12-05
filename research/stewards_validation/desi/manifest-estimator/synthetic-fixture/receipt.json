@@ -1,0 +1,79 @@
+{
+  "synthetic_training_size": 384,
+  "seed": 240615,
+  "artifact_sha256": "e6f2a8fe29823b899a658a9988a829c7ab80bbb6ad01a08293df93abf6bffe00",
+  "joint": {
+    "low": {
+      "b": 2.487659335190708,
+      "fnl": -38.109670969512585
+    },
+    "high": {
+      "b": 2.7234925812770148,
+      "fnl": -43.22426336854975
+    },
+    "joint_chi2": 87.88024222016276,
+    "zero_contrast_profile": {
+      "b_low": 2.463506583018544,
+      "common_fnl": -42.596316476972255,
+      "b_high": 2.725663070593454,
+      "chi2": 88.02205044112482
+    }
+  },
+  "independent_dense_Powell_x": [
+    2.487659322877855,
+    -0.38109653192411064,
+    2.7234925666803074,
+    -0.43224260688299104
+  ],
+  "dense_chi2": 87.88024222016104,
+  "dense_null_chi2": 88.02205044112384,
+  "block_diagonal": {
+    "low": {
+      "b": 2.320640205092466,
+      "fnl": -35.21282470232068
+    },
+    "high": {
+      "b": 2.5946408630104143,
+      "fnl": -46.07311586240656
+    },
+    "joint_chi2": 72.88656086119553,
+    "zero_contrast_profile": {
+      "b_low": 2.289977551041779,
+      "common_fnl": -44.01559951360634,
+      "b_high": 2.6084539696986218,
+      "chi2": 73.07251027190205
+    }
+  },
+  "identity": {
+    "low": {
+      "b": 2.243675475080496,
+      "fnl": -50.85637471795259
+    },
+    "high": {
+      "b": 2.4779128469003098,
+      "fnl": -40.571513777695635
+    },
+    "joint_chi2": 123.31169114704798,
+    "zero_contrast_profile": {
+      "b_low": 2.2584657507072468,
+      "common_fnl": -44.31902277690458,
+      "b_high": 2.4730493001488507,
+      "chi2": 123.63577802377203
+    }
+  },
+  "condition_number": 114.09972675862028,
+  "contrast_by_case": {
+    "joint": -5.114592399037164,
+    "omit_cross": -10.860291160085879,
+    "identity": 10.284860940256955
+  },
+  "native_csv": "realization,high,low\nmock1,-43.2242633685,-38.1096709695\n",
+  "native_csv_sha256": "5b461ce82e1eabdae1f2f329e3aa2c8f97e700363b1658d8b5402ac61f9bdbc5",
+  "training_kind": "synthetic independent Gaussian vectors",
+  "dense_parameter_order": [
+    "low b",
+    "low fNL/100",
+    "high b",
+    "high fNL/100"
+  ]
+}
