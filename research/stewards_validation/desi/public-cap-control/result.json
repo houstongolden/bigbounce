@@ -1,0 +1,81 @@
+{
+  "base_url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/full-shape-bao-clustering/v1.0/data/spectrum/",
+  "release_checksum_file": "dr1_vac_dr1_full-shape-bao-clustering_v1.0_data_spectrum.sha256sum",
+  "checksum_file_sha256": "c79329af6b21bcb8f691bf0771b7d56d556b88f728efbff01598e04c18f84be0",
+  "inputs": {
+    "NGC": {
+      "filename": "spectrum-poles_QSO_NGC_z0.8-2.1.h5",
+      "sha256": "57aaf4e10fe4acf0cdb010e17fa537dded8a027ebb1c1f8748bd379392835087",
+      "bytes": 111684,
+      "z_eff": 1.494064287255041
+    },
+    "SGC": {
+      "filename": "spectrum-poles_QSO_SGC_z0.8-2.1.h5",
+      "sha256": "587d57952416508afd73affda8114d52fe8fdf7ee72475b79f41a2db0d4c1f02",
+      "bytes": 111684,
+      "z_eff": 1.4832614318375863
+    },
+    "GCcomb": {
+      "filename": "spectrum-poles_QSO_GCcomb_z0.8-2.1.h5",
+      "sha256": "6f1ba7c6419096c046de7fb10e694bb9f56c13ed05343aa2b32e5cad3ad6e5f6",
+      "bytes": 111684,
+      "z_eff": 1.4905017757527006
+    }
+  },
+  "multipoles": {
+    "0": {
+      "bins": 523,
+      "bins_in_pilot_interval": 18,
+      "k_edge_range": [
+        0.0,
+        0.523
+      ],
+      "north_weight_min": 0.6702250132326868,
+      "north_weight_max": 0.6702250132326868,
+      "max_abs_reconstruction_error": 1.4551915228366852e-11,
+      "pilot_max_abs_equal_cap_error": 5459.854616058074,
+      "pilot_rms_equal_cap_error": 1913.7708518828226,
+      "shot_level_by_cap": {
+        "NGC": 45542.5274422358,
+        "SGC": 51105.19513237715,
+        "GCcomb": 47376.95610614312
+      }
+    },
+    "2": {
+      "bins": 523,
+      "bins_in_pilot_interval": 18,
+      "k_edge_range": [
+        0.0,
+        0.523
+      ],
+      "north_weight_min": 0.6702250132326868,
+      "north_weight_max": 0.6702250132326868,
+      "max_abs_reconstruction_error": 3.637978807091713e-12,
+      "pilot_max_abs_equal_cap_error": 3352.3924140678573,
+      "pilot_rms_equal_cap_error": 2284.522468783308,
+      "shot_level_by_cap": {
+        "NGC": 0.0,
+        "SGC": 0.0,
+        "GCcomb": 0.0
+      }
+    },
+    "4": {
+      "bins": 523,
+      "bins_in_pilot_interval": 18,
+      "k_edge_range": [
+        0.0,
+        0.523
+      ],
+      "north_weight_min": 0.6702250132326868,
+      "north_weight_max": 0.6702250132326868,
+      "max_abs_reconstruction_error": 3.637978807091713e-12,
+      "pilot_max_abs_equal_cap_error": 4829.442064309251,
+      "pilot_rms_equal_cap_error": 2335.598678270542,
+      "shot_level_by_cap": {
+        "NGC": 0.0,
+        "SGC": 0.0,
+        "GCcomb": 0.0
+      }
+    }
+  }
+}
