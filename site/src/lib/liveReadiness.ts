@@ -81,7 +81,7 @@ async function readComplete(rest: string, key: string, tableQuery: string): Prom
       ...(key.startsWith("sb_publishable_") ? {} : { Authorization: `Bearer ${key}` }),
       Prefer: "count=exact",
     },
-    cache: "no-store",
+    // This page is statically exported. Next fetches the archive at build time.
     redirect: "error",
     signal: AbortSignal.timeout(5000),
   });
