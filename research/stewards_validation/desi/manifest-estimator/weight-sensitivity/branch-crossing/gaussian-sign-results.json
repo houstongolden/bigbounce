@@ -1,0 +1,94 @@
+{
+  "archive_sha256": "82317e6be06c302aae8a14c4451a1e22f39fb005a79545acb0056ce1b38c6f00",
+  "windows": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "noise_draws_shared_across_cases": 192,
+  "endpoint_mahalanobis_distance": 1.8882440060158239,
+  "oracle_gaussian_success_probability_each_endpoint": 0.8274463466563293,
+  "projected_gaussian_success_probability": {
+    "-40": 0.7844424369532061,
+    "40": 0.7665128597193422
+  },
+  "projected_local_signal_to_noise_per_unit_contrast": 0.018933697066035683,
+  "max_difference_between_oracle_implementations": 2.1227464230832993e-13,
+  "correct_counts_by_noise_draw_vs_nonlinear": {
+    "oracle": {
+      "wins": 75,
+      "ties": 100,
+      "losses": 17,
+      "extra_correct": 59
+    },
+    "projected": {
+      "wins": 60,
+      "ties": 114,
+      "losses": 18,
+      "extra_correct": 43
+    }
+  },
+  "case_decisions": {
+    "-40": {
+      "oracle": {
+        "positive": 37,
+        "negative": 155,
+        "no_decision": 0,
+        "correct": 155
+      },
+      "projected": {
+        "positive": 43,
+        "negative": 149,
+        "no_decision": 0,
+        "correct": 149
+      },
+      "nonlinear": {
+        "positive": 63,
+        "negative": 126,
+        "no_decision": 3,
+        "correct": 126
+      }
+    },
+    "0": {
+      "oracle": {
+        "positive": 105,
+        "negative": 87,
+        "no_decision": 0,
+        "correct": null
+      },
+      "projected": {
+        "positive": 88,
+        "negative": 104,
+        "no_decision": 0,
+        "correct": null
+      },
+      "nonlinear": {
+        "positive": 100,
+        "negative": 91,
+        "no_decision": 1,
+        "correct": null
+      }
+    },
+    "40": {
+      "oracle": {
+        "positive": 163,
+        "negative": 29,
+        "no_decision": 0,
+        "correct": 163
+      },
+      "projected": {
+        "positive": 153,
+        "negative": 39,
+        "no_decision": 0,
+        "correct": 153
+      },
+      "nonlinear": {
+        "positive": 133,
+        "negative": 58,
+        "no_decision": 1,
+        "correct": 133
+      }
+    }
+  }
+}
