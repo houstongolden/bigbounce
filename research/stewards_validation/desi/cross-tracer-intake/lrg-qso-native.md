@@ -13,7 +13,7 @@ We recovered the four LRG FFA clustering files for the same released EZmock dark
 | South, low latitude | 129,007 | 0 | 210.28 |
 | South, high latitude | 293,748 | 0 | 209.59 |
 
-All 1,175,167 shared random IDs had identical sky coordinates and distinct assigned redshifts. No QSO and LRG data IDs matched. The co-located white term identified by the verified IDs is zero in all four regions. This identity-based check leaves contributions from untagged pairs and residual modeling open.
+All 1,175,167 shared random IDs had identical sky coordinates and distinct assigned redshifts. No QSO and LRG data IDs matched. The co-located white term identified by the verified IDs is zero in all four regions. A subsequent [exact-coordinate check](lrg-qso-coordinate.md) found no co-located pairs even when their IDs differ, including the mixed data/random terms. Near-position effects and residual modeling remain open.
 
 For these shared angular positions, the first-point line of sight is the same in either direction. We evaluated the tagged continuum pair responses j₀(k|Δχ|) and −5j₂(k|Δχ|), averaged over the native shell's mode magnitudes, with each pair weighted by its own product of the two random weights and its two FKP random normalizations. The monopole term declines from about 0.929 to 0.294–0.298 of its zero-separation weight across the k bins. The highest-k quadrupole is about −0.60 on the same scale. The largest diagnostic contributions are 0.99% of the peak raw cross monopole and 1.67% of the peak raw cross quadrupole. These are ratios of peak magnitudes within a region. They are continuum diagnostics and were kept separate from the native spectra. [Frozen diagnostic](lrg-qso-radial-protocol.md) · [Numerical receipt](lrg-qso-radial-results.json)
 
