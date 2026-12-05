@@ -1,0 +1,172 @@
+{
+  "protocol": "38087c57",
+  "seed": 819347,
+  "trials_per_cell": 2048,
+  "max_direct_minimum_abs_error": 5.597300400950189e-12,
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "operator_sha256": "766e509a26aa4a9bb251f731f8953fa2993790ec9eb65ea1d260a359586316b3",
+  "reject_for_blind_use": true,
+  "cells": [
+    {
+      "n": 16,
+      "truth": [
+        2.3,
+        2.6,
+        0,
+        0
+      ],
+      "cutoff": 27.572715150468333,
+      "true_point_counts": [
+        1992,
+        2013
+      ],
+      "projected_regional_counts": [
+        2029,
+        2038
+      ],
+      "projected_pair_count": 2020,
+      "contrast_count": 127,
+      "grid_inversions": 128,
+      "retained_fraction": 0.6001845881863561,
+      "mean_grid_points": 360.7109375,
+      "full_fraction": 0.265625,
+      "empty_fraction": 0.0078125,
+      "mean_nonempty_hull_span": 3634.3307086614172
+    },
+    {
+      "n": 16,
+      "truth": [
+        2.3,
+        2.6,
+        -50,
+        50
+      ],
+      "cutoff": 27.572715150468333,
+      "true_point_counts": [
+        2003,
+        1988
+      ],
+      "projected_regional_counts": [
+        2034,
+        2030
+      ],
+      "projected_pair_count": 2016,
+      "contrast_count": 128,
+      "grid_inversions": 128,
+      "retained_fraction": 0.6538971505823628,
+      "mean_grid_points": 392.9921875,
+      "full_fraction": 0.265625,
+      "empty_fraction": 0.0,
+      "mean_nonempty_hull_span": 3923.203125
+    },
+    {
+      "n": 16,
+      "truth": [
+        1.6,
+        2.6,
+        -50,
+        50
+      ],
+      "cutoff": 27.572715150468333,
+      "true_point_counts": [
+        1999,
+        2001
+      ],
+      "projected_regional_counts": [
+        2022,
+        2032
+      ],
+      "projected_pair_count": 2006,
+      "contrast_count": 128,
+      "grid_inversions": 128,
+      "retained_fraction": 0.6877079866888519,
+      "mean_grid_points": 413.3125,
+      "full_fraction": 0.234375,
+      "empty_fraction": 0.0,
+      "mean_nonempty_hull_span": 4123.125
+    },
+    {
+      "n": 401,
+      "truth": [
+        2.3,
+        2.6,
+        0,
+        0
+      ],
+      "cutoff": 13.124118765687529,
+      "true_point_counts": [
+        1979,
+        1975
+      ],
+      "projected_regional_counts": [
+        2015,
+        2016
+      ],
+      "projected_pair_count": 1984,
+      "contrast_count": 127,
+      "grid_inversions": 128,
+      "retained_fraction": 0.3625597961730449,
+      "mean_grid_points": 217.8984375,
+      "full_fraction": 0.0390625,
+      "empty_fraction": 0.0078125,
+      "mean_nonempty_hull_span": 2190.0
+    },
+    {
+      "n": 401,
+      "truth": [
+        2.3,
+        2.6,
+        -50,
+        50
+      ],
+      "cutoff": 13.124118765687529,
+      "true_point_counts": [
+        2000,
+        2002
+      ],
+      "projected_regional_counts": [
+        2027,
+        2031
+      ],
+      "projected_pair_count": 2010,
+      "contrast_count": 128,
+      "grid_inversions": 128,
+      "retained_fraction": 0.43915089434276205,
+      "mean_grid_points": 263.9296875,
+      "full_fraction": 0.03125,
+      "empty_fraction": 0.0,
+      "mean_nonempty_hull_span": 2635.234375
+    },
+    {
+      "n": 401,
+      "truth": [
+        1.6,
+        2.6,
+        -50,
+        50
+      ],
+      "cutoff": 13.124118765687529,
+      "true_point_counts": [
+        1997,
+        2009
+      ],
+      "projected_regional_counts": [
+        2014,
+        2031
+      ],
+      "projected_pair_count": 1998,
+      "contrast_count": 128,
+      "grid_inversions": 128,
+      "retained_fraction": 0.5641118968386023,
+      "mean_grid_points": 339.03125,
+      "full_fraction": 0.0234375,
+      "empty_fraction": 0.0,
+      "mean_nonempty_hull_span": 3380.3125
+    }
+  ]
+}
