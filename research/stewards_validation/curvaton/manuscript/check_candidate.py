@@ -42,6 +42,21 @@ step = 1e-5
 finite = (potential_over_rhoc(psi+step)-potential_over_rhoc(psi-step))/(2*step)
 assert abs(finite/slope-1)<2e-8
 check(-slope*1e14,"1.82",.005)
+calibration = json.loads((ROOT.parent/"phase-response/calibration.json").read_text())
+for model, tokens in [
+    ("dust_at_same_rate", ("20.33887", "-0.32052", "-2.37381")),
+    ("resolved", ("26.95917", "-0.87282", "0.21396")),
+    ("linear_matched_dust", ("26.95917", "-0.87381", "0.21662")),
+]:
+    for field, token in zip(("N1", "f_local", "g_local"), tokens):
+        check(calibration[model][field], token, .000005)
+abundance = json.loads((ROOT.parent/"phase-response/abundance.json").read_text())
+check(abundance["predicted_ratio"], "0.166713", .0000005)
+check(abundance["fitted_ratio"], "0.166300", .0000005)
+inherited = json.loads((ROOT.parent/"finite-wavelength-decay/phase-match/inherited-results.json").read_text())
+mode = next(row for row in inherited["rows"] if row["q"] == .0003)
+for (_, imaginary), token in zip(mode["zeta_complex"], ("126.52781", "5.85515", "-0.20453")):
+    check(imaginary, token, .000005)
 for name, expected in json.loads((ROOT/"render-receipt.json").read_text())["sha256"].items():
     assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected, name
 print("Candidate numbers and artifact SHA-256 values verified.")

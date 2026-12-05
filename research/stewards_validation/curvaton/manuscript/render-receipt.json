@@ -1,9 +1,9 @@
 {
   "sha256": {
-    "a3m-review.pdf": "f99cb636d8d5c8ca5a361c5639371399c77f563e53fdb51387cc97997a0c538a",
-    "a3m-review.tex": "247c4cc751a9200a1d7f7cd1bc5faab1d2288f26836e328e25399f7b93e92f2d",
+    "a3m-review.pdf": "5a2a198dcff662f515547974b04f6c0c7980c0d0a76eda96de99e9072cdd5fef",
+    "a3m-review.tex": "72739d2eda54d984bad47dc06fe99aac7eab7c568481acb29db3e1c377b23c31",
     "rebuild_review.sh": "8a68e858aac3b8819c727c2b6e93c4f81923b7d7ea3e1d5ff5cd85e933b25d01",
-    "check_candidate.py": "741a9c0eedef8c62dcbee6b529d7837199a28ab9adf543ebcb779ca205ade59b",
+    "check_candidate.py": "62e82f6441fa1d40e72e1798c51ef0d33b859f725dfa570d4b88c79576cd6233",
     "decay-sensitivity.csv": "c5a046e130d2c4c6e79325b7a71bb97c6e0c117e57be325d80291dc63f5b7ef3",
     "decay-sensitivity.png": "60e8944067089216dd7c0cb95dd774da5705c299b20c0f5234dfad7a2cd7915d",
     "decay_sensitivity.py": "ab6533992b8f658f3d4594051f672a2fe7698bc98979514c993b7abd31c49a89",
@@ -14,7 +14,11 @@
     "../canonical-matter/results.json": "346d2384674e92705e8a9605f59a02f6fb5154834dda08cac4138bef0a7241d6",
     "../metric-constraints/scalar-paths.png": "23e94becf2595aea553fa47ab922e567a3457e6f069159413712c0a7a2122e8e",
     "../metric-constraints/scalar-paths.csv": "4fb65aae7d27b3221f5e47e4d38da0ac0203177634990886e2a3bf91347cf4e8",
-    "../metric-constraints/results.json": "4358ecf373e45ebf28c54b5cc8f13b6433978d054bb87aa7734323ac9839bb7f"
+    "../metric-constraints/results.json": "4358ecf373e45ebf28c54b5cc8f13b6433978d054bb87aa7734323ac9839bb7f",
+    "../phase-response/calibration.json": "f7f55e9d9e7f29736f3f3e4ee38c2bf392dc76b4c57dd3c9f935bff752acd102",
+    "../phase-response/abundance.json": "780ac58bf0c8ab23dee74b652870de4938820f0ac18394860a718d1f892c2a9f",
+    "../phase-response/thermal.json": "1383df04d63762107c13e3743c55a5abf87ff1a3a76792b1e02c6bb343c1dbde",
+    "../finite-wavelength-decay/phase-match/inherited-results.json": "b9e61d82f1777814e4d2933f7e894057559aee9fffa76a466232a913c612edad"
   },
   "source_receipt_commit": "813a06ce2dc23b204cef6b16ad6b71f3a2e46386",
   "canonical_source": "439a3b5252afa09a2cf776a15c77a23a06b49c29",
@@ -28,7 +32,7 @@
   "source_date_epoch": 1796342400,
   "independent_clean_builds": 2,
   "passes_per_build": 2,
-  "pages": 15,
+  "pages": 16,
   "page_size_pt": [
     612,
     792
@@ -84,49 +88,57 @@
     ],
     [
       53.999998,
+      68.399998,
+      561.941983,
+      762.515977
+    ],
+    [
+      54.107998,
+      67.949998,
+      562.607983,
+      762.515977
+    ],
+    [
+      53.991069,
+      68.399998,
+      562.625983,
+      762.515977
+    ],
+    [
+      54.143998,
       67.949998,
       562.031983,
       762.515977
     ],
     [
-      54.143998,
-      68.381998,
-      562.607983,
-      762.515977
-    ],
-    [
       53.991069,
-      67.517998,
-      562.607983,
-      762.515977
-    ],
-    [
-      53.991069,
-      66.455998,
-      562.104053,
-      762.515977
-    ],
-    [
-      54.143998,
       67.949998,
       562.607983,
       762.515977
     ],
     [
-      54.071998,
-      77.291998,
+      53.991069,
+      68.111998,
       561.815983,
       762.623977
     ],
     [
+      54.071998,
+      73.493998,
+      561.923983,
+      762.515977
+    ],
+    [
       55.061998,
-      163.223995,
-      562.553983,
+      539.819984,
+      561.887983,
       762.515977
     ]
   ],
   "tex_errors": 0,
   "undefined_references": 0,
   "overfull_boxes": 0,
-  "scalar_paths_commit": "e412069a"
+  "scalar_paths_commit": "e412069a",
+  "phase_response_commit": "e323b196a5aec406e8b9728cf3d2b381ebcd24d5",
+  "phase_match_commit": "8da8b3da6422196e4dd071ecb2cfa47e531e2f47"
 }
