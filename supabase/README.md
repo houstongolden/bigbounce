@@ -140,3 +140,28 @@ history. These rows have no Convex ID. The publication board still requires
 independent exact-version review and sign-off evidence. Research tracks
 display the recorded release beside each paper. The Status page carries the
 separate readiness estimates.
+
+### Publication review evidence
+
+The public Reviews page builds from the recorded Supabase paper versions and
+`POST /rest/v1/rpc/public_publication_review_evidence`. The anonymous API
+requires a publishable key. Pass `p_versions` as a map of registered paper
+slugs to exact recorded version strings, or `null` for a paper with no known
+version. The request accepts up to 40 slugs. The result contains the slug and
+requested version, the number of imported automated review records, the number
+with an explicit reviewed version, and the number that match the requested
+version. Ineligible inputs yield no row. The page suppresses the table if the
+response omits any requested paper or changes its selected version.
+
+The projection excludes private colleague reviews, pasted reviews, reviewer
+identities, notes, links and sign-off text. A version match records agreement
+between the version strings. Exact PDF verification requires a separate
+artifact receipt. Imported open-item counts and sign-off markers do not
+establish publication readiness. The existing explicit Convex option still
+opens the historical board. Snapshot mode reports that the evidence is
+unavailable.
+
+With PostgreSQL and PostgREST installed, run
+`POSTGREST=/path/to/postgrest python3 scripts/test-public-publication-review-evidence.py`
+from `site/`. Add `VERIFY_PUBLICATION_EXPORT=1` to verify the static Reviews
+page during a Next.js build against the fixture gateway.
