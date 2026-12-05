@@ -62,7 +62,7 @@ def setup(q):
     return runs
 
 
-def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8):
+def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,stationary_seed=False,epoch_samples=()):
     count = lmax-1 if closure=="kinetic" else 0
 
     def rhs(n,z):
@@ -117,7 +117,15 @@ def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8):
         return sqrt(np.exp(z[:3]).sum())/D-.02
 
     event.terminal = True
-    out = solve_ivp(rhs,(n0,14),np.r_[start,np.zeros(count)],rtol=tol,atol=tol*1e-7,
+    moments = np.zeros(count)
+    if stationary_seed and count:
+        h = sqrt(np.exp(start[:3]).sum())
+        rf = exp(start[2])
+        tf = TEMP_NORM*(rf/MODEL.degrees)**.25
+        b = q/(A*exp(n0)*h)
+        moments[0] = (8/15)*b*start[8]*5*HIDDEN_VISCOSITY*h/tf
+    out = solve_ivp(rhs,(n0,14),np.r_[start,moments],rtol=tol,atol=tol*1e-7,
+                    dense_output=bool(epoch_samples),
                     method="DOP853",max_step=.04,events=event)
     assert out.success and len(out.t_events[0])==1
     c,rv,rf = np.exp(out.y[:3])
@@ -128,6 +136,13 @@ def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8):
     terms = np.array([k*k*phi,(4.5*c*vc+6*(rv*vv+rf*vf))/b,1.5*(c*dc+rv*dv+rf*df)])
     defect = float(max(abs(terms.sum(axis=0))/(h2+abs(terms).sum(axis=0))))
     final = out.y_events[0][0]
+    if epoch_samples:
+        from scipy.optimize import brentq
+        samples = {}
+        for epoch in epoch_samples:
+            at = brentq(lambda n:sqrt(np.exp(out.sol(n)[:3]).sum())/D-epoch,n0,out.t[-1])
+            samples[str(epoch)] = components(out.sol(at))
+        return components(final),defect,samples
     return components(final),defect
 
 
