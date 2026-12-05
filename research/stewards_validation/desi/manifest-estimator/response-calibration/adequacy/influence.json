@@ -1,0 +1,218 @@
+{
+  "protocol": "43938f1c",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "full": {
+    "rank": 10,
+    "null_fraction": 0.0,
+    "condition": 8.85279341031027
+  },
+  "gap": 922.8137628063283,
+  "absolute_sum": 1527.0578257142795,
+  "by_group": {
+    "latitude": {
+      "high": {
+        "signed": 124.7090653231268,
+        "absolute_share": 0.28087630684333065
+      },
+      "low": {
+        "signed": 798.1046974832016,
+        "absolute_share": 0.7191236931566695
+      }
+    },
+    "cap": {
+      "NGC": {
+        "signed": 769.9787437089427,
+        "absolute_share": 0.6214953914452834
+      },
+      "SGC": {
+        "signed": 152.83501909738564,
+        "absolute_share": 0.37850460855471657
+      }
+    },
+    "multipole": {
+      "0": {
+        "signed": 75.5746310119156,
+        "absolute_share": 0.08965151742254589
+      },
+      "2": {
+        "signed": 847.2391317944127,
+        "absolute_share": 0.910348482577454
+      }
+    },
+    "bin": {
+      "0": {
+        "signed": 567.7071801075913,
+        "absolute_share": 0.4147109162616169
+      },
+      "1": {
+        "signed": 294.97471314426537,
+        "absolute_share": 0.24109766874377214
+      },
+      "2": {
+        "signed": 94.33691055648758,
+        "absolute_share": 0.1425781792262394
+      },
+      "3": {
+        "signed": 55.711310363915764,
+        "absolute_share": 0.05279698754549709
+      },
+      "4": {
+        "signed": 17.105465256616366,
+        "absolute_share": 0.011373977815400253
+      },
+      "5": {
+        "signed": -4.208758756115884,
+        "absolute_share": 0.030253583099074614
+      },
+      "6": {
+        "signed": -31.43494727250945,
+        "absolute_share": 0.04453090475877137
+      },
+      "7": {
+        "signed": -47.031054450063046,
+        "absolute_share": 0.031611602352245576
+      },
+      "8": {
+        "signed": -24.34705614385968,
+        "absolute_share": 0.031046180197382627
+      }
+    }
+  },
+  "refits": {
+    "cap:NGC": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 10.424757613625447,
+      "relaxed": 543.6627657187977,
+      "relaxed_sd_synthetic": 521.7896169039083,
+      "physical": -41.34423544253437,
+      "gap": 585.007001161332,
+      "reference_solver_difference": 3.460343123151688e-12
+    },
+    "cap:SGC": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 8.468032306901133,
+      "relaxed": 981.5434957612551,
+      "relaxed_sd_synthetic": 348.4949107488624,
+      "physical": 30.835146455906102,
+      "gap": 950.7083493053491,
+      "reference_solver_difference": 1.4409806681214832e-11
+    },
+    "multipole:0": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 17.847110680817522,
+      "relaxed": 1404.3149859679997,
+      "relaxed_sd_synthetic": 481.63906863255454,
+      "physical": -32.04275624454702,
+      "gap": 1436.3577422125468,
+      "reference_solver_difference": 2.3362645151792094e-11
+    },
+    "multipole:2": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 530.1556899777321,
+      "relaxed": 3950.834635593652,
+      "relaxed_sd_synthetic": 20170.493678767794,
+      "physical": -2.4020998812094447,
+      "gap": 3953.2367354748612,
+      "reference_solver_difference": 5.131450819817474e-13
+    },
+    "bin:0": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 9.437020308861689,
+      "relaxed": 690.5515594127622,
+      "relaxed_sd_synthetic": 401.89117629944315,
+      "physical": 42.263797293912106,
+      "gap": 648.2877621188501,
+      "reference_solver_difference": 5.184297435789631e-12
+    },
+    "bin:1": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 10.266714618739403,
+      "relaxed": 958.2460925667124,
+      "relaxed_sd_synthetic": 322.2125703267553,
+      "physical": -6.336552697602624,
+      "gap": 964.582645264315,
+      "reference_solver_difference": 1.9895196601282805e-13
+    },
+    "bin:2": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 9.466208403701785,
+      "relaxed": 1055.0331510030605,
+      "relaxed_sd_synthetic": 312.5137991403874,
+      "physical": -4.302890503505267,
+      "gap": 1059.3360415065658,
+      "reference_solver_difference": 1.2718714970105793e-12
+    },
+    "bin:3": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 8.726163963630542,
+      "relaxed": 943.600397442545,
+      "relaxed_sd_synthetic": 300.62831501856044,
+      "physical": -2.490282700320556,
+      "gap": 946.0906801428656,
+      "reference_solver_difference": 2.1316282072803006e-13
+    },
+    "bin:4": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 8.609688764887343,
+      "relaxed": 915.6337909639143,
+      "relaxed_sd_synthetic": 302.26140630908816,
+      "physical": -2.714890867521852,
+      "gap": 918.3486818314361,
+      "reference_solver_difference": 2.6574298317427747e-12
+    },
+    "bin:5": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 8.759831264784086,
+      "relaxed": 912.2832553004081,
+      "relaxed_sd_synthetic": 300.93307110635396,
+      "physical": -3.027840572365001,
+      "gap": 915.3110958727731,
+      "reference_solver_difference": 8.704148513061227e-12
+    },
+    "bin:6": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 9.013131652428875,
+      "relaxed": 940.8755616432784,
+      "relaxed_sd_synthetic": 302.3327439797503,
+      "physical": -2.987379049788224,
+      "gap": 943.8629406930667,
+      "reference_solver_difference": 1.4921397450962104e-13
+    },
+    "bin:7": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 9.276346798110863,
+      "relaxed": 967.4864482127649,
+      "relaxed_sd_synthetic": 303.87817705207425,
+      "physical": -2.763856819241269,
+      "gap": 970.2503050320062,
+      "reference_solver_difference": 1.0444978215673473e-12
+    },
+    "bin:8": {
+      "rank": 10,
+      "null_fraction": 0.0,
+      "condition": 9.503687959228621,
+      "relaxed": 949.883269754057,
+      "relaxed_sd_synthetic": 314.37932972313615,
+      "physical": -2.8022144010347247,
+      "gap": 952.6854841550917,
+      "reference_solver_difference": 4.590106073010247e-12
+    }
+  }
+}

@@ -19,3 +19,15 @@ The calculation projects both regional fits onto fixed orthonormal bases, verifi
 **Next empirical test.** Freeze the product-gap and residual-improvement statistics on the development split, estimate their joint variability with independently allocated mock catalogs, then evaluate them on the untouched validation split. This distinguishes a poor noise law, an inadequate physical mean, and an unusual single realization more directly than changing amplitude priors alone. The present experiment does not discriminate those explanations.
 
 [Frozen protocol](protocol.md) · [Counts, hashes and solver check](results.json) · [Paired-fit evaluator](evaluate.py) · [Deterministic envelope](exact_envelope.py) · [Envelope receipt](envelope.json)
+
+## Which measured bands contribute the gap?
+
+![Signed contributions from all 72 development bandpowers and full single-bin refits](band-influence.png)
+
+The two lowest-k quadrupole bands in the low-latitude northern cap contribute **+369.86 and +303.42** to the full signed gap of +922.81. Their wavelengths correspond to k≈0.00316 and 0.00508 h/Mpc. Across all regions and bins the quadrupole contributes +847.24 and the monopole +75.57. Summing absolute elementary contributions gives 1,527.06; the quadrupole accounts for 91.0% of that total. The largest cap accounts for 62.1% and the largest bin for 41.5%, below the frozen 75% and 50% concentration flags.
+
+For each band the signed contribution is its measured residual from the full physical fit multiplied by its fixed weight in the relaxed contrast. Since the physical mean lies in the relaxed model space, their sum reproduces the full discrepancy. Omitting a band and rebuilding both estimators also changes the weights and physical fit. Omitting the lowest-k bin gave +648.29; across all nine one-bin omissions the refitted gaps ranged from +648.29 to +1,059.34. Southern-cap-only and northern-cap-only fits gave +585.01 and +950.71. None of these checks measures a sky effect.
+
+All thirteen restricted designs retained rank ten. Using only the monopole increased the scaled condition number from 8.85 to 530.16 and the relaxed contrast's synthetic SD from 301.95 to 20,170.49. Its +3,953 refitted gap therefore provides little independent precision. Independent solver comparisons on the restricted fits agreed within 2.4×10⁻¹¹ in objective value. The localization motivates checking the two northern quadrupole measurements directly and testing the full diagnostic in independent mocks. It does not justify dropping these bins.
+
+[Prespecified omission tests](influence-protocol.md) · [All 72 contributions](band-influence.csv) · [Refit conditions, scales and results](influence.json) · [Reproduction code](influence.py)
