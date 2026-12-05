@@ -1,0 +1,127 @@
+[
+  {
+    "injected": -40,
+    "trial": 41,
+    "reason": "joint optimum at parameter bound",
+    "free": {
+      "chi2": 61.37284680807271,
+      "contrast": 984.2557585053378,
+      "at_bound": false,
+      "candidate_chi2": [
+        61.37284680807341,
+        61.37284680807417,
+        61.37284680807271
+      ]
+    },
+    "null": {
+      "chi2": 63.46844341057304,
+      "contrast": 0.0,
+      "at_bound": false,
+      "candidate_chi2": [
+        63.46844341057304,
+        64.36174297342347,
+        63.468443410575176
+      ]
+    }
+  },
+  {
+    "injected": -40,
+    "trial": 65,
+    "reason": "joint multistart failed",
+    "free": {
+      "chi2": 62.54733587688416,
+      "contrast": -151.29141357443552,
+      "at_bound": false,
+      "candidate_chi2": [
+        62.547335876954676,
+        62.54733587688416,
+        62.61301662268704
+      ]
+    },
+    "null": {
+      "chi2": 62.729476743849574,
+      "contrast": 0.0,
+      "at_bound": false,
+      "candidate_chi2": [
+        62.729476743871906,
+        62.729476743849574,
+        62.72947674386021
+      ]
+    }
+  },
+  {
+    "injected": -40,
+    "trial": 125,
+    "reason": "null profile inconsistent with joint fit",
+    "free": {
+      "chi2": 72.61898284149864,
+      "contrast": -255.0857380770542,
+      "at_bound": false,
+      "candidate_chi2": [
+        72.61898284149864,
+        72.61898284209242,
+        72.61898284159847
+      ]
+    },
+    "null": {
+      "chi2": 74.06349279128983,
+      "contrast": 0.0,
+      "at_bound": false,
+      "candidate_chi2": [
+        74.11872477042539,
+        74.06349279128983,
+        74.11872477074888
+      ]
+    }
+  },
+  {
+    "injected": 0,
+    "trial": 125,
+    "reason": "joint multistart failed",
+    "free": {
+      "chi2": 71.54263033413375,
+      "contrast": -255.57026754083805,
+      "at_bound": false,
+      "candidate_chi2": [
+        71.54263033587284,
+        71.54263033428514,
+        71.54263033413375
+      ]
+    },
+    "null": {
+      "chi2": 73.34110076756315,
+      "contrast": 0.0,
+      "at_bound": false,
+      "candidate_chi2": [
+        73.3411007679291,
+        73.34110076756315,
+        74.60002543257373
+      ]
+    }
+  },
+  {
+    "injected": 40,
+    "trial": 125,
+    "reason": "joint multistart failed",
+    "free": {
+      "chi2": 69.57756379261018,
+      "contrast": -306.00440641737293,
+      "at_bound": false,
+      "candidate_chi2": [
+        69.57756379652497,
+        69.57756379261018,
+        69.57756379926983
+      ]
+    },
+    "null": {
+      "chi2": 71.19164168718095,
+      "contrast": 0.0,
+      "at_bound": false,
+      "candidate_chi2": [
+        71.19164168721288,
+        71.19164168719023,
+        71.19164168718095
+      ]
+    }
+  }
+]
