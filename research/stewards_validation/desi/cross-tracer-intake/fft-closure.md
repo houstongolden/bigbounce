@@ -15,3 +15,5 @@ Claude Code on first-party OAuth (claude-opus-5-5) independently derived the sha
 The five-configuration run took 217.95 seconds and used 13.93 GiB peak resident memory. The four QSO inputs total 2.405 GB. Storing 499 filesets of the same size at once would take roughly 1.20 TB for QSO alone. That is a scaling scenario based on one realization, before LRG and extra randoms. Process and verify one realization at a time once custody is assigned. The measured control required no GPU. Reproduce with `fft_closure.py CATALOG_DIRECTORY` in the pinned fit-dev environment with one BLAS thread, the existing MPI library and one rank.
 
 [Numerical receipt](fft-closure-results.json) · [Run source](fft_closure.py) · [Figure source](plot_fft_closure.py) · [Public-file transfer scope](README.md#transfer-scope-for-the-public-development-files)
+
+[Random-density follow-up](fft-random-density.md) tests whether the ordered quadrupole difference changes when the finite shared random catalog is thinned.
