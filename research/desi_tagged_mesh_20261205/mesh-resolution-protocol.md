@@ -1,0 +1,7 @@
+# Mesh resolution check for the DESI tagged pairs
+
+Use the same 128 weighted draws from the publicly released development mock 1 as the southern low-latitude confirmation. Reconstruct the sample using seed 2026120505, the pinned catalog manifests and native normalization receipt. Hold constant catalog masks, normalization, box, modes, TSC deposition, compensation, interlacing and first-point line of sight. Compare 96³ and 128³ meshes on those exact pairs, in both orders. Check mode counts and centroids in every shell and monopole order symmetry at each resolution.
+
+The primary cell is the previously specified 0.018–0.020 h/Mpc quadrupole bin. Estimate the signed change in QSO-first minus LRG-first quadrupole from 96³ to 128³ in percent of the fixed 96³ native peak. Compute the standard error from paired differences and a two-sided approximate t interval. Compare the interval with ±0.01 percentage points as a numerical tolerance in this one cell. Include the remaining bins as diagnostics. Validate the 96³ mean and standard errors against the earlier confirmation before interpreting the change. This reuse is a numerical sensitivity test on the same pairs. It does not estimate survey covariance or establish convergence beyond these two grids.
+
+Use one local CPU rank on the Pro. Open only the already released development mock inputs. The held-out mock identities and their spectra remain with the custodian.

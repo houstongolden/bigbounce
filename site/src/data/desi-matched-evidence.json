@@ -247,5 +247,34 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/tree/main/research/desi_tagged_mesh_20261205",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/main/research/desi_tagged_mesh_20261205/results.json"
+  },
+  {
+    "id": "desi-paired-mesh-resolution",
+    "title": "Does a finer FFT mesh change the tagged quadrupole?",
+    "result": "On the same 128 weighted draws, changing the grid from 96³ to 128³ shifted the tracer-order contrast by +0.0048 percentage points in the prespecified bin. The approximate 95% sampling interval is [−0.0023, +0.0119]. The interval crosses the planned ±0.01-point tolerance.",
+    "scope": "Southern low-latitude selection in released DESI LRG–QSO development mock 1. The fixed reference is the 96³ native quadrupole peak. The test covers this pair of grids and one bin.",
+    "figure": {
+      "width": 1496,
+      "height": 1088,
+      "alt": "Two panels compare the mesh-order contrast and the paired change over nine Fourier bins. The shaded highest bin is the prespecified test; whiskers show approximate 95% Monte Carlo intervals.",
+      "src": "/images/desi-mesh-resolution.png"
+    },
+    "table": {
+      "caption": "Registered cell at 0.018–0.020 h/Mpc with a fixed 96³ peak.",
+      "columns": [
+        "Comparison",
+        "Change",
+        "Monte Carlo standard error"
+      ],
+      "rows": [
+        [
+          "128³ minus 96³",
+          "+0.0048 percentage points",
+          "0.0036 percentage points"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/18ede139ef23dba0696f3e2431cc052dedb2f3e2/research/desi_tagged_mesh_20261205/mesh-resolution.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/18ede139ef23dba0696f3e2431cc052dedb2f3e2/research/desi_tagged_mesh_20261205/mesh-resolution.json"
   }
 ]

@@ -22,7 +22,7 @@ SAMPLES = 16
 NATIVE_SHA256 = "0e8eb54796d8ab7e47421a07480e7a0849e5d5d899599c1ba763aa5e78e6d57d"
 
 
-def native(first, second, weights_first=None, weights_second=None, normalization=1.):
+def native(first, second, weights_first=None, weights_second=None, normalization=1., *, nmesh=96):
     # CatalogMesh requires two input rows even with an explicit box. An inert
     # row at a distinct location satisfies that check without changing paint.
     if len(first) == 1:
@@ -34,7 +34,7 @@ def native(first, second, weights_first=None, weights_second=None, normalization
         data_positions1=first, data_positions2=second,
         data_weights1=weights_first, data_weights2=weights_second,
         wnorm=normalization, shotnoise_nonorm=0., position_type="pos",
-        nmesh=96, boxsize=9000, boxcenter=np.zeros(3), edges=EDGES,
+        nmesh=nmesh, boxsize=9000, boxcenter=np.zeros(3), edges=EDGES,
         ells=(0, 2), los="firstpoint", interlacing=2, resampler="tsc",
     ).poles
     power = poles.get_power(remove_shotnoise=False, divide_wnorm=False)

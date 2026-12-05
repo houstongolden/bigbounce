@@ -22,3 +22,5 @@ python signed_variance.py "$CATALOG" \
   "$DESI_SOURCE/cross-tracer-intake/lrg-qso-native-results.json" signed-variance.json
 python summarize-confirmation.py
 ```
+
+A [paired grid-resolution check](mesh-resolution.md) repeats the same 128 draws at 128³ and compares the result against 96³.
