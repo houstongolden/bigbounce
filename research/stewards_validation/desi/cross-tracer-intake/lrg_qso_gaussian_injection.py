@@ -34,10 +34,10 @@ def inverse(field):
     return np.fft.irfftn(field, s=SHAPE, axes=FFT_AXES)
 
 
-def geometry():
-    f = np.fft.fftfreq(SIZE)
-    h = np.fft.rfftfreq(SIZE)
-    k = np.ix_(f*2*np.pi*SIZE/BOX, f*2*np.pi*SIZE/BOX, h*2*np.pi*SIZE/BOX)
+def geometry(size=SIZE):
+    f = np.fft.fftfreq(size)
+    h = np.fft.rfftfreq(size)
+    k = np.ix_(f*2*np.pi*size/BOX, f*2*np.pi*size/BOX, h*2*np.pi*size/BOX)
     radius = np.sqrt(sum(axis**2 for axis in k))
     bins = np.searchsorted(EDGES, radius, side="right")-1
     active = (bins >= 0) & (bins < len(EDGES)-1)
@@ -50,7 +50,7 @@ def geometry():
     def shell(values):
         return np.bincount(bins[active], weights=values.real[active]*multiplicity)/counts
 
-    x = np.ix_(*([np.arange(SIZE)-SIZE/2]*3))
+    x = np.ix_(*([np.arange(size)-size/2]*3))
     x_norm = np.sqrt(sum(axis**2 for axis in x))
     with np.errstate(divide="ignore", invalid="ignore"):
         ux = [np.where(x_norm > 0, axis/x_norm, 0.) for axis in x]

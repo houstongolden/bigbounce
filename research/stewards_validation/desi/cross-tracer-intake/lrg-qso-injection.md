@@ -13,7 +13,7 @@ Amplitude is relative to the injected cross-power including the factor 0.65. The
 
 ## Independent forward calculation
 
-The only pypower operation in the injection runner is painting the two verified random masks. We used native TSC assignment and interlacing, multiplied each random mask by its own data-to-random weight ratio, and reused the frozen cross normalization. For each order, both TSC compensation factors act on its second mask before injection. This is a controlled periodic-grid representation of the window. Injecting into individual catalog objects before assignment and compensation would test a different step.
+The only pypower operation in the injection runner is painting the two verified random masks. We used native TSC assignment and interlacing, multiplied each random mask by its own data-to-random weight ratio, and reused the frozen cross normalization. For each order, both TSC compensation factors act on its second mask before injection. This is a controlled periodic-grid representation of the window. The [object-level plane-wave test](lrg-qso-catalog-injection.md) separately checks that convention by injecting before assignment and compensation.
 
 NumPy draws generated two correlated Gaussian fields at the specified discrete top hats. The first-point quadrupole was computed by Fourier transforming the first weighted field multiplied by the six distinct products of local direction cosines, then contracting with the corresponding Fourier direction cosines. Fourier averages included the multiplicities of real-field conjugate modes. The exact expectation used the transform of the circular cross-correlation of the masks multiplied by the injected two-point covariance. This expectation leaves no sampling error from the 96 skies.
 
