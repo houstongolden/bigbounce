@@ -1,0 +1,483 @@
+{
+  "band": [
+    0.0003,
+    0.03
+  ],
+  "largest_residual_index": 12,
+  "samples": [
+    {
+      "q": 0.0003,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.21645918972316325,
+      "phase_mod_pi": -0.33347902840444255,
+      "ellipse_extrema": [
+        6.67880175510085e-20,
+        0.21645918972316325
+      ],
+      "observed_extrema": [
+        0.0004535585296604331,
+        0.216459038769982
+      ],
+      "max_wave_residual_over_E": 4.478402485824599e-05,
+      "max_envelope_drift": 9.49514180614841e-06,
+      "potential_over_E": 1.0954885459807734e-05,
+      "max_c_over_r": 1.181254100266042e-10,
+      "max_total_minus_rad_over_E": 3.662090649629315e-07,
+      "terminal_abs_X": 0.20453429400038772,
+      "terminal_abs_total": 0.20453425462459127,
+      "freq_end": 433.2267778013204,
+      "log10_ratio_to_chord": 0.0,
+      "instantaneous_fraction": 0.9449092656309641
+    },
+    {
+      "q": 0.00040005642964899735,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.16453058712641858,
+      "phase_mod_pi": 0.11325510388680589,
+      "ellipse_extrema": [
+        2.8050434579452064e-19,
+        0.16453058712641858
+      ],
+      "observed_extrema": [
+        0.00046385534946753965,
+        0.1645299492273172
+      ],
+      "max_wave_residual_over_E": 3.0415919576302915e-05,
+      "max_envelope_drift": 5.948314825920953e-06,
+      "potential_over_E": 6.0867905895435296e-06,
+      "max_c_over_r": 9.912238165958981e-11,
+      "max_total_minus_rad_over_E": 4.191832436354065e-07,
+      "terminal_abs_X": 0.16347652076625235,
+      "terminal_abs_total": 0.16347647999685697,
+      "freq_end": 577.717193184177,
+      "log10_ratio_to_chord": 0.014157598871772037,
+      "instantaneous_fraction": 0.9935934929876818
+    },
+    {
+      "q": 0.000533483823011677,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.124646903543884,
+      "phase_mod_pi": -0.2994796541221089,
+      "ellipse_extrema": [
+        8.006742114437356e-19,
+        0.124646903543884
+      ],
+      "observed_extrema": [
+        0.000615921686829651,
+        0.12464542859557443
+      ],
+      "max_wave_residual_over_E": 1.4294778989283175e-05,
+      "max_envelope_drift": 3.068736160072305e-06,
+      "potential_over_E": 3.422697486368966e-06,
+      "max_c_over_r": 8.686799347477366e-11,
+      "max_total_minus_rad_over_E": 4.985377924023425e-07,
+      "terminal_abs_X": 0.11909888638369127,
+      "terminal_abs_total": 0.11909892825519673,
+      "freq_end": 770.3982588431243,
+      "log10_ratio_to_chord": 0.026879425488675612,
+      "instantaneous_fraction": 0.9554901325066655
+    },
+    {
+      "q": 0.0007114121116984968,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.09419214952093029,
+      "phase_mod_pi": 0.2449010280315259,
+      "ellipse_extrema": [
+        2.4289404116568266e-18,
+        0.09419214952093027
+      ],
+      "observed_extrema": [
+        4.9543990085354085e-05,
+        0.09419214667958058
+      ],
+      "max_wave_residual_over_E": 1.0074906143671928e-05,
+      "max_envelope_drift": 1.8072947628455793e-06,
+      "potential_over_E": 1.9075105338383076e-06,
+      "max_c_over_r": 7.866369415803056e-11,
+      "max_total_minus_rad_over_E": 6.105561907782793e-07,
+      "terminal_abs_X": 0.09138158072492936,
+      "terminal_abs_total": 0.09138153796638915,
+      "freq_end": 1027.3425894642457,
+      "log10_ratio_to_chord": 0.0384996188448945,
+      "instantaneous_fraction": 0.9701613264980602
+    },
+    {
+      "q": 0.0009486832980505141,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.07103899612162537,
+      "phase_mod_pi": -0.016936122541550146,
+      "ellipse_extrema": [
+        9.858059667034649e-18,
+        0.07103899612162537
+      ],
+      "observed_extrema": [
+        0.0003309896346299294,
+        0.0710382262068153
+      ],
+      "max_wave_residual_over_E": 5.094235422869667e-06,
+      "max_envelope_drift": 1.1160172617152853e-06,
+      "potential_over_E": 1.075419881032852e-06,
+      "max_c_over_r": 7.301369462319617e-11,
+      "max_total_minus_rad_over_E": 7.637231481782839e-07,
+      "terminal_abs_X": 0.07102880822771496,
+      "terminal_abs_total": 0.07102885166172097,
+      "freq_end": 1369.983361223456,
+      "log10_ratio_to_chord": 0.04926870640834702,
+      "instantaneous_fraction": 0.9998565873046268
+    },
+    {
+      "q": 0.0012650895102857473,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.053494454820608855,
+      "phase_mod_pi": -1.3372347864736664,
+      "ellipse_extrema": [
+        3.116904403547172e-17,
+        0.053494454820608855
+      ],
+      "observed_extrema": [
+        2.1208698482469537e-05,
+        0.05349448011009731
+      ],
+      "max_wave_residual_over_E": 3.6841761275416417e-06,
+      "max_envelope_drift": 5.787324264261429e-07,
+      "potential_over_E": 6.024951590313051e-07,
+      "max_c_over_r": 6.903927643301453e-11,
+      "max_total_minus_rad_over_E": 9.710506725197088e-07,
+      "terminal_abs_X": 0.012380961102620998,
+      "terminal_abs_total": 0.012380917141929244,
+      "freq_end": 1826.9021738994684,
+      "log10_ratio_to_chord": 0.059367636406925994,
+      "instantaneous_fraction": 0.2314438224324366
+    },
+    {
+      "q": 0.001687023975571048,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.040231825474714135,
+      "phase_mod_pi": 0.1424481921194336,
+      "ellipse_extrema": [
+        8.62183907352443e-17,
+        0.040231825474714135
+      ],
+      "observed_extrema": [
+        0.00019360649509624113,
+        0.04023135872055506
+      ],
+      "max_wave_residual_over_E": 1.7189038153192276e-06,
+      "max_envelope_drift": 3.554834470120838e-07,
+      "potential_over_E": 3.3788291248377644e-07,
+      "max_c_over_r": 6.619857005678396e-11,
+      "max_total_minus_rad_over_E": 1.2494167792886888e-06,
+      "terminal_abs_X": 0.03982433343538878,
+      "terminal_abs_total": 0.03982437778556303,
+      "freq_end": 2436.213203374449,
+      "log10_ratio_to_chord": 0.06891558901203054,
+      "instantaneous_fraction": 0.9898714007003866
+    },
+    {
+      "q": 0.0022496826279973683,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.030222680959544872,
+      "phase_mod_pi": 0.14986371763298312,
+      "ellipse_extrema": [
+        3.0865224864480257e-16,
+        0.030222680959544872
+      ],
+      "observed_extrema": [
+        7.863614991993393e-05,
+        0.03022257837834279
+      ],
+      "max_wave_residual_over_E": 9.586736042222364e-07,
+      "max_envelope_drift": 2.459351680084154e-07,
+      "potential_over_E": 1.898791525810271e-07,
+      "max_c_over_r": 6.414370892446166e-11,
+      "max_total_minus_rad_over_E": 1.6221454324126594e-06,
+      "terminal_abs_X": 0.02988392806151919,
+      "terminal_abs_total": 0.02988397269166002,
+      "freq_end": 3248.7425199917693,
+      "log10_ratio_to_chord": 0.0779658167730326,
+      "instantaneous_fraction": 0.9887914345362304
+    },
+    {
+      "q": 0.003000000000000001,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.022676381445049333,
+      "phase_mod_pi": 0.32960344367241623,
+      "ellipse_extrema": [
+        9.683229560165873e-16,
+        0.022676381445049333
+      ],
+      "observed_extrema": [
+        3.936300341522329e-05,
+        0.022676347842608628
+      ],
+      "max_wave_residual_over_E": 5.547881476233429e-07,
+      "max_envelope_drift": 1.3124890096971598e-07,
+      "potential_over_E": 1.0673189733064228e-07,
+      "max_c_over_r": 6.264386782934725e-11,
+      "max_total_minus_rad_over_E": 2.1200336927001035e-06,
+      "terminal_abs_X": 0.021455729302936797,
+      "terminal_abs_total": 0.021455774106968056,
+      "freq_end": 4332.267777986701,
+      "log10_ratio_to_chord": 0.0864935637061619,
+      "instantaneous_fraction": 0.9461707704524865
+    },
+    {
+      "q": 0.004000564296489974,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.016988340906599272,
+      "phase_mod_pi": -1.300323484938625,
+      "ellipse_extrema": [
+        2.9361296394765134e-15,
+        0.016988340906599272
+      ],
+      "observed_extrema": [
+        8.361918548488656e-06,
+        0.016988340187682596
+      ],
+      "max_wave_residual_over_E": 3.750247492552475e-07,
+      "max_envelope_drift": 1.0011482820537765e-07,
+      "potential_over_E": 6.002746622647302e-08,
+      "max_c_over_r": 6.154171908363161e-11,
+      "max_total_minus_rad_over_E": 2.783719047436023e-06,
+      "terminal_abs_X": 0.004539065847687444,
+      "terminal_abs_total": 0.004539110704211621,
+      "freq_end": 5777.171931853296,
+      "log10_ratio_to_chord": 0.09435775717865758,
+      "instantaneous_fraction": 0.26718711807367856
+    },
+    {
+      "q": 0.005334838230116771,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.012697927942722292,
+      "phase_mod_pi": 1.0136616605474613,
+      "ellipse_extrema": [
+        9.030540325761536e-15,
+        0.01269792794272229
+      ],
+      "observed_extrema": [
+        6.22370545882906e-05,
+        0.01269777497587979
+      ],
+      "max_wave_residual_over_E": 2.3249306977806575e-07,
+      "max_envelope_drift": 9.836862036038951e-08,
+      "potential_over_E": 3.373350585731242e-08,
+      "max_c_over_r": 6.072769833019618e-11,
+      "max_total_minus_rad_over_E": 3.6645233476553662e-06,
+      "terminal_abs_X": 0.006714110057229577,
+      "terminal_abs_total": 0.006714154780878696,
+      "freq_end": 7703.982588457519,
+      "log10_ratio_to_chord": 0.10122662778277824,
+      "instantaneous_fraction": 0.5287563520218046
+    },
+    {
+      "q": 0.007114121116984969,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.009455113285701252,
+      "phase_mod_pi": 0.3070627981837701,
+      "ellipse_extrema": [
+        2.8152799560104558e-14,
+        0.009455113285701252
+      ],
+      "observed_extrema": [
+        2.5213282704917053e-06,
+        0.009455112674189923
+      ],
+      "max_wave_residual_over_E": 1.1723814927252118e-07,
+      "max_envelope_drift": 8.706147147652388e-08,
+      "potential_over_E": 1.8962208190464694e-08,
+      "max_c_over_r": 6.012419236623551e-11,
+      "max_total_minus_rad_over_E": 4.818640736556976e-06,
+      "terminal_abs_X": 0.009012854894703779,
+      "terminal_abs_total": 0.009012899121131658,
+      "freq_end": 10273.425894794216,
+      "log10_ratio_to_chord": 0.10644748601274312,
+      "instantaneous_fraction": 0.9532254794169108
+    },
+    {
+      "q": 0.009486832980505141,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.006992224090602398,
+      "phase_mod_pi": 0.9405967265398637,
+      "ellipse_extrema": [
+        8.809258844428726e-14,
+        0.006992224090602398
+      ],
+      "observed_extrema": [
+        3.0313655133006807e-05,
+        0.006992158503743042
+      ],
+      "max_wave_residual_over_E": 9.986662617533681e-08,
+      "max_envelope_drift": 5.933034619154398e-08,
+      "potential_over_E": 1.0662450267551085e-08,
+      "max_c_over_r": 5.967548204232068e-11,
+      "max_total_minus_rad_over_E": 6.269478809270879e-06,
+      "terminal_abs_X": 0.004120559810627987,
+      "terminal_abs_total": 0.0041205169394640025,
+      "freq_end": 13699.833612773333,
+      "log10_ratio_to_chord": 0.10868306748527834,
+      "instantaneous_fraction": 0.5893060287020907
+    },
+    {
+      "q": 0.012650895102857466,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.005107063942711775,
+      "phase_mod_pi": 0.39584889675947216,
+      "ellipse_extrema": [
+        2.7874115924945595e-13,
+        0.005107063942711775
+      ],
+      "observed_extrema": [
+        1.608641439090781e-05,
+        0.0051070388156010905
+      ],
+      "max_wave_residual_over_E": 7.904789455782262e-08,
+      "max_envelope_drift": 7.789052203222013e-08,
+      "potential_over_E": 5.994718148114788e-09,
+      "max_c_over_r": 5.93411488524884e-11,
+      "max_total_minus_rad_over_E": 7.827351525288851e-06,
+      "terminal_abs_X": 0.00471213248897298,
+      "terminal_abs_total": 0.004712093176935582,
+      "freq_end": 18269.021739955137,
+      "log10_ratio_to_chord": 0.1055260043745716,
+      "instantaneous_fraction": 0.9226695694103465
+    },
+    {
+      "q": 0.01687023975571047,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.003645849085327149,
+      "phase_mod_pi": -0.43597868134011253,
+      "ellipse_extrema": [
+        8.791313628899653e-13,
+        0.003645849085327149
+      ],
+      "observed_extrema": [
+        2.1174141571135953e-05,
+        0.003645787614833554
+      ],
+      "max_wave_residual_over_E": 4.355599262217594e-08,
+      "max_envelope_drift": 4.639875039735841e-08,
+      "potential_over_E": 3.3713521535589134e-09,
+      "max_c_over_r": 5.909163786880302e-11,
+      "max_total_minus_rad_over_E": 8.371690592331091e-06,
+      "terminal_abs_X": 0.0033048060862824555,
+      "terminal_abs_total": 0.003304836227920529,
+      "freq_end": 24362.132034009803,
+      "log10_ratio_to_chord": 0.0924403764161772,
+      "instantaneous_fraction": 0.906457181561016
+    },
+    {
+      "q": 0.02249682627997367,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.0024963012993741967,
+      "phase_mod_pi": -0.2824204540743198,
+      "ellipse_extrema": [
+        2.784375994488571e-12,
+        0.0024963012993741967
+      ],
+      "observed_extrema": [
+        4.1931244137876463e-07,
+        0.00249630121830249
+      ],
+      "max_wave_residual_over_E": 8.562886034986869e-08,
+      "max_envelope_drift": 1.0139761064120734e-07,
+      "potential_over_E": 1.8956643810895715e-09,
+      "max_c_over_r": 5.890520502748002e-11,
+      "max_total_minus_rad_over_E": 3.667992024733623e-06,
+      "terminal_abs_X": 0.002397407122120385,
+      "terminal_abs_total": 0.0023974161928420226,
+      "freq_end": 32487.425199933597,
+      "log10_ratio_to_chord": 0.061225671303386076,
+      "instantaneous_fraction": 0.9603837175910601
+    },
+    {
+      "q": 0.03,
+      "turn": 200,
+      "tol": 1e-08,
+      "envelope": 0.0015950869124149833,
+      "phase_mod_pi": -1.5166158074807496,
+      "ellipse_extrema": [
+        9.281363302197788e-12,
+        0.0015950869124149833
+      ],
+      "observed_extrema": [
+        8.123953225447214e-06,
+        0.0015950662592324053
+      ],
+      "max_wave_residual_over_E": 8.798426828028984e-08,
+      "max_envelope_drift": 9.974737147366852e-08,
+      "potential_over_E": 1.0658471606137566e-09,
+      "max_c_over_r": 5.876577796049636e-11,
+      "max_total_minus_rad_over_E": 1.2995540695555349e-05,
+      "terminal_abs_X": 8.638036078322827e-05,
+      "terminal_abs_total": 8.640094412713322e-05,
+      "freq_end": 43322.677781249215,
+      "log10_ratio_to_chord": 0.0,
+      "instantaneous_fraction": 0.05415401512664111
+    }
+  ],
+  "sampled_extrema": [],
+  "controls": [
+    {
+      "q": 0.009486832980505141,
+      "turn": 100,
+      "tol": 1e-08,
+      "envelope": 0.006992623739029319,
+      "phase_mod_pi": 0.93629937736698,
+      "ellipse_extrema": [
+        8.939645574601243e-14,
+        0.006992623739029319
+      ],
+      "observed_extrema": [
+        2.544685276843607e-05,
+        0.006992577525410802
+      ],
+      "max_wave_residual_over_E": 9.992554015969691e-08,
+      "max_envelope_drift": 5.909267386527972e-08,
+      "potential_over_E": 1.0662474363019372e-08,
+      "max_c_over_r": 5.967549195440091e-11,
+      "max_total_minus_rad_over_E": 6.269530464721703e-06,
+      "terminal_abs_X": 0.0041450346885156236,
+      "terminal_abs_total": 0.004144991814548366,
+      "freq_end": 13699.829012331556
+    },
+    {
+      "q": 0.009486832980505141,
+      "turn": 200,
+      "tol": 1e-09,
+      "envelope": 0.006992262543827392,
+      "phase_mod_pi": 0.940619309302405,
+      "ellipse_extrema": [
+        8.808907631971975e-14,
+        0.006992262543827392
+      ],
+      "observed_extrema": [
+        3.0155973590397594e-05,
+        0.006992197701767846
+      ],
+      "max_wave_residual_over_E": 8.071419571053451e-08,
+      "max_envelope_drift": 3.856690122816531e-08,
+      "potential_over_E": 1.0662451662009905e-08,
+      "max_c_over_r": 5.967548204239064e-11,
+      "max_total_minus_rad_over_E": 6.269444330176036e-06,
+      "terminal_abs_X": 0.0041204548976014384,
+      "terminal_abs_total": 0.004120412026437458,
+      "freq_end": 13699.83361277462
+    }
+  ]
+}

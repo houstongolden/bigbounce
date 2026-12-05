@@ -3,13 +3,13 @@ import json
 import numpy as np
 from evolve import A,D,early,evolve,onset,initial
 
-def measure(q,turn,tol,*,end_ratio=.02):
+def measure(q,turn,tol,*,end_ratio=.02,pressure=True):
     z=onset(q,initial(q))
     wave=[]
     for direction in (z.real,z.imag):
         scale=max(abs(direction))
         sol,_=early(q,2e-10,direction/scale)
-        run=evolve(q,sol,turn,tol,epochs=(1.,.1,end_ratio),window=True)
+        run=evolve(q,sol,turn,tol,pressure=pressure,epochs=(1.,.1,end_ratio),window=True)
         end=run.t_events[-1][0]
         freq=q/(np.sqrt(3)*A*np.exp(end)*end_ratio*D)
         # In radiation expansion, acoustic phase offset = freq_end*(a/a_end-1).
