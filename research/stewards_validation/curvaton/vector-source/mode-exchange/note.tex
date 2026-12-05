@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage[colorlinks=true,urlcolor=blue!60!black]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\src}{https://github.com/houstongolden/bigbounce/tree/8faf9649/research/stewards_validation/curvaton/vector-source}
+\begin{document}
+{\small BigBounce Lab $\cdot$ Reproduction note $\cdot$ December 2026}\par
+{\LARGE\bfseries How exchanging scalar modes changes a matter-contraction instability test}\par
+\textbf{Question.} During matter contraction, pairs of scalar perturbations source transverse metric perturbations. At what scalar sound speed does their formal energy become comparable to the background? We check two steps in \href{https://arxiv.org/html/2409.09458v3}{Zhu \& Chen, arXiv:2409.09458v3}. All values below use the paper's finite growing-mode prescription, its top-hat scalar power $A_s=2.1\times10^{-9}$, and duration ratio $g=k_{\max}/k_{\min}=10^4$. The physical interpretation depends on the time slicing.
+
+\textbf{The exchange contraction.} Let $q=k-p$ denote a vector difference, $e\cdot k=0$, and let $K(p)$ multiply the product of scalar Fourier modes $\zeta_p\zeta_q$. At nonzero $k$ the two Gaussian contractions give, with $d\Pi=P(p)P(q)\,d^3p$ and common Fourier factors suppressed,
+\[
+  V=\tfrac12\!\int |K(p)+K(q)|^2d\Pi,\qquad
+  2\!\int|K(p)|^2d\Pi - V=\tfrac12\!\int|K(p)-K(q)|^2d\Pi.
+\]
+For the symmetric time kernel in the first expression of Eq.\ 90, $K(p)=(k\cdot p)(e\cdot p)f(p,q)$. Since $e\cdot q=-e\cdot p$, the angular factor $(1+2st)^2$ in Eq.\ 81 becomes $(2st)^2$. Equal-length partners cancel. We integrated the same time kernel and band in both calculations. A second integration in the paper's own angular variables agreed to $4.2\times10^{-13}$ relative in three checks.
+
+\textbf{Numerical consequence.} At $c_s=0.002$ we integrated the vector-energy diagnostic $\delta_V=\rho_V/\rho_{\rm bg}$ in Eq.\ 131 over the full output support $0<k<2k_{\max}$. The constant-curvature calculation also tests the projected real-space tensor in Eq.\ 114 against the reduced convolution in Eq.\ 118.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Time slicing & Doubled direct term & Both, same convolution & Both, real-space source\\\midrule
+Uniform field & 0.86124 & 0.43062 & ---\\
+Constant curvature & $3.970\times10^{11}$ & $1.985\times10^{11}$ & $2.823\times10^3$\\\bottomrule
+\end{tabular}\end{center}
+The authors' fitted Tables 2 and 1 give approximately 0.85 and $2.7\times10^{11}$ respectively. Our constant-curvature doubled-direct integral restricted to $k<k_{\max}$ exceeds the fitted Table 1 benchmark by about 47\%. The uniform-field energy with both contractions reaches unity at $c_s=0.00162014$. The real-space constant-curvature result reaches unity at $c_s=0.00539972$. A formal value above unity flags loss of perturbative control; perturbation theory cannot then predict the actual energy density.
+
+\href{\src/mode-exchange}{Uniform-field code, assumptions and numerical receipts}
+\quad $\vert$ \quad \href{\src/constant-curvature-source}{Constant-curvature lattice and energy integrals}
+
+\newpage
+{\Large\bfseries Where the largest difference enters}\par
+\includegraphics[width=\linewidth]{vector-exchange.png}
+
+At fixed time, set $y=|p|/k$, $x=|q|/k$, $\mu=\hat k\cdot\hat p$, $a=y\mu$, and $d=y\mu-y^2$. The two-wave sum obtained directly from the real-space stress tensor of Eq.\ 114, after stripping its common transverse momentum and normalization, is
+\[
+  (2a-1)\left[\frac{21}{4}-
+  \frac{9d}{4c_s^2}\left(x^{-2}+y^{-2}\right)\right].
+\]
+For one unequal-length mode pair, independently taking spatial derivatives and forming the original tensor on $16^3$ and $32^3$ periodic grids gave $-0.02202461i$. Summing the reduced Eq.\ 118 over the same pair gave $-0.37611258i$ in identical test units. This source difference survives the exchange correction.
+
+\textbf{A scaling check.} For a soft internal leg, $d$ vanishes linearly with $y$. The angular measure contributes $y(1-\mu^2)d\mu\,dy/x^3$, and half the squared kernel contributes $81\mu^2/(32c_s^4 y^2)$ at leading order. With $r=k/k_{\max}$ fixed strictly between zero and one, the dimensionless power has logarithmic slope
+\[
+  \frac{d\mathcal P_G}{d\ln g}\longrightarrow
+  A_s^2\frac{27}{40c_s^4}
+  \left|\frac{2r}{c_s}\int_1^\infty\frac{e^{2iru}}{u^2}\,du\right|^2 .
+\]
+At $r=0.3$, $c_s=1$ the predicted slope is $4.17572\times10^{-19}$. A separate polar-coordinate integration from $g=10^5$ to $10^6$ agrees within 0.0009\%. At $r=1$ the sharp edge removes half the soft angular range.
+
+\textbf{Implication for BigBounce.} The source and contraction change the numerical exclusion boundary of this particular single-field diagnostic. Testing the two-field curvaton requires an observable evaluated for the same physical observer and hypersurface, with its quadratic scalar contributions, both matter fields, and their common CMB normalization. Neither gauge energy alone establishes viability. \href{\src/mode-exchange/soft-limit.json}{Soft-limit measurements}.
+\end{document}

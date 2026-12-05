@@ -2,6 +2,8 @@
 
 In the uniform-field gauge of Zhu & Chen (v3), evaluating both Gaussian contractions changes the vector-energy/background diagnostic from **0.86124 to 0.43062** at the authors' benchmark duration ratio g = 10,000 and scalar sound speed 0.002. Their Table 2 reports approximately 0.85. A separate calculation from their constant-curvature real-space tensor still reaches the limit of perturbation theory at the same parameters. The two quantities refer to different choices of time slicing; they cannot be combined into a physical confidence interval. [Original calculation](https://arxiv.org/html/2409.09458v3) · [Real-space tensor test and energy integral](../constant-curvature-source)
 
+[Two-page illustrated reproduction note](note.pdf)
+
 ![Numerical predictions in the two gauges](vector-exchange.png)
 
 ## Why exchanging the two momenta matters
@@ -29,6 +31,6 @@ Exactly at r = 1, the hard upper band edge leaves half the angular range in this
 
 **Scientific scope.** The calculation tests two steps inside an existing single-field perturbation analysis. A separate integral of the real-space constant-curvature source gives a formal energy ratio above unity at c_s = 0.002 and a unit threshold at 0.00539972. A large formal ratio signals breakdown of this approximation. A gauge-independent observer's expansion or shear, computed on the same physical hypersurface including quadratic scalar terms and an independently normalized two-field perturbation, remains the deciding test for the BigBounce scenario. The results here supply test cases for that calculation.
 
-**Provenance.** Codex on the Pro derived the exchange factor and performed the numerical integrations. A separate Codex worker evaluated the real-space tensor on two three-dimensional grids and integrated its spectrum. First-party Claude Code (claude-opus-5-5) independently derived the angular replacement. Grok Bot on the Pro, labeled You Bot (you.md) with its underlying model undisclosed, supplied a distinct two-mode counterexample with 0.09 exact power and 0.34 doubled-direct. Claude's first review of the soft limit counted the inverse radial factor twice and predicted power-law growth. The explicit measure and the numerical decade tests above resolve the discrepancy.
+**Provenance.** Codex on the Pro derived the exchange factor and performed the numerical integrations. A separate Codex worker evaluated the real-space tensor on two three-dimensional grids and integrated its spectrum. First-party Claude Code (claude-opus-5-5) independently derived the angular replacement. Grok Bot on the Pro, labeled You Bot (you.md) with its underlying model undisclosed, supplied a distinct two-mode counterexample with 0.09 exact power and 0.34 doubled-direct. Claude's first review of the soft limit counted the inverse radial factor twice and predicted power-law growth. On a requested measure-by-measure recheck Claude recovered the logarithm and coefficient 27/40. The explicit measure and the numerical decade tests above supply independent checks.
 
 Run exchange.py, angular_check.py, energy.py and soft_limit.py with Python, NumPy and SciPy. plot.py consumes the checked JSONs and requires Matplotlib. No sky data or GPU compute enter this study.
