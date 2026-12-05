@@ -1,0 +1,400 @@
+{
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "calibration_size": 499,
+  "evaluation_size": 768,
+  "calibration_seed": 267113,
+  "evaluation_seed": 384101,
+  "ordinary_rank": 25,
+  "reusable_rank": 13,
+  "direction_cell_events": 12,
+  "reusable_one_cell_tail": 0.0026856517357074857,
+  "next_rank_one_cell_tail": 0.005656286426259336,
+  "reusable_joint_failure_upper": 0.03222782082848983,
+  "cutoffs": {
+    "ordinary": {
+      "-1": 1.6065107575061148,
+      "1": 1.7053604714622768
+    },
+    "reusable": {
+      "-1": 1.91831950762571,
+      "1": 2.100205607038487
+    }
+  },
+  "calibration_failures": [
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": -40,
+      "reasons": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": 0,
+      "reasons": {}
+    },
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": 40,
+      "reasons": {}
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": -40,
+      "reasons": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": 0,
+      "reasons": {}
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": 40,
+      "reasons": {
+        "null optimum at parameter bound": 2,
+        "null multistart failed": 3
+      }
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": -40,
+      "reasons": {}
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": 0,
+      "reasons": {}
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": 40,
+      "reasons": {
+        "null optimum at parameter bound": 3
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": -40,
+      "calls": {
+        "ordinary": {
+          "negative": 61,
+          "positive": 20,
+          "withheld": 687,
+          "correct": 61,
+          "wrong": 20
+        },
+        "reusable": {
+          "negative": 39,
+          "positive": 7,
+          "withheld": 722,
+          "correct": 39,
+          "wrong": 7
+        }
+      },
+      "lost_correct": {
+        "count": 22,
+        "fraction": 0.028645833333333332,
+        "exact_95": [
+          0.018037397776991218,
+          0.04305023731264742
+        ]
+      },
+      "fit_failures": {}
+    },
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": 0,
+      "calls": {
+        "ordinary": {
+          "negative": 34,
+          "positive": 22,
+          "withheld": 712
+        },
+        "reusable": {
+          "negative": 16,
+          "positive": 9,
+          "withheld": 743
+        }
+      },
+      "lost_correct": null,
+      "fit_failures": {
+        "null multistart failed": 1,
+        "null optimum at parameter bound": 1
+      }
+    },
+    {
+      "cell": [
+        0.0,
+        0.0,
+        0
+      ],
+      "contrast": 40,
+      "calls": {
+        "ordinary": {
+          "negative": 24,
+          "positive": 61,
+          "withheld": 683,
+          "correct": 61,
+          "wrong": 24
+        },
+        "reusable": {
+          "negative": 13,
+          "positive": 27,
+          "withheld": 728,
+          "correct": 27,
+          "wrong": 13
+        }
+      },
+      "lost_correct": {
+        "count": 34,
+        "fraction": 0.044270833333333336,
+        "exact_95": [
+          0.03085055649098106,
+          0.0613172463339117
+        ]
+      },
+      "fit_failures": {
+        "null multistart failed": 1
+      }
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": -40,
+      "calls": {
+        "ordinary": {
+          "negative": 71,
+          "positive": 27,
+          "withheld": 670,
+          "correct": 71,
+          "wrong": 27
+        },
+        "reusable": {
+          "negative": 39,
+          "positive": 10,
+          "withheld": 719,
+          "correct": 39,
+          "wrong": 10
+        }
+      },
+      "lost_correct": {
+        "count": 32,
+        "fraction": 0.041666666666666664,
+        "exact_95": [
+          0.028671594667796785,
+          0.05831422039025307
+        ]
+      },
+      "fit_failures": {
+        "null optimum at parameter bound": 1
+      }
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": 0,
+      "calls": {
+        "ordinary": {
+          "negative": 45,
+          "positive": 30,
+          "withheld": 693
+        },
+        "reusable": {
+          "negative": 26,
+          "positive": 15,
+          "withheld": 727
+        }
+      },
+      "lost_correct": null,
+      "fit_failures": {
+        "null optimum at parameter bound": 6
+      }
+    },
+    {
+      "cell": [
+        -0.4,
+        0.4,
+        -40
+      ],
+      "contrast": 40,
+      "calls": {
+        "ordinary": {
+          "negative": 41,
+          "positive": 34,
+          "withheld": 693,
+          "correct": 34,
+          "wrong": 41
+        },
+        "reusable": {
+          "negative": 22,
+          "positive": 18,
+          "withheld": 728,
+          "correct": 18,
+          "wrong": 22
+        }
+      },
+      "lost_correct": {
+        "count": 16,
+        "fraction": 0.020833333333333332,
+        "exact_95": [
+          0.011953804990609948,
+          0.03361202063606433
+        ]
+      },
+      "fit_failures": {
+        "null multistart failed": 7,
+        "null optimum at parameter bound": 6
+      }
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": -40,
+      "calls": {
+        "ordinary": {
+          "negative": 66,
+          "positive": 11,
+          "withheld": 691,
+          "correct": 66,
+          "wrong": 11
+        },
+        "reusable": {
+          "negative": 40,
+          "positive": 3,
+          "withheld": 725,
+          "correct": 40,
+          "wrong": 3
+        }
+      },
+      "lost_correct": {
+        "count": 26,
+        "fraction": 0.033854166666666664,
+        "exact_95": [
+          0.02223151998791898,
+          0.04921246134840603
+        ]
+      },
+      "fit_failures": {}
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": 0,
+      "calls": {
+        "ordinary": {
+          "negative": 39,
+          "positive": 25,
+          "withheld": 704
+        },
+        "reusable": {
+          "negative": 17,
+          "positive": 10,
+          "withheld": 741
+        }
+      },
+      "lost_correct": null,
+      "fit_failures": {}
+    },
+    {
+      "cell": [
+        0.4,
+        -0.4,
+        40
+      ],
+      "contrast": 40,
+      "calls": {
+        "ordinary": {
+          "negative": 21,
+          "positive": 61,
+          "withheld": 686,
+          "correct": 61,
+          "wrong": 21
+        },
+        "reusable": {
+          "negative": 10,
+          "positive": 28,
+          "withheld": 730,
+          "correct": 28,
+          "wrong": 10
+        }
+      },
+      "lost_correct": {
+        "count": 33,
+        "fraction": 0.04296875,
+        "exact_95": [
+          0.029759270718858834,
+          0.059817467072871215
+        ]
+      },
+      "fit_failures": {
+        "null optimum at parameter bound": 2
+      }
+    }
+  ]
+}

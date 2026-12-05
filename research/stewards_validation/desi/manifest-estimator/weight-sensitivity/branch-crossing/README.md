@@ -99,6 +99,8 @@ Pro Codex ran the simulations on CPU. First-party Claude Code OAuth (claude-opus
 
 ## Nearby null models cap directional power
 
+[Sensitivity under a reusable directional cutoff](reusable-sign.md) extends the calibration to zero and opposite-sign cases and measures the cost of a joint guarantee for frozen thresholds.
+
 ![Upper bounds on correct directional calls for either sign at 5% directional size](directional-information.png)
 
 The low detection rates can arise from the geometry of the modeled bandpowers. A sufficiently nearby zero-contrast or opposite-sign model limits the power of every test that controls the probability of a wrong-direction call there. For two Gaussian means with the same known covariance, the Neyman–Pearson bound is Φ(Φ⁻¹(0.05)+d), with d the Mahalanobis distance. These are pointwise upper bounds. A feasible witness suffices even if the optimizer misses a closer one.
