@@ -1,0 +1,31 @@
+{
+  "version": "v4P.0.12",
+  "release_commit": "69e00802167160645a73d6e4f0b096695a1c79fb",
+  "pdf_url": "https://bigbounce.hubify.app/papers/paper4prime_chirality_test_v4P.0.12.pdf",
+  "pdf_sha256": "025bec74e3b947e760c398f0eaaf5a82d6569207ed2769d9d355581906614768",
+  "pdf_bytes": 1132763,
+  "review_surface": "Claude Code first-party OAuth",
+  "machine": "MacBook Pro",
+  "model": "claude-sonnet-5-5",
+  "pages": [
+    {
+      "number": 9,
+      "tool_image_sha256": "91a1db3e9220769eb2181ada1eaaaec7ed1748359245b8b010bd2d14bfa7842f"
+    },
+    {
+      "number": 10,
+      "tool_image_sha256": "ef6b34098c9dbe765987333a8a102415a7221aa2b5af8c15f3ab99dbcea00afe"
+    },
+    {
+      "number": 11,
+      "tool_image_sha256": "50c8099c6d120274c2d05c9b6110fb1449f68285d4e7a23d4cbef03d857e55f4"
+    },
+    {
+      "number": 12,
+      "tool_image_sha256": "06eaeda34ee49f490089581afd2ea297c7283f5bfff18efd10646bdeffdfa944"
+    }
+  ],
+  "prompt_sha256": "27939d92312846b2c30e209a0a4a241bda89a987eab4475cd5fa909229b32f70",
+  "report_sha256": "538cfe0fcb6bcd1bb95119c50d5a0245f383091df5d6f90874039736b93ca3a7",
+  "scope": "Targeted technical review of four locally rendered PDF pages, as recorded in Claude Code tool events."
+}

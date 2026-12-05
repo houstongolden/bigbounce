@@ -1,0 +1,92 @@
+{
+  "all_four_views_spiral": {
+    "equal_orientation_mean_error_lower_bound": 0.28426395939086296,
+    "equal_orientation_mean_error_when_released_view_is_perfect": 0.34005271378367824,
+    "minimum_errors": 11648,
+    "n": 10244
+  },
+  "mirror_equivariance_at_0_and_180": true,
+  "number_of_images": 40000,
+  "probability_array_sha256": "2d1f264ea595781b849ce0b0bcca7ab7ee9f23720c2cb8752ef24813ba7809ea",
+  "reproduced_scope": "all_drawn, conditional on both classifier views yielding spiral labels",
+  "rows": [
+    {
+      "angle": 90,
+      "both_spiral": 12332,
+      "counterexample_e0": 0.0,
+      "counterexample_e_angle": 0.4762406746675316,
+      "d": 0.4762406746675316,
+      "orientation_confusion_counts_cw_ccw_ns": [
+        [
+          3183,
+          2944,
+          1437
+        ],
+        [
+          2929,
+          3276,
+          1449
+        ],
+        [
+          1736,
+          1694,
+          21352
+        ]
+      ],
+      "released_not_rotated_spiral": 3430,
+      "released_spiral_rotated_not": 2886
+    },
+    {
+      "angle": 180,
+      "both_spiral": 12655,
+      "counterexample_e0": 0.0,
+      "counterexample_e_angle": 0.43871987356775977,
+      "d": 0.43871987356775977,
+      "orientation_confusion_counts_cw_ccw_ns": [
+        [
+          3496,
+          2802,
+          1266
+        ],
+        [
+          2750,
+          3607,
+          1297
+        ],
+        [
+          1328,
+          1296,
+          22158
+        ]
+      ],
+      "released_not_rotated_spiral": 2624,
+      "released_spiral_rotated_not": 2563
+    },
+    {
+      "angle": 270,
+      "both_spiral": 12154,
+      "counterexample_e0": 0.0,
+      "counterexample_e_angle": 0.4749876583840711,
+      "d": 0.4749876583840711,
+      "orientation_confusion_counts_cw_ccw_ns": [
+        [
+          3127,
+          2878,
+          1559
+        ],
+        [
+          2895,
+          3254,
+          1505
+        ],
+        [
+          1637,
+          1638,
+          21507
+        ]
+      ],
+      "released_not_rotated_spiral": 3275,
+      "released_spiral_rotated_not": 3064
+    }
+  ]
+}

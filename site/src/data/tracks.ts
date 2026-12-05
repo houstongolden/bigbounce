@@ -166,16 +166,16 @@ export const tracks: Track[] = [
     question:
       "What do DESI's public galaxy and spectral data show when tested directly against the rotating-black-hole-universe spin-axis prediction and scanned for early-universe anomalies — and what does that say about bounce vs. inflation?",
     leadResult:
-      "The DESI galaxy spin-axis test found no significant dipole in the classifier labels. Its observed-label sensitivity was about 0.98% at 95% coverage. Using the central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample.",
+      "The DESI galaxy spin-axis test found no significant dipole in the classifier labels. Its observed-label sensitivity was about 0.98% at 95% detection power. Calibration of the physical dipole requires error rates for the released view.",
     leadGrade: "null",
     channels: [
       {
         channel: "Galaxy spin-axis alignment (chirality dipole)",
         prediction: "A preferred large-scale spin axis per the rotating-black-hole-universe model.",
-        currentData: "Observed-label null (rank p=0.238). For the primary high-confidence sample, the central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63%.",
+        currentData: "Observed-label null (rank p=0.238). The rotation audit bounds paired-view errors and leaves the error at the released orientation undetermined.",
         grade: "null",
-        receiptLabel: "paper-4p source",
-        receiptHref: `${REPO}/pipelines/p4prime_chirality_test/paper/main.tex`,
+        receiptLabel: "Rotation audit and reproduction",
+        receiptHref: "https://github.com/Hubify-Projects/bigbounce/blob/main/research/p4p_rotation_review_20261205/README.md",
       },
       {
         channel: "Early-universe anomaly map (C2, redirected)",
@@ -194,7 +194,7 @@ export const tracks: Track[] = [
       },
       {
         item: "Confirm the corrected P4′ release",
-        blocker: "The dated v4P.0.12 release records the in-domain correction. An exact-version confirmation review and in-domain sky-systematic measurement remain open.",
+        blocker: "Measure class-specific errors at the released orientation against independent chirality references, including how the selection varies over the sky.",
       },
     ],
     boundary:

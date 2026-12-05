@@ -883,7 +883,7 @@ export const papers: Paper[] = [
     plainTitle: "A galaxy spin-axis test using DESI classifier labels and an in-domain sensitivity calibration",
     version: "v4P.0.12",
     lastUpdated: "2026-09-22",
-    tldr: "The primary observed-label dipole test was null (one-sided rank p=0.238) with about 0.98% sensitivity at 95% coverage. v4P.0.12 uses the classifier’s own imaging to bound dilution. The central dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample. The sky-dependent systematic still needs an in-domain test.",
+    tldr: "The observed-label dipole test was null (one-sided rank p=0.238), with about 0.98% sensitivity at 95% detection power. The in-domain rotation audit reproduced the classifier's instability. A physical dipole limit still needs class-specific error rates for the released orientation and a sky-dependent calibration.",
     path: publicationPath({}),
     pages: "16",
     refs: "—",
@@ -895,7 +895,7 @@ export const papers: Paper[] = [
     keyResults: [
       "8,474,531 DESI Legacy DR8 galaxies catalogued; primary real-space chirality-dipole null on 890,069 quality-controlled high-confidence rows (887,472 support the fit): z_mom=+0.635, one-sided rank p=0.238",
       "New Sec. 5 — 'The black-hole-universe prediction and its exclusion': Popławski's papers (arXiv:1007.0587, 1111.4595, 1410.3881, 1910.10819) state only a qualitative preferred-axis alignment tendency, not a computed dipole amplitude",
-      "The observed-label sensitivity is about 0.98% at 95% coverage. The central in-domain dilution bound gives a conditional physical sensitivity floor of about 1.63% for the primary high-confidence sample.",
+      "The observed-label sensitivity is about 0.98% at 95% detection power. Rotation disagreements bound the combined error across views. The paper's quoted 1.63% conversion depends on transferring that bound to the released view, a step the audit found unsupported by the rotation experiment alone.",
       "Confirms the independent reanalyses of Iye, Yagi & Fukumoto (2021, arXiv:2011.00662) and Patel & Desmond (2024, arXiv:2404.06617)",
       "DESIVAST void/non-void environment contrast (145,766 classifier-labelled galaxies, folded in from P5): Δf_CW=+0.00145, p=0.66 — null across NSIDE=2/4/8 and 3,750 nearest-VoidFinder-MAXIMALS clusters",
       "No bounce-cosmology claim is made beyond this test — Sec. 6 is explicit this bears on the black-hole-universe model's spin-axis claim only",
@@ -906,13 +906,14 @@ export const papers: Paper[] = [
     figures: ["Fig. 1: per-pixel HC CW-fraction sky map", "Fig. 2: T-Web secondary cosmic-web diagnostic", "Table 1: literature amplitude vs. A₉₅ᵒᵇˢ comparison"],
     remainingWork: [
       "A fresh INT confirmation board on the exact v4P.0.12 PDF is due (directive R2 round budget refreshed twice by the v4P.0.10/11 corrections) — not run in this lane",
+      "Obtain released-view chirality reference labels or validated position-angle-preserving injections, estimate class-specific error and abstention across the sky, and pass the result through the dipole estimator.",
       "The sky-dependence dipole systematic (11σ, 23% of A₉₅ on the strict-887,472 support) remains measured out-of-domain and is not yet re-measured on the classifier's own imaging",
       "arXiv tarball assembled: SSOT/arxiv_tarballs/paper4prime_chirality_test_arxiv_v4P.0.12.tar.gz",
       "Whether/when P5's standalone 42-pp paper is formally retired (vs. kept as an archived companion) is a Houston-gated decision",
       "Houston sign-off (readiness 95→100) has not been sought — the prior co-director SIGN-OFF HOLD is now recommended released, since the in-domain re-measurement it was waiting on is done",
     ],
     preprintId: "HUBIFY-2026-004P",
-    pdfMeta: "PDF · 16 pp · v4P.0.12 · created Sep 22, 2026 · md5 afff6bec7b78bac271104d89a3582bf9 — hold LIFTED: in-domain dilution bound adopted, superseding the withdrawn out-of-domain one; primary null result unchanged.",
+    pdfMeta: "PDF · 16 pp · v4P.0.12 · Sep 22, 2026. See the rotation audit for the scope of the physical sensitivity estimate.",
     changelog: [
       "v4P.0.12: HOLD LIFTED (not a review round) — lane bb-LS10-indomain-d180 re-ran the identical PA-restoring rotation test directly on the classifier's own Smith42/galaxies imaging (N=40,000, streamed by HTTP range read, 320,000 forward passes, zero image bytes to disk, local MPS, 47 min, $0), after two gates passed: catalogue-scale in-domain agreement 99.936% (100.000% on primary_hc) vs. 43.9% out-of-domain; and a measured 3.41× field-of-view gap (in-domain 512×512 px at 0.262″/px = 134.1″ field, vs. the withdrawn measurement's 39.3″ viewer-cutout field). Result: primary_hc (N=4,579) D≤0.5998±0.0065 (61σ below unity; θ=180°-only D≤0.6599±0.0075), all spirals (N=15,219) D≤0.5237±0.0038, A₉₅ᵖʰʸˢ≥1.63% (primary_hc) — superseding, not averaged with, the withdrawn D≤0.717±0.005/A₉₅ᵖʰʸˢ≥1.37%. The in-domain classifier is LESS rotation-stable than the withdrawn measurement suggested (θ=180° self-disagreement rose 21.1%→34.0%), so the correction moves the floor upward, in the conservative direction. Applied to 9 prose locations + tab:pixel_calib, each recording the withdrawal explicitly (never a silent substitution); the ε̄ (PA-restoring transfer efficiency) and TTA-recovery-fraction clauses are cut, not re-quoted, since they remain out-of-domain. Also fixed a documentation error: main.tex:171 said the Smith42/galaxies parent cutouts are 224×224 px; they are 512×512 px at 0.262″/pixel (a 134″ field), resampled to the 224×224 network input — corrected at 3 prose locations. The sky-dependence dipole systematic is unchanged (still out-of-domain, now stated explicitly as such). No new numbers introduced outside the lane's committed JSON. Recompiled 15→16 pp; primary null unchanged; readiness unchanged at 95 (no review board run this round). Co-director sign-off hold recommended RELEASED.",
       "v4P.0.11: HOLD CORRECTION (not a review round) — lane bb-LS6-row16-tta found the v4P.0.10 dilution bound was measured on out-of-domain images: a pre-registered positive control required the released preprocessing, run at the identity transform, to reproduce the released catalog's own labels on ≥99.9% of galaxies; on the images that measurement used it reproduces them for only 43.9% of 19,800 galaxies (42.4%/44.7% on two further draws), against 99.99% agreement with an in-domain forward pass — the classifier code and preprocessing are correct, the images were Legacy Survey display cutouts (39.3″, upsampled to 224 px) rather than the Smith42/galaxies images the released classifier ran inference on. Withdrew D≤0.717±0.005 and A₉₅ᵖʰʸˢ≥1.37% everywhere they appeared (7 prose locations + 2 table rows), replacing each with a named, lifted-by-a-specific-test hold — never a silent deletion. Added the pre-registered sky-dependence systematic: the classifier's parity-transfer efficiency carries an 11σ sky dipole (fractional amplitude 0.090±0.010, permutation-null p≤0.001) that, propagated through the paper's own exact estimator, imprints a spurious 0.23% dipole on the strict-887,472 support — 23% of the quoted A₉₅=0.98% limit. Recompiled to 15 pp; primary null unchanged; readiness unchanged at 95. NOTE (2026-09-22): the hold this version stated was lifted in v4P.0.12 — see above.",
@@ -929,6 +930,7 @@ export const papers: Paper[] = [
     ],
     artifacts: [
       { label: "Read PDF", href: "/papers/paper4prime_chirality_test_v4P.0.12.pdf", kind: "primary", external: true },
+      { label: "Rotation audit and reproduction", href: "https://github.com/Hubify-Projects/bigbounce/blob/main/research/p4p_rotation_review_20261205/README.md", kind: "secondary", external: true },
       { label: "Download PDF", href: "/papers/paper4prime_chirality_test_v4P.0.12.pdf", kind: "secondary", download: true },
       {
         label: "LaTeX source",

@@ -239,40 +239,39 @@ export const works: Work[] = [
     role: "second",
     rank: 2,
     venue: "MNRAS or Open Journal of Astrophysics",
-    verdict: "Fix the classifier's rotation inconsistency, rerun, add image-level injection, then submit.",
+    verdict: "Calibrate the released-view errors and test physical dipole recovery before relying on a physical limit.",
     version: "v4P.0.12",
     pages: 16,
     pdf: "/papers/paper4prime_chirality_test_v4P.0.12.pdf",
     sourcePath: "pipelines/p4prime_chirality_test/paper/main.tex",
     oneLiner:
-      "8.47 million galaxies labelled by handedness, 887,472 clear spirals tested for a preferred spin axis. Nothing found.",
+      "Among 887,472 spirals in the primary test, the observed classifier labels showed no significant dipole.",
     plain: [
       "One bounce idea says our universe formed inside a spinning black hole, so galaxies should slightly prefer one spin direction along one line in the sky. A few researchers report seeing this, including in 2025 James Webb images.",
       "The lab labelled 8.47 million DESI Legacy galaxies by computer and tested the 887,472 clearest spirals. No preferred direction, and no difference between galaxies in voids and elsewhere. This agrees with two independent teams.",
-      "The honest caveat: turn an image upside down and the classifier changes its answer about a third of the time. That limits the physical sensitivity to about 1.6%, not the 1% the labels alone suggest. It is fixable with a few hundred dollars of GPU time.",
+      "Turn an image upside down and the classifier changes its handedness label about a third of the time, among high-confidence objects called spirals in both views. That measures disagreement between views. The error rate in the original view and the physical dipole sensitivity remain open.",
     ],
     whyItMatters:
       "Spin-axis claims keep making headlines. A large, open catalogue with a stated sensitivity is what lets anyone check the next one.",
     known: [
-      "No dipole in observed labels, 95% sensitivity near 1% on the labels.",
+      "No significant dipole in the observed labels. A planted label dipole of about 0.98% is detected with 95% power.",
       "No void versus non-void difference.",
       "Agrees with Patel and Desmond (2024) and Iye et al.",
     ],
     unknown: [
-      "The physical sensitivity once the classifier is rotation-stable.",
+      "The released-view class-specific errors and abstention, and how they change physical dipole recovery.",
       "The origin of a ~7σ dipole-like moment in a second estimator on a wider footprint.",
       "Why the DES-only fit exceeds the stated limit.",
     ],
     nextScience: [
-      "Retrain or wrap the classifier so 180° rotation cannot flip its answer (~$30–50 RunPod).",
-      "Rerun the dipole on the full high-confidence sample (~17 h local).",
-      "Inject a known handedness at image level and recover it end to end (~$30–50).",
+      "Measure the released-view errors against independent chirality references and record abstention across the sky.",
+      "Inject known physical dipoles through the observed sample selection and measure end-to-end recovery.",
     ],
     keyNumbers: [
       { value: "8.47M", label: "galaxies labelled" },
       { value: "887,472", label: "high-confidence spirals tested" },
-      { value: "1.63%", label: "physical sensitivity floor" },
-      { value: "34%", label: "labels that flip under 180° rotation" },
+      { value: "0.98%", label: "observed-label sensitivity at 95% detection power" },
+      { value: "34%", label: "180° disagreement among high-confidence objects labelled spiral in both views" },
     ],
     figures: [
       {
@@ -299,6 +298,7 @@ export const works: Work[] = [
     ],
     package: [
       { label: "Manuscript source", href: GH + "pipelines/p4prime_chirality_test" },
+      { label: "Rotation audit and reproduction", href: GH + "research/p4p_rotation_review_20261205" },
       { label: "Catalogue pipeline (P4)", href: GH + "pipelines/p2_chirality" },
     ],
     models: [{ label: "Chirality classifier (Hugging Face)", href: "https://huggingface.co/bamfai/galaxy-chirality-v2" }],
