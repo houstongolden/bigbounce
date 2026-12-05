@@ -21,6 +21,9 @@ The effect of fitting a survey mean on the shot-noise term is established in the
 
 ## Fitted scales and independent reproduction
 
+![Native-minus-support fractional differences in the mean monopole shot term and independent-half cross-monopole variance across nine fitted bins.](fitted-shot-noise.png)
+
+
 Restricting the archived matrices to sine and cosine at 0.006 h/Mpc alone yields variance ratios of 0.986–1.014 at low latitude and 0.990–1.016 at high latitude. At 0.001 h/Mpc alone, below the pilot fit range, the maxima are 1.101 and 1.100. Mixing features of the two scales produces the larger directional extrema above. On the full 98,292 signed mode vectors and nine fitted shells, the native versus support **mean auto-shot** monopole differs by at most 0.2151%; the largest quadrupole difference is 0.2486% of the raw monopole shot level. [Fitted-shell calculation, oracle and all bins](bandpower-protocol.md)
 
 For a clean replay, run the checked-in [low-mask selector](../../../angular-response/select_rows.py) and [high-mask selector](../../../radial-latitude/select_high.py) before the scripts in this directory. They each stream and hash the same 1,312,214,400-byte public random FITS, producing two binary geometry files totaling 371,597,920 bytes. The profile and disjoint-row scripts independently stream and hash the 232,058,880-byte public tracer FITS. The deterministic support-offset check uses only the two geometry files and the primary JSON.
