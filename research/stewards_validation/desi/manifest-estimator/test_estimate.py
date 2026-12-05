@@ -51,6 +51,18 @@ class ManifestTest(unittest.TestCase):
                     estimate.inputs(self.manifest,self.root)
                 self.doc[key] = saved
 
+    def test_mid_reduction_failure(self):
+        out = self.root/"out.csv"
+        args = ["estimate",str(self.manifest),"--catalog-root",str(self.root),"--output",str(out)]
+        with patch("sys.argv",args), patch("catalog_reduction.reduce_catalogs",side_effect=[{}, {}, ValueError("failed cap")]):
+            with self.assertRaisesRegex(ValueError,"failed cap"):
+                estimate.main()
+        self.assertFalse(out.exists())
+
+    def test_released_bandpower_fit(self):
+        bands = json.loads((estimate.FIT/"fft-full.json").read_text())["splits"]
+        estimate.verify_mock1(bands, estimate.fit_bands(bands))
+
     def test_atomic_publish(self):
         out = self.root/"out.csv"
         estimate.publish(out,b"first")
