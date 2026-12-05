@@ -1,0 +1,7 @@
+# Prediction for the constrained two-wave initial slice
+
+Use the field-normal, irrotational perfect-fluid magnetic-divergence constraint of Ellis and van Elst, Eq. 46, with zero flux and anisotropic stress. The magnitude of the vector part of the second-order magnetic Weyl at the sum k of the two scalar waves is fixed by the first-order shear and electric Weyl. In a background orthonormal frame use σ(p) = STF(p⊗p) β_p/a and E(p) = STF(p⊗p) (ζ_p+ℋβ_p)/a² from the Gauss relation. The contracted commutator's cross term is proportional to (p·q)(p×q)(β_p ζ_q−β_q ζ_p)/a³. Fourier divergence on the left contributes |k|/a; the magnetic tensor vanishes at background and at first order. Thus the vector norm squared is
+
+    |(I−k̂k̂ᵀ) B(k) k̂|² = [(p·q)² |p×q|² / (a⁴ k²)] |β_p ζ_q−β_q ζ_p|² .
+
+At τ=−1, c_s=a=1, p=(1,1,0), q=(0,1,2), peak waves 1 and 0.7 with relative phase 0.4, use the previously recorded Eq. 8 mode and Eq. 35 shift. Each positive-k scalar Fourier coefficient is half its complex wave amplitude. The predicted norm squared divided by ε⁴ is **0.0377278741643358**. This prediction precedes readback of the independently constrained metric. The earlier metric with prescribed or vanishing shift need not satisfy the Einstein momentum constraint. A failed comparison calls for checking the field-normal stress assumption, orientation, data and shear/electric transfer before using this shortcut. [Ellis and van Elst](https://arxiv.org/abs/gr-qc/9812046)
