@@ -1,0 +1,29 @@
+{
+  "case": "later_turnover_plus_32",
+  "turnover_GeV": 300000000.0,
+  "extra_visible_bosonic_degrees": 32,
+  "refitted_y": 0.00038783232738459216,
+  "end_temperature_ratio": 1.0273676489251249,
+  "hidden_temperature_ratio_at_reference_decay": 2.1907550168703342,
+  "max_equilibrium_thermal_force_bound": 0.02836278447430292,
+  "final_density_match_error": 7.105427357601002e-15,
+  "no_residual_exchange_delta_N_eff": 0.11565068263044084,
+  "late": {
+    "elapsed_expansion": 8.274077255628892,
+    "hidden_to_visible_temperature": 0.917004400243585,
+    "delta_N_eff": 0.10411926494106391,
+    "visible_start_temperature": 360202321.2928396,
+    "entropy_count_start": 138.74535497459928,
+    "visible_comoving_entropy_change": 0.003174537681717604,
+    "hidden_comoving_entropy_change": -0.07282082161757697
+  },
+  "energy_control_delta_N_eff": 0.10411926494279966,
+  "mixing_over_expansion_at_readout": 5.072027671631177,
+  "mixing_over_expansion_at_extra_mass": 0.00048349240666542456,
+  "curvature_power_ratio_with_fixed_initial_power": 1.0049068170678914,
+  "d_zeta_d_initial_entropy": 27.578426209847365,
+  "d_hidden_visible_entropy_d_zeta": 0.000704122003123814,
+  "conditional_initial_rms_for_scalar_amplitude": 1.661217106621431e-06,
+  "below_ACT_Planck_limit": true,
+  "below_ACT_Planck_lensing_BAO_limit": true
+}
