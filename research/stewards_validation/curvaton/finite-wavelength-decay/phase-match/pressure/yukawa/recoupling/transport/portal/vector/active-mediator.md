@@ -29,3 +29,5 @@ For a minimal charge-one equilibrium breaking scalar, the Pro benchmark's coupli
 A first-party Claude Code check on the Pro using `claude-opus-5-5` independently reproduced the thermal-curvature coefficient, the singlet chemical-relaxation rate, and the four-channel vacuum width. This checked the rates and scale, while the dynamics and convergence checks were run with the local Python solver.
 
 The main numerical receipt is [active-mediator-results.json](active-mediator-results.json). Run the calculation with `python active_mediator.py --start 300`, refine with `--nodes 112 --refine`, or use `--split-visible-masses --background-only` for the mass spectrum check. The compact central trajectory uses `--history`. The run used CPU on the MacBook Pro.
+
+[Follow-up with a temperature-dependent vector mass and static screening](symmetry-transition.md)

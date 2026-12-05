@@ -9,13 +9,14 @@ import numpy as np
 from scipy.optimize import brentq
 
 from mediator_storage import storage
-from vector_portal import Current, DEGREES_U1, G_VISIBLE, VISIBLE_EXTRA, VisibleEOS, evolve, source
+from vector_portal import Current, DEGREES_U1, G_VISIBLE, G_V_SQUARED, RADIATION, VISIBLE_EXTRA, VisibleEOS, evolve, source
+from symmetry import ScreenedCurrent, ThermalPhase
 
 HERE = Path(__file__).resolve().parent
 
 
 def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=True,
-             visible_masses=None, record_history=False):
+             visible_masses=None, record_history=False, transition=None, screening=1.):
     case = json.loads((HERE/"results.json").read_text())["cases"][1]
     source_mass = case["mass_GeV"]
     reference_y = case["refitted_y"]
@@ -25,8 +26,14 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
     table = 801 if refine else 401
     window = 160 if refine else 80
     eos = VisibleEOS(VISIBLE_EXTRA, 96, grid, maximum_temperature=3e11, masses=visible_masses)
-    prefix = Current(source_mass, table)
-    current = Current(source_mass, table, excluded_widths=window)
+    phase = None
+    if transition is None:
+        prefix = Current(source_mass,table)
+        current = Current(source_mass,table,excluded_widths=window)
+    else:
+        phase = ThermalPhase(source_mass,transition,.01 if refine else .02,screening)
+        prefix = ScreenedCurrent(phase,table)
+        current = ScreenedCurrent(phase,table,excluded_widths=window)
     options = dict(
         exchange=1., visible_degrees=G_VISIBLE+VISIBLE_EXTRA,
         fermion_degrees=DEGREES_U1, portal_current=prefix,
@@ -43,7 +50,7 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
         late = storage(
             case, nodes=nodes, stationary=stationary, widths=window, handoff=handoff,
             eos=eos, current=current, tolerance=1.2e-9 if refine else 6e-9,
-            record_history=history,
+            record_history=history, phase=phase,
         )
         return handoff, late
 
@@ -51,7 +58,8 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
         seed, flow = patch(y)
         return seed["N"]+flow["expansion_to_readout"]-reference_n
 
-    y = brentq(target,.96*reference_y,1.04*reference_y,xtol=5e-15)
+    fit_range = (.96,1.04) if transition is None else (.7,1.65)
+    y = brentq(target,reference_y*fit_range[0],reference_y*fit_range[1],xtol=5e-15)
     seed, flow = patch(y, history=record_history)
     match = seed["N"]+flow["expansion_to_readout"]-reference_n
     assert abs(match) < 2e-8
@@ -63,6 +71,19 @@ def evaluate(handoff_factor, nodes, stationary, *, refine=False, fold_offsets=Tr
         fitted_y=y, expansion_match_error=match,
         late=flow, initial_comoving_vector_population="stationary" if stationary else "empty",
     )
+    if phase is not None:
+        result["symmetry"] = dict(curvature_crossing_GeV=transition, screening_multiplier=screening,
+                                  smoothing_interval=phase.smoothing)
+        if transition > 0:
+            quartic = phase.quartic()
+            vacuum_vev = source_mass/sqrt(G_V_SQUARED)
+            total_degrees = G_VISIBLE+VISIBLE_EXTRA+DEGREES_U1
+            result["symmetry"].update(
+                quartic=quartic,
+                vacuum_potential_over_radiation_at_crossing=(
+                    quartic*vacuum_vev**4/(4*RADIATION*total_degrees*transition**4)
+                ),
+            )
     if not fold_offsets:
         return result
     step = 3e-5 if refine else 6e-5
@@ -98,11 +119,13 @@ def main():
     parser.add_argument("--background-only", action="store_true")
     parser.add_argument("--split-visible-masses", action="store_true")
     parser.add_argument("--history", action="store_true")
+    parser.add_argument("--transition", type=float)
+    parser.add_argument("--screening", type=float, default=1.)
     args = parser.parse_args()
     result = evaluate(args.start, args.nodes, not args.empty,
                       refine=args.refine, fold_offsets=not args.background_only,
                       visible_masses=np.linspace(8e6,12e6,32) if args.split_visible_masses else None,
-                      record_history=args.history)
+                      record_history=args.history, transition=args.transition, screening=args.screening)
     print(json.dumps(result, indent=2, allow_nan=False))
 
 

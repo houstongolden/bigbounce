@@ -5,6 +5,29 @@ from math import pi, sqrt
 
 from vector_portal import DEGREES_U1, G_V_SQUARED, G_VISIBLE, VISIBLE_EXTRA
 from turnover import PLANCK_REDUCED
+from symmetry import ThermalPhase
+
+
+def radial_candidate(crossing_temperature=1e10):
+    phase = ThermalPhase(3e8, crossing_temperature)
+    vev = phase.vacuum_mass/sqrt(G_V_SQUARED)
+    quartic = phase.quartic()
+    radial_mass = sqrt(2*quartic)*vev
+    higgs_portal = 1e-5
+    effective_trilinear = higgs_portal*vev
+    width = effective_trilinear**2/(8*pi*radial_mass)
+    h_mass = sqrt(pi*pi*(G_VISIBLE+VISIBLE_EXTRA+DEGREES_U1)/90)*radial_mass**2/PLANCK_REDUCED
+    higgs_thermal = higgs_portal/6
+    inherent_thermal = quartic/3+G_V_SQUARED/4
+    return dict(
+        temperature_curvature_zero_without_Higgs_portal_GeV=crossing_temperature,
+        symmetry_breaking_quartic=quartic, radial_scalar_vacuum_mass_GeV=radial_mass,
+        radial_to_two_on_shell_vectors_open=radial_mass>2*phase.vacuum_mass,
+        benchmark_Higgs_portal_quartic=higgs_portal,
+        radial_vacuum_width_to_Higgs_GeV=width, radiation_H_at_radial_mass_GeV=h_mass,
+        vacuum_width_over_H_at_radial_mass=width/h_mass,
+        relative_addition_to_thermal_curvature=higgs_thermal/inherent_thermal,
+    )
 
 
 def screen():
@@ -40,4 +63,4 @@ def screen():
 
 
 if __name__ == "__main__":
-    print(json.dumps(screen(), indent=2, allow_nan=False))
+    print(json.dumps({**screen(), "radial_candidate":radial_candidate()}, indent=2, allow_nan=False))
