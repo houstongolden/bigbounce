@@ -1,0 +1,7 @@
+# Collision and attenuation requirements for the sampled radiation modes
+
+Use the selected recoupling background and a second conditional background with two additional relativistic gauge-boson degrees of freedom in the fermion bath. Refit its Yukawa coupling at the same final expansion while keeping its exchange coefficient defined by the same temperature-difference relaxation convention.
+
+Compare the acoustic frequency k/(√3 a) and H with the transport scale (ρ+P)/η. For the hidden bath, use the published next-to-leading-log shear viscosity for a massless U(1) plasma with one Dirac fermion, and report the leading-log sensitivity. For the visible bath, report requirements for η/s and diagnostic benchmark values instead of selecting an unverified Standard Model transport coefficient. Also compare the model's inter-bath heat relaxation with the acoustic frequency. Self-equilibration and inter-bath exchange are different physical rates.
+
+Evaluate H/Γ_ref of 10, 1, 0.1 and 0.02. Require kη/[a(ρ+P)] ≤ 0.1 and Hη/(ρ+P) ≤ 0.1 to quote a local hydrodynamic diagnostic. At H/Γ_ref from 0.1 to 0.02 integrate the conformal Navier–Stokes sound attenuation exponent for each isolated bath. Give the viscosity budget for 10% attenuation in amplitude. Do not interpret exp(−exponent) as the actual coupled acoustic transfer. The massless gauge model still needs screened in-medium decay and a specified common-bath portal. [Gauge viscosity](https://arxiv.org/abs/hep-ph/0302165) · [Sound attenuation](https://arxiv.org/abs/0806.0788)
