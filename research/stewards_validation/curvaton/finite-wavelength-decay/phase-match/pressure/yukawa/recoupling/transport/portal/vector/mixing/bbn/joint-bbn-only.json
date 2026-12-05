@@ -1,0 +1,255 @@
+{
+  "method": "recentered case-specific responses, exact theory readback",
+  "reference": {
+    "omega_b": 0.02237,
+    "omega_cdm": 0.12,
+    "n_s": 0.9649,
+    "tau_reio": 0.0544,
+    "A_s": 2.0989e-09,
+    "N_ncdm": 1,
+    "m_ncdm": 0.06,
+    "YHe": 0.245,
+    "T_cmb": 2.72548,
+    "lensing": "yes",
+    "output": "tCl,pCl,lCl",
+    "non_linear": "halofit",
+    "l_max_scalars": 10000,
+    "idr_nature": "fluid",
+    "100*theta_s": 1.0411
+  },
+  "lmax_used_by_likelihoods": 9001,
+  "helium_bbn_table": "/external/bbn/sBBN_2025_primat.dat",
+  "rescale_massive_neutrino_temperature": false,
+  "varied_coordinates": [
+    "omega_b",
+    "omega_cdm",
+    "n_s",
+    "100*theta_s",
+    "ln_A_s",
+    "tau_reio"
+  ],
+  "response_steps": [
+    0.0003,
+    0.003,
+    0.007,
+    0.0005,
+    0.015,
+    0.008
+  ],
+  "packages": {
+    "classy": "3.4.4.0",
+    "cobaya": "3.6.2",
+    "act-dr6-lenslike": "1.2.1",
+    "act-dr6-cmbonly": "1.0.0"
+  },
+  "results": [
+    {
+      "case": "lcdm",
+      "N_idr": 0.0,
+      "delta_N_ur": 0.0,
+      "cosmology": {
+        "omega_b": 0.022545459783406472,
+        "omega_cdm": 0.11796267847473366,
+        "n_s": 0.9736378579537113,
+        "100*theta_s": 1.0417635888756196,
+        "A_s": 2.1291229768453724e-09,
+        "tau_reio": 0.061900915069038324
+      },
+      "A_act_and_A_planck": 1.0019865569689064,
+      "P_act": 1.0023697203181547,
+      "thermal_cosmology": {
+        "YHe": 0.2457092602268783,
+        "Neff": 3.0439982214534322,
+        "H0": 68.19277380665376,
+        "N_ur": 2.0308,
+        "T_ncdm": 0.71611,
+        "neutrino_temperature_ratio": 1.0,
+        "omega_ncdm_today": 0.0006441872083422553
+      },
+      "bao_predictions_in_release_order": [
+        7.965873608014978,
+        13.357703709104332,
+        22.590346457667142,
+        17.535125288512894,
+        20.081971159495687,
+        21.744870782169635,
+        17.569597821562567,
+        27.838879621427264,
+        14.09509392816729,
+        25.93186384395568,
+        39.011531530959125,
+        8.637595402826701
+      ],
+      "chi2_components": {
+        "act_dr6_lite": 158.6798315344978,
+        "planck_low_t": 22.023490092920383,
+        "planck_sroll2_low_e": 390.8694376504542,
+        "planck_cut_plik_lite": 220.7772932527724,
+        "desi_dr1_bao": 14.815733983327025,
+        "act_planck_lensing": 19.557691009034677,
+        "dipole_calibration_prior": 0.43848984341227487
+      },
+      "chi2_local_response": 827.1887178930308,
+      "chi2_exact": 827.1619673664188,
+      "delta_chi2_exact_vs_lcdm": 0.0,
+      "cosmology_bound_hit": false,
+      "chi2_previous_exact": 826.9052312515616
+    },
+    {
+      "case": "hidden_bath",
+      "N_idr": 0.10712618483605083,
+      "delta_N_ur": 0.0,
+      "cosmology": {
+        "omega_b": 0.022671711267572708,
+        "omega_cdm": 0.11968694339521696,
+        "n_s": 0.9760152344104644,
+        "100*theta_s": 1.0418631565444987,
+        "A_s": 2.1314839147283468e-09,
+        "tau_reio": 0.06357053194315335
+      },
+      "A_act_and_A_planck": 1.0019906512839554,
+      "P_act": 1.0028930297470755,
+      "thermal_cosmology": {
+        "YHe": 0.24718289180897196,
+        "Neff": 3.1511244062894828,
+        "H0": 68.99589402870836,
+        "N_ur": 2.0308,
+        "T_ncdm": 0.71611,
+        "neutrino_temperature_ratio": 1.0,
+        "omega_ncdm_today": 0.0006441872083422554
+      },
+      "bao_predictions_in_release_order": [
+        7.941186532441447,
+        13.319014804042332,
+        22.549749792944738,
+        17.490255721774844,
+        20.05842376291285,
+        21.696259076256347,
+        17.558709923167306,
+        27.78854992320728,
+        14.09543786168559,
+        25.90511450119549,
+        38.96603278814487,
+        8.644090442417598
+      ],
+      "chi2_components": {
+        "act_dr6_lite": 161.75929239582229,
+        "planck_low_t": 21.659513216691664,
+        "planck_sroll2_low_e": 391.34945490110886,
+        "planck_cut_plik_lite": 222.26899719661913,
+        "desi_dr1_bao": 13.835210997892109,
+        "act_planck_lensing": 19.68375043619684,
+        "dipole_calibration_prior": 0.44029917047924005
+      },
+      "chi2_local_response": 830.8609590066185,
+      "chi2_exact": 830.9965183148101,
+      "delta_chi2_exact_vs_lcdm": 3.8345509483913247,
+      "cosmology_bound_hit": false,
+      "chi2_previous_exact": 829.4876800651164
+    },
+    {
+      "case": "budget_mixing",
+      "N_idr": 0.11097733693545009,
+      "delta_N_ur": 0.003022663059020214,
+      "cosmology": {
+        "omega_b": 0.02268491569373008,
+        "omega_cdm": 0.1197974670518079,
+        "n_s": 0.9762361579848754,
+        "100*theta_s": 1.041889554291125,
+        "A_s": 2.129741802874051e-09,
+        "tau_reio": 0.06299473472608227
+      },
+      "A_act_and_A_planck": 1.002099181262189,
+      "P_act": 1.0029358834149904,
+      "thermal_cosmology": {
+        "YHe": 0.2472788420311201,
+        "Neff": 3.157998221447903,
+        "H0": 69.0588640070182,
+        "N_ur": 2.0338226630590204,
+        "T_ncdm": 0.71611,
+        "neutrino_temperature_ratio": 1.0,
+        "omega_ncdm_today": 0.0006441872083422552
+      },
+      "bao_predictions_in_release_order": [
+        7.938804594193668,
+        13.315269665395876,
+        22.54569671137875,
+        17.485883422741157,
+        20.055976716893905,
+        21.69148396287163,
+        17.55746610221158,
+        27.783533785987313,
+        14.09528014920579,
+        25.902298628314647,
+        38.961314332267534,
+        8.64457673998264
+      ],
+      "chi2_components": {
+        "act_dr6_lite": 161.99816395363146,
+        "planck_low_t": 21.624190507429034,
+        "planck_sroll2_low_e": 391.1123365219362,
+        "planck_cut_plik_lite": 222.5430361494515,
+        "desi_dr1_bao": 13.755351038835547,
+        "act_planck_lensing": 19.70953117399207,
+        "dipole_calibration_prior": 0.48961799683620694
+      },
+      "chi2_local_response": 831.1866570388253,
+      "chi2_exact": 831.232227342112,
+      "delta_chi2_exact_vs_lcdm": 4.070259975693148,
+      "cosmology_bound_hit": false,
+      "chi2_previous_exact": 829.7888575355631
+    },
+    {
+      "case": "charge_1e9",
+      "N_idr": 0.3660264712816354,
+      "delta_N_ur": 0.2041470112042787,
+      "cosmology": {
+        "omega_b": 0.023124431097507104,
+        "omega_cdm": 0.12716044919080263,
+        "n_s": 0.9893952128464026,
+        "100*theta_s": 1.041691446459517,
+        "A_s": 2.1463818379632077e-09,
+        "tau_reio": 0.06576812253657395
+      },
+      "A_act_and_A_planck": 1.0019120585568828,
+      "P_act": 1.005311114108025,
+      "thermal_cosmology": {
+        "YHe": 0.2532745354185992,
+        "Neff": 3.6141717039393457,
+        "H0": 72.14956133993846,
+        "N_ur": 2.234947011204279,
+        "T_ncdm": 0.71611,
+        "neutrino_temperature_ratio": 1.0,
+        "omega_ncdm_today": 0.0006441872083422553
+      },
+      "bao_predictions_in_release_order": [
+        7.861451272893415,
+        13.194379051911982,
+        22.42191526990459,
+        17.346470723551658,
+        19.987265135370855,
+        21.54162331944294,
+        17.52961399742274,
+        27.630895621758878,
+        14.103336160093352,
+        25.826605822411665,
+        38.830446206386384,
+        8.6707526050945
+      ],
+      "chi2_components": {
+        "act_dr6_lite": 183.9699963855473,
+        "planck_low_t": 20.412706321964038,
+        "planck_sroll2_low_e": 391.90523370487546,
+        "planck_cut_plik_lite": 234.5941564544376,
+        "desi_dr1_bao": 12.811355122419979,
+        "act_planck_lensing": 20.544951964912507,
+        "dipole_calibration_prior": 0.40621865832764237
+      },
+      "chi2_local_response": 864.6986532010212,
+      "chi2_exact": 864.6446186124845,
+      "delta_chi2_exact_vs_lcdm": 37.48265124606564,
+      "cosmology_bound_hit": false,
+      "chi2_previous_exact": 853.6002635490539
+    }
+  ]
+}

@@ -125,16 +125,19 @@ class Collision:
         return annihilation+(self.elastic_current(visible,hidden) if self.elastic else 0.)
 
 
-def thermal_history(charge, bath, collision, *, t_split=T_SPLIT):
-    # Calibrate the initial ratio to the original hidden contribution at instantaneous splitting.
-    sv_split = bath.entropy(t_split,True)
-    sv_start = bath.entropy(T_START,True)
-    em_split = bath.entropy(t_split)
-    em_final = bath.entropy(T_STOP)
-    expansion_cubed = sv_start/sv_split*em_split/em_final
-    ratio_start = (T_STOP/T_START)*(4/11)**(1/3)*(
+def initial_hidden_ratio(bath, t_split=T_SPLIT):
+    # Set the initial ratio by the no-transfer instantaneous-decoupling reference.
+    expansion_cubed = (bath.entropy(T_START, True) / bath.entropy(t_split, True)
+                       * bath.entropy(t_split) / bath.entropy(T_STOP))
+    return (T_STOP/T_START)*(4/11)**(1/3)*(
         7*BASELINE/(4*DEGREES_U1)
     )**.25 * expansion_cubed**(1/3)
+
+
+def thermal_history(charge, bath, collision, *, t_split=T_SPLIT):
+    sv_start = bath.entropy(T_START, True)
+    em_split = bath.entropy(t_split)
+    ratio_start = initial_hidden_ratio(bath, t_split)
     rho_hidden_coeff = RADIATION*DEGREES_U1
 
     def integrate(start, stop_temperature, initial, neutrinos):

@@ -36,3 +36,5 @@ The data-provenance tree hashes are the SHA-256 of concatenated file hashes and 
 ## Independent methods review
 
 A targeted Claude Code review on the Pro used the signed-in first-party OAuth harness and reported model `claude-opus-5-5`. It reviewed the public method without access to the fitted numbers. Its highest-priority checks were to reoptimize using exact CLASS spectra, vary helium with a BBN consistency calculation, and test whether nonlinear matter prescriptions change the lensing readback. It also flagged the massive-neutrino temperature approximation after photon cooling. The implemented likelihood uses each scenario's CMB spectra for the lensing correction and its CLASS drag scale for BAO. A full neutrino distribution and light-element abundance calculation remains necessary for a particle-physics claim.
+
+The [coupled primordial-abundance calculation](bbn/README.md) checks how helium and neutrino heating change these benchmark penalties.

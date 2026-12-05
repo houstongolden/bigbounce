@@ -20,6 +20,14 @@ COORDINATES = ("omega_b", "omega_cdm", "n_s", "100*theta_s", "ln_A_s", "tau_reio
 STEPS = np.array([0.0003, 0.003, 0.007, 0.0005, 0.015, 0.008])
 SPECTRA = ("tt", "te", "ee", "bb", "pp")
 CALIBRATION_BOUNDS = [(0.97, 1.03), (0.9, 1.1)]
+BBN_TABLES = {
+    "parthenope": "/external/bbn/sBBN_2025.dat",
+    "primat": "/external/bbn/sBBN_2025_primat.dat",
+}
+STANDARD_N_UR = 2.0308
+STANDARD_T_NCDM = 0.71611
+STANDARD_MASSIVE_EQUIVALENT = (STANDARD_T_NCDM / (4 / 11) ** (1 / 3)) ** 4
+
 
 
 def configure(reference, displacement):
@@ -33,9 +41,13 @@ def configure(reference, displacement):
 
 
 def predict(job):
-    parameters, hidden, free, redshifts, lmax = job
+    parameters, hidden, free, temperature_ratio, redshifts, lmax = job
     model = Class()
-    parameters = {**parameters, "N_idr": hidden, "N_ur": 2.0308 + free}
+    parameters = {
+        **parameters, "N_idr": hidden,
+        "N_ur": STANDARD_N_UR + free - STANDARD_MASSIVE_EQUIVALENT * (temperature_ratio**4 - 1),
+        "T_ncdm": STANDARD_T_NCDM * temperature_ratio,
+    }
     if not hidden:
         parameters.pop("idr_nature")
     model.set(parameters)
@@ -44,10 +56,16 @@ def predict(job):
         cl = model.lensed_cl(lmax)
         # Cobaya FIRASmuK2 uses the fixed reference conversion, not the input T_cmb.
         cmb_uK2 = (2.7255e6) ** 2
-        return np.concatenate([
+        vector = np.concatenate([
             *(cl[key] * (cmb_uK2 if key != "pp" else 1) for key in SPECTRA),
             model.angular_distance(redshifts), model.Hubble(redshifts), [model.rs_drag()],
         ])
+        derived = model.get_current_derived_parameters(["YHe", "Neff", "H0"])
+        return vector, {
+            **derived, "N_ur": parameters["N_ur"], "T_ncdm": parameters["T_ncdm"],
+            "neutrino_temperature_ratio": temperature_ratio, "N_idr": hidden,
+            "omega_ncdm_today": model.Omega_nu() * model.h()**2,
+        }
     finally:
         model.struct_cleanup()
         model.empty()
@@ -125,6 +143,44 @@ def fit(objective, start, bounds):
     return result.x * scale
 
 
+def load_bbn_grid(paths, cases):
+    """Load a matched-density grid from separate coupled-network runs."""
+    grid = sorted((json.loads(path.read_text()) for path in paths), key=lambda row: row["omega_b"])
+    baryon = np.array([row["omega_b"] for row in grid])
+    if len(grid) < 2 or not np.all(np.diff(baryon) > 0):
+        raise ValueError("The network grid needs distinct baryon densities")
+    provenance_keys = (
+        "PRyMordial_revision", "PRyMordial_main_sha256", "thermal_history_sha256",
+        "neutron_lifetime_seconds", "background_samples", "weak_rate_samples_per_epoch",
+        "collision_quadrature_nodes", "initial_T_hidden_over_T_gamma",
+        "photon_energy_transfer_disabled_below_MeV",
+    )
+    for key in provenance_keys:
+        if any(row[key] != grid[0][key] for row in grid):
+            raise ValueError(f"The network grid differs in {key}")
+    labels = [label for label, _, _ in cases]
+    tables = [{row["case"]: row for row in entry["results"]} for entry in grid]
+    fields = ("Y_He_for_recombination", "N_interacting", "N_free_streaming", "late_T_nu_over_T_gamma")
+    values = {
+        label: np.array([[table[label][field] for field in fields] for table in tables])
+        for label in labels
+    }
+    if not all(np.isfinite(table).all() for table in values.values()):
+        raise ValueError("Non-finite network result")
+
+    def interpolate(label, density):
+        if not baryon[0] <= density <= baryon[-1]:
+            raise ValueError(f"Network grid does not bracket omega_b={density}")
+        helium, fluid, free, temperature = [
+            np.interp(density, baryon, column) for column in values[label].T
+        ]
+        standard_temperature = np.interp(density, baryon, values["lcdm"][:, -1])
+        excess_free = free - (STANDARD_N_UR + STANDARD_MASSIVE_EQUIVALENT)
+        return helium, fluid, excess_free, temperature / standard_temperature
+
+    return baryon.tolist(), interpolate
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--packages", type=Path, required=True)
@@ -132,11 +188,20 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=3)
     parser.add_argument("--without-lensing", action="store_true")
+    helium_options = parser.add_mutually_exclusive_group()
+    helium_options.add_argument("--helium-bbn", choices=BBN_TABLES,
+                                help="Use the CLASS expansion-only BBN consistency table")
+    helium_options.add_argument("--coupled-bbn-grid", type=Path, nargs="+",
+                                help="Interpolate the helium and radiation from coupled BBN receipts")
+    parser.add_argument("--charge-history", type=Path,
+                        help="Use the late thermal history to rescale the massive neutrino")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--points-only", action="store_true")
     mode.add_argument("--refine-from", type=Path,
                       help="Recenter and recompute each local response around an exact receipt")
     args = parser.parse_args()
+    if args.coupled_bbn_grid and args.charge_history:
+        parser.error("The coupled BBN grid already includes neutrino heating")
     os.environ.setdefault("OMP_NUM_THREADS", "2")
     packages = str(args.packages.resolve())
     sliced = json.loads(args.slice.read_text())
@@ -224,6 +289,20 @@ def main():
              for item in sliced["results"]]
     center = np.zeros(len(STEPS))
 
+    temperature_ratios = {label: 1.0 for label, _, _ in cases}
+    if args.charge_history:
+        thermal = json.loads(args.charge_history.read_text())["central"]
+        by_charge = {row["electric_charge_over_e"]: row for row in thermal["charge_examples"]}
+        zero = by_charge[0.0]["free_streaming_N_eff"]
+        thermal_cases = {"lcdm": None, "hidden_bath": by_charge[0.0],
+                         "budget_mixing": thermal["diagnostic_threshold"], "charge_1e9": by_charge[1e-9]}
+        for label, hidden, free in cases:
+            point = thermal_cases[label]
+            if point is not None:
+                np.testing.assert_allclose(hidden, point["hidden_delta_N_eff"], atol=1e-9)
+                np.testing.assert_allclose(free, point["free_streaming_N_eff"] - zero, atol=1e-9)
+                temperature_ratios[label] = (point["free_streaming_N_eff"] / zero) ** 0.25
+
     case_references = [reference] * len(cases)
     previous_rows = {}
     if args.refine_from:
@@ -238,15 +317,25 @@ def main():
                 raise ValueError(f"Radiation components changed for {label}")
             case_references.append({**reference, **row["cosmology"]})
 
+    grid_densities, coupled_bbn = (load_bbn_grid(args.coupled_bbn_grid, cases)
+                                  if args.coupled_bbn_grid else (None, None))
+
     def class_job(index, offset):
-        _, hidden, free = cases[index]
-        return configure(case_references[index], offset), hidden, free, redshifts, lmax
+        label, hidden, free = cases[index]
+        parameters = configure(case_references[index], offset)
+        temperature_ratio = temperature_ratios[label]
+        if args.helium_bbn:
+            parameters.update({"YHe": "BBN", "sBBN file": BBN_TABLES[args.helium_bbn]})
+        elif coupled_bbn:
+            parameters["YHe"], hidden, free, temperature_ratio = coupled_bbn(
+                label, parameters["omega_b"]
+            )
+        return parameters, hidden, free, temperature_ratio, redshifts, lmax
 
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         print(f"CLASS predict lmax={lmax} over {len(cases)} cases", flush=True)
-        bases = [attach_lensing_bandpowers(theory) for theory in pool.map(
-            predict, [class_job(index, center) for index in range(len(cases))]
-        )]
+        starting = list(pool.map(predict, [class_job(index, center) for index in range(len(cases))]))
+        bases = [attach_lensing_bandpowers(theory) for theory, _ in starting]
         derivatives = [None] * len(cases)
         if not args.points_only:
             unit_offsets = np.eye(len(STEPS))
@@ -256,14 +345,14 @@ def main():
                 jobs = [class_job(index, 0.3 * offset)
                         for index in range(len(cases)) for offset in unit_offsets]
                 trials = np.array([attach_lensing_bandpowers(theory)
-                                   for theory in pool.map(predict, jobs)])
+                                   for theory, _ in pool.map(predict, jobs)])
                 derivatives = [(trial - base) / 0.3
                                for trial, base in zip(np.split(trials, len(bases)), bases, strict=True)]
             else:
                 jobs = [class_job(0, sign * offset)
                         for offset in unit_offsets for sign in (-1, 1)]
                 trials = np.array([attach_lensing_bandpowers(theory)
-                                   for theory in pool.map(predict, jobs)])
+                                   for theory, _ in pool.map(predict, jobs)])
                 derivatives = [(trials[1::2] - trials[::2]) / 2] * len(cases)
 
         offsets, calibrations, local_values = [], [], []
@@ -284,9 +373,8 @@ def main():
             local_values.append(total(base + fitted[:-2] @ derivative, fitted[-2:]))
 
         jobs = [class_job(i, offset) for i, offset in enumerate(offsets)]
-        exact = bases if args.points_only else [
-            attach_lensing_bandpowers(theory) for theory in pool.map(predict, jobs)
-        ]
+        results = starting if args.points_only else list(pool.map(predict, jobs))
+        exact = [attach_lensing_bandpowers(theory) for theory, _ in results]
         for i, ((label, hidden, free), theory, offset, cal, predicted) in enumerate(
             zip(cases, exact, offsets, calibrations, local_values, strict=True)
         ):
@@ -304,6 +392,7 @@ def main():
                 "cosmology": {key: fitted_cosmology[key] for key
                               in (*COORDINATES[:-2], "A_s", "tau_reio")},
                 "A_act_and_A_planck": cal[0], "P_act": cal[1],
+                "thermal_cosmology": results[i][1],
                 "bao_predictions_in_release_order": bao_predictions,
                 "chi2_components": decomposition, "chi2_local_response": predicted,
                 "chi2_exact": measured,
@@ -323,6 +412,9 @@ def main():
     args.output.write_text(json.dumps({
         "method": method,
         "reference": reference, "lmax_used_by_likelihoods": lmax,
+        "helium_bbn_table": BBN_TABLES[args.helium_bbn] if args.helium_bbn else None,
+        "rescale_massive_neutrino_temperature": bool(args.charge_history or grid_densities),
+        "coupled_bbn_grid_omega_b": grid_densities,
         "varied_coordinates": [] if args.points_only else COORDINATES,
         "response_steps": [] if args.points_only else STEPS.tolist(),
         "packages": {name: version(name) for name in ("classy", "cobaya", "act-dr6-lenslike",

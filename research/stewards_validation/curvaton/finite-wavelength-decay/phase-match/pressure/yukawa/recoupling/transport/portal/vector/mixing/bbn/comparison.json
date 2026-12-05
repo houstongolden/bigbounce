@@ -1,0 +1,82 @@
+[
+  {
+    "case": "lcdm",
+    "omega_b_reference": 0.02237,
+    "YHe_PRIMAT_at_reference": 0.24563430737748057,
+    "YHe_coupled_at_reference": 0.2455900519193808,
+    "D_over_H_at_reference": 2.4452820613925745e-05,
+    "YHe_coupled_at_joint_fit": 0.24566079365768026,
+    "D_over_H_at_joint_fit": 2.4175814226050784e-05,
+    "N_eff_coupled_at_joint_fit": 3.044388467787374,
+    "omega_b_joint_fit": 0.022543761109754756,
+    "delta_chi2": {
+      "fixed": 0.0,
+      "only": 0.0,
+      "cooled": 0.0,
+      "network": 0.0
+    },
+    "YHe_refined_minus_nominal": 7.147946316399256e-06,
+    "D_over_H_refined_minus_nominal": 3.026644105770166e-08,
+    "N_eff_refined_minus_nominal": 0.0
+  },
+  {
+    "case": "hidden_bath",
+    "omega_b_reference": 0.02237,
+    "YHe_PRIMAT_at_reference": 0.24705429184838906,
+    "YHe_coupled_at_reference": 0.24700542139905374,
+    "D_over_H_at_reference": 2.4831241098162156e-05,
+    "YHe_coupled_at_joint_fit": 0.2471244628690549,
+    "D_over_H_at_joint_fit": 2.435652567090109e-05,
+    "N_eff_coupled_at_joint_fit": 3.152032969396955,
+    "omega_b_joint_fit": 0.022660206554004587,
+    "delta_chi2": {
+      "fixed": 2.58244881355472,
+      "only": 3.8345509483913247,
+      "cooled": 3.8345509483913247,
+      "network": 3.7691204414045387
+    },
+    "YHe_refined_minus_nominal": 7.027003165405166e-06,
+    "D_over_H_refined_minus_nominal": -1.096690588821579e-08,
+    "N_eff_refined_minus_nominal": 0.0
+  },
+  {
+    "case": "budget_mixing",
+    "omega_b_reference": 0.02237,
+    "YHe_PRIMAT_at_reference": 0.24714467027034162,
+    "YHe_coupled_at_reference": 0.24706141981545512,
+    "D_over_H_at_reference": 2.4829174184165053e-05,
+    "YHe_coupled_at_joint_fit": 0.24718518394147404,
+    "D_over_H_at_joint_fit": 2.4337285748265284e-05,
+    "N_eff_coupled_at_joint_fit": 3.158821525898859,
+    "omega_b_joint_fit": 0.022674634718748324,
+    "delta_chi2": {
+      "fixed": 2.8836262840014797,
+      "only": 4.070259975693148,
+      "cooled": 3.982386465280115,
+      "network": 3.8094217614533363
+    },
+    "YHe_refined_minus_nominal": 6.896049385640701e-06,
+    "D_over_H_refined_minus_nominal": 3.0718396655848087e-08,
+    "N_eff_refined_minus_nominal": -1.7515611152596477e-06
+  },
+  {
+    "case": "charge_1e9",
+    "omega_b_reference": 0.02237,
+    "YHe_PRIMAT_at_reference": 0.2529570867497555,
+    "YHe_coupled_at_reference": 0.24980105896082358,
+    "D_over_H_at_reference": 2.6123490916870764e-05,
+    "YHe_coupled_at_joint_fit": 0.25008977176595215,
+    "D_over_H_at_joint_fit": 2.4905693267743874e-05,
+    "N_eff_coupled_at_joint_fit": 3.6099673302951145,
+    "omega_b_joint_fit": 0.023087801441516537,
+    "delta_chi2": {
+      "fixed": 26.695032297492276,
+      "only": 37.48265124606564,
+      "cooled": 37.58620283157927,
+      "network": 32.80561718492504
+    },
+    "YHe_refined_minus_nominal": 1.9348596803636653e-06,
+    "D_over_H_refined_minus_nominal": 1.7003175658202393e-08,
+    "N_eff_refined_minus_nominal": -0.0001746074171533607
+  }
+]
