@@ -1,0 +1,5 @@
+# Independent review and provider availability
+
+On December 5, 2026 the signed-in Grok Bot desktop app on the Pro returned a synthetic-method review under the visible name “[pro] BigBounce science reviewer.” The app did not identify the serving model or provider. The reviewer confirmed the exchangeability argument, conservative ties, and the OLS deletion formula for leverage below one. It flagged correlated mock rows, different data and mock systematics, candidate-dependent choices, and the candidate's influence on the other rows' training under an alternative. That influence can alter power. Its direction depends on the design, and the measured power comparisons in this directory use the prespecified synthetic alternative.
+
+The signed-in Antigravity picker on the Pro listed Gemini 4 Neon and Carbon as unavailable Paid Pro choices. Gemini 4 Hydrogen Extra High was selectable but the app reported baseline quota exhausted and disabled submission. It displayed a reset on December 10, 2026 at 5:47:31 PM. No Antigravity inference was completed for this check.
