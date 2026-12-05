@@ -1,0 +1,285 @@
+{
+  "cohorts": {
+    "mirror_consistent": {
+      "matching": {
+        "ambiguous_references_excluded": 7,
+        "matched": 8147,
+        "references": 8824,
+        "shared_object_references_excluded": 0
+      },
+      "strata": {
+        "all": {
+          "released_labels": {
+            "accept_ACW": 0.9519005161895824,
+            "accept_CW": 0.9462033462033462,
+            "accepted_response_at_equal_reference_prevalence": 0.923922171076874,
+            "counts": {
+              "ACW": [
+                153,
+                3904,
+                205
+              ],
+              "CW": [
+                3535,
+                141,
+                209
+              ]
+            },
+            "n": 8147,
+            "unconditional_signed_offset": -0.003243382149998697,
+            "unconditional_signed_response": 0.8768598557664724
+          },
+          "strict_hc": {
+            "accept_ACW": 0.8301267010793055,
+            "accept_CW": 0.8326898326898328,
+            "accepted_response_at_equal_reference_prevalence": 0.9717253588635437,
+            "counts": {
+              "ACW": [
+                53,
+                3485,
+                724
+              ],
+              "CW": [
+                3192,
+                43,
+                650
+              ]
+            },
+            "n": 8147,
+            "unconditional_signed_offset": 0.0026488310392580594,
+            "unconditional_signed_response": 0.8079045795141525
+          }
+        },
+        "north_of_32": {
+          "released_labels": {
+            "accept_ACW": 0.954169318905156,
+            "accept_CW": 0.9459654178674352,
+            "accepted_response_at_equal_reference_prevalence": 0.9087336003430231,
+            "counts": {
+              "ACW": [
+                66,
+                1433,
+                72
+              ],
+              "CW": [
+                1251,
+                62,
+                75
+              ]
+            },
+            "n": 2959,
+            "unconditional_signed_offset": -0.006759080744840329,
+            "unconditional_signed_response": 0.8633873228197683
+          },
+          "strict_hc": {
+            "accept_ACW": 0.8268618714194781,
+            "accept_CW": 0.8234870317002881,
+            "accepted_response_at_equal_reference_prevalence": 0.96335765289935,
+            "counts": {
+              "ACW": [
+                26,
+                1273,
+                272
+              ],
+              "CW": [
+                1124,
+                19,
+                245
+              ]
+            },
+            "n": 2959,
+            "unconditional_signed_offset": 0.0011737875066267778,
+            "unconditional_signed_response": 0.7949357225798286
+          }
+        },
+        "south_of_or_at_32": {
+          "released_labels": {
+            "accept_ACW": 0.950575994054255,
+            "accept_CW": 0.9463356027232679,
+            "accepted_response_at_equal_reference_prevalence": 0.932552316004545,
+            "counts": {
+              "ACW": [
+                87,
+                2471,
+                133
+              ],
+              "CW": [
+                2284,
+                79,
+                134
+              ]
+            },
+            "n": 5188,
+            "unconditional_signed_offset": -0.0014281723724359208,
+            "unconditional_signed_response": 0.884487843978363
+          },
+          "strict_hc": {
+            "accept_ACW": 0.832032701597919,
+            "accept_CW": 0.8378053664397277,
+            "accepted_response_at_equal_reference_prevalence": 0.9764571000039397,
+            "counts": {
+              "ACW": [
+                27,
+                2212,
+                452
+              ],
+              "CW": [
+                2068,
+                24,
+                405
+              ]
+            },
+            "n": 5188,
+            "unconditional_signed_offset": 0.0033082433963491087,
+            "unconditional_signed_response": 0.8152740553621611
+          }
+        }
+      }
+    },
+    "standard": {
+      "matching": {
+        "ambiguous_references_excluded": 80,
+        "matched": 48399,
+        "references": 51116,
+        "shared_object_references_excluded": 0
+      },
+      "strata": {
+        "all": {
+          "released_labels": {
+            "accept_ACW": 0.8883508743847293,
+            "accept_CW": 0.8923964117898334,
+            "accepted_response_at_equal_reference_prevalence": 0.8231063796342,
+            "counts": {
+              "ACW": [
+                1962,
+                20237,
+                2790
+              ],
+              "CW": [
+                19042,
+                1849,
+                2519
+              ]
+            },
+            "n": 48399,
+            "unconditional_signed_offset": 0.00155397465017032,
+            "unconditional_signed_response": 0.7328757562340671
+          },
+          "strict_hc": {
+            "accept_ACW": 0.6798191204129818,
+            "accept_CW": 0.6928662964545066,
+            "accepted_response_at_equal_reference_prevalence": 0.9258894774577644,
+            "counts": {
+              "ACW": [
+                692,
+                16296,
+                8001
+              ],
+              "CW": [
+                15680,
+                540,
+                7190
+              ]
+            },
+            "n": 48399,
+            "unconditional_signed_offset": 0.011148707225284216,
+            "unconditional_signed_response": 0.6355834585158522
+          }
+        },
+        "north_of_32": {
+          "released_labels": {
+            "accept_ACW": 0.8807665825109019,
+            "accept_CW": 0.8842261170081461,
+            "accepted_response_at_equal_reference_prevalence": 0.8033566365202213,
+            "counts": {
+              "ACW": [
+                740,
+                6935,
+                1039
+              ],
+              "CW": [
+                6446,
+                718,
+                938
+              ]
+            },
+            "n": 16816,
+            "unconditional_signed_offset": -0.001969509479407272,
+            "unconditional_signed_response": 0.7089554388795554
+          },
+          "strict_hc": {
+            "accept_ACW": 0.667316961211843,
+            "accept_CW": 0.6715625771414465,
+            "accepted_response_at_equal_reference_prevalence": 0.9157102831153454,
+            "counts": {
+              "ACW": [
+                271,
+                5544,
+                2899
+              ],
+              "CW": [
+                5236,
+                205,
+                2661
+              ]
+            },
+            "n": 16816,
+            "unconditional_signed_offset": 0.00791979380185176,
+            "unconditional_signed_response": 0.6130379943985926
+          }
+        },
+        "south_of_or_at_32": {
+          "released_labels": {
+            "accept_ACW": 0.8924116743471582,
+            "accept_CW": 0.8967206689312777,
+            "accepted_response_at_equal_reference_prevalence": 0.8334661985357943,
+            "counts": {
+              "ACW": [
+                1222,
+                13302,
+                1751
+              ],
+              "CW": [
+                12596,
+                1131,
+                1581
+              ]
+            },
+            "n": 31583,
+            "unconditional_signed_offset": 0.003356045672734398,
+            "unconditional_signed_response": 0.7455987492057605
+          },
+          "strict_hc": {
+            "accept_ACW": 0.6865130568356375,
+            "accept_CW": 0.7041416252939638,
+            "accepted_response_at_equal_reference_prevalence": 0.9310912850763081,
+            "counts": {
+              "ACW": [
+                421,
+                10752,
+                5102
+              ],
+              "CW": [
+                10444,
+                335,
+                4529
+              ]
+            },
+            "n": 31583,
+            "unconditional_signed_offset": 0.012798197542965184,
+            "unconditional_signed_response": 0.6475754632879729
+          }
+        }
+      }
+    }
+  },
+  "inputs": {
+    "catalog.parquet": "139b761fbeafb34306a0cec60967226c18dc84295285f8317ce3d3af3d28bdf3",
+    "gz1-table2.csv.gz": "5121e43f502856c9f73e31934a6e7d7282669c3ae065564a31f5d5115f45541d",
+    "gz1-table5.csv.gz": "f2baeae8ebae6b214b03c45579b0962812c4191d67a5755800989e95f033b363"
+  },
+  "mirror_convention_check": {
+    "agreement_after_parity_reversal": 1.0,
+    "common": 7454
+  }
+}

@@ -299,6 +299,7 @@ export const works: Work[] = [
     package: [
       { label: "Manuscript source", href: GH + "pipelines/p4prime_chirality_test" },
       { label: "Rotation audit and reproduction", href: GH + "research/p4p_rotation_review_20261205" },
+      { label: "Galaxy Zoo winding and abstention audit", href: GH + "research/p4p_calibration_20261205" },
       { label: "Catalogue pipeline (P4)", href: GH + "pipelines/p2_chirality" },
     ],
     models: [{ label: "Chirality classifier (Hugging Face)", href: "https://huggingface.co/bamfai/galaxy-chirality-v2" }],
