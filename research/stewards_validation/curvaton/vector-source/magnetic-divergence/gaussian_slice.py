@@ -13,7 +13,11 @@ def shift_transfer(v):
     L=3-x*x*np.cos(x)/(x*np.sin(x)+np.cos(x))
     return 0.5-1.5*L/x**2
 
-def gaussian_power(g,cs,order):
+def flat_spectrum(v):
+    return 1.0
+
+
+def gaussian_power(g,cs,order,transfer=shift_transfer,spectrum=flat_spectrum):
     nodes,weights=roots_legendre(order)
     mu=nodes
     # w=q/kmax, v=p/kmax, p≤q. Both orderings of each Gaussian pair are included.
@@ -28,8 +32,8 @@ def gaussian_power(g,cs,order):
         # This spelling keeps the triangle denominator positive near opposite legs.
         k2=(p-q)**2+2*p*q*(1+mu)
         angular=mu**2*(1-mu**2)/k2
-        diff=shift_transfer(p)-shift_transfer(q)
-        result+=wq*np.sum(weight_p*(weights/2)*p**4*q**4*diff**2*angular)
+        diff=transfer(p)-transfer(q)
+        result+=wq*np.sum(weight_p*(weights/2)*p**4*q**4*abs(diff)**2*angular*spectrum(p)*spectrum(q))
     # kmax = 2/cs, a = 1, H = -2. H^4 normalizes curvature squared.
     return result*(2/cs)**6*AS**2/16
 
