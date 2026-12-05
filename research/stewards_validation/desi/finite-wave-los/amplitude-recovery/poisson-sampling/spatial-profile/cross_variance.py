@@ -39,6 +39,11 @@ def oracle():
     dense = kernel[tuple(((x[:, None, :] - x[None, :, :]) % 4).transpose(2,0,1))]
     h = dense @ w.ravel()
     centered = dense-h[:, None]-h[None, :]+w.ravel() @ h
+    # Features lose their w-weighted mean; count residuals transform by the transpose.
+    H = np.eye(w.size) - np.outer(np.ones(w.size), w.ravel())
+    np.testing.assert_allclose(centered, H @ dense @ H.T, atol=2e-15, rtol=0)
+    np.testing.assert_allclose(centered @ w.ravel(), 0., atol=1e-15)
+    assert np.max(np.abs((H.T @ dense @ H) @ w.ravel())) > 1e-5
     direct = q.ravel() @ (centered**2) @ q.ravel()
     error = abs(direct - variance(kernel, w, q))
     assert error < 1e-13
