@@ -62,8 +62,10 @@ def setup(q):
     return runs
 
 
-def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,stationary_seed=False,epoch_samples=()):
+def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,stationary_seed=False,epoch_samples=(),
+                  hidden_eta=HIDDEN_VISCOSITY):
     count = lmax-1 if closure=="kinetic" else 0
+    varying_viscosity = callable(visible_eta)
 
     def rhs(n,z):
         lc,lv,lf,dc,vc,dv,vv,df,vf,phi = z[:10]
@@ -74,11 +76,12 @@ def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,s
         b = k/h
         tv = TEMP_NORM*(rv/G_VISIBLE)**.25
         tf = TEMP_NORM*(rf/MODEL.degrees)**.25
-        sv = (4/3)*visible_eta*k/tv*vv
+        eta_visible = visible_eta(tv) if varying_viscosity else visible_eta
+        sv = (4/3)*eta_visible*k/tv*vv
         if closure=="kinetic":
             sf = z[10]/2
         elif closure=="shear":
-            sf = (4/3)*HIDDEN_VISCOSITY*k/tf*vf
+            sf = (4/3)*hidden_eta*k/tf*vf
         else:
             sf = 0.
         psi = phi-6*(rv*sv+rf*sf)/k**2
@@ -109,7 +112,7 @@ def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,s
         ]
         if closure=="kinetic":
             incoming = MODEL.mixing*(tv/REFERENCE_T)**5+fuel
-            loss = tf/(5*HIDDEN_VISCOSITY*h)+incoming/(h*rf)
+            loss = tf/(5*hidden_eta*h)+incoming/(h*rf)
             return np.r_[values,hierarchy(z[10:],vf,b,loss)]
         return values
 
@@ -123,7 +126,7 @@ def continue_mode(q,n0,start,*,closure="ideal",visible_eta=0.,lmax=18,tol=1e-8,s
         rf = exp(start[2])
         tf = TEMP_NORM*(rf/MODEL.degrees)**.25
         b = q/(A*exp(n0)*h)
-        moments[0] = (8/15)*b*start[8]*5*HIDDEN_VISCOSITY*h/tf
+        moments[0] = (8/15)*b*start[8]*5*hidden_eta*h/tf
     out = solve_ivp(rhs,(n0,14),np.r_[start,moments],rtol=tol,atol=tol*1e-7,
                     dense_output=bool(epoch_samples),
                     method="DOP853",max_step=.04,events=event)

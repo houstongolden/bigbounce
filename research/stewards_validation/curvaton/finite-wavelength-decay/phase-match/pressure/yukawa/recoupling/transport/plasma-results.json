@@ -1,0 +1,330 @@
+{
+  "rows": [
+    {
+      "q": 0.0003,
+      "central": {
+        "amplitudes": [
+          0.20976255642325994,
+          0.21097757886564944,
+          0.1865622470054491
+        ],
+        "max_constraint": 1.6861373207430754e-09,
+        "start": {
+          "N": 7.815927122808762,
+          "H_over_reference_rate": 100.0,
+          "condensate_fraction": 0.28593608600124626,
+          "produced_comoving_radiation_fraction": 4.868198308338235e-05
+        },
+        "intermediate": {
+          "10.0": [
+            1.8079294730679958,
+            1.6373237644979324,
+            6.407466852199865
+          ],
+          "1.0": [
+            3.930281083486952,
+            1.212899055617438,
+            9.845561976535642
+          ],
+          "0.1": [
+            0.20796058680651394,
+            0.2366911457486188,
+            0.07841799075075834
+          ]
+        }
+      },
+      "controls": {}
+    },
+    {
+      "q": 0.009486832980505141,
+      "central": {
+        "amplitudes": [
+          0.0010641491885779706,
+          0.0011192580333111658,
+          1.1931320928933303e-05
+        ],
+        "max_constraint": 4.383504462424694e-10,
+        "start": {
+          "N": 7.815927122793247,
+          "H_over_reference_rate": 100.0,
+          "condensate_fraction": 0.2859360859568923,
+          "produced_comoving_radiation_fraction": 4.868198309154365e-05
+        },
+        "intermediate": {
+          "10.0": [
+            0.05358246414780386,
+            0.049494949211787244,
+            0.21008786630089593
+          ],
+          "1.0": [
+            0.1697040239797943,
+            0.02688510479559978,
+            0.3408920232310421
+          ],
+          "0.1": [
+            0.002972587681923189,
+            0.0029915205467928993,
+            0.003007449611042378
+          ]
+        }
+      },
+      "controls": {
+        "0.25": {
+          "amplitudes": [
+            0.0010614468585764638,
+            0.0011167254483147023,
+            6.0439268896334005e-06
+          ],
+          "max_constraint": 3.350618128132277e-10,
+          "start": {
+            "N": 7.815927122793247,
+            "H_over_reference_rate": 100.0,
+            "condensate_fraction": 0.2859360859568923,
+            "produced_comoving_radiation_fraction": 4.868198309154365e-05
+          },
+          "intermediate": {
+            "10.0": [
+              0.05304043909583146,
+              0.049494611972241476,
+              0.21552117975313181
+            ],
+            "1.0": [
+              0.17083108357168236,
+              0.026894132156196265,
+              0.3429847040168715
+            ],
+            "0.1": [
+              0.0029780957083086366,
+              0.002987999569281,
+              0.0030205316753337155
+            ]
+          }
+        },
+        "0.4": {
+          "amplitudes": [
+            0.0010734054481409002,
+            0.0011279047561263363,
+            3.278697444376884e-05
+          ],
+          "max_constraint": 2.3408808019388317e-09,
+          "start": {
+            "N": 7.815927122793247,
+            "H_over_reference_rate": 100.0,
+            "condensate_fraction": 0.2859360859568923,
+            "produced_comoving_radiation_fraction": 4.868198309154365e-05
+          },
+          "intermediate": {
+            "10.0": [
+              0.05398545512771431,
+              0.04949695208197751,
+              0.2085211616017943
+            ],
+            "1.0": [
+              0.16930394573922466,
+              0.026890272649827157,
+              0.3403046079808834
+            ],
+            "0.1": [
+              0.002980059680795979,
+              0.0030033364479568987,
+              0.0030236960469016286
+            ]
+          }
+        }
+      }
+    },
+    {
+      "q": 0.03,
+      "central": {
+        "amplitudes": [
+          1.5722852573478883e-10,
+          1.6545298741095525e-10,
+          1.8786865648564345e-13
+        ],
+        "max_constraint": 7.575538028717772e-10,
+        "start": {
+          "N": 7.815927122811478,
+          "H_over_reference_rate": 100.0,
+          "condensate_fraction": 0.28593608600912596,
+          "produced_comoving_radiation_fraction": 4.8681983058056396e-05
+        },
+        "intermediate": {
+          "10.0": [
+            0.004288122879922961,
+            0.004676469049834322,
+            0.03511789228887707
+          ],
+          "1.0": [
+            0.02448808332832944,
+            0.0002146102182878452,
+            0.053669285380884814
+          ],
+          "0.1": [
+            6.0300032244680784e-05,
+            2.874028144164392e-07,
+            0.00046653934417633145
+          ]
+        }
+      },
+      "controls": {
+        "angular_refinement": {
+          "amplitudes": [
+            1.5733517100126725e-10,
+            1.6556521346935115e-10,
+            1.8795443107686245e-13
+          ],
+          "max_constraint": 1.702938644595462e-09,
+          "start": {
+            "N": 7.815927122811478,
+            "H_over_reference_rate": 100.0,
+            "condensate_fraction": 0.28593608600912596,
+            "produced_comoving_radiation_fraction": 4.8681983058056396e-05
+          },
+          "intermediate": {
+            "10.0": [
+              0.004288136865194484,
+              0.004676475876727768,
+              0.03511789230609808
+            ],
+            "1.0": [
+              0.0244880809578871,
+              0.000214611316359299,
+              0.05366928538058986
+            ],
+            "0.1": [
+              6.030003575703342e-05,
+              2.8740677951651346e-07,
+              0.0004665393441807468
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "rates": {
+    "epochs": [
+      {
+        "H_over_reference_rate": 100.0,
+        "visible_temperature_GeV": 25240686114.546654,
+        "g_y": 0.40610068385702264,
+        "visible_eta_over_s": 5.691077776138029,
+        "hidden_temperature_over_m": 2.528033755061534
+      },
+      {
+        "H_over_reference_rate": 10.0,
+        "visible_temperature_GeV": 6931895818.97955,
+        "g_y": 0.4024064222237615,
+        "visible_eta_over_s": 5.878623454768961,
+        "hidden_temperature_over_m": 1.1829145342482752
+      },
+      {
+        "H_over_reference_rate": 1.0,
+        "visible_temperature_GeV": 1900739823.0843296,
+        "g_y": 0.3988068804238658,
+        "visible_eta_over_s": 6.069149329722482,
+        "hidden_temperature_over_m": 0.6918589926917883
+      },
+      {
+        "H_over_reference_rate": 0.1,
+        "visible_temperature_GeV": 839616599.2111373,
+        "g_y": 0.3965830246715454,
+        "visible_eta_over_s": 6.190876289423215,
+        "hidden_temperature_over_m": 0.19847595272821061
+      },
+      {
+        "H_over_reference_rate": 0.02,
+        "visible_temperature_GeV": 383848668.7268697,
+        "g_y": 0.3944871970491204,
+        "visible_eta_over_s": 6.308510372413435,
+        "hidden_temperature_over_m": 0.06985658977250557
+      }
+    ],
+    "transport_gates": [
+      {
+        "q": 0.0003,
+        "max_visible_shear_transport_ratio": 4.096385406868743e-06,
+        "late_visible_equilibrium_X_rms": 5.080224570841228e-12,
+        "late_isolated_visible_noise_X_rms": 1.941326502837721e-13,
+        "max_right_handed_relaxation_proxy": 0.0004164658496983222,
+        "isolated_visible_exponent_after_point_one": 0.0007213524542650159,
+        "isolated_visible_exponent_since_switch": 0.001582758929238348
+      },
+      {
+        "q": 0.009486832980505141,
+        "max_visible_shear_transport_ratio": 0.0001295390805958079,
+        "late_visible_equilibrium_X_rms": 9.034058752700786e-10,
+        "late_isolated_visible_noise_X_rms": 7.925593732297896e-10,
+        "max_right_handed_relaxation_proxy": 0.013169806527240471,
+        "isolated_visible_exponent_after_point_one": 0.7213524542650165,
+        "isolated_visible_exponent_since_switch": 1.5827589289007893
+      },
+      {
+        "q": 0.03,
+        "max_visible_shear_transport_ratio": 0.0004096385406868744,
+        "late_visible_equilibrium_X_rms": 5.080224570841229e-09,
+        "late_isolated_visible_noise_X_rms": 5.080922563484017e-09,
+        "max_right_handed_relaxation_proxy": 0.04164658496983223,
+        "isolated_visible_exponent_after_point_one": 7.213524542650159,
+        "isolated_visible_exponent_since_switch": 15.827589289007882
+      }
+    ],
+    "hidden": [
+      {
+        "charge": 0.25,
+        "eta_over_s_nll": 5636.409497829976,
+        "eta_over_s_ll": 14419.140857915743,
+        "approximate_pair_threshold_over_vacuum_mass": 0.17296474817294707,
+        "hard_pole_phase_space_at_reference_decay": 0.9849280155876717
+      },
+      {
+        "charge": 0.303,
+        "eta_over_s_nll": 2761.8485998391657,
+        "eta_over_s_ll": 7758.394533515,
+        "approximate_pair_threshold_over_vacuum_mass": 0.20963327478561186,
+        "hard_pole_phase_space_at_reference_decay": 0.9777800826886689
+      },
+      {
+        "charge": 0.4,
+        "eta_over_s_nll": 991.4420505909765,
+        "eta_over_s_ll": 3328.7533514772404,
+        "approximate_pair_threshold_over_vacuum_mass": 0.2767435970767153,
+        "hard_pole_phase_space_at_reference_decay": 0.9609437972519729
+      }
+    ]
+  },
+  "ratios_to_ideal": [
+    [
+      0.9828448234970284,
+      0.9863196768008032,
+      0.9133608609782623
+    ],
+    [
+      0.15436480273409112,
+      0.16199432285945448,
+      0.0018084559772619244
+    ],
+    [
+      9.997792730476183e-08,
+      1.0497145489570449e-07,
+      1.248247327544031e-10
+    ]
+  ],
+  "benchmark_flat_large_scale_As": 2.0989e-09,
+  "large_scale_response": 27.511013050466694,
+  "phase_averaged_deterministic_visible_X_rms": [
+    2.4843375130775117e-07,
+    1.3179669299072695e-09,
+    1.9482689368500547e-16
+  ],
+  "isolated_noise_to_deterministic_rms": [
+    7.814262323933887e-07,
+    0.601349969597153,
+    26079164.26414318
+  ],
+  "interior_excess_percent": 3541275.8368332013,
+  "amplitude_order": [
+    "total",
+    "visible",
+    "hidden"
+  ]
+}
