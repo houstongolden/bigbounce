@@ -23,7 +23,10 @@ def fields(n,t,eps,vector):
         z+=m.real; zd+=md.real
         for i in range(3): S[i]+=(1j*k[i]*beta).real
     # Eq. 31: minus G in the covariant shift. Align its phase to allow interference.
-    S-=vector*eps**2*E[:,None,None,None]*np.cos(phase(K)+.4)
+    if np.ndim(vector)==0:
+        S-=vector*eps**2*E[:,None,None,None]*np.cos(phase(K)+.4)
+    else:
+        S-=2*eps**2*np.real(vector[:,None,None,None]*np.exp(1j*phase(K)))
     return a*np.exp(z),a*np.exp(zd/H),a*a*S,H+zd
 
 
@@ -35,7 +38,7 @@ def derivative(x,i):
     return np.fft.ifft(np.fft.fft(x,axis=axis)*(1j*wave.reshape(shape)),axis=axis).real
 
 
-def adm(n,t,eps,vector):
+def extrinsic(n,t,eps,vector):
     u,lapse,S,logdot=fields(n,t,eps,vector)
     d=[derivative(np.log(u),i) for i in range(3)]
     def conn(m,i,j):
@@ -44,6 +47,11 @@ def adm(n,t,eps,vector):
     for i,j in product(range(3),repeat=2):
         extr[i,j]=((derivative(S[i],j)+derivative(S[j],i))/2-sum(conn(m,i,j)*S[m] for m in range(3))
                    -(i==j)*u*u*logdot)/lapse
+    return u,conn,extr
+
+
+def adm(n,t,eps,vector):
+    u,conn,extr=extrinsic(n,t,eps,vector)
     curl=np.empty_like(extr)
     for i,h in product(range(3),repeat=2):
         j,k=(i+1)%3,(i+2)%3

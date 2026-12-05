@@ -32,6 +32,23 @@ Volume-average Fourier coefficients refer to the positive k mode. With V=(I−k�
 
 For the full tensor at that same mode, Σᵢⱼ|B̂ᵢⱼ(k)|²/ε⁴ is 2.99213767 for scalar geometry alone and 5.32774786 combined. These are individual Fourier-mode norms, without summing the conjugate mode or integrating over space or wavenumber. Squared tensor/vector units are inverse physical length to the fourth power.
 
-Meshes of 12³, 16³ and 24³ and amplitudes 0.01, 0.005 and 0.0025 were checked. At 24³ both frame-projected curvature calculations agree elementwise at better than 4×10⁻¹² after dividing by ε². Since the sum wave has no odd-order contributions for these independent lattice vectors, extrapolating the complex tensor linearly in ε² removes the leading finite-amplitude error. The extrapolated shift contribution recovers the analytic single-wave vector to 2×10⁻⁹ absolute. The result establishes quadratic scalar curvature and its interference for this observer and specified metric. A prediction for a contracting cosmology requires its dynamically sourced vector and appropriate tensor and initial data.
+Meshes of 12³, 16³ and 24³ and amplitudes 0.01, 0.005 and 0.0025 were checked. At 24³ both frame-projected curvature calculations agree elementwise at better than 5×10⁻¹² after dividing by ε². Since the sum wave has no odd-order contributions for these independent lattice vectors, extrapolating the complex tensor linearly in ε² removes the leading finite-amplitude error. The extrapolated shift contribution recovers the analytic single-wave vector to 2×10⁻⁹ absolute. The result establishes quadratic scalar curvature and its interference for this observer and specified metric. A prediction for a contracting cosmology requires its dynamically sourced vector and appropriate tensor and initial data.
 
 [Independent curvature calculations](quadratic.py) · [Complex tensor and projections by resolution and amplitude](quadratic-results.json).
+
+## Fixing the sum-mode shift from the momentum constraint
+
+On the same uniform-field slice a single minimally coupled scalar with timelike gradient has zero spatial momentum in its normal frame. Impose the transverse part of Mᵢ=DⱼKʲᵢ−DᵢK=0 at the nonzero sum mode. For the minus-G convention the shift changes Kʲᵢ by −(∂ʲGᵢ+∂ᵢGʲ)/(2a) at the order needed. Its transverse momentum response is therefore +k²Gᵢ/(2a), which fixes the complex coefficient G(k)=−2a P⊥M_scalar(k)/k². Free linear scalar contributions at second order are longitudinal and a transverse-traceless metric mode has zero linear divergence here.
+
+Computing M from the full nonlinear spatial metric and K, extrapolating its quadratic coefficient and substituting this **fixed** shift back into the metric gives the following helicity-one result at p+q:
+
+| Contribution | Projected squared norm divided by ε⁴ |
+|---|---:|
+| Scalar geometry alone | 0.15989270 |
+| Constrained shift alone | 0.04325239 |
+| Interference | −0.16541722 |
+| **Combined** | **0.03772787** |
+
+The unshifted transverse momentum coefficient has norm 0.41594417. On the 24³ lattice the residual norm divided by ε² falls from 5.490×10⁻⁵ to 1.372×10⁻⁵ to 3.431×10⁻⁶ as ε is halved twice. Its leading quadratic coefficient thus cancels under the same amplitude refinement. The independently constructed spacetime Weyl projection agrees within 1.3×10⁻¹¹ on the finest-amplitude 24³ calculation. The projection norm uses one positive Fourier mode and a single contraction with k̂. Its corresponding vector-type contribution to the tensor norm is twice the listed value.
+
+This solves the transverse momentum constraint at one mode, conditional on the specified scalar data and field-normal observer. It does not specify a retarded vector initial value, satisfy all components of the nonlinear constraints, evolve through a bounce, or determine an ensemble backreaction. [Constraint code and substitution check](constrained.py) · [Complex shift and all convergence measurements](constrained-results.json).
