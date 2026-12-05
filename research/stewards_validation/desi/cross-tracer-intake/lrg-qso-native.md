@@ -23,7 +23,7 @@ The two pypower first-point spectra had the same normalization and mode counts. 
 
 This single realization shows why the estimator and window need the same order, or the same explicit symmetrization, before a matched ensemble covariance is interpreted. It gives no calibrated regional sensitivity or detection. The next gate is an order-matched two-tracer window with injection and recovery, followed by covariance measured from a separately allocated ensemble.
 
-Claude Code with Opus 5.5 independently checked the physical scope on the Pro. The review confirmed that the tagged term is symmetric and that the radial kernels must be weighted pair by pair. The comparison uses raw numerators on both sides. A direct tagged-pair mesh check remains open and needs to isolate the term without changing the atlas of catalog positions and weights.
+Claude Code with Opus 5.5 independently checked the physical scope on the Pro. The review confirmed that the tagged term is symmetric and that the radial kernels must be weighted pair by pair. The comparison uses raw numerators on both sides. A direct tagged-pair mesh check remains open and needs to isolate the term without changing catalog positions and weights.
 
 ## Replay
 
