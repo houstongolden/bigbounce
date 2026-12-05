@@ -1,0 +1,5 @@
+# Finite-resolution upper bound for near-coincident DESI pairs
+
+Use the same weighted coordinates from the checksum-pinned mock-1 overlap. Across the four Galactic regions and four LRG–QSO data/random role terms, count all candidate pairs at Cartesian separation at most 0.001, 0.01 and 0.1 h⁻¹ Mpc. Preserve signed FKP normalization and report both the signed sum and the sum of absolute weight products. Include pairs irrespective of ID. Verify the tree against an exact distance matrix on a small fixture, including repeated positions.
+
+Over the native k≤0.02 h Mpc⁻¹ shells, bound the change of the real monopole from replacing a selected pair by its zero-separation weight by (kR)²/2 times the absolute weight sum. The quadrupole difference is bounded by five times that value, using |L2|≤1. Compare the raw bounds against the peak absolute native cross numerator over both orders in each region. These are conservative bounds for the selected pairs and do not estimate a physical residual or include other pairs in the field.
