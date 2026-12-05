@@ -1,3 +1,4 @@
+import desiMatchedEvidence from "@/data/desi-matched-evidence.json";
 import type { Metadata } from "next";
 import { Band, PageHeader, EvidenceChip, RowList } from "@/components/primitives";
 import { MathText } from "@/components/MathText";
@@ -221,6 +222,31 @@ export default async function ResearchPage() {
                     <p>The same spectra, four survey windows and fitting weights enter both calculations. Two optimizers agreed. One mock cannot determine the spread of this effect or its significance in the observed sky.</p>
                     <p><a href="https://raw.githubusercontent.com/houstongolden/bigbounce/d97b113fa3e60b8b20fa3855af0b9e3fd235c58b/research/stewards_validation/desi/public-cap-control/shell-averaging/survey-window/measured.json">Measured fits and uncertainty limits</a>{" · "}<a href="https://github.com/houstongolden/bigbounce/tree/d97b113fa3e60b8b20fa3855af0b9e3fd235c58b/research/stewards_validation/desi/public-cap-control/shell-averaging/survey-window/">Protocol, inputs and replay</a></p>
                   </section>
+                  {desiMatchedEvidence.map(({ id, title, result, scope, figure, table, report, data }) => (
+                    <section id={id} key={id} aria-labelledby={`${id}-title`} style={{ scrollMarginTop: 88 }}>
+                      <h5 id={`${id}-title`}>{title}</h5>
+                      <p>{result}</p>
+                      <a href={figure.src} aria-label={`Open the full-size figure for ${title}`}>
+                        <img src={figure.src} width={figure.width} height={figure.height} alt={figure.alt}
+                          loading="lazy" style={{ display: "block", width: "100%", height: "auto" }} />
+                      </a>
+                      <p>{scope}</p>
+                      <div style={{ overflowX: "auto", maxWidth: "100%" }}>
+                        <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
+                          <caption>{table.caption}</caption>
+                          <thead><tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr></thead>
+                          <tbody>
+                            {table.rows.map(([label, ...values]) => (
+                              <tr key={label}><th scope="row">{label}</th>
+                                {values.map((value, index) => <td key={table.columns[index + 1]}>{value}</td>)}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                      <p><a href={report}>Methods and replay</a>{" · "}<a href={data}>Download results</a></p>
+                    </section>
+                  ))}
                   <section id="desi-covariance-minima" aria-labelledby="desi-covariance-minima-title" style={{ scrollMarginTop: 88 }}>
                     <h5 id="desi-covariance-minima-title">Can covariance noise switch the fitted DESI contrast?</h5>
                     <p>In two selected synthetic covariance paths for DESI development mock 1, the preferred high-minus-low latitude fit switched between nearly equal-cost solutions. The fitted fNL went from +9.27 to +69.08 on one path and from +2.81 to +105.24 on the other.</p>

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "desi-lrg-qso-native",
+    "title": "How much does tracer order change the measured DESI quadrupole?",
+    "result": "Swapping which tracer defines the local line of sight changes the peak-normalized raw quadrupole by 28.1%–68.9% across the four regions. The raw monopole is unchanged to rounding precision.",
+    "scope": "Public DESI LRG–QSO development mock 1, with 0.8 < z < 1.1. The 1,175,167 shared random IDs have the same sky coordinates and different redshifts. These spectra do not estimate an ensemble covariance.",
+    "figure": {
+      "src": "/images/desi-lrg-qso-native.png",
+      "width": 1656,
+      "height": 1098,
+      "alt": "Four spectra compare quasar-first and galaxy-first quadrupoles in the north and south, split by Galactic latitude."
+    },
+    "table": {
+      "caption": "Maximum change across bins divided by the larger peak quadrupole across both orders.",
+      "columns": [
+        "Region",
+        "Quadrupole change"
+      ],
+      "rows": [
+        [
+          "North, low latitude",
+          "49.0%"
+        ],
+        [
+          "North, high latitude",
+          "68.9%"
+        ],
+        [
+          "South, low latitude",
+          "35.0%"
+        ],
+        [
+          "South, high latitude",
+          "28.1%"
+        ]
+      ]
+    },
+    "report": "https://github.com/houstongolden/bigbounce/blob/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-native.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-native-results.json"
+  },
+  {
+    "id": "desi-lrg-qso-window",
+    "title": "Do the two tracer orders need different survey windows?",
+    "result": "Using the opposite survey window changes the mixed-input quadrupole prediction by 6.69%–8.14% at the original mesh. The monopole change is 0.60%–0.93%.",
+    "scope": "Ten windows cover both orders, four regions and a northern low-latitude refinement. This compares model predictions for a fixed input and leaves parameter bias unmeasured.",
+    "figure": {
+      "src": "/images/desi-lrg-qso-window.png",
+      "width": 1800,
+      "height": 936,
+      "alt": "The mixed-input quadrupole is more sensitive to window order than its monopole. A finer mesh reduces the flat-input leakage in the northern low-latitude region."
+    },
+    "table": {
+      "caption": "Maximum change across bins divided by the larger peak of the same multipole, using the mixed even input.",
+      "columns": [
+        "Region",
+        "Monopole",
+        "Quadrupole"
+      ],
+      "rows": [
+        [
+          "North, low latitude",
+          "0.76%",
+          "7.11%"
+        ],
+        [
+          "North, high latitude",
+          "0.77%",
+          "6.78%"
+        ],
+        [
+          "South, low latitude",
+          "0.60%",
+          "6.69%"
+        ],
+        [
+          "South, high latitude",
+          "0.93%",
+          "8.14%"
+        ]
+      ]
+    },
+    "report": "https://github.com/houstongolden/bigbounce/blob/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-window.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-window-results.json"
+  },
+  {
+    "id": "desi-lrg-qso-injection",
+    "title": "Which window recovers a known injected quadrupole?",
+    "result": "Across 96 paired Gaussian skies, the recovered amplitude was within 1.5 standard errors of the injected value. Matched windows reduced quadrupole shape error by 17–21× relative to swapped windows.",
+    "scope": "One isotropic input on the fixed northern low-latitude geometry. The RMS errors compare each window to the exact periodic-grid expectation. They are not uncertainties on a physical parameter.",
+    "figure": {
+      "src": "/images/desi-lrg-qso-injection.png",
+      "width": 1782,
+      "height": 828,
+      "alt": "The paired quadrupole measurements follow the grid prediction within sampling error. The RMS errors are 3.24 and 4.00 with matched windows, and 67.06 and 66.74 with swapped windows."
+    },
+    "table": {
+      "caption": "Quadrupole RMS error across nine bins in (h⁻¹ Mpc)³. Smaller errors indicate closer predictions.",
+      "columns": [
+        "First tracer",
+        "Matched window",
+        "Swapped window"
+      ],
+      "rows": [
+        [
+          "Quasar first",
+          "3.24",
+          "67.06"
+        ],
+        [
+          "Galaxy first",
+          "4.00",
+          "66.74"
+        ]
+      ]
+    },
+    "report": "https://github.com/houstongolden/bigbounce/blob/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-injection.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-injection-results.json"
+  },
+  {
+    "id": "desi-lrg-qso-catalog-injection",
+    "title": "Does injecting on the grid reproduce catalog-level measurements?",
+    "result": "Compensating the painted mask before grid injection reproduced the catalog quadrupole within 1.04%. At the highest tested wavenumber, compensating afterward gave an error of up to 109% of the peak catalog quadrupole.",
+    "scope": "Four coherent input waves on public mock 1, with both tracer orders. The test checks how mesh assignment and compensation affect the calculation. Matched-ensemble covariance and parameter recovery remain open.",
+    "figure": {
+      "src": "/images/desi-lrg-qso-catalog-injection.png",
+      "width": 1728,
+      "height": 882,
+      "alt": "Compensating after injection produces much larger errors than compensating before, especially at higher wavenumbers. Both error axes use logarithmic scales."
+    },
+    "table": {
+      "caption": "Largest quadrupole error across regions and tracer orders on the 96³ mesh, relative to the peak catalog response.",
+      "columns": [
+        "Injected k (h/Mpc)",
+        "Compensate after",
+        "Compensate first"
+      ],
+      "rows": [
+        [
+          "0.00221",
+          "1.45%",
+          "0.42%"
+        ],
+        [
+          "0.00659",
+          "21.55%",
+          "0.95%"
+        ],
+        [
+          "0.01021",
+          "36.26%",
+          "0.70%"
+        ],
+        [
+          "0.01668",
+          "108.89%",
+          "1.03%"
+        ]
+      ]
+    },
+    "report": "https://github.com/houstongolden/bigbounce/blob/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-catalog-injection.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/230cc1574da6d3d27dbd6f4f3b15a4721f9afd3d/research/stewards_validation/desi/cross-tracer-intake/lrg-qso-catalog-injection-results.json"
+  }
+]
