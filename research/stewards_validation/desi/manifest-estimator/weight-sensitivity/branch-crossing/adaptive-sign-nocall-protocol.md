@@ -1,0 +1,5 @@
+# Calibrate the implemented no-call decision rule
+
+The original stress protocol counted failed training fits as upper-tail events and suppressed every evaluation call once any cell had three failed training fits. Preserve that result.
+
+Run the original 27-cell design on new calibration seed 925871 and independent evaluation seed 448211, with 64 draws per cell in each split. Encode a failed fit as zero absolute evidence for the rank cutoff. At evaluation a failed fit always withholds a decision. Equivalently the same nonnegative evidence statistic is zero on failure in both samples, and no zero evidence can strictly exceed the nonnegative cutoff. As before, take the maximum of the per-cell third-largest scores and record every failure. This changes the decision being calibrated and retains the 3/65 marginal finite-grid bound. Report pooled and worst-cell null calls, correct/wrong/withheld decisions at both endpoints, and all failure counts. Do not reuse results from the first experiment or interpret a point-null bound as sign-error control under a nonzero contrast.
