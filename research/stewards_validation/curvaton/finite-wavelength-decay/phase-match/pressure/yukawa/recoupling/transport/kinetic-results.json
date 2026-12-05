@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "q": 0.0003,
+      "modes": {
+        "ideal": {
+          "amplitudes": [
+            0.213423898166521,
+            0.21390387014045487,
+            0.2042590943109248
+          ],
+          "max_constraint": 3.4915554412904966e-10
+        },
+        "hidden_kinetic": {
+          "amplitudes": [
+            0.2108882204939281,
+            0.21210788175493697,
+            0.18759933277786248
+          ],
+          "max_constraint": 3.5845858719024256e-10
+        },
+        "hidden_kinetic_visible_viscosity": {
+          "amplitudes": [
+            0.21088588653907558,
+            0.21210550853927013,
+            0.18759774848957703
+          ],
+          "max_constraint": 3.5714286451960427e-10
+        },
+        "hidden_shear": {
+          "amplitudes": [
+            0.21088803020155156,
+            0.21210772619772783,
+            0.18759847356743406
+          ],
+          "max_constraint": 3.4470405264779155e-10
+        }
+      }
+    },
+    {
+      "q": 0.009486832980505141,
+      "modes": {
+        "ideal": {
+          "amplitudes": [
+            0.006893743036387949,
+            0.006909255938049885,
+            0.00659753102853509
+          ],
+          "max_constraint": 5.894528888646281e-10
+        },
+        "hidden_kinetic": {
+          "amplitudes": [
+            0.005621544712335884,
+            0.005912673877919615,
+            6.288357103614915e-05
+          ],
+          "max_constraint": 5.843511684523806e-10
+        },
+        "hidden_kinetic_visible_viscosity": {
+          "amplitudes": [
+            0.005557098414078101,
+            0.005844889910428448,
+            6.216492806105285e-05
+          ],
+          "max_constraint": 5.845195500303592e-10
+        },
+        "hidden_shear": {
+          "amplitudes": [
+            0.005621411397387883,
+            0.005912560557850796,
+            6.204671192297184e-05
+          ],
+          "max_constraint": 5.89097282092477e-10
+        }
+      }
+    },
+    {
+      "q": 0.03,
+      "modes": {
+        "ideal": {
+          "amplitudes": [
+            0.001572642433547013,
+            0.00157618130868407,
+            0.001505069175014522
+          ],
+          "max_constraint": 8.920057900049702e-10
+        },
+        "hidden_kinetic": {
+          "amplitudes": [
+            0.0012787251769651204,
+            0.0013456141999471031,
+            1.5233712043759897e-06
+          ],
+          "max_constraint": 8.918825800484982e-10
+        },
+        "hidden_kinetic_visible_viscosity": {
+          "amplitudes": [
+            0.0011394742108450948,
+            0.0011990791321040434,
+            1.35752903921745e-06
+          ],
+          "max_constraint": 8.920580479089202e-10
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "ideal": {
+      "interior_excess_percent": 28.431583363739342
+    },
+    "hidden_kinetic": {
+      "interior_excess_percent": 22.676019714100292
+    },
+    "hidden_kinetic_visible_viscosity": {
+      "interior_excess_percent": 32.22325183078929
+    }
+  },
+  "collisionless_test_max_error": 1.6253665080512292e-13,
+  "middle_unsplit_control": [
+    0.006893755343993063,
+    0.006909268272923959,
+    0.006597542815451485
+  ],
+  "upper_refinement": {
+    "amplitudes": [
+      0.0011394849609848332,
+      0.0011990904449870634,
+      1.3575343263209047e-06
+    ],
+    "max_constraint": 8.923992983703245e-10
+  },
+  "amplitude_order": [
+    "total",
+    "visible",
+    "hidden"
+  ]
+}

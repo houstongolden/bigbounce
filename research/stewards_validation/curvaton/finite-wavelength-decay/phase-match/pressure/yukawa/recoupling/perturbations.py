@@ -1,5 +1,6 @@
 """Finite-wavelength perturbations of the cold fermion bath history."""
 import json
+from dataclasses import dataclass
 from math import exp, sqrt, tanh
 from pathlib import Path
 import sys
@@ -20,25 +21,38 @@ SELECTED = next(row for row in BACKGROUND["rows"] if row["exchange"] == BACKGROU
 YUKAWA = SELECTED["y"]
 WIDTH = SELECTED["vacuum_width_over_m"]
 GAMMA_MIX = SELECTED["exchange"]*D*REFERENCE["decay_radiation_density_over_3Mp2m2"]*FRACTION*(1-FRACTION)*.8
-FERMION_START = R*G_FERMION*.1**4/(G_VISIBLE+G_FERMION*.1**4)
 TEMP_NORM = (90/np.pi**2)**.25/sqrt(MASS)
-PHASE_COEFFICIENT = (2*YUKAWA/MASS)**2
 
 
-def width(rho_f,sigma):
-    temperature = TEMP_NORM*(rho_f/G_FERMION)**.25
+@dataclass(frozen=True)
+class Bath:
+    y: float = YUKAWA
+    width: float = WIDTH
+    mixing: float = GAMMA_MIX
+    degrees: float = G_FERMION
+
+    @property
+    def phase_coefficient(self):
+        return (2*self.y/MASS)**2
+
+
+DEFAULT = Bath()
+
+
+def width(rho_f,sigma,model=DEFAULT):
+    temperature = TEMP_NORM*(rho_f/model.degrees)**.25
     z = .25/temperature
     pauli = tanh(z)
-    remain = max(0.,1-PHASE_COEFFICIENT*sigma*sigma)
-    rate = WIDTH*pauli*remain*sqrt(remain)
-    ds = -3*WIDTH*pauli*PHASE_COEFFICIENT*sigma*sqrt(remain)
-    dlog_f = -WIDTH*(z/4)*(1-pauli*pauli)*remain*sqrt(remain)
+    remain = max(0.,1-model.phase_coefficient*sigma*sigma)
+    rate = model.width*pauli*remain*sqrt(remain)
+    ds = -3*model.width*pauli*model.phase_coefficient*sigma*sqrt(remain)
+    dlog_f = -model.width*(z/4)*(1-pauli*pauli)*remain*sqrt(remain)
     return rate,ds,dlog_f
 
 
-def exchange(rv,rf,dv,df,uv,uf,drag):
-    jv = GAMMA_MIX*(TEMP_NORM*(rv/G_VISIBLE)**.25/REFERENCE_T)**5
-    jf = GAMMA_MIX*(TEMP_NORM*(rf/G_FERMION)**.25/REFERENCE_T)**5
+def exchange(rv,rf,dv,df,uv,uf,drag,model=DEFAULT):
+    jv = model.mixing*(TEMP_NORM*(rv/G_VISIBLE)**.25/REFERENCE_T)**5
+    jf = model.mixing*(TEMP_NORM*(rf/model.degrees)**.25/REFERENCE_T)**5
     energy = jv-jf
     delta = 1.25*(jv*dv-jf*df)
     momentum = jv*uv-jf*uf+drag*(jv+jf)*(uv-uf)
@@ -52,11 +66,12 @@ def radiation(k2,h,hdot,phi,phid,r,d,u,energy,delta,momentum):
     )
 
 
-def resolved(q,direction,turn,drag):
+def resolved(q,direction,turn,drag,model=DEFAULT):
     s0,v0 = phase["initial"]
     u0,w0 = direction
     common = -((s0*u0+v0*w0)/3+v0*u0)/(4*R)
-    rv0,rf0 = R-FERMION_START,FERMION_START
+    rf0 = R*model.degrees*.1**4/(G_VISIBLE+model.degrees*.1**4)
+    rv0 = R-rf0
 
     def rhs(t,y):
         s,v,rv,rf,n,u,w,dv,uv,df,uf,phi = y
@@ -64,12 +79,12 @@ def resolved(q,direction,turn,drag):
         hdot = -2*(rv+rf)-v*v/2
         k2 = (q/(A*exp(n)))**2
         phid = -h*phi+v*u/2+2*(rv*uv+rf*uf)/h
-        rate,ds,dr = width(rf,s)
+        rate,ds,dr = width(rf,s,model)
         perturbed_rate = ds*u+dr*df
         fuel = rate*v*v/3
         perturbed_fuel = (perturbed_rate*v*v+2*rate*v*w)/3
         scalar_momentum = rate*h*v*u/3
-        j,dj,j_u = exchange(rv,rf,dv,df,uv,uf,drag)
+        j,dj,j_u = exchange(rv,rf,dv,df,uv,uf,drag,model)
         dv_dot,uv_dot = radiation(k2,h,hdot,phi,phid,rv,dv,uv,-j,-dj,-j_u)
         df_dot,uf_dot = radiation(k2,h,hdot,phi,phid,rf,df,uf,fuel+j,perturbed_fuel+dj,scalar_momentum+j_u)
         return [
@@ -93,7 +108,7 @@ def resolved(q,direction,turn,drag):
     return out,float(defect)
 
 
-def averaged(q,run,turn,tol,drag,end_ratio):
+def averaged(q,run,turn,tol,drag,end_ratio,model=DEFAULT):
     nodes,weights = roots_legendre(64)
     center = run.t_events[0][turn-1]
     n0 = run.sol(center)[4]
@@ -111,7 +126,7 @@ def averaged(q,run,turn,tol,drag,end_ratio):
     angle = np.pi*(nodes+1)/4
     cos2 = np.cos(angle)**2
     angular_weight = weights*np.sin(angle)**2
-    beta = 6*PHASE_COEFFICIENT*cos2
+    beta = 6*model.phase_coefficient*cos2
 
     def rhs(n,y):
         lc,lv,lf,dc,uc,dv,uv,df,uf,phi = y
@@ -122,20 +137,20 @@ def averaged(q,run,turn,tol,drag,end_ratio):
         x2 = (q/(A*exp(n)))**2
         k2 = x2/h2
         phin = -phi+(1.5*c*uc+2*(rv*uv+rf*uf))/h2
-        z = .25/(TEMP_NORM*(rf/G_FERMION)**.25)
+        z = .25/(TEMP_NORM*(rf/model.degrees)**.25)
         pauli = tanh(z)
         allowed = np.maximum(0.,1-beta*c)
         root = np.sqrt(allowed)
         shape = angular_weight@(allowed*root)
-        rate = WIDTH*pauli*shape
-        d_rate_c = -1.5*WIDTH*pauli*c*(angular_weight@(beta*root))
-        d_rate_f = -WIDTH*(z/4)*(1-pauli*pauli)*shape
+        rate = model.width*pauli*shape
+        d_rate_c = -1.5*model.width*pauli*c*(angular_weight@(beta*root))
+        d_rate_f = -model.width*(z/4)*(1-pauli*pauli)*shape
         d = rate/h
         pressure = x2/(4+x2)*(dc+(3+d)*uc)
         fuel = rate*c
         delta_fuel = c*(rate*(dc+pressure)+d_rate_c*dc+d_rate_f*df)
         p_fuel = fuel*uc
-        j,dj,j_u = exchange(rv,rf,dv,df,uv,uf,drag)
+        j,dj,j_u = exchange(rv,rf,dv,df,uv,uf,drag,model)
         return [
             -3-d,-4-j/(h*rv),-4+(j+fuel)/(h*rf),
             -k2*uc+3*phin-d*phi-(3+d)*pressure-(d_rate_c*dc+d_rate_f*df)/h,

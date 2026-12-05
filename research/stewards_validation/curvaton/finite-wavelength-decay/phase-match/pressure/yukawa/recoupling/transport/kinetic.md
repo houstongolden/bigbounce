@@ -1,0 +1,17 @@
+# Late coupled sound with hidden kinetic relaxation
+
+We continue the refitted U(1) candidate from H/Γ_ref = 0.1 to 0.02. All evolutions start from the same two-bath ideal perturbations, separately for each real quadrature of the inherited complex mode. We retain the small condensate, reciprocal donor-frame bath exchange and both density and momentum perturbations. The start has residual condensate fraction 1.75 × 10⁻⁴. Transport before this switch is outside the comparison. [Frozen protocol](kinetic-protocol.md) · [Background and transport scales](README.md)
+
+The hidden hierarchy evolves the massless angular moments in Newtonian gauge. Internal relaxation damps only ℓ ≥ 2, so the collision operator preserves internal monopole energy and dipole momentum. The relaxation time is τ = 5η/(ρ+P), chosen to reproduce the U(1) shear viscosity in the hydrodynamic limit. Injections are isotropic in their donor frames at linear order, with higher moments diluted by incoming energy. The quadrupole drives the hidden Euler shear and the metric slip. The visible comparison uses either zero shear or the first-order constitutive shear with assumed η/s = 0.1. The kinetic collision term is a single-time closure matched to shear viscosity. It does not derive the full U(1) collision kernel or the inter-bath portal. [Newtonian-gauge hierarchy](https://arxiv.org/abs/astro-ph/9506072) · [Massless shear-matched relaxation](https://arxiv.org/abs/1304.0665)
+
+| q | Total amplitude change, hidden relaxation only | Total amplitude change, also visible viscosity | Hidden amplitude retained, hidden relaxation only |
+|---:|---:|---:|---:|
+| 0.000300 | −1.19% | −1.19% | 91.84% |
+| 0.00948683 | −18.45% | −19.39% | 0.953% |
+| 0.030000 | −18.69% | −27.54% | 0.101% |
+
+At the interior mode, the excess above the power law through the endpoints is **28.43%** for the common-state ideal continuation, **22.68%** with hidden relaxation, and **32.22%** when the visible viscosity benchmark is included. The latter increases the excess because it damps the upper endpoint more strongly than the interior. This comparison shows that a sizeable excess survives the tested late transport closures while its magnitude depends on them. It does not assign a value to the full physical transfer through decay or to a present-day observable.
+
+The collisionless hierarchy independently reproduces the spherical-Bessel solution to absolute error below 1.7 × 10⁻¹³. A static relaxation eigenmode reproduces the viscous damping coefficient within 8.1 × 10⁻⁶ relatively at kτ = 0.005. At kτ = 0.57 the same eigenmode damps at 0.916 of the first-order viscous prediction. In the expanding two-bath calculation, the hidden first-order shear and kinetic continuations at the low and interior modes agree in the total final norm to better than 0.003%. The middle ideal continuation reproduces the unsplit solver to 1.8 × 10⁻⁶ relative. Increasing the shortest-mode hierarchy from ℓ_max = 18 to 32 and tightening integration changes its matched output amplitudes by less than 9.5 × 10⁻⁶ relative. The largest sampled normalized late Hamiltonian residual is below 9 × 10⁻¹⁰.
+
+Run `python transport/kinetic.py` and `python transport/dispersion.py` from the recoupling directory with NumPy and SciPy. The figure connects the three evaluated modes for readability. [Numerical continuations](kinetic-results.json) · [Dispersion check](dispersion.json) · [Amplitude figure](late-kinetic-response.png)

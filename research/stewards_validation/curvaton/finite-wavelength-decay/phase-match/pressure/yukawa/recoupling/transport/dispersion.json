@@ -1,0 +1,17 @@
+[
+  {
+    "k_tau": 0.005,
+    "damping_over_viscous_limit": 0.9999919049301556,
+    "frequency_over_k": 0.5773518087670304
+  },
+  {
+    "k_tau": 0.18,
+    "damping_over_viscous_limit": 0.9897814571987534,
+    "frequency_over_k": 0.5793076414743472
+  },
+  {
+    "k_tau": 0.57,
+    "damping_over_viscous_limit": 0.9159266508995788,
+    "frequency_over_k": 0.5943411510592475
+  }
+]

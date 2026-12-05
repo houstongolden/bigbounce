@@ -12,16 +12,11 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
 from perturbations import A, BACKGROUND, D, G_VISIBLE, REFERENCE_T, SELECTED
 from solve import evolve
+from coefficients import DEGREES_U1, QS, eta_over_s
 
-QS = [.0003,.009486832980505141,.03]
-DEGREES_U1 = 5.5
 EPOCHS = [10.,1.,.1,.02]
 GATE = .1
 
-
-def eta_over_s(charge,nll=True):
-    logarithm = np.log((5.007*np.sqrt(3) if nll else 1)/charge)
-    return 188.38/(charge**4*logarithm)/(2*np.pi**2*DEGREES_U1/45)
 
 
 def analyze(trace):
