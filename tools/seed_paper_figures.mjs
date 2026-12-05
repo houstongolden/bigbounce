@@ -23,8 +23,6 @@ import { resolve, dirname, basename, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { inPaperVersions } from "./in-paper-release.mjs";
 import { figureBackend, writeFigureBatch } from "./figure-batch-writer.mjs";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -32,7 +30,7 @@ const REPO = resolve(__dirname, "..");
 
 const CONVEX_URL =
   process.env.CONVEX_URL || "https://brilliant-panther-471.convex.cloud";
-const client = new ConvexHttpClient(CONVEX_URL);
+
 
 const paperFlagIndex = process.argv.indexOf("--paper");
 const requestedPaper = paperFlagIndex >= 0 ? process.argv[paperFlagIndex + 1] : null;
@@ -353,6 +351,12 @@ async function loadPaperCards() {
 // Main
 // ──────────────────────────────────────────────────────────────────
 async function main() {
+  let client, api;
+  if (figureBackend === "convex") {
+    const { ConvexHttpClient } = await import("convex/browser");
+    ({ api } = await import("../convex/_generated/api.js"));
+    client = new ConvexHttpClient(CONVEX_URL);
+  }
   const missing = [];
   let totalUpserted = 0;
   const counts = {};

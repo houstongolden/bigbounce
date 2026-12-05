@@ -39,7 +39,7 @@ function loadEnv() {
 }
 
 async function main() {
-  const env = loadEnv();
+  const env = figureBackend === "convex" ? loadEnv() : {};
   const url =
     process.env.NEXT_PUBLIC_CONVEX_URL ||
     env.NEXT_PUBLIC_CONVEX_URL ||
@@ -55,10 +55,17 @@ async function main() {
   );
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 
+  const args = process.argv.slice(2);
+  if (args.length && (args.length !== 2 || args[0] !== "--paper" ||
+      !Object.hasOwn(manifest.candidates, args[1]))) {
+    throw new Error("Use --paper with a paper slug present in the candidate manifest");
+  }
+  const selected = args.length ? [[args[1], manifest.candidates[args[1]]]] : Object.entries(manifest.candidates);
+
   let client, api, comparison;
   let liveVersions = {};
   if (figureBackend === "supabase") {
-    const result = await candidateVersions(Object.keys(manifest.candidates));
+    const result = await candidateVersions(selected.map(([slug]) => slug));
     liveVersions = result.versions;
     comparison = result.witness;
   } else {
@@ -74,7 +81,7 @@ async function main() {
   }
 
   let total = 0;
-  for (const [slug, candidates] of Object.entries(manifest.candidates)) {
+  for (const [slug, candidates] of selected) {
     const batch = [];
     const version = liveVersions[slug] || "candidate-pool";
     console.log(`\n${slug} (${version}): ${candidates.length} candidates`);
@@ -114,7 +121,7 @@ async function main() {
     }
   }
 
-  console.log(`\nProcessed ${total} candidate figures across ${Object.keys(manifest.candidates).length} papers.`);
+  console.log(`\nProcessed ${total} candidate figures across ${selected.length} papers.`);
 }
 
 main().catch((e) => {
