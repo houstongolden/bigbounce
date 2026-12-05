@@ -203,5 +203,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/tree/main/research/desi_tagged_lattice_20261205",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/main/research/desi_tagged_lattice_20261205/confirmation.json"
+  },
+  {
+    "id": "desi-tagged-native-mesh",
+    "title": "Does mesh assignment change the tagged DESI quadrupole?",
+    "result": "Across 64 sampled pairs, the largest estimated change between tracer orders was 0.043% of the native quadrupole peak. Its Monte Carlo standard error was 0.020 percentage points.",
+    "scope": "Public LRG–QSO development mock 1. A small weighted sample isolates pairs sharing angle and differing in redshift. These estimates do not give an ensemble bound or test cosmological parameters.",
+    "figure": {
+      "src": "/images/desi-tagged-mesh.png",
+      "width": 1548,
+      "height": 1044,
+      "alt": "Four regional charts show estimated native mesh effects on the tagged quadrupole, with one Monte Carlo standard error per point."
+    },
+    "table": {
+      "caption": "Largest estimated difference between native tracer orders in each region.",
+      "columns": [
+        "Region",
+        "Change",
+        "Standard error at that bin"
+      ],
+      "rows": [
+        [
+          "North, low latitude",
+          "0.0258%",
+          "0.0222 percentage points"
+        ],
+        [
+          "North, high latitude",
+          "0.0327%",
+          "0.0326 percentage points"
+        ],
+        [
+          "South, low latitude",
+          "0.0429%",
+          "0.0204 percentage points"
+        ],
+        [
+          "South, high latitude",
+          "0.0102%",
+          "0.0267 percentage points"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/tree/main/research/desi_tagged_mesh_20261205",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/main/research/desi_tagged_mesh_20261205/results.json"
   }
 ]
