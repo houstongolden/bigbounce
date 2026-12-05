@@ -53,14 +53,22 @@ def validate(matrix):
 def build(manifest):
     raw = manifest.read_bytes()
     doc = json.loads(raw,object_pairs_hook=unique)
-    keys = {"version","measurement_policy_sha256","training_kind","provenance","independent_realization_ids","ensemble"}
-    if (set(doc) != keys or doc["version"] != "training-bandpowers/v1" or
-        doc["measurement_policy_sha256"] != POLICY or doc["training_kind"] not in ("synthetic","development-mocks") or
-        not isinstance(doc["provenance"],str) or not doc["provenance"].strip()):
-        raise ValueError("invalid training manifest")
-    ids = doc["independent_realization_ids"]
-    validate_ids(ids)
-    rows = csv.reader(io.StringIO(read_bound(manifest.parent,doc["ensemble"]).decode()))
+    from native_rows import ACQUISITION, ROSTER, read_roster
+    lineage = None
+    if doc["version"] == ROSTER:
+        ids,raw_csv,lineage=read_roster(doc,manifest.parent)
+        kind="development-mocks"
+    else:
+        keys = {"version","measurement_policy_sha256","training_kind","provenance","independent_realization_ids","ensemble"}
+        if (set(doc) != keys or doc["version"] != "training-bandpowers/v1" or
+            doc["measurement_policy_sha256"] != POLICY or doc["training_kind"] not in ("synthetic","development-mocks") or
+            not isinstance(doc["provenance"],str) or not doc["provenance"].strip()):
+            raise ValueError("invalid training manifest")
+        ids = doc["independent_realization_ids"]
+        validate_ids(ids)
+        raw_csv=read_bound(manifest.parent,doc["ensemble"])
+        kind=doc["training_kind"]
+    rows=csv.reader(io.StringIO(raw_csv.decode()))
     if next(rows) != ["realization",*ORDER]:
         raise ValueError("bandpower coordinate order mismatch")
     data = []
@@ -75,12 +83,13 @@ def build(manifest):
     validate(matrix)
     return dict(version=VERSION, measurement_policy_sha256=POLICY, method=METHOD,
                 training_manifest_sha256=hashlib.sha256(raw).hexdigest(),
-                ensemble_sha256=doc["ensemble"]["sha256"],training_kind=doc["training_kind"],
+                ensemble_sha256=hashlib.sha256(raw_csv).hexdigest(),training_kind=kind,
                 provenance=doc["provenance"],independent_realization_ids=ids,coordinates=ORDER,
-                training_vector_sha256=[vector_hash(row) for row in data],covariance=matrix.tolist())
+                training_vector_sha256=[vector_hash(row) for row in data],covariance=matrix.tolist(),
+                **({"native_training_rows":lineage,"acquisition_sha256":ACQUISITION} if lineage is not None else {}))
 
 
-def load(manifest_root, ref, target_id):
+def load(manifest_root, ref, target_id, target_tracers=()):
     doc = json.loads(read_bound(manifest_root,ref),object_pairs_hook=unique)
     if (doc["version"] != VERSION or doc["measurement_policy_sha256"] != POLICY or doc["method"] != METHOD or
         doc["coordinates"] != ORDER or doc["training_kind"] not in ("synthetic","development-mocks") or
@@ -90,6 +99,15 @@ def load(manifest_root, ref, target_id):
     validate_ids(ids)
     if target_id in ids:
         raise ValueError("fit realization overlaps training")
+    if "native_training_rows" in doc:
+        from native_rows import ACQUISITION
+        if doc.get("acquisition_sha256") != ACQUISITION:
+            raise ValueError("native fit and training acquisition differ")
+        trained = doc["native_training_rows"]
+        if [r["realization"] for r in trained] != ids:
+            raise ValueError("invalid native provenance")
+        if set(target_tracers).intersection(r["catalog_sha256"][cap]["tracer"] for r in trained for cap in ("NGC","SGC")):
+            raise ValueError("fit tracer overlaps native covariance training")
     matrix = np.asarray(doc["covariance"],dtype=float)
     validate(matrix)
     hashes = doc["training_vector_sha256"]

@@ -1,0 +1,24 @@
+{
+  "schema": "two-cap-native-acquisition/v1",
+  "catalog_reducer_sha256": "a2a84951e0a8db18cdb24e47ec9a78b48a7ff35d1d141528c1c7880c1979a4b9",
+  "source_units": "h/Mpc for k, (Mpc/h)^3 for P",
+  "redshift_open": [
+    0.8,
+    2.1
+  ],
+  "latitude_high": "abs(Galactic b in degrees)>40",
+  "weights": "WEIGHT * WEIGHT_FKP",
+  "cube_side_Mpc_h": 9000,
+  "nmesh": 96,
+  "ells": [
+    0,
+    2
+  ],
+  "line_of_sight": "firstpoint",
+  "interlacing": 2,
+  "assignment": "TSC",
+  "edge_start": 0.002,
+  "edge_end": 0.02,
+  "edge_step": 0.002,
+  "normalization": "pypower catalog default, subtraction of auto shot noise from P0"
+}

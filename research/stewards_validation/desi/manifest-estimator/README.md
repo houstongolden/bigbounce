@@ -38,3 +38,18 @@ The fit whitens all 72 power residuals with one Cholesky factor and jointly vari
 **Measured on released mock1.** The 384 independent Gaussian training vectors were generated separately from the mock1 spectra. Under that explicitly synthetic covariance, the raw catalog replay gave high minus low **−5.11459**. Setting just the latitude cross blocks to zero gave **−10.86029**. An identity covariance gave **+10.28486**, reproducing the previous development fit. A second optimizer using the explicit dense precision matrix and direct power prediction agreed within 0.00002 amplitude units. This sensitivity quantifies the effect of weighting a single development realization. It supplies neither an external mock covariance nor a sky inference.
 
 [Training manifest](synthetic-fixture/training.json) · [Input vectors](synthetic-fixture/training.csv) · [Covariance package](synthetic-fixture/covariance.json) · [Measured comparison](synthetic-fixture/receipt.json)
+
+## Export unfitted catalog bandpowers for a declared training set
+
+Use a covariance-free two-cap catalog manifest for each authorized training realization. The native FFT and all four input checksum checks are identical to the fit path. The export stops before CAMB, window convolution, covariance loading or parameter fitting.
+
+```sh
+python estimate.py mock1.manifest.json --catalog-root /path/to/mock1 --export-bandpowers --output mock1-row.json
+python covariance_package.py training-roster.json covariance.json
+```
+
+Each row includes the assigned ID, 72 labeled powers, canonical vector digest, exact catalog-manifest digest and four verified catalog digests. The acquisition digest pins the cuts, mesh, weights and shared reduction source. Use a roster with version `native-training-roster/v1`, the row's `measurement_policy_sha256` and `acquisition_sha256`, a provenance description, and an ordered `rows` array. Each entry supplies its expected `realization`, `catalog_manifest_sha256`, and `row` object containing its relative `path` and file `sha256`. File and ID order are declared by the roster. The covariance package retains this lineage. Existing CSV training manifests remain supported.
+
+The native roster requires at least 73 distinct rows and a full-rank sample covariance. It rejects repeated tracers, duplicate IDs or bandpowers, misplaced coordinates and role swaps. Random catalogs may be shared within a cap. Joint fits reject a native training tracer also used by the target, even under a different ID. Shared parent phases or regenerated catalogs with different bytes still require external custody verification. Both exporters publish atomically, accept identical retries and preserve conflicting existing files.
+
+[Acquisition definition](native-acquisition.json) · [All 72 released mock1 powers](mock1-native-bandpowers.json). All 72 independently checked archive entries matched exactly. The package assembly regression uses the existing 384 synthetic vectors with test-only row metadata and reproduces the frozen 72×72 matrix element for element. Only mock1 has been exported from raw catalogs here.

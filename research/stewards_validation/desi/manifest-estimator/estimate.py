@@ -149,14 +149,20 @@ def main():
     parser.add_argument("manifest",type=Path)
     parser.add_argument("--catalog-root",type=Path,required=True)
     parser.add_argument("--output",type=Path,required=True)
-    parser.add_argument("--check-mock1",action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check-mock1",action="store_true")
+    mode.add_argument("--export-bandpowers",action="store_true",help="write an unfitted native training row")
     args = parser.parse_args()
-    doc = json.loads(args.manifest.read_text(),object_pairs_hook=unique)
+    manifest_bytes = args.manifest.read_bytes()
+    doc = json.loads(manifest_bytes,object_pairs_hook=unique)
     name, files, stats = inputs(args.manifest,args.catalog_root,doc)
     covariance, training_hashes = None, ()
+    if args.export_bandpowers and doc["version"] != "two-cap-local/v1":
+        raise ValueError("native export needs a covariance-free acquisition manifest")
     if doc["version"] == "two-cap-joint-development/v1":
         from covariance_package import load
-        covariance, training_hashes = load(args.manifest.parent,doc["covariance"],name)
+        covariance, training_hashes = load(args.manifest.parent,doc["covariance"],name,
+                                          [doc["caps"][cap]["tracer"]["sha256"] for cap in CAPS])
         if args.check_mock1:
             raise ValueError("archived fits require the original equal-weight policy")
     if args.check_mock1 and name != "mock1":
@@ -164,6 +170,12 @@ def main():
     from catalog_reduction import reduce_catalogs
     bands = {f"{cap}_{side}":reduce_catalogs(files[cap,"tracer"],files[cap,"random"],side)
              for cap in CAPS for side in ("low","high")}
+    if any(identity(path) != old for path,old in stats.items()):
+        raise ValueError("input changed during reduction")
+    if args.export_bandpowers:
+        from native_rows import export, serialize
+        publish(args.output,serialize(export(doc,manifest_bytes,bands)))
+        return
     fits = fit_bands(bands,covariance,training_hashes)
     if covariance is not None:
         print(json.dumps(dict(covariance_sha256=doc["covariance"]["sha256"],fits=fits)),file=sys.stderr)
