@@ -47,5 +47,25 @@ For one unequal-length mode pair, independently taking spatial derivatives and f
 \]
 At $r=0.3$, $c_s=1$ the predicted slope is $4.17572\times10^{-19}$. A separate polar-coordinate integration from $g=10^5$ to $10^6$ agrees within 0.0009\%. At $r=1$ the sharp edge removes half the soft angular range.
 
-\textbf{Implication for BigBounce.} The source and contraction change the numerical exclusion boundary of this particular single-field diagnostic. Testing the two-field curvaton requires an observable evaluated for the same physical observer and hypersurface, with its quadratic scalar contributions, both matter fields, and their common CMB normalization. Neither gauge energy alone establishes viability. \href{\src/mode-exchange/soft-limit.json}{Soft-limit measurements}.
+\textbf{Implication for BigBounce.} The source and contraction change the numerical exclusion boundary of this particular single-field diagnostic. Testing the two-field curvaton requires an observable evaluated for the same physical observer and hypersurface, with its quadratic scalar contributions, both matter fields, and their common CMB normalization. Page 3 evaluates one such curvature observable for a single field. \href{\src/mode-exchange/soft-limit.json}{Soft-limit measurements}.
+
+\newpage
+{\Large\bfseries A curvature test for the observer moving with the scalar}\par
+The magnetic part of the Weyl tensor, $B_{ij}$, vanishes in the homogeneous universe and for first-order scalar perturbations. For an observer normal to uniform-field slices it therefore provides a second-order curvature test. We isolate its vector part $V_i(k)=(\delta_{ij}-\hat k_i\hat k_j)B_{jl}(k)\hat k_l$. This measures transverse tidal curvature rather than an effective energy assigned to a metric shift.
+
+\textbf{An independently checked prediction.} For one irrotational perfect fluid, the magnetic-divergence constraint reduces, up to the dual orientation, to the commutator of the shear and electric Weyl tensors. For two scalar modes it predicts
+\[
+ |V(p+q)|^2 =
+ \frac{(p\cdot q)^2 |p\times q|^2}{a^4|p+q|^2}
+ |\beta_p\zeta_q-\beta_q\zeta_p|^2 .
+\]
+The $\mathcal H\beta_p\beta_q$ terms cancel. With the two finite waves specified in the linked test, the prediction recorded before readback was 0.0377278741643 in units of the fourth power of their amplitude parameter. Independently solving the transverse momentum constraint and evaluating the spacetime curvature gave 0.0377278741837. Omitting the induced shift gave 0.1598927004. The interference of the shift with the scalar geometry matters.
+
+\textbf{A finite Gaussian band.} Take the final dimensionless scalar spectrum $A_s$ from page 1 and fix a real growing solution $\zeta_k\propto(\sin x+\cos x/x)/\tau^2$ with $x=-c_s k\tau$. Both fields entering the quadratic source are copies of this one Gaussian scalar. At $g=10^4$, $c_s=0.002$ the integrated $\langle |V|^2\rangle/H^4$ is \textbf{0.18332}, or rms transverse curvature $0.428\,H^2$. This is a different observable and scalar-state prescription from the energy calculations. Its soft scalar leg produces the leading dependence $(27/80)A_s^2 c_s^{-6}\ln g$. A second quadrature reproduced the band integral at two cutoffs to within $4\times10^{-10}$ relative.
+
+\begin{center}\includegraphics[width=.92\linewidth]{../magnetic-divergence/magnetic-band.png}\end{center}
+This calculation fixes one physical observer, one time slice and one real scalar solution. It establishes neither the full quantum-state result nor the viability of a two-field bounce. The analogous constraint for a specified two-field observer must account for field momentum and anisotropic stress.\par
+\href{https://arxiv.org/abs/gr-qc/9812046}{Covariant constraint (Eq. 46)}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/50c27f57/research/stewards_validation/curvaton/vector-source/magnetic-divergence}{Band derivation and reproducible integrals}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/5f6758af/research/stewards_validation/curvaton/vector-source/magnetic-weyl}{Constrained metric}
 \end{document}
