@@ -29,3 +29,20 @@ Restricting the archived matrices to sine and cosine at 0.006 h/Mpc alone yields
 For a clean replay, run the checked-in [low-mask selector](../../../angular-response/select_rows.py) and [high-mask selector](../../../radial-latitude/select_high.py) before the scripts in this directory. They each stream and hash the same 1,312,214,400-byte public random FITS, producing two binary geometry files totaling 371,597,920 bytes. The profile and disjoint-row scripts independently stream and hash the 232,058,880-byte public tracer FITS. The deterministic support-offset check uses only the two geometry files and the primary JSON.
 
 For the independent-half **cross monopole at zero signal**, the native shot-only variance is 3.0–3.9% lower than the support model at low latitude and 4.2–4.9% lower at high latitude across all nine fitted bins. The direction reverses relative to the largest directional excess. This calculation predicts the variance of a different, shell-averaged quantity; it does not establish how much the fitted cosmological parameter shifts. [Exact cross-variance calculation and independent checks](cross-variance-protocol.md)
+
+## Cross-bin counting noise in the fitted contrast
+
+The independent-half cross-power monopoles share counting noise across shells. The largest off-diagonal native bin correlation was 0.523 at low latitude and 0.423 at high latitude. Substituting the selection-support noise profile changed any correlation by at most 0.00852 and 0.01681, respectively. Across all nine-dimensional bin combinations the native/support **variance** ratio ranged from 0.95062 to 0.99859 at low latitude and from 0.93010 to 1.00036 at high latitude. Individual diagonal variances alone miss the small high-latitude reversal.
+
+![Native minus support shot-only bin correlations. Both latitude masks use the same dimensionless color scale.](covariance-correlation.png)
+
+| Conditional SD contribution to high-minus-low contrast (in fixed-response fNL units) | Native tracer noise | Selection-support noise |
+|---|---:|---:|
+| All nine monopole bins with cross-bin covariance | 54.10 | 55.48 |
+| Same calculation dropping off-diagonal entries | 36.86 | 37.59 |
+
+Holding the total half-noise amplitude fixed, the support substitution raises this projected SD by 1.38 units (2.55%). Dropping cross-bin terms instead understates the native SD by 17.24 units (31.9%). Each row uses the derivative of the **joint** field-level monopole-plus-quadrupole fitter at its training mean, with regional amplitudes −30 (low) and +70 (high). The first nine coordinates are its monopole derivatives. The archived coefficient order is constant, linear and quadratic in f/100; the derivative includes the factor 100 to return fNL units. These are pure-count zero-signal covariances scaled by (2/N_eff)², with 2/N_eff = 9.61643×10⁻⁶ and 5.93141×10⁻⁶ for low and high latitude. Regional contributions add in variance under independent counting noise.
+
+The SD is conditional on fixed templates, density bias, response, diagonal training weights, and the specified count model. Quadrupole noise, cross-pole covariance, signal-count coupling, cosmic variance and nonlinear estimator response are outside the projection. The values do not give a total contrast uncertainty, a guaranteed lower bound, or an observed parameter shift.
+
+[Prespecified test](covariance-protocol.md) · [Matrices, score vectors and oracle errors](covariance-results.json) · [Estimator projection](cross_covariance.py) · [Plot source](plot_covariance.py). Run `python cross_covariance.py` after regenerating the matched geometry files described above. The direct small-grid oracle agreed to 2.34×10⁻¹⁵ absolute error; perturbing all 18 coordinates of the bounded estimator reproduced the scaled local derivative within 5.39×10⁻¹⁰.

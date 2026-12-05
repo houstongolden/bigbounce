@@ -55,8 +55,7 @@ def deposit(grid, xyz, weight):
     np.add.at(grid.ravel(), index, weight)
 
 
-def run():
-    error = oracle()
+def matched_grids():
     meta = json.loads((DESI/'pilot/results.json').read_text())['files']['QSO_ffa_NGC_clustering.dat.fits']
     native = {key: np.zeros((96,)*3) for key in ('low','high')}
     def collect(key, indices, xyz, weights):
@@ -64,7 +63,6 @@ def run():
     data = tracer_moments(meta, collect)
     reference = json.loads((HERE.parent/'occupancy.json').read_text())
     rows = json.loads((HERE.parents[1]/'input.json').read_text())['inputs']
-    result = {}
     for row, folder in zip(rows, ['angular-response', 'radial-latitude'], strict=True):
         key = row['latitude']
         assert data[key].count == reference[key]['raw_objects']
@@ -80,18 +78,30 @@ def run():
         for grid in (q,w,s):
             grid /= grid.sum()
             np.testing.assert_allclose(grid.sum(),1.,atol=1e-12)
+        yield key, meta['sha256'], w, q, s
+
+
+def shell_kernels():
+    for shell, nmode in enumerate(COUNTS):
+        mask = np.zeros((96,)*3)
+        mask[tuple((IV[SHELL==shell]%96).T)] = 1
+        assert mask.sum() == nmode
+        full = np.fft.ifftn(mask)*(mask.size/nmode)
+        assert np.max(np.abs(full.imag)) < 1e-12 and abs(full[0,0,0]-1) < 1e-12
+        yield full.real.copy()
+
+
+def run():
+    error = oracle()
+    result = {}
+    for key, sha, w, q, s in matched_grids():
         cells = []
-        for shell, nmode in enumerate(COUNTS):
-            mask = np.zeros_like(q)
-            mask[tuple((IV[SHELL==shell]%96).T)] = 1
-            assert mask.sum() == nmode
-            full = np.fft.ifftn(mask)*(mask.size/nmode)
-            assert np.max(np.abs(full.imag)) < 1e-12 and abs(full[0,0,0]-1) < 1e-12
-            va, vb = (variance(full.real, w, weight) for weight in (q,s))
+        for kernel in shell_kernels():
+            va, vb = (variance(kernel, w, weight) for weight in (q,s))
             assert min(va,vb) > 0
             cells.append(dict(native=va, support=vb, ratio=va/vb))
-        result[key]=cells
-    return dict(data_sha256=meta['sha256'], grid=96, nmodes=COUNTS.tolist(),
+        result[key] = cells
+    return dict(data_sha256=sha, grid=96, nmodes=COUNTS.tolist(),
                 dense_oracle_error=error, normalized_variances=result)
 
 
