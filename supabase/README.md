@@ -97,3 +97,27 @@ The legacy source tag stays available. The new `bigbounce:figure-index-read-mode
 Both seeders accept `--paper SLUG`. Selecting the Supabase writer uses the same reviewed `sync_figure_batch` RPC for in-paper figures and candidates. Candidates also require the matching release witness. The default writer remains Convex. Deploy the additive figure batch generations migration after the existing figure identity migration, before accepting new SQL writes. It preserves existing checksums until the first mutation in each paper and advances the checksum even when deleting a row restores earlier content. Treat returned checksums as opaque. Removing a figure from an approved batch retracts it. Physical deletion invalidates outstanding approvals, and recreating a deleted SQL-native figure requires a fresh plan and receives a new identity.
 
 Run `POSTGREST=/path/to/postgrest python3 supabase/tests/figure_seeder_entrypoints.py` with PostgreSQL server tools on PATH, Node supporting TypeScript imports, and a writable local temporary directory. This uses real PostgREST, both CLI entry points and a disposable PostgreSQL cluster. It exercises edits, retractions, retries, deletion, stale approval refusal, identity allocation and the existing concurrent retry tests. Production promotion and rollback still require the coordinated writer drain and final reconciliation above.
+
+### Public Activity page
+
+Migration `20261205201500_public_activity_snapshot.sql` adds the anonymous
+`POST /rest/v1/rpc/public_activity_snapshot` read. The optional integer
+`p_limit` defaults to 200 and is clamped to 0–300. The response contains
+ordered milestone events and aggregate counts from the same database snapshot.
+Paper events are limited to canonical paper slugs present in the papers table.
+Milestone labels exclude prompts, claims and text notes, provider identities,
+backup locations, and compute costs. Compute counts reflect recorded pod status.
+
+With the normal Supabase configuration, the static site build reads that
+projection for `/activity`. Each deployment reflects the records available at
+its build time, ordered by their original event timestamps. An unavailable RPC produces an offline state. A valid empty
+snapshot reports an empty timeline. The existing explicit `DATA_SOURCE=convex`
+and `DATA_SOURCE=snapshot` options remain available.
+
+Rehearse the migration with local PostgreSQL tools on PATH and
+`POSTGREST=/path/to/postgrest python3 scripts/test-public-activity.py` from
+`site/`. Add `VERIFY_ACTIVITY_PAGE=1` to verify the actual Next.js route
+against the disposable gateway. Add `VERIFY_ACTIVITY_EXPORT=1` with
+`VERIFY_ACTIVITY_PAGE=1` to exercise the production static export. The hosted
+deployment order is migration,
+anonymous API readback, then site release verification at `/activity`.

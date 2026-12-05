@@ -1,10 +1,6 @@
-/**
- * Server-side fetcher for the unified Convex activity feed.
- *
- * Used by /activity to render a time-sorted list of every paper-orchestration
- * event (version bumps, R-rounds, finding closures, caveat closures, pod
- * lifecycle). Read-only.
- */
+import { readSqlActivity } from "./sqlActivity";
+
+/** Public paper and compute activity from the configured research backend. */
 export type ActivityEvent = {
   id: string;
   kind: string;
@@ -32,11 +28,24 @@ const CONVEX_URL =
 export async function getRecentActivity(limit = 200): Promise<{
   events: ActivityEvent[];
   summary: ActivitySummary | null;
-  source: "convex" | "static-fallback";
+  source: "supabase" | "convex" | "static-fallback";
   /** Epoch ms when the feed was fetched — used to clamp future-skewed event rows. */
   fetchedAt: number;
 }> {
   const fetchedAt = Date.now();
+  if (!["convex", "snapshot"].includes(process.env.DATA_SOURCE ?? "")) {
+    const origin = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const rest = process.env.SUPABASE_REST_URL || (origin && origin.replace(/\/$/, "") + "/rest/v1");
+    const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    if (rest && anon) {
+      try {
+        const { events, summary } = await readSqlActivity(rest, anon, limit);
+        return { events, summary, source: "supabase", fetchedAt };
+      } catch (error) {
+        console.warn("[liveActivity] Public SQL activity read failed:", error);
+      }
+    }
+  }
   if (!CONVEX_URL) {
     return { events: [], summary: null, source: "static-fallback", fetchedAt };
   }

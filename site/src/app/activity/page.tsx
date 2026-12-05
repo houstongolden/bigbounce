@@ -6,7 +6,7 @@ import { Band, PageHeader, StatRow, TimelineList, type TimelineEntry } from "@/c
 export const metadata: Metadata = {
   title: "Activity",
   description:
-    "Time-stamped activity feed for the BigBounce research program — version bumps, review rounds, finding closures, and compute events from the live research database.",
+    "Time-stamped activity feed for the BigBounce research program — version bumps, review rounds, finding closures, and compute events recorded by the research program.",
 };
 
 const ptFormat = new Intl.DateTimeFormat("en-CA", {
@@ -65,15 +65,15 @@ function toEntry(e: ActivityEvent, now: number): TimelineEntry {
 
 export default async function ActivityPage() {
   const { events, summary, source, fetchedAt } = await getRecentActivity(300);
-  const live = source === "convex";
+  const live = source === "supabase" || source === "convex";
 
   return (
     <>
       <Band>
         <PageHeader
-          eyebrow={live ? "Live research activity" : "Activity feed offline"}
+          eyebrow={live ? "Research activity" : "Activity feed offline"}
           title="Activity"
-          lead="Every research event from the live database — version bumps, review rounds, finding closures, caveat resolutions, compute runs — time-sorted, newest first. The curated review-loop story (verdict trajectories, gap-closure, skills growth) lives at /reviews; this is the raw machine-event stream."
+          lead="Public research milestones, newest first. Follow paper versions, review rounds, closures and compute runs."
           actions={[{ label: "Review activity →", href: "/reviews" }]}
         />
         {summary && (
@@ -84,7 +84,7 @@ export default async function ActivityPage() {
               { value: summary.findings.open, label: "findings open" },
               { value: summary.findings.closed, label: "findings closed" },
               { value: summary.caveats.open, label: "caveats open" },
-              { value: summary.pods.running, label: "compute running" },
+              { value: summary.pods.running, label: "compute marked running" },
             ]}
           />
         )}
@@ -92,10 +92,10 @@ export default async function ActivityPage() {
       <Band tone="alt">
         <TimelineList entries={events.map((e) => toEntry(e, fetchedAt))} />
         {events.length === 0 && (
-          <p className="row-purpose">No activity in the feed yet.</p>
+          <p className="row-purpose">{live ? "No activity in the feed yet." : "The activity history is unavailable."}</p>
         )}
         <p className="timeline-list-empty" style={{ marginTop: 16 }}>
-          Showing up to 300 events. Older history in{" "}
+          Showing up to 300 events as of the latest site build. Older history in{" "}
           <Link href="https://github.com/Hubify-Projects/bigbounce">git log</Link> and SSOT/queue.md.
         </p>
       </Band>
