@@ -1,0 +1,3326 @@
+{
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "readout_sd_biases_common_contrast": {
+    "modest_nuisance": [
+      0.15,
+      0.15,
+      15.0,
+      null
+    ],
+    "tight_nuisance": [
+      0.05,
+      0.05,
+      5.0,
+      null
+    ],
+    "tight_nuisance_plus_contrast": [
+      0.05,
+      0.05,
+      5.0,
+      20.0
+    ]
+  },
+  "target_power": 0.8,
+  "required_pair_distance": 2.4864748605243867,
+  "endpoints": [
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.07089268487211409,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39306323598802134,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 2.188540952376076e-18
+          },
+          "bandpower_distance_sq": 0.03587052611740136,
+          "auxiliary_distance_sq": 0.0021386086647947806,
+          "distance": 0.19495931571021718,
+          "power_upper": 0.07354399698233238
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3989535022054136,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 4.539421862174223e-48
+          },
+          "bandpower_distance_sq": 0.04015319235934149,
+          "auxiliary_distance_sq": 0.00043806305362970624,
+          "distance": 0.20147271629918329,
+          "power_upper": 0.0744565992674498
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39895350220541353,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 9.951721099718828e-84
+          },
+          "bandpower_distance_sq": 0.04015319235934149,
+          "auxiliary_distance_sq": 4.00043806305363,
+          "distance": 2.010122199124464,
+          "power_upper": 0.6425445320965095
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.20260729687441925,
+        "power_upper": 0.07461644741354212
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.14070490456191,
+        "min_independent_equal_bandpower_replicates": 151
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.08291072920184278,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3893336771751479,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -0.06098122503900578,
+            "contrast": 2.3384679791272666e-29
+          },
+          "bandpower_distance_sq": 0.07813119369399678,
+          "auxiliary_distance_sq": 0.0050729917148749975,
+          "distance": 0.28845135709313585,
+          "power_upper": 0.08748560573176067
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3982593632927586,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -0.006017310682112194,
+            "contrast": 5.1629865436216455e-22
+          },
+          "bandpower_distance_sq": 0.08860851743510356,
+          "auxiliary_distance_sq": 0.0012133747797523449,
+          "distance": 0.29970300668304267,
+          "power_upper": 0.08928829946072575
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.3982593632684726,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -0.00601730840278539,
+            "contrast": 9.784164882876824e-35
+          },
+          "bandpower_distance_sq": 0.08860851740238239,
+          "auxiliary_distance_sq": 4.0012133748124725,
+          "distance": 2.0223308068204013,
+          "power_upper": 0.647090489967853
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.3018447194120605,
+        "power_upper": 0.0896345447815875
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.20689268715957,
+        "min_independent_equal_bandpower_replicates": 68
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.10551301259374807,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.377016791318718,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 39.9274102579823,
+            "contrast": 7.985726587994749e-35
+          },
+          "bandpower_distance_sq": 0.18257994018242732,
+          "auxiliary_distance_sq": 0.023500213704532282,
+          "distance": 0.45396052018535665,
+          "power_upper": 0.11684777549394376
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39558474569783064,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 39.99387238847179,
+            "contrast": 8.729411595547751e-29
+          },
+          "bandpower_distance_sq": 0.23447811492662488,
+          "auxiliary_distance_sq": 0.007799290126051712,
+          "distance": 0.49221682727500954,
+          "power_upper": 0.12452974604070377
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39558474664418475,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 39.99387234652494,
+            "contrast": 4.2535629277639166e-52
+          },
+          "bandpower_distance_sq": 0.23447811824877757,
+          "auxiliary_distance_sq": 4.007799286803901,
+          "distance": 2.059678956792218,
+          "power_upper": 0.6608651123093923
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.5008374188068271,
+        "power_upper": 0.12630845763571208
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.42365080454549,
+        "min_independent_equal_bandpower_replicates": 25
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.21865186457032132,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3902711376529776,
+            "high_bias_shift": 0.005423949499037551,
+            "common_fnl": -40.0,
+            "contrast": 6.920611914713624e-26
+          },
+          "bandpower_distance_sq": 0.7726041369663377,
+          "auxiliary_distance_sq": 0.005514221810463122,
+          "distance": 0.8821101738313649,
+          "power_upper": 0.22280820523660116
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3986263586056538,
+            "high_bias_shift": 0.0007066640267900169,
+            "common_fnl": -40.0,
+            "contrast": 2.276040852437248e-16
+          },
+          "bandpower_distance_sq": 0.7832806487356658,
+          "auxiliary_distance_sq": 0.0009545058908081856,
+          "distance": 0.8855705249309476,
+          "power_upper": 0.22384161182291495
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.398626358593764,
+            "high_bias_shift": 0.0007066640519570993,
+            "common_fnl": -40.0,
+            "contrast": 2.996054644347975e-45
+          },
+          "bandpower_distance_sq": 0.7832806487083727,
+          "auxiliary_distance_sq": 4.0009545059181,
+          "distance": 2.1872894537821175,
+          "power_upper": 0.7062408477453608
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.8861266158393554,
+        "power_upper": 0.2240079376883019
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.2175054653284,
+        "min_independent_equal_bandpower_replicates": 8
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.08543269561032607,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.38752359355139326,
+            "high_bias_shift": -0.021192822452819955,
+            "common_fnl": -1.7151612677028039,
+            "contrast": 5.428707692948433e-24
+          },
+          "bandpower_distance_sq": 0.18021805248038603,
+          "auxiliary_distance_sq": 0.039954411502683314,
+          "distance": 0.46922538718942874,
+          "power_upper": 0.11987173284444635
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3973660195190113,
+            "high_bias_shift": -0.0045622949487745205,
+            "common_fnl": -0.2716504945113739,
+            "contrast": 8.625547260830453e-20
+          },
+          "bandpower_distance_sq": 0.26848030619019686,
+          "auxiliary_distance_sq": 0.014052714996268206,
+          "distance": 0.531538353448239,
+          "power_upper": 0.13278652450260497
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39736601961749607,
+            "high_bias_shift": -0.004562294633632784,
+            "common_fnl": -0.27165043065272,
+            "contrast": 1.8932500259400254e-30
+          },
+          "bandpower_distance_sq": 0.2684803089357165,
+          "auxiliary_distance_sq": 4.0140527122507486,
+          "distance": 2.0694281870087847,
+          "power_upper": 0.6644265792143178
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.5461127282027476,
+        "power_upper": 0.13594054886314216
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.48966829483245,
+        "min_independent_equal_bandpower_replicates": 21
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.11994353095094501,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.37709624790152746,
+            "high_bias_shift": -0.044764396201919465,
+            "common_fnl": 33.092629565684554,
+            "contrast": 9.046563035262112e-33
+          },
+          "bandpower_distance_sq": 0.5982095723378518,
+          "auxiliary_distance_sq": 0.3244270959642766,
+          "distance": 0.9605397796562766,
+          "power_upper": 0.24688850239659077
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3931978134009207,
+            "high_bias_shift": -0.0173977666965131,
+            "common_fnl": 38.278161145627635,
+            "contrast": 7.628592271720998e-25
+          },
+          "bandpower_distance_sq": 1.3974120766165683,
+          "auxiliary_distance_sq": 0.2581699730390514,
+          "distance": 1.2866942331632716,
+          "power_upper": 0.36011201664078146
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.3931978129265174,
+            "high_bias_shift": -0.01739776695641095,
+            "common_fnl": 38.2781613721973,
+            "contrast": 1.4883723272815556e-34
+          },
+          "bandpower_distance_sq": 1.3974121016269854,
+          "auxiliary_distance_sq": 4.258169948028636,
+          "distance": 2.3781467678963004,
+          "power_upper": 0.768310171211565
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.4164022039241417,
+        "power_upper": 0.40964765819919896
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 19.573158910492467,
+        "min_independent_equal_bandpower_replicates": 4
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.7403632006061787,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39134766561644097,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 2.3421286715840092e-27
+          },
+          "bandpower_distance_sq": 6.281108138719416,
+          "auxiliary_distance_sq": 0.003327239568218591,
+          "distance": 2.5068776153389765,
+          "power_upper": 0.8056628412774092
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39863737127111254,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 8.662918924996263e-23
+          },
+          "bandpower_distance_sq": 6.287886609523866,
+          "auxiliary_distance_sq": 0.0007427028211158068,
+          "distance": 2.5077139614288115,
+          "power_upper": 0.805892869205698
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39863737145297423,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 4.674313237784236e-18
+          },
+          "bandpower_distance_sq": 6.287886609722115,
+          "auxiliary_distance_sq": 4.000742702622869,
+          "distance": 3.207589330376472,
+          "power_upper": 0.9409426135479328
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.507870145382537,
+        "power_upper": 0.8059358075230523
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.08515376718079998,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.38518263376477313,
+            "high_bias_shift": 0.36793892164644104,
+            "common_fnl": -3.8398063481110016,
+            "contrast": 2.2088579275417927e-25
+          },
+          "bandpower_distance_sq": 0.29832249756002194,
+          "auxiliary_distance_sq": 0.12097237184183311,
+          "distance": 0.6475298212452111,
+          "power_upper": 0.1593036811017201
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3963662509109562,
+            "high_bias_shift": 0.3916289452589005,
+            "common_fnl": -0.7676104981586965,
+            "contrast": 2.489442094735597e-22
+          },
+          "bandpower_distance_sq": 0.5785493901659544,
+          "auxiliary_distance_sq": 0.056880511043582264,
+          "distance": 0.7971385708956359,
+          "power_upper": 0.19829833967476906
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.3963662508776321,
+            "high_bias_shift": 0.39162894514873525,
+            "common_fnl": -0.7676105216433969,
+            "contrast": 2.4441252700197364e-31
+          },
+          "bandpower_distance_sq": 0.5785493878891543,
+          "auxiliary_distance_sq": 4.056880513320384,
+          "distance": 2.1530048539679463,
+          "power_upper": 0.6943263539067324
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.8380495299427462,
+        "power_upper": 0.2098896791756243
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.08679424596535,
+        "min_independent_equal_bandpower_replicates": 9
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.11758511500764729,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3779637286179582,
+            "high_bias_shift": 0.3633025074704383,
+            "common_fnl": 25.189129082034274,
+            "contrast": 8.997034580047129e-30
+          },
+          "bandpower_distance_sq": 0.5992171285720107,
+          "auxiliary_distance_sq": 1.0563774644108685,
+          "distance": 1.2866991073995813,
+          "power_upper": 0.36011384037597427
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.3918605932415881,
+            "high_bias_shift": 0.3697958379103998,
+            "common_fnl": 33.74066003720102,
+            "contrast": 4.9996772480655225e-30
+          },
+          "bandpower_distance_sq": 3.307609026225063,
+          "auxiliary_distance_sq": 1.9585900107611836,
+          "distance": 2.294820044575663,
+          "power_upper": 0.7421430428965998
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39186059319906724,
+            "high_bias_shift": 0.3697958377170309,
+            "common_fnl": 33.74066003484531,
+            "contrast": 6.8258731902407706e-40
+          },
+          "bandpower_distance_sq": 3.3076090200961334,
+          "auxiliary_distance_sq": 5.9585900168901125,
+          "distance": 3.044043205505836,
+          "power_upper": 0.9191219295674202
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 3.0382621712060556,
+        "power_upper": 0.9182518582824739
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.07948590403125844,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.005959584777039449,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -36.79458922320463,
+            "contrast": 3.5768973080776606e-34
+          },
+          "bandpower_distance_sq": 0.2383987595653017,
+          "auxiliary_distance_sq": 0.047243665578413786,
+          "distance": 0.5344552601890223,
+          "power_upper": 0.1334137008486348
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.0005252377151461479,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -39.53879050267457,
+            "contrast": 1.9984122820219047e-18
+          },
+          "bandpower_distance_sq": 0.3305426620110368,
+          "auxiliary_distance_sq": 0.008618917879891686,
+          "distance": 0.5823758064093395,
+          "power_upper": 0.14400941084670793
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.0005252381896254613,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -39.53879058700072,
+            "contrast": 2.152634340815522e-25
+          },
+          "bandpower_distance_sq": 0.33054266492302586,
+          "auxiliary_distance_sq": 4.008618914967902,
+          "distance": 2.083065428614984,
+          "power_upper": 0.6693836228675878
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.5900261241603696,
+        "power_upper": 0.14575211185850667
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.560021957925457,
+        "min_independent_equal_bandpower_replicates": 18
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.09994907839484729,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.02663008855188394,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 3.2236014428761006,
+            "contrast": 6.268973288325816e-35
+          },
+          "bandpower_distance_sq": 0.44767274221336667,
+          "auxiliary_distance_sq": 0.07770321077922078,
+          "distance": 0.7248282230932978,
+          "power_upper": 0.17877974201179841
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.005149419937333423,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 0.3744128391869045,
+            "contrast": 4.6462738664906645e-30
+          },
+          "bandpower_distance_sq": 0.6015220493250951,
+          "auxiliary_distance_sq": 0.01621400924232273,
+          "distance": 0.7859618683927471,
+          "power_upper": 0.19520011836001472
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.005149419179030323,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 0.3744126492616125,
+            "contrast": 4.28068052182803e-29
+          },
+          "bandpower_distance_sq": 0.6015220581377897,
+          "auxiliary_distance_sq": 4.01621400042963,
+          "distance": 2.1488918210481,
+          "power_upper": 0.6928827312222338
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.796846425508086,
+        "power_upper": 0.19821698007765004
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.982737442108686,
+        "min_independent_equal_bandpower_replicates": 10
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.3209098276301058,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.09891589357160183,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": 3.048979969048931e-28
+          },
+          "bandpower_distance_sq": 1.6239318242441914,
+          "auxiliary_distance_sq": 0.43486017782526487,
+          "distance": 1.434849121709128,
+          "power_upper": 0.41683207838415803
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.024729254219202582,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": 8.899859486493195e-20
+          },
+          "bandpower_distance_sq": 2.695084404217573,
+          "auxiliary_distance_sq": 0.24461440569517948,
+          "distance": 1.7145549888856737,
+          "power_upper": 0.5277843211231926
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.024729254358500638,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": 5.874420517180194e-28
+          },
+          "bandpower_distance_sq": 2.695084401461789,
+          "auxiliary_distance_sq": 4.24461440845097,
+          "distance": 2.634330808746836,
+          "power_upper": 0.83878513569811
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.7958642379936898,
+        "power_upper": 0.5600163272545009
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 23.25963188948257,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.28168638910122934,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.0006320911813556377,
+            "high_bias_shift": 0.00281332783649978,
+            "common_fnl": -40.0,
+            "contrast": 3.266197290964038e-28
+          },
+          "bandpower_distance_sq": 1.3205997359938104,
+          "auxiliary_distance_sq": 0.0003695267900965378,
+          "distance": 1.1493342693855024,
+          "power_upper": 0.3101167806314626
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.00018125334484921034,
+            "high_bias_shift": 0.0004807023571992372,
+            "common_fnl": -40.0,
+            "contrast": 4.128380610642001e-35
+          },
+          "bandpower_distance_sq": 1.321385380290184,
+          "auxiliary_distance_sq": 0.0001055710124943719,
+          "distance": 1.1495611994594626,
+          "power_upper": 0.310196857729159
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.00018125333453484238,
+            "high_bias_shift": 0.0004807024003980839,
+            "common_fnl": -40.0,
+            "contrast": 2.2086017378400772e-30
+          },
+          "bandpower_distance_sq": 1.3213853802750681,
+          "auxiliary_distance_sq": 4.0001055710276106,
+          "distance": 2.3068357009771367,
+          "power_upper": 0.7460086449233427
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.1496111905735191,
+        "power_upper": 0.3102144993657389
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 18.14259285028925,
+        "min_independent_equal_bandpower_replicates": 5
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.191718905344002,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.029579905579644215,
+            "high_bias_shift": -0.027814841701900666,
+            "common_fnl": 0.6809080494330717,
+            "contrast": 2.1388689604588633e-35
+          },
+          "bandpower_distance_sq": 0.7092914070394793,
+          "auxiliary_distance_sq": 0.07533332489692152,
+          "distance": 0.8857904559975801,
+          "power_upper": 0.22390738444698055
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.006185310653005755,
+            "high_bias_shift": -0.005898524624457672,
+            "common_fnl": 0.040291240948820424,
+            "contrast": 7.235637573041511e-23
+          },
+          "bandpower_distance_sq": 0.879878431236953,
+          "auxiliary_distance_sq": 0.029285199611695834,
+          "distance": 0.9535007240944544,
+          "power_upper": 0.24467189680906576
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.006185310710638942,
+            "high_bias_shift": -0.005898524665509702,
+            "common_fnl": 0.04029125284186045,
+            "contrast": 4.554926641585632e-30
+          },
+          "bandpower_distance_sq": 0.8798784307197175,
+          "auxiliary_distance_sq": 4.029285200128932,
+          "distance": 2.2156632485214556,
+          "power_upper": 0.7159356499392028
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.9706438851175431,
+        "power_upper": 0.2500889884995277
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.473401417281295,
+        "min_independent_equal_bandpower_replicates": 7
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.4837209044986938,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.10110568790474901,
+            "high_bias_shift": -0.07520758881813129,
+            "common_fnl": 40.0,
+            "contrast": 2.063939501921308e-32
+          },
+          "bandpower_distance_sq": 2.8509433245135725,
+          "auxiliary_distance_sq": 0.7057129574457608,
+          "distance": 1.8859099347422013,
+          "power_upper": 0.5952442621767566
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.0287728271283161,
+            "high_bias_shift": -0.025160121308622597,
+            "common_fnl": 40.0,
+            "contrast": 1.8606346513162248e-29
+          },
+          "bandpower_distance_sq": 4.687232676095571,
+          "auxiliary_distance_sq": 0.584362914088227,
+          "distance": 2.2959955553493128,
+          "power_upper": 0.7425225635813715
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.02877282714269474,
+            "high_bias_shift": -0.025160121337099783,
+            "common_fnl": 40.0,
+            "contrast": 4.57930797399222e-30
+          },
+          "bandpower_distance_sq": 4.687232675191406,
+          "auxiliary_distance_sq": 4.58436291499239,
+          "distance": 3.044929488540547,
+          "power_upper": 0.9192546987265355
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.4529285850166698,
+        "power_upper": 0.7904762837729953
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 98.26539097450501,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.7248088257365111,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.012497629299194134,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 4.585752571689231e-22
+          },
+          "bandpower_distance_sq": 7.2646268292355485,
+          "auxiliary_distance_sq": 0.006941810582225585,
+          "distance": 2.696584625005819,
+          "power_upper": 0.8535385075585232
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.002270360446104104,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 5.018607917643816e-25
+          },
+          "bandpower_distance_sq": 7.279585528094946,
+          "auxiliary_distance_sq": 0.0020618146220936105,
+          "distance": 2.698452768294646,
+          "power_upper": 0.8539667587549512
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.0022703611931966096,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 1.7042651009971276e-19
+          },
+          "bandpower_distance_sq": 7.279585526738012,
+          "auxiliary_distance_sq": 4.0020618159790295,
+          "distance": 3.3588163603741483,
+          "power_upper": 0.9567322148367039
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.6988680210356146,
+        "power_upper": 0.8540618364561819
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.20357270445434383,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.03372742022366128,
+            "high_bias_shift": 0.3612462050889364,
+            "common_fnl": -2.6025349455437428,
+            "contrast": 5.16604304449839e-31
+          },
+          "bandpower_distance_sq": 0.9161009218874365,
+          "auxiliary_distance_sq": 0.14740952485466016,
+          "distance": 1.0312664285925808,
+          "power_upper": 0.26974407255280264
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.007385275640311483,
+            "high_bias_shift": 0.3901040582496249,
+            "common_fnl": -0.5645167969212737,
+            "contrast": 2.6459970748011356e-20
+          },
+          "bandpower_distance_sq": 1.2647912809069393,
+          "auxiliary_distance_sq": 0.07373595232432835,
+          "distance": 1.1569473770363403,
+          "power_upper": 0.31280812369100724
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.007385275978928814,
+            "high_bias_shift": 0.39010405801806625,
+            "common_fnl": -0.5645167909638238,
+            "contrast": 2.175702101591275e-21
+          },
+          "bandpower_distance_sq": 1.2647912773421692,
+          "auxiliary_distance_sq": 4.073735955889101,
+          "distance": 2.3105253154274834,
+          "power_upper": 0.7471895132678088
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.1938232257253698,
+        "power_upper": 0.3259838190419069
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 18.33908838215567,
+        "min_independent_equal_bandpower_replicates": 5
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.7412833522184019,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.11457887070949135,
+            "high_bias_shift": 0.304316687339304,
+            "common_fnl": 31.869187506846426,
+            "contrast": 8.965175531495044e-45
+          },
+          "bandpower_distance_sq": 5.706574920251529,
+          "auxiliary_distance_sq": 1.2842055606519593,
+          "distance": 2.6440084116552067,
+          "power_upper": 0.8411401422803417
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.03192476301740863,
+            "high_bias_shift": 0.3575463859948332,
+            "common_fnl": 35.21157349538608,
+            "contrast": 1.5322674969959303e-38
+          },
+          "bandpower_distance_sq": 8.997544535042934,
+          "auxiliary_distance_sq": 2.045761069930525,
+          "distance": 3.3231469430305753,
+          "power_upper": 0.9533550738814102
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.031924768988209694,
+            "high_bias_shift": 0.3575463792764057,
+            "common_fnl": 35.21157403805099,
+            "contrast": 2.351812896222583e-40
+          },
+          "bandpower_distance_sq": 8.997544362253414,
+          "auxiliary_distance_sq": 6.045761242720033,
+          "distance": 3.878570046418325,
+          "power_upper": 0.9872491310306628
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 3.8694061389025913,
+        "power_upper": 0.9869443532043494
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.08118755926389626,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -29.932133056009125,
+            "contrast": 1.776847286031768e-33
+          },
+          "bandpower_distance_sq": 0.43797243947816794,
+          "auxiliary_distance_sq": 0.45049753245290763,
+          "distance": 0.9425868511341942,
+          "power_upper": 0.24125640442264296
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39608876244114993,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -37.15767083919815,
+            "contrast": 1.944504057328865e-32
+          },
+          "bandpower_distance_sq": 1.5338956529031313,
+          "auxiliary_distance_sq": 0.3292725140304867,
+          "distance": 1.3649791818682138,
+          "power_upper": 0.3897869169467648
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.3960887618702348,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": -37.1576706955888,
+            "contrast": 1.9703834921433674e-41
+          },
+          "bandpower_distance_sq": 1.5338956184619374,
+          "auxiliary_distance_sq": 4.329272548471679,
+          "distance": 2.421397977808195,
+          "power_upper": 0.7812861776518899
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.520962956189547,
+        "power_upper": 0.4507009198460287
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 20.335168662602822,
+        "min_independent_equal_bandpower_replicates": 3
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.10074282848322236,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 13.256915399104555,
+            "contrast": 7.115712350617059e-32
+          },
+          "bandpower_distance_sq": 0.662091079098819,
+          "auxiliary_distance_sq": 0.781092470662291,
+          "distance": 1.2013257467319636,
+          "power_upper": 0.32869197887016965
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 1.7141410592675501,
+            "contrast": 1.0709559851764856e-25
+          },
+          "bandpower_distance_sq": 2.2745031750956453,
+          "auxiliary_distance_sq": 0.11753118284267516,
+          "distance": 1.546620301799482,
+          "power_upper": 0.46087351039047414
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.39999999999999997,
+            "common_fnl": 1.7141407508252149,
+            "contrast": 3.3950325141663026e-36
+          },
+          "bandpower_distance_sq": 2.274503217392736,
+          "auxiliary_distance_sq": 4.117531140545585,
+          "distance": 2.528247289712444,
+          "power_upper": 0.8114881932111072
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.582140837038294,
+        "power_upper": 0.47499760628229076
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 20.85317658743637,
+        "min_independent_equal_bandpower_replicates": 3
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.9945734680484545,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.4,
+            "high_bias_shift": -0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 17.574945031409374,
+          "auxiliary_distance_sq": 0.0,
+          "distance": 4.192248207276064,
+          "power_upper": 0.9945734680484545
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.4,
+            "high_bias_shift": -0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 17.574945031409374,
+          "auxiliary_distance_sq": 0.0,
+          "distance": 4.192248207276064,
+          "power_upper": 0.9945734680484545
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.4,
+            "high_bias_shift": -0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 17.574945031409374,
+          "auxiliary_distance_sq": 4.0,
+          "distance": 4.644883747889647,
+          "power_upper": 0.9986502354537707
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 4.192248207276064,
+        "power_upper": 0.9945734680484545
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.2798528275002832,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39922919574370713,
+            "high_bias_shift": -0.01544812087664414,
+            "common_fnl": -30.098456727786033,
+            "contrast": 1.4394780886588415e-36
+          },
+          "bandpower_distance_sq": 2.065957192401127,
+          "auxiliary_distance_sq": 0.4463686442210446,
+          "distance": 1.5850318093408005,
+          "power_upper": 0.4761487743765499
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39464343204348906,
+            "high_bias_shift": -0.0003063672978507459,
+            "common_fnl": -37.3771243573945,
+            "contrast": 2.9511627166779508e-27
+          },
+          "bandpower_distance_sq": 3.1145910016107132,
+          "auxiliary_distance_sq": 0.28669373794049335,
+          "distance": 1.8442572324790287,
+          "power_upper": 0.5790264798423446
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39464343213411246,
+            "high_bias_shift": -0.00030636741983818504,
+            "common_fnl": -37.37712430038386,
+            "contrast": 1.4916441269580439e-28
+          },
+          "bandpower_distance_sq": 3.1145909900066147,
+          "auxiliary_distance_sq": 4.286693749544592,
+          "distance": 2.720530231324623,
+          "power_upper": 0.8589640428927656
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.9465352827793407,
+        "power_upper": 0.6185526231737403
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 25.854613359270054,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.20928188631346467,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.05378717051237518,
+            "common_fnl": 11.260357245345757,
+            "contrast": 1.5176984093808916e-42
+          },
+          "bandpower_distance_sq": 1.446409413328222,
+          "auxiliary_distance_sq": 0.692116632933706,
+          "distance": 1.4623700100391583,
+          "power_upper": 0.4276016051529983
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.00821971617700254,
+            "common_fnl": 1.2368754252979144,
+            "contrast": 4.9146026434806475e-34
+          },
+          "bandpower_distance_sq": 2.7766508829996255,
+          "auxiliary_distance_sq": 0.08821992632042677,
+          "distance": 1.6925929248700209,
+          "power_upper": 0.5190379927089301
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.008219715829543598,
+            "common_fnl": 1.2368752016974847,
+            "contrast": 1.3001738721300867e-29
+          },
+          "bandpower_distance_sq": 2.7766509074097083,
+          "auxiliary_distance_sq": 4.088219901910349,
+          "distance": 2.6200898475663115,
+          "power_upper": 0.835278450408531
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.7179347133113836,
+        "power_upper": 0.5291292038471326
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 22.252263989283588,
+        "min_independent_equal_bandpower_replicates": 3
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.9952017828548483,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.14540912781966106,
+            "common_fnl": 40.0,
+            "contrast": 6.009079785704768e-22
+          },
+          "bandpower_distance_sq": 18.50216694652518,
+          "auxiliary_distance_sq": 0.9397250868122013,
+          "distance": 4.409296092726977,
+          "power_upper": 0.9971489919151637
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.0389449127624534,
+            "common_fnl": 40.0,
+            "contrast": 4.529795129443529e-19
+          },
+          "bandpower_distance_sq": 20.818363915974643,
+          "auxiliary_distance_sq": 0.6066824920300421,
+          "distance": 4.628719737465716,
+          "power_upper": 0.9985768435418239
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.038944910889990664,
+            "common_fnl": 40.0,
+            "contrast": 5.613464110269437e-22
+          },
+          "bandpower_distance_sq": 20.818363974312966,
+          "auxiliary_distance_sq": 4.6066824336917245,
+          "distance": 5.042325496038974,
+          "power_upper": 0.9996599420992227
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 4.709257847973067,
+        "power_upper": 0.9989094800042219
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.7205415486859805,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3416520725286217,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 1.453625508314221e-33
+          },
+          "bandpower_distance_sq": 10.311809181971858,
+          "auxiliary_distance_sq": 0.1513102506757879,
+          "distance": 3.2346745481806427,
+          "power_upper": 0.9440624116761889
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3873337754800393,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 1.1077658624290283e-31
+          },
+          "bandpower_distance_sq": 10.660458160789652,
+          "auxiliary_distance_sq": 0.06417329743602192,
+          "distance": 3.2748483107200057,
+          "power_upper": 0.9484486897156156
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.387333775497708,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -40.0,
+            "contrast": 1.1933774218878354e-30
+          },
+          "bandpower_distance_sq": 10.66045816096869,
+          "auxiliary_distance_sq": 4.064173297256986,
+          "distance": 3.837268749804433,
+          "power_upper": 0.9858252271783583
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 3.286006416696269,
+        "power_upper": 0.9496171485670418
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.41896100687457394,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.32875009645349057,
+            "common_fnl": 4.8319836949415595,
+            "contrast": 3.32756752134757e-45
+          },
+          "bandpower_distance_sq": 2.7417170598083955,
+          "auxiliary_distance_sq": 0.3293935732535559,
+          "distance": 1.7524584540187969,
+          "power_upper": 0.5428454161091406
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.3872510904161483,
+            "common_fnl": 0.3753568801795194,
+            "contrast": 1.6214686217399367e-32
+          },
+          "bandpower_distance_sq": 3.3919477810932013,
+          "auxiliary_distance_sq": 0.07064958973081455,
+          "distance": 1.8608055703979434,
+          "power_upper": 0.585487396392569
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.3872510904182612,
+            "common_fnl": 0.3753568795150208,
+            "contrast": 1.7459672756023857e-35
+          },
+          "bandpower_distance_sq": 3.391947781134706,
+          "auxiliary_distance_sq": 4.070649589689309,
+          "distance": 2.7317754978811886,
+          "power_upper": 0.8614643301476819
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.881321946536259,
+        "power_upper": 0.5934653562149568
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 24.603461537496052,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": -40.0
+      },
+      "current_power_upper": 0.9986801099508298,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.1701078115207335,
+            "common_fnl": 40.0,
+            "contrast": 6.584305212531231e-28
+          },
+          "bandpower_distance_sq": 22.59358601452411,
+          "auxiliary_distance_sq": 2.3489074810571826,
+          "distance": 4.994246038751124,
+          "power_upper": 0.9995950549879495
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.32430243339776393,
+            "common_fnl": 40.0,
+            "contrast": 1.5375523330994e-28
+          },
+          "bandpower_distance_sq": 28.71677421270073,
+          "auxiliary_distance_sq": 2.292048635799987,
+          "distance": 5.568556621648083,
+          "power_upper": 0.9999564008869295
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.3243024343103356,
+            "common_fnl": 40.0,
+            "contrast": 1.146961505547775e-28
+          },
+          "bandpower_distance_sq": 28.7167742679643,
+          "auxiliary_distance_sq": 6.292048580536424,
+          "distance": 5.916825402908279,
+          "power_upper": 0.999990312394804
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 5.845184176847962,
+        "power_upper": 0.9999866737210903
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.07220313005141055,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.3928511689532033,
+            "common_fnl": -40.0,
+            "contrast": -7.224777111566295e-28
+          },
+          "bandpower_distance_sq": 0.039492250872742565,
+          "auxiliary_distance_sq": 0.0022713682371397516,
+          "distance": 0.204361491259685,
+          "power_upper": 0.0748641067015674
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.3989128979092108,
+            "common_fnl": -39.99999999999736,
+            "contrast": -4.017025774789958e-49
+          },
+          "bandpower_distance_sq": 0.04405508414126666,
+          "auxiliary_distance_sq": 0.0004727163823193139,
+          "distance": 0.21101611436946224,
+          "power_upper": 0.07580931862828205
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.39891289791226436,
+            "common_fnl": -40.0,
+            "contrast": -1.0570753800445835e-20
+          },
+          "bandpower_distance_sq": 0.0440550841439223,
+          "auxiliary_distance_sq": 4.0004727163796625,
+          "distance": 2.0111011412963755,
+          "power_upper": 0.6429098049183092
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.21218681437939757,
+        "power_upper": 0.07597653904357032
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.14592892099231,
+        "min_independent_equal_bandpower_replicates": 138
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.08328446429560626,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.3892117057892639,
+            "common_fnl": 0.1587918905091294,
+            "contrast": -7.910943690994871e-30
+          },
+          "bandpower_distance_sq": 0.08029627560323181,
+          "auxiliary_distance_sq": 0.005284834596735511,
+          "distance": 0.292542492981733,
+          "power_upper": 0.08813790205648842
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.39820427103613076,
+            "common_fnl": 0.019038412066853867,
+            "contrast": -7.673122616913533e-15
+          },
+          "bandpower_distance_sq": 0.0912779026046659,
+          "auxiliary_distance_sq": 0.0013043554500326775,
+          "distance": 0.3042733278726523,
+          "power_upper": 0.09002837858718776
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.3982042709820242,
+            "common_fnl": 0.01903841818476059,
+            "contrast": -4.318615135122286e-28
+          },
+          "bandpower_distance_sq": 0.0912779025176193,
+          "auxiliary_distance_sq": 4.00130435553708,
+          "distance": 2.023013163094768,
+          "power_upper": 0.647343958583754
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.3065479792764493,
+        "power_upper": 0.09039841077245814
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.210700585087224,
+        "min_independent_equal_bandpower_replicates": 66
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.10457990110062731,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.3760148856668866,
+            "common_fnl": 40.0,
+            "contrast": -1.978463277481871e-21
+          },
+          "bandpower_distance_sq": 0.17617387052118977,
+          "auxiliary_distance_sq": 0.025568253758778747,
+          "distance": 0.44915712649357853,
+          "power_upper": 0.1159075087582414
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.39523253844730866,
+            "common_fnl": 40.0,
+            "contrast": -1.4051817022628617e-27
+          },
+          "bandpower_distance_sq": 0.23343767523447675,
+          "auxiliary_distance_sq": 0.009091475862556146,
+          "distance": 0.4924724876549277,
+          "power_upper": 0.12458224392806677
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": -0.39523253844729045,
+            "common_fnl": 40.0,
+            "contrast": -1.6172843238250352e-30
+          },
+          "bandpower_distance_sq": 0.23343767523440737,
+          "auxiliary_distance_sq": 4.0090914758626255,
+          "distance": 2.0597400688186442,
+          "power_upper": 0.660887482234829
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.502580790073024,
+        "power_upper": 0.1266703141749892
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.426073099713374,
+        "min_independent_equal_bandpower_replicates": 25
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.07887721120959795,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.010065754573407746,
+            "common_fnl": -37.38508521633123,
+            "contrast": -7.541790537613144e-32
+          },
+          "bandpower_distance_sq": 0.21062134087257547,
+          "auxiliary_distance_sq": 0.03489321545409028,
+          "distance": 0.49549425458492025,
+          "power_upper": 0.1252039127018154
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.0015229852541103607,
+            "common_fnl": -39.64564160134827,
+            "contrast": -2.542135984968581e-28
+          },
+          "bandpower_distance_sq": 0.27797814954364053,
+          "auxiliary_distance_sq": 0.005950588621495857,
+          "distance": 0.5328496393591126,
+          "power_upper": 0.13306821791888068
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.00152298532027862,
+            "common_fnl": -39.645641622626485,
+            "contrast": -1.2299874380972397e-29
+          },
+          "bandpower_distance_sq": 0.2779781500662312,
+          "auxiliary_distance_sq": 4.005950588098906,
+          "distance": 2.069765382396067,
+          "power_upper": 0.6645494976037303
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.538574550309126,
+        "power_upper": 0.13430287258296253
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.478223595413983,
+        "min_independent_equal_bandpower_replicates": 22
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.09049140428859442,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.026639998522408902,
+            "common_fnl": 4.459920660732939,
+            "contrast": -7.055421670174524e-35
+          },
+          "bandpower_distance_sq": 0.47505795743294116,
+          "auxiliary_distance_sq": 0.11994572227898677,
+          "distance": 0.7713648162263611,
+          "power_upper": 0.19119835122586903
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.00539087442678178,
+            "common_fnl": 0.5331621137764511,
+            "contrast": -6.347131404669218e-29
+          },
+          "bandpower_distance_sq": 0.7093483475279397,
+          "auxiliary_distance_sq": 0.02299508441679485,
+          "distance": 0.8557706655084262,
+          "power_upper": 0.21503175987166623
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.00539087442678178,
+            "common_fnl": 0.5331621137764513,
+            "contrast": -1.5020195514876576e-31
+          },
+          "bandpower_distance_sq": 0.7093483475279397,
+          "auxiliary_distance_sq": 4.022995084416794,
+          "distance": 2.1753950059574776,
+          "power_upper": 0.7021316862995276
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.869812154051452,
+        "power_upper": 0.2191575767652787
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.171994273685446,
+        "min_independent_equal_bandpower_replicates": 9
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.33080377974335307,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.10114592890882504,
+            "common_fnl": 40.0,
+            "contrast": -1.9601122448287562e-21
+          },
+          "bandpower_distance_sq": 1.6828277661471984,
+          "auxiliary_distance_sq": 0.4546888415479596,
+          "distance": 1.4620248314222155,
+          "power_upper": 0.42746617692321687
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.026233503191602392,
+            "common_fnl": 40.0,
+            "contrast": -8.120098613448181e-21
+          },
+          "bandpower_distance_sq": 2.817768483443552,
+          "auxiliary_distance_sq": 0.27527867588152516,
+          "distance": 1.7587061037379375,
+          "power_upper": 0.545322630727598
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.026233503250924304,
+            "common_fnl": 39.99999999999999,
+            "contrast": -1.167268513527079e-17
+          },
+          "bandpower_distance_sq": 2.8177684821985776,
+          "auxiliary_distance_sq": 4.275278677126502,
+          "distance": 2.663277522025273,
+          "power_upper": 0.845761724362248
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.8487891116080697,
+        "power_upper": 0.5807980425015395
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 24.057409588087015,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.07955420934540686,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -30.87627490156388,
+            "contrast": -8.074230205515475e-35
+          },
+          "bandpower_distance_sq": 0.43726861864822186,
+          "auxiliary_distance_sq": 0.3699660429859253,
+          "distance": 0.8984623874343027,
+          "power_upper": 0.2277155548655544
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.39854015433609835,
+            "common_fnl": -37.63222145591474,
+            "contrast": -4.816496846224885e-33
+          },
+          "bandpower_distance_sq": 1.3186696587163176,
+          "auxiliary_distance_sq": 0.2251074690981863,
+          "distance": 1.2424882807553976,
+          "power_upper": 0.34370758478010954
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.3985401540292978,
+            "common_fnl": -37.63222140790409,
+            "contrast": -3.6133438206948064e-31
+          },
+          "bandpower_distance_sq": 1.3186696492637258,
+          "auxiliary_distance_sq": 4.22510747855078,
+          "distance": 2.35452269638976,
+          "power_upper": 0.7610453114322442
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.3539950277851451,
+        "power_upper": 0.385579733034693
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 19.180175238638984,
+        "min_independent_equal_bandpower_replicates": 4
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.09098269407109971,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 14.228041952909093,
+            "contrast": -2.707530367470338e-29
+          },
+          "bandpower_distance_sq": 0.5654835654956988,
+          "auxiliary_distance_sq": 0.8997207902832942,
+          "distance": 1.2104562593414903,
+          "power_upper": 0.3319999544949922
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 2.2677623081755027,
+            "contrast": -6.1534643260729134e-30
+          },
+          "bandpower_distance_sq": 2.5885786072680914,
+          "auxiliary_distance_sq": 0.20570983545525937,
+          "distance": 1.6716125276879659,
+          "power_upper": 0.5106739830347086
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.39999999999999997,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 2.2677622130353265,
+            "contrast": -2.4639894273857e-38
+          },
+          "bandpower_distance_sq": 2.588578624528516,
+          "auxiliary_distance_sq": 4.205709818194835,
+          "distance": 2.6065855909068767,
+          "power_upper": 0.8319078691131198
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.7298466651828603,
+        "power_upper": 0.5338665373150189
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 22.39504141951484,
+        "min_independent_equal_bandpower_replicates": 3
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": -0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.9957202544373747,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.4,
+            "high_bias_shift": 0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 18.26723209262989,
+          "auxiliary_distance_sq": 0.0,
+          "distance": 4.274018260680444,
+          "power_upper": 0.9957202544373747
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.4,
+            "high_bias_shift": 0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 18.26723209262989,
+          "auxiliary_distance_sq": 0.0,
+          "distance": 4.274018260680444,
+          "power_upper": 0.9957202544373747
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.4,
+            "high_bias_shift": 0.4,
+            "common_fnl": 40.0,
+            "contrast": 0.0
+          },
+          "bandpower_distance_sq": 18.26723209262989,
+          "auxiliary_distance_sq": 4.0,
+          "distance": 4.7188168106666195,
+          "power_upper": 0.9989438225064409
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": -0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 4.274018260680444,
+        "power_upper": 0.9957202544373747
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.23975931212857443,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.015905786284634522,
+            "high_bias_shift": -0.3877098229502925,
+            "common_fnl": -40.0,
+            "contrast": -4.926492315099877e-27
+          },
+          "bandpower_distance_sq": 0.9350626545683125,
+          "auxiliary_distance_sq": 0.01795744396647224,
+          "distance": 0.9762274829847727,
+          "power_upper": 0.2518669954994283
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.0024138104584657417,
+            "high_bias_shift": -0.398429005039038,
+            "common_fnl": -40.0,
+            "contrast": -8.953328512096777e-18
+          },
+          "bandpower_distance_sq": 0.9702378354513811,
+          "auxiliary_distance_sq": 0.0033178024387066673,
+          "distance": 0.9866892306547629,
+          "power_upper": 0.2552162500442974
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.0024138111919056954,
+            "high_bias_shift": -0.3984290060133747,
+            "common_fnl": -40.0,
+            "contrast": -2.7177863671610523e-37
+          },
+          "bandpower_distance_sq": 0.9702378352596157,
+          "auxiliary_distance_sq": 4.003317802630473,
+          "distance": 2.230146999166218,
+          "power_upper": 0.7208247646971588
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 0.9884348644449786,
+        "power_upper": 0.2557773607692677
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.531800648885312,
+        "min_independent_equal_bandpower_replicates": 7
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.09360562808279166,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.020794758017346048,
+            "high_bias_shift": -0.38760304472763324,
+            "common_fnl": -1.0484218069180893,
+            "contrast": -4.576574190698018e-28
+          },
+          "bandpower_distance_sq": 0.16118687407563798,
+          "auxiliary_distance_sq": 0.030934457313207982,
+          "distance": 0.43831647401032736,
+          "power_upper": 0.11380522132653215
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.0042583022577730376,
+            "high_bias_shift": -0.39737895617227903,
+            "common_fnl": -0.1719658444389443,
+            "contrast": -1.5653908427284515e-26
+          },
+          "bandpower_distance_sq": 0.23025831538855823,
+          "auxiliary_distance_sq": 0.011184093612299672,
+          "distance": 0.4913678957775507,
+          "power_upper": 0.12435553545454997
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.004258302249850865,
+            "high_bias_shift": -0.397378956232589,
+            "common_fnl": -0.1719658631498217,
+            "contrast": -4.3015718838007826e-16
+          },
+          "bandpower_distance_sq": 0.23025831528459545,
+          "auxiliary_distance_sq": 4.011184093716262,
+          "distance": 2.059476246282258,
+          "power_upper": 0.6607909065045291
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.503908810619841,
+        "power_upper": 0.1269464439444732
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.42792466396856,
+        "min_independent_equal_bandpower_replicates": 25
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.1310834683883097,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.04477688331975693,
+            "high_bias_shift": -0.375159601209644,
+            "common_fnl": 33.78682215042063,
+            "contrast": -1.3151482891181555e-32
+          },
+          "bandpower_distance_sq": 0.6063079405070599,
+          "auxiliary_distance_sq": 0.28810544848646297,
+          "distance": 0.9457343120525568,
+          "power_upper": 0.24223873435693632
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.016334082876958488,
+            "high_bias_shift": -0.392799968045631,
+            "common_fnl": 38.466033440469985,
+            "contrast": -1.6979777195362498e-29
+          },
+          "bandpower_distance_sq": 1.3167744425442685,
+          "auxiliary_distance_sq": 0.22157922566036736,
+          "distance": 1.2403038612391062,
+          "power_upper": 0.3429042450462516
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.01633408349504284,
+            "high_bias_shift": -0.392799967506988,
+            "common_fnl": 38.46603357182271,
+            "contrast": -2.5526866954932905e-31
+          },
+          "bandpower_distance_sq": 1.316774447484255,
+          "auxiliary_distance_sq": 4.2215792207203835,
+          "distance": 2.3533707035239133,
+          "power_upper": 0.7606878942795343
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.354317331498263,
+        "power_upper": 0.38570299393742863
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 19.18210026718022,
+        "min_independent_equal_bandpower_replicates": 4
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.29241972530805904,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.01433422603684217,
+            "high_bias_shift": 0.00791456846643764,
+            "common_fnl": -40.0,
+            "contrast": -7.857742227416812e-27
+          },
+          "bandpower_distance_sq": 1.4069807177957505,
+          "auxiliary_distance_sq": 0.01191601911489836,
+          "distance": 1.1911745199216817,
+          "power_upper": 0.3250299033958446
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.002185036956305304,
+            "high_bias_shift": 0.001031237552579089,
+            "common_fnl": -40.0,
+            "contrast": -1.9231673095312464e-31
+          },
+          "bandpower_distance_sq": 1.4306140295167968,
+          "auxiliary_distance_sq": 0.0023351349561077026,
+          "distance": 1.1970585468024963,
+          "power_upper": 0.3271505472019781
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.00218503679964614,
+            "high_bias_shift": 0.0010312375324354206,
+            "common_fnl": -40.0,
+            "contrast": -1.8845644864509616e-41
+          },
+          "bandpower_distance_sq": 1.4306140298072605,
+          "auxiliary_distance_sq": 4.002335134665644,
+          "distance": 2.330868757453518,
+          "power_upper": 0.7536482163925688
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.198076052703009,
+        "power_upper": 0.32751783238779775
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 18.358726551763908,
+        "min_independent_equal_bandpower_replicates": 5
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.16382998867953563,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.028794376426893097,
+            "high_bias_shift": 0.029163934386000682,
+            "common_fnl": 2.552072105675192,
+            "contrast": -3.3730069247196554e-36
+          },
+          "bandpower_distance_sq": 0.7110476657543775,
+          "auxiliary_distance_sq": 0.10359815048627158,
+          "distance": 0.9025773187049678,
+          "power_upper": 0.2289599715586499
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.005731645183556559,
+            "high_bias_shift": 0.006340717139719647,
+            "common_fnl": 0.275741017960845,
+            "contrast": -4.429480381257314e-19
+          },
+          "bandpower_distance_sq": 0.9325362547269335,
+          "auxiliary_distance_sq": 0.03226390450189197,
+          "distance": 0.9822424136784287,
+          "power_upper": 0.25378979335476093
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.005731645306686025,
+            "high_bias_shift": 0.006340717383541292,
+            "common_fnl": 0.2757410602778884,
+            "contrast": -1.8330975326179258e-22
+          },
+          "bandpower_distance_sq": 0.9325362519920608,
+          "auxiliary_distance_sq": 4.032263907236767,
+          "distance": 2.2281831520835147,
+          "power_upper": 0.72016425483699
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.000310503183021,
+        "power_upper": 0.2596116515529361
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 17.571707423717562,
+        "min_independent_equal_bandpower_replicates": 7
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.4826587997038028,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.07149290651934563,
+            "high_bias_shift": 0.10374309903946279,
+            "common_fnl": 40.0,
+            "contrast": -1.9538828478319635e-29
+          },
+          "bandpower_distance_sq": 2.8351233078592517,
+          "auxiliary_distance_sq": 0.7055051680398079,
+          "distance": 1.8816557803963667,
+          "power_upper": 0.5935948595700973
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.023741209193194338,
+            "high_bias_shift": 0.030210680200189598,
+            "common_fnl": 40.0,
+            "contrast": -1.5592382817427263e-22
+          },
+          "bandpower_distance_sq": 4.677493426386682,
+          "auxiliary_distance_sq": 0.5905320848452571,
+          "distance": 2.2952179659526757,
+          "power_upper": 0.7422715466860756
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.02374120919329295,
+            "high_bias_shift": 0.030210681866122437,
+            "common_fnl": 40.0,
+            "contrast": -7.203954283452706e-22
+          },
+          "bandpower_distance_sq": 4.677493386121637,
+          "auxiliary_distance_sq": 4.590532125110301,
+          "distance": 3.044343198660745,
+          "power_upper": 0.9191668883219989
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.453573191642691,
+        "power_upper": 0.7906617640667543
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 99.21685144118038,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.2951467264383878,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.00112464265277986,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": -32.206471924746204,
+            "contrast": -2.7155559394542195e-34
+          },
+          "bandpower_distance_sq": 2.4784658207000616,
+          "auxiliary_distance_sq": 0.2700076803143719,
+          "distance": 1.6578520745272884,
+          "power_upper": 0.5051854842942374
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.0018021590789630375,
+            "high_bias_shift": 0.39708541599538044,
+            "common_fnl": -38.04837055567414,
+            "contrast": -8.69093255559775e-32
+          },
+          "bandpower_distance_sq": 3.113756765521594,
+          "auxiliary_distance_sq": 0.15705133042473648,
+          "distance": 1.8085375572396418,
+          "power_upper": 0.5650100156558736
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.0018021584787758997,
+            "high_bias_shift": 0.397085416703697,
+            "common_fnl": -38.04837053804615,
+            "contrast": -6.8329196440502864e-31
+          },
+          "bandpower_distance_sq": 3.113756765286194,
+          "auxiliary_distance_sq": 4.157051330660137,
+          "distance": 2.6964436014770143,
+          "power_upper": 0.8535061452857069
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 1.8635170489804227,
+        "power_upper": 0.5865438777886727
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 24.298890767200245,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.16630127636263353,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.05221999093250541,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 13.202694267411122,
+            "contrast": -2.3797125898624523e-37
+          },
+          "bandpower_distance_sq": 1.1204921049085947,
+          "auxiliary_distance_sq": 0.8959129353272888,
+          "distance": 1.420001774729836,
+          "power_upper": 0.4110472632495832
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.00822265647442397,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 1.884494793175473,
+            "contrast": -5.528711140766607e-33
+          },
+          "bandpower_distance_sq": 3.0171680894214505,
+          "auxiliary_distance_sq": 0.1690976568187733,
+          "distance": 1.7850114134761783,
+          "power_upper": 0.5557323379584375
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.00822265689914545,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 1.884495123176656,
+            "contrast": -3.390287568046453e-31
+          },
+          "bandpower_distance_sq": 3.0171680368767357,
+          "auxiliary_distance_sq": 4.16909770936349,
+          "distance": 2.680721124294772,
+          "power_upper": 0.8498680185859148
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.8306755584754222,
+        "power_upper": 0.5737077974021422
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 23.772558561667893,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.0,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.9960027315594118,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": -0.14538098478284783,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -7.453911958309962e-19
+          },
+          "bandpower_distance_sq": 19.07439536773612,
+          "auxiliary_distance_sq": 0.9393613660635839,
+          "distance": 4.4736737402049895,
+          "power_upper": 0.9976640024350327
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": -0.03777268078700604,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -3.034284619166738e-22
+          },
+          "bandpower_distance_sq": 21.36583051795853,
+          "auxiliary_distance_sq": 0.570710165534822,
+          "distance": 4.6836460886251166,
+          "power_upper": 0.9988123578708785
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": -0.03777268213961218,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -2.913862739787438e-24
+          },
+          "bandpower_distance_sq": 21.36583047708529,
+          "auxiliary_distance_sq": 4.570710206408071,
+          "distance": 5.092793014004532,
+          "power_upper": 0.9997175596058112
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.0,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 4.757711097065584,
+        "power_upper": 0.9990735726218678
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.7184161357066049,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.38845881356231976,
+            "common_fnl": -40.0,
+            "contrast": -7.703457851076507e-26
+          },
+          "bandpower_distance_sq": 7.52262603389593,
+          "auxiliary_distance_sq": 0.005919954861746436,
+          "distance": 2.7438195984353047,
+          "power_upper": 0.8641085455699018
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.3981687556365502,
+            "common_fnl": -40.0,
+            "contrast": -2.0479614016138161e-22
+          },
+          "bandpower_distance_sq": 7.534723219778019,
+          "auxiliary_distance_sq": 0.0013413823674667171,
+          "distance": 2.745189356336915,
+          "power_upper": 0.8644070649261475
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.3981687556365188,
+            "common_fnl": -40.0,
+            "contrast": -1.113228282103861e-22
+          },
+          "bandpower_distance_sq": 7.534723219777972,
+          "auxiliary_distance_sq": 4.001341382367512,
+          "distance": 3.3964782646361042,
+          "power_upper": 0.9600808133879469
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.7454473820085767,
+        "power_upper": 0.8644632476455392
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.09469070226153159,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.36779678341630206,
+            "high_bias_shift": -0.3852273167151254,
+            "common_fnl": -2.719250060431303,
+            "contrast": -4.729457267551281e-31
+          },
+          "bandpower_distance_sq": 0.30423952704162754,
+          "auxiliary_distance_sq": 0.08865384083943725,
+          "distance": 0.6268120674341431,
+          "power_upper": 0.1543291030526891
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3922255497884573,
+            "high_bias_shift": -0.39643057904086154,
+            "common_fnl": -0.5191954180523518,
+            "contrast": -8.628166150854817e-30
+          },
+          "bandpower_distance_sq": 0.5093624874274498,
+          "auxiliary_distance_sq": 0.04005569211517971,
+          "distance": 0.7412274816428689,
+          "power_upper": 0.183096836395449
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39222555091149247,
+            "high_bias_shift": -0.39643057981926044,
+            "common_fnl": -0.5191954202783383,
+            "contrast": -1.6851763353278444e-22
+          },
+          "bandpower_distance_sq": 0.5093624965425227,
+          "auxiliary_distance_sq": 4.040055683000108,
+          "distance": 2.1329365155912705,
+          "power_upper": 0.6872544345925482
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 0.7719304551945517,
+        "power_upper": 0.19135247763764018
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 16.923222709659182,
+        "min_independent_equal_bandpower_replicates": 11
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": -0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.1282860710034397,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3615070920105158,
+            "high_bias_shift": -0.3757578368299371,
+            "common_fnl": 25.662012219782692,
+            "contrast": -1.4825799509976227e-28
+          },
+          "bandpower_distance_sq": 0.6624098521634643,
+          "auxiliary_distance_sq": 1.0056522577429756,
+          "distance": 1.291534788500271,
+          "power_upper": 0.3619247120390585
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3706199828311195,
+            "high_bias_shift": -0.39132761156200063,
+            "common_fnl": 34.07329409318192,
+            "contrast": -3.413165586228716e-29
+          },
+          "bandpower_distance_sq": 3.2422843904784218,
+          "auxiliary_distance_sq": 1.7803920082617963,
+          "distance": 2.241132838262877,
+          "power_upper": 0.7245056417766058
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.3706199826758373,
+            "high_bias_shift": -0.39132761152587403,
+            "common_fnl": 34.07329408599492,
+            "contrast": -1.9232939835417895e-35
+          },
+          "bandpower_distance_sq": 3.2422843831703987,
+          "auxiliary_distance_sq": 5.780392015569816,
+          "distance": 3.003777022140661,
+          "power_upper": 0.9129145677459631
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": -0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.9216786299998407,
+        "power_upper": 0.8991679818977718
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.7184521170423706,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.004303351774716897,
+            "common_fnl": -40.0,
+            "contrast": -1.9887192377733717e-30
+          },
+          "bandpower_distance_sq": 8.407911943561919,
+          "auxiliary_distance_sq": 0.0008230593998648475,
+          "distance": 2.8997818888602267,
+          "power_upper": 0.8952475983346504
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.0007727999627873003,
+            "common_fnl": -40.0,
+            "contrast": -8.291871049173606e-25
+          },
+          "bandpower_distance_sq": 8.409678205817253,
+          "auxiliary_distance_sq": 0.00023888791299362107,
+          "distance": 2.8999857057803315,
+          "power_upper": 0.8952845915025396
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": -0.0007727994882440133,
+            "common_fnl": -40.0,
+            "contrast": -5.507252339972926e-22
+          },
+          "bandpower_distance_sq": 8.409678206110634,
+          "auxiliary_distance_sq": 4.000238887619613,
+          "distance": 3.522771223586659,
+          "power_upper": 0.9698037806193491
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 2.9000303406613885,
+        "power_upper": 0.8952926915573425
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.23599994005447789,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.35828274835386337,
+            "high_bias_shift": 0.033163189693468806,
+            "common_fnl": -0.21375809076599447,
+            "contrast": -1.100105637061608e-31
+          },
+          "bandpower_distance_sq": 0.9700375129832304,
+          "auxiliary_distance_sq": 0.12643091056395023,
+          "distance": 1.0471238816621369,
+          "power_upper": 0.2750101372955377
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3905139036032796,
+            "high_bias_shift": 0.007471833175256852,
+            "common_fnl": -0.17976838395330838,
+            "contrast": -6.821319194159623e-30
+          },
+          "bandpower_distance_sq": 1.266868556271025,
+          "auxiliary_distance_sq": 0.059618393213463884,
+          "distance": 1.151732151797669,
+          "power_upper": 0.31096337886990094
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.3905139038720155,
+            "high_bias_shift": 0.007471832775416275,
+            "common_fnl": -0.17976842701668733,
+            "contrast": -2.043924287602212e-21
+          },
+          "bandpower_distance_sq": 1.2668685600811465,
+          "auxiliary_distance_sq": 4.059618389403341,
+          "distance": 2.3079183151672606,
+          "power_upper": 0.7463554374744878
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.1813695602921044,
+        "power_upper": 0.3215087165324306
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 18.282339172456087,
+        "min_independent_equal_bandpower_replicates": 5
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.0,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.746331960021505,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.2947039876057449,
+            "high_bias_shift": 0.11784279652609202,
+            "common_fnl": 33.61852988638018,
+            "contrast": -1.7293098635064275e-44
+          },
+          "bandpower_distance_sq": 5.766688157082982,
+          "auxiliary_distance_sq": 1.2909551555699266,
+          "distance": 2.656622538610427,
+          "power_upper": 0.8441757211817377
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.35777000205245035,
+            "high_bias_shift": 0.03394796734294658,
+            "common_fnl": 35.79197664559826,
+            "contrast": -1.6661864591412695e-38
+          },
+          "bandpower_distance_sq": 9.081358144770647,
+          "auxiliary_distance_sq": 1.8826333073947459,
+          "distance": 3.311191847683458,
+          "power_upper": 0.952176965921587
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.35777000205245035,
+            "high_bias_shift": 0.03394796734294659,
+            "common_fnl": 35.79197664559826,
+            "contrast": -2.954429125909621e-39
+          },
+          "bandpower_distance_sq": 9.081358144770647,
+          "auxiliary_distance_sq": 5.882633307394747,
+          "distance": 3.8683318694452,
+          "power_upper": 0.9869082155422659
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.0,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 3.800605455268036,
+        "power_upper": 0.9844484756065048
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": -40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.7571229351215307,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.3596198394046765,
+            "common_fnl": -40.0,
+            "contrast": -6.456226195700699e-30
+          },
+          "bandpower_distance_sq": 11.225694694961277,
+          "auxiliary_distance_sq": 0.07246921643129413,
+          "distance": 3.3612741499902343,
+          "power_upper": 0.9569574485276754
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.3914726015662408,
+            "common_fnl": -40.0,
+            "contrast": -8.645885928857304e-28
+          },
+          "bandpower_distance_sq": 11.391133069685,
+          "auxiliary_distance_sq": 0.02908660961923164,
+          "distance": 3.3793815527851,
+          "power_upper": 0.9585877723806145
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.39999999999999997,
+            "high_bias_shift": 0.39147260148300383,
+            "common_fnl": -40.0,
+            "contrast": -3.323420450001615e-28
+          },
+          "bandpower_distance_sq": 11.391133069117167,
+          "auxiliary_distance_sq": 4.0290866101870675,
+          "distance": 3.9268587546923857,
+          "power_upper": 0.9887554812401582
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": -40.0,
+          "contrast": 0.0
+        },
+        "distance": 3.3842416850314465,
+        "power_upper": 0.9590167363151656
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 0.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.329462432243403,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.32222604712310565,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 9.277502561162098,
+            "contrast": -4.9450791026900304e-43
+          },
+          "bandpower_distance_sq": 2.251651819459426,
+          "auxiliary_distance_sq": 0.6513774721481919,
+          "distance": 1.7038278350841725,
+          "power_upper": 0.5235136743623708
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3873672365301623,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 1.1934670278847204,
+            "contrast": -2.6550000902708074e-32
+          },
+          "bandpower_distance_sq": 3.5661685057097183,
+          "auxiliary_distance_sq": 0.120809227019866,
+          "distance": 1.9201504453374438,
+          "power_upper": 0.6084558956842535
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.38736723707743803,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 1.1934668001250754,
+            "contrast": -8.931277757853523e-35
+          },
+          "bandpower_distance_sq": 3.566168532986491,
+          "auxiliary_distance_sq": 4.1208091997430945,
+          "distance": 2.7725399424948933,
+          "power_upper": 0.8702737905307448
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 0.0,
+          "contrast": 0.0
+        },
+        "distance": 1.9520360049290764,
+        "power_upper": 0.620647721068322
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": 25.97121903357489,
+        "min_independent_equal_bandpower_replicates": 2
+      }
+    },
+    {
+      "injection": {
+        "low_bias_shift": 0.4,
+        "high_bias_shift": 0.4,
+        "common_fnl": 40.0,
+        "contrast": 40.0
+      },
+      "current_power_upper": 0.9988105774509498,
+      "readouts": {
+        "modest_nuisance": {
+          "null": {
+            "low_bias_shift": 0.17091428745527762,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -3.3869387192424713e-28
+          },
+          "bandpower_distance_sq": 22.942348783511523,
+          "auxiliary_distance_sq": 2.332456164094364,
+          "distance": 5.027405389224732,
+          "power_upper": 0.9996409212869858
+        },
+        "tight_nuisance": {
+          "null": {
+            "low_bias_shift": 0.3266415770631996,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -1.3154241006895883e-27
+          },
+          "bandpower_distance_sq": 28.977889424824486,
+          "auxiliary_distance_sq": 2.1525832863097962,
+          "distance": 5.579468855646949,
+          "power_upper": 0.9999583349582295
+        },
+        "tight_nuisance_plus_contrast": {
+          "null": {
+            "low_bias_shift": 0.32664157706289826,
+            "high_bias_shift": 0.39999999999999997,
+            "common_fnl": 40.0,
+            "contrast": -1.657247714898564e-30
+          },
+          "bandpower_distance_sq": 28.977889424806808,
+          "auxiliary_distance_sq": 6.152583286327478,
+          "distance": 5.927096482354095,
+          "power_upper": 0.9999907490555942
+        }
+      },
+      "perfect_nuisance": {
+        "null": {
+          "low_bias_shift": 0.4,
+          "high_bias_shift": 0.4,
+          "common_fnl": 40.0,
+          "contrast": 0.0
+        },
+        "distance": 5.835500753592561,
+        "power_upper": 0.9999860920011827
+      },
+      "necessary_for_80_percent": {
+        "max_direct_contrast_sd_from_this_witness": null,
+        "min_independent_equal_bandpower_replicates": 1
+      }
+    }
+  ]
+}
