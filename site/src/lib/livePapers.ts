@@ -41,6 +41,8 @@ export type LivePaperState = {
   source: "convex" | "static-fallback";
 };
 
+import { loadSupabaseFigures, usesSupabaseFigures } from "./supabaseFigures";
+
 const CONVEX_URL =
   process.env.NEXT_PUBLIC_CONVEX_URL || process.env.CONVEX_URL || "";
 
@@ -219,7 +221,8 @@ export type PaperFigure = {
 
 export async function getFiguresForPaper(
   paperSlug: string
-): Promise<PaperFigure[]> {
+): Promise<PaperFigure[] | null> {
+  if (usesSupabaseFigures()) return loadSupabaseFigures(paperSlug);
   if (!CONVEX_URL) return [];
   try {
     const { ConvexHttpClient } = await import("convex/browser");
@@ -236,8 +239,15 @@ export async function getFiguresForPaper(
 }
 
 export async function getAllFiguresGroupedByPaper(): Promise<
-  Record<string, PaperFigure[]>
+  Record<string, PaperFigure[]> | null
 > {
+  if (usesSupabaseFigures()) {
+    const figures = await loadSupabaseFigures();
+    if (figures === null) return null;
+    const grouped: Record<string, PaperFigure[]> = {};
+    for (const figure of figures) (grouped[figure.paperSlug] ??= []).push(figure);
+    return grouped;
+  }
   if (!CONVEX_URL) return {};
   try {
     const { ConvexHttpClient } = await import("convex/browser");

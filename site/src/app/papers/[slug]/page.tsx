@@ -87,8 +87,8 @@ export default async function PaperDetailPage({ params }: { params: PageParams }
     ? `${live.openBlockers}B / ${live.openMajors}M / ${live.openMinors}m / ${live.openCaveats}C open`
     : null;
 
-  const inPaperFigures = figures.filter((f) => (f.status ?? "in-paper") === "in-paper");
-  const candidateFigures = figures.filter((f) => f.status === "candidate");
+  const inPaperFigures = figures?.filter((f) => (f.status ?? "in-paper") === "in-paper") ?? [];
+  const candidateFigures = figures?.filter((f) => f.status === "candidate") ?? [];
 
   const paperId = SLUG_TO_PAPER_ID[slug];
   const paperRounds = paperId ? sortedReviewRounds().filter((r) => r.papers.includes(paperId)) : [];
@@ -170,10 +170,14 @@ export default async function PaperDetailPage({ params }: { params: PageParams }
         </ul>
       </Band>
 
-      {(inPaperFigures.length > 0 || candidateFigures.length > 0) && (
+      {(figures === null || inPaperFigures.length > 0 || candidateFigures.length > 0) && (
         <Band width="prose" id="figures">
           <h2 className="section-h2">Figures</h2>
-          <PaperFigureGallery inPaper={inPaperFigures} candidates={candidateFigures} paperNumber={paper.number} />
+          {figures === null ? (
+            <p role="status">Figures are temporarily unavailable.</p>
+          ) : (
+            <PaperFigureGallery inPaper={inPaperFigures} candidates={candidateFigures} paperNumber={paper.number} />
+          )}
         </Band>
       )}
 

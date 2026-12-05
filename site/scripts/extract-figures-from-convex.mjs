@@ -35,6 +35,7 @@ const SECTION_ORDER = [
 ];
 
 async function main() {
+  if (process.env.BIGBOUNCE_FIGURES_SOURCE === "supabase") return;
   const client = new ConvexHttpClient(CONVEX_URL);
   let grouped;
   try {
