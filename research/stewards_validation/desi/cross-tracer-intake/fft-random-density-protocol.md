@@ -1,0 +1,3 @@
+# Thin the shared random catalog in the ordered QSO control
+
+Keep all northern low-latitude mock-1 QSO objects, their alternating data split, the existing 96³ mesh and first-point multipoles. Compare the full random catalog from the pinned closure receipt with its two complementary alternating-row halves. Within each trial give both data splits the same retained random points. Calculate the analytic cross shot-noise numerator for each half, the change in the measured raw cross monopole, and the change in the ordered AB−BA quadrupole relative to the peak full-random parent quadrupole. This is a deterministic thinning control, not a test of the sampling distribution. It deliberately changes the realized random field as well as its shot-noise term.
