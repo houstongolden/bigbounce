@@ -1,0 +1,103 @@
+{
+  "protocol": "11f53f10",
+  "window_sha256": {
+    "window-mock1-NGC-low": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38",
+    "window-mock1-SGC-low": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33",
+    "window-mock1-NGC-high": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6",
+    "window-mock1-SGC-high": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+  },
+  "observed_gain": 50.73650279993107,
+  "observed_product_gap": 922.8137541794747,
+  "uniform_envelope": {
+    "count": 140795,
+    "trials": 500000,
+    "upper_one_sided_95": 0.28263818675058244
+  },
+  "eigenvalues": [
+    1.5182599298163022,
+    1.643434110400914,
+    2.0911741775301307,
+    2.5104135334624447,
+    2.9177154831936036,
+    3.9828689043907977,
+    4.034693807276016,
+    5.439970409807866,
+    7.657644427545739,
+    10.293821120979194
+  ],
+  "max_solver_check_gap": 2.7412738745624665e-11,
+  "conditional_checks": [
+    {
+      "truth": [
+        [
+          2.243675475080496,
+          -50.85637471795259
+        ],
+        [
+          2.4779128469003098,
+          -40.571513777695635
+        ]
+      ],
+      "gain": {
+        "count": 36,
+        "trials": 512,
+        "upper_one_sided_95": 0.09179662880127236
+      },
+      "absolute_gap": {
+        "count": 0,
+        "trials": 512,
+        "upper_one_sided_95": 0.005833955600556271
+      },
+      "gain_q95": 58.33417694877072,
+      "gap_abs_q95": 609.5829667728281
+    },
+    {
+      "truth": [
+        [
+          2.3,
+          0
+        ],
+        [
+          2.6,
+          0
+        ]
+      ],
+      "gain": {
+        "count": 40,
+        "trials": 512,
+        "upper_one_sided_95": 0.10048601181944362
+      },
+      "absolute_gap": {
+        "count": 3,
+        "trials": 512,
+        "upper_one_sided_95": 0.015073687702340494
+      },
+      "gain_q95": 57.90715957794437,
+      "gap_abs_q95": 611.7973958559988
+    },
+    {
+      "truth": [
+        [
+          2.3,
+          -50
+        ],
+        [
+          2.6,
+          50
+        ]
+      ],
+      "gain": {
+        "count": 25,
+        "trials": 512,
+        "upper_one_sided_95": 0.06753171629561185
+      },
+      "absolute_gap": {
+        "count": 3,
+        "trials": 512,
+        "upper_one_sided_95": 0.015073687702340494
+      },
+      "gain_q95": 50.43951890108536,
+      "gap_abs_q95": 600.9156123378497
+    }
+  ]
+}
