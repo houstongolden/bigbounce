@@ -406,6 +406,33 @@ export default async function ResearchPage() {
                 </figcaption>
               </figure>
             )}
+            {track.slug === "track-b" && (
+              <section id="bianchi-curvature-envelope" aria-labelledby="bianchi-curvature-envelope-title"
+                style={{ margin: "24px 0", maxWidth: "70ch", scrollMarginTop: 90 }}>
+                <h4 id="bianchi-curvature-envelope-title">How much shear can a matter bounce tolerate?</h4>
+                <p>At a shear fraction of 0.5, peak curvature reaches 31.06 times its isotropic value. At 0.9, it reaches about 35,060 times. If the allowed curvature scale is twice the isotropic value, the maximum shear fraction is 0.427 across all orientations and times.</p>
+                <a href="/images/bianchi-curvature-envelope.png" aria-label="Open the full-size shear and curvature figure">
+                  <img src="/images/bianchi-curvature-envelope.png" width={2070} height={774} alt="Peak curvature rises steeply as the shear fraction approaches one. The cutoff panel shows that a cutoff twice the isotropic scale bounds the shear fraction at 0.427."
+                    loading="lazy" style={{ width: "100%", height: "auto", display: "block", margin: "16px 0" }} />
+                </a>
+                <p>Homogeneous Bianchi I with dust, a negative stiff fluid and zero anisotropic stress. The shear fraction is the ratio of the shear amplitude to the negative stiff-fluid amplitude. A volume bounce occurs for fractions below one. Perturbative stability, sourced shear and a physical cutoff remain open.</p>
+                <div style={{ overflowX: "auto", maxWidth: "100%" }}>
+                  <table style={{ width: "100%", fontVariantNumeric: "tabular-nums" }}>
+                    <caption>Largest shear fraction allowed by each assumed cutoff. The cutoff applies to the fourth root of the Kretschmann scalar.</caption>
+                    <thead><tr><th scope="col">Assumed cutoff</th><th scope="col">Maximum shear fraction</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">1.25×</th><td>0.167</td></tr>
+                      <tr><th scope="row">1.5×</th><td>0.278</td></tr>
+                      <tr><th scope="row">2×</th><td>0.427</td></tr>
+                      <tr><th scope="row">4×</th><td>0.683</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p>The cutoff is expressed relative to the isotropic curvature scale at fixed dust and negative stiff-fluid amplitudes.</p>
+                <p><a href="https://github.com/houstongolden/bigbounce/blob/a7ce575ff0dd645577a7659be1ff0ffe1e0bacbc/research/stewards_validation/bounce/bianchi-curvature-envelope/README.md">Derivation and independent checks</a>
+                  {" · "}<a href="https://raw.githubusercontent.com/houstongolden/bigbounce/a7ce575ff0dd645577a7659be1ff0ffe1e0bacbc/research/stewards_validation/bounce/bianchi-curvature-envelope/results.json">Download numerical results</a></p>
+              </section>
+            )}
             <p style={{ marginTop: 10, fontSize: 13 }}>
               <a href={`/research/${track.slug}`} style={{ color: "var(--accent)" }}>
                 Full track — channels, open items, boundary &rarr;
