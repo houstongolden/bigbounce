@@ -1,0 +1,54 @@
+{
+  "version": "desi-shell-replay/v1",
+  "purpose": "development",
+  "bandpowers": {
+    "path": "mock1-native-bandpowers.json",
+    "sha256": "c2324452f1097452981089f24e50ec42c43e65cbb330401c6381cd1c699c5838"
+  },
+  "covariance": {
+    "path": "covariance.json",
+    "sha256": "e6f2a8fe29823b899a658a9988a829c7ab80bbb6ad01a08293df93abf6bffe00"
+  },
+  "windows": {
+    "NGC_low": {
+      "geometry": {
+        "path": "window-mock1-NGC-low.npz",
+        "sha256": "2855adfc1c1b9199985fecda6dd54c2053f895bbc80718b8380f72c492cfe5e3"
+      },
+      "operator": {
+        "path": "window-mock1-NGC-low-portable.npz",
+        "sha256": "6aa490839df2526a4e0f68675a4f6cf072766da44539779b47724667cc760d38"
+      }
+    },
+    "NGC_high": {
+      "geometry": {
+        "path": "window-mock1-NGC-high.npz",
+        "sha256": "a43ee498ea513e6eff12cc17acf7ace2bbd09a75d52fc21dc2ce9cd5a883271e"
+      },
+      "operator": {
+        "path": "window-mock1-NGC-high-portable.npz",
+        "sha256": "df7b84fbede28cec67553d6503a7f9747c0d0de10a1b46e635dbbd2fe7b36bc6"
+      }
+    },
+    "SGC_low": {
+      "geometry": {
+        "path": "window-mock1-SGC-low.npz",
+        "sha256": "1ca2482e762e5f931a2142ecdef64128928f48d13f097f4ab57915b5195a2382"
+      },
+      "operator": {
+        "path": "window-mock1-SGC-low-portable.npz",
+        "sha256": "2beec9a219ee8953e917f2e2715e302f172f95e16b1e1e47e4b011926225ba33"
+      }
+    },
+    "SGC_high": {
+      "geometry": {
+        "path": "window-mock1-SGC-high.npz",
+        "sha256": "cf6948173e0477eb661b003e117081c506743619853b3c82191ce6abc46686d6"
+      },
+      "operator": {
+        "path": "window-mock1-SGC-high-portable.npz",
+        "sha256": "cc83ffa6f891a6da4d484fd8b797b55f36f2450b7081866de834c977f3a65158"
+      }
+    }
+  }
+}

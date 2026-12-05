@@ -22,12 +22,11 @@ def window_matrix(window, radii):
     return matrix
 
 
-def run_mask(label, modes, rate, fit_basis=None):
-    with np.load(HERE/(label+".npz"), allow_pickle=False) as f:
+def project_window(geometry, archive, kin, kout, modes, rate):
+    with np.load(geometry, allow_pickle=False) as f:
         fields = {k:f[k] for k in ("power_nonorm","power_zero_nonorm","power_direct_nonorm","nmodes","wnorm","wnorm_ref","shotnoise_nonorm")}
         q = PowerSpectrumSmoothWindow(edges=[f["edges"]], modes=[f["modes"]],
             projs=[tuple(x) for x in f["projs"].tolist()], attrs={"boxsize":f["boxsize"]}, **fields)
-    archive, kin, kout, digest = model.kernel(label)
     centers = kout[0]
     np.testing.assert_allclose(centers, [m.mean() for m in modes], rtol=0, atol=1e-12)
     baseline = window_matrix(q, centers)
@@ -46,6 +45,12 @@ def run_mask(label, modes, rate, fit_basis=None):
         averaged.append(np.average(projected[:,:,start:start+len(r)], axis=2, weights=w))
         start += len(r)
     exact = np.stack(averaged,axis=2).reshape(6,-1)
+    return coarse, exact, relative, groups
+
+
+def run_mask(label, modes, rate, fit_basis=None):
+    archive, kin, kout, digest = model.kernel(label)
+    coarse, exact, relative, groups = project_window(HERE/(label+".npz"), archive, kin, kout, modes, rate)
     if fit_basis is not None:
         fit_basis[label] = {"centered":coarse, "averaged":exact}
     def derivative(coeff):
