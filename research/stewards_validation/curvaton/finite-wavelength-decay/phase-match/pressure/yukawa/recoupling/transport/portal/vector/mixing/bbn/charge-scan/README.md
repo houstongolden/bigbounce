@@ -42,5 +42,6 @@ Claude Code used the signed-in first-party harness on the Pro and returned model
 1. Generate the network grid as in the [coupled BBN setup](../README.md), adding `--additional-charge 2e-10 3e-10 4.5e-10 6.5e-10` to each of the three runs.
 2. With `joint_profile.py`, supply the same packages and acoustic-scale slice. Use `--scan-from bbn/joint-bbn-network.json`, `--coupled-bbn-grid bbn/charge-scan/omega-0.0215.json bbn/charge-scan/omega-0.02237.json bbn/charge-scan/omega-0.0245.json` and `--output bbn/charge-scan/fit.json`.
 3. Run `python summarize_charge_scan.py bbn/charge-scan/fit.json --output bbn/charge-scan/comparison.json --figure bbn/charge-scan/likelihood.png`.
+4. To repeat the direct evaluations, use `--scan-from bbn/charge-scan/fit.json`, the three saved `combined-omega-*.json` grid files, `--scan-charge 2.61713556129e-10 4.7975754257e-10` and `--output bbn/charge-scan/check-fit.json`. Pass `--checks bbn/charge-scan/check-fit.json` to the summarizer for the checked comparison and figure.
 
 The data installation and pinned solver revisions are in the [joint likelihood provenance](../../joint-data-provenance.json) and [PRyMordial methods](../README.md). Calculation used the Pro CPU.
