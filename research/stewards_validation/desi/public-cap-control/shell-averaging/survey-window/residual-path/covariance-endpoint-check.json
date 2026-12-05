@@ -1,0 +1,30 @@
+[
+  {
+    "excluded": 0,
+    "quadrature": "averaged",
+    "powellContrast": -1.1102676581413118,
+    "difference": -7.2684125822508605e-06,
+    "chiSquared": 86.96427562422258
+  },
+  {
+    "excluded": 0,
+    "quadrature": "centered",
+    "powellContrast": -5.114606048566478,
+    "difference": -1.3649529313930486e-05,
+    "chiSquared": 87.88024222016104
+  },
+  {
+    "excluded": 1,
+    "quadrature": "averaged",
+    "powellContrast": 27.09625496222432,
+    "difference": -9.601212774157375e-06,
+    "chiSquared": 70.80101629927915
+  },
+  {
+    "excluded": 1,
+    "quadrature": "centered",
+    "powellContrast": 13.901028268907531,
+    "difference": -3.149451800865677e-05,
+    "chiSquared": 71.09512782958956
+  }
+]
