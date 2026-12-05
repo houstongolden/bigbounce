@@ -11,6 +11,7 @@ The four checksum-pinned QSO files give **143,362** tracer rows in the overlap o
 The disjoint-redshift Fourier control checked 56 exact nonuniform modes per region. Each block had zero mean after subtracting its own normalized random catalog. Swapping the two fields preserved the real cross inner product. A redshift recombination that accounted for the unequal data and random overlap weights recovered the directly computed full-band coefficient to within 6.2 × 10⁻¹⁶. The real normalized inner products ranged from −0.371 to +0.738 across the selected mode bins. These finite-mode values describe one realization. They cannot establish a covariance or the significance of redshift coherence. [Frozen protocol](protocol.md) · [Catalog digests, selected modes and measured counts](qso-overlap-results.json)
 
 [Native cross-spectrum closure](fft-closure.md) tests the full FFT path with the released QSO weights and measures the missing shared-random term and the directional quadrupole difference.
+[Partial-overlap closure](fft-partial-overlap.md) verifies the unequal-weight cross term and shows that binary64 conversion collapses most distinct random identifiers in both released QSO cap files. The matched LRG intake should preserve signed integer IDs and verify full 3D position before assigning a white term.
 
 ## Status of the LRG input
 

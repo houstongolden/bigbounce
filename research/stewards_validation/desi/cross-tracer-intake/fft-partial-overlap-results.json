@@ -1,0 +1,151 @@
+{
+  "mock": "mock1",
+  "inputs": {
+    "tracer": {
+      "path": "QSO_ffa_NGC_clustering.dat.fits",
+      "sha256": "8a0f3edba4a3f0f946217448b32fcd464ea9b177ac29c8d87bf510a53598d4c6"
+    },
+    "random": {
+      "path": "QSO_ffa_NGC_0_clustering.ran.fits",
+      "sha256": "f62122ab87425e3b2e73523410710e5818ea6515d47afebbfe143898838c8969"
+    }
+  },
+  "region": "NGC_low",
+  "mesh": 96,
+  "released_random_identity": {
+    "NGC": {
+      "rows": 11612435,
+      "targetid_dtype": ">i8",
+      "unique_targetid": 11612435,
+      "distinct_after_binary64_cast": 4199641,
+      "identifiers_collapsed": 7412794,
+      "distinct_targetid_data": 779021
+    },
+    "SGC": {
+      "rows": 6513850,
+      "targetid_dtype": ">i8",
+      "unique_targetid": 6513850,
+      "distinct_after_binary64_cast": 2442488,
+      "identifiers_collapsed": 4071362,
+      "distinct_targetid_data": 855402
+    }
+  },
+  "cases": {
+    "partial": {
+      "counts": {
+        "random_a": 2238370,
+        "random_b": 2238370,
+        "shared": 1119185,
+        "merged": 3357555,
+        "data_a": 106587,
+        "data_b": 106587
+      },
+      "alpha": [
+        0.045881479994559056,
+        0.04587777251778365
+      ],
+      "cross_noise_per_order": 1958.5300654042414,
+      "parent_shot_noise_gap": 3917.060130830927,
+      "combined_cross_noise_fraction_of_parent": 0.022832896187585123,
+      "raw_closure_relative_to_parent": [
+        8.908144423748933e-13,
+        8.9706212352937e-12
+      ],
+      "omitted_cross_noise_error_relative_to_parent": [
+        0.012055703233049869,
+        8.9706212352937e-12
+      ],
+      "corrected_closure_relative_to_parent": [
+        9.598760748606567e-13,
+        8.9706212352937e-12
+      ],
+      "window_normalizations": {
+        "parent": 3.553299850592842,
+        "aa": 0.8886913114557501,
+        "bb": 0.8905757032341767,
+        "ab": 0.8871207688287852,
+        "ba": 0.8871207688287852
+      },
+      "k": [
+        0.0031595919060049497,
+        0.0050829258826471085,
+        0.007090285099937929,
+        0.009080941777185991,
+        0.011055702375346085,
+        0.013052952572238865,
+        0.015054090139709953,
+        0.01704099463240985,
+        0.019028303164540586
+      ],
+      "nmodes": [
+        658,
+        1850,
+        3754,
+        5938,
+        8954,
+        12586,
+        16708,
+        21170,
+        26674
+      ]
+    },
+    "disjoint": {
+      "counts": {
+        "random_a": 2238370,
+        "random_b": 2238370,
+        "shared": 0,
+        "merged": 4476740,
+        "data_a": 106587,
+        "data_b": 106587
+      },
+      "alpha": [
+        0.045881479994559056,
+        0.04588030122877776
+      ],
+      "cross_noise_per_order": 0.0,
+      "parent_shot_noise_gap": 1.979060471057892e-08,
+      "combined_cross_noise_fraction_of_parent": 0.0,
+      "raw_closure_relative_to_parent": [
+        1.2591441600787072e-12,
+        9.412321853095622e-12
+      ],
+      "omitted_cross_noise_error_relative_to_parent": [
+        1.197198129920472e-12,
+        9.412321853095622e-12
+      ],
+      "corrected_closure_relative_to_parent": [
+        1.197198129920472e-12,
+        9.412321853095622e-12
+      ],
+      "window_normalizations": {
+        "parent": 3.552840001127146,
+        "aa": 0.8886913114557501,
+        "bb": 0.8890305072255853,
+        "ab": 0.8874121528167584,
+        "ba": 0.8874121528167584
+      },
+      "k": [
+        0.0031595919060049497,
+        0.0050829258826471085,
+        0.007090285099937929,
+        0.009080941777185991,
+        0.011055702375346085,
+        0.013052952572238865,
+        0.015054090139709953,
+        0.01704099463240985,
+        0.019028303164540586
+      ],
+      "nmodes": [
+        658,
+        1850,
+        3754,
+        5938,
+        8954,
+        12586,
+        16708,
+        21170,
+        26674
+      ]
+    }
+  }
+}
