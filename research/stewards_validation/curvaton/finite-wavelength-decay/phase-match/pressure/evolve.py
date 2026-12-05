@@ -11,7 +11,7 @@ from inherited_mode import A,early,late,onset,initial
 from match import D
 
 
-def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02)):
+def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02),window=False):
     t=sol.t_events[0][turn-1]
     n0=sol.sol(t)[3]
     nodes,weights=roots_legendre(64)
@@ -40,8 +40,10 @@ def evolve(q,sol,turn,tol,pressure=True,epochs=(1.,.1,.02)):
         return cross
     run=solve_ivp(rhs,(n0,13),[np.log(c),np.log(rad),dc,dr,uc,ur,phi],
                   method="DOP853",rtol=tol,atol=tol*1e-7,
-                  max_step=.08,events=[event(e) for e in epochs])
+                  dense_output=window,max_step=.08,events=[event(e) for e in epochs])
     assert run.success and all(len(ev)==1 for ev in run.y_events)
+    if window:
+        return run
     result=[]
     for (y,), (n,) in zip(run.y_events,run.t_events):
         c,r=np.exp(y[:2]); dc,dr,uc,ur,phi=y[2:]
