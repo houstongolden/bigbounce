@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { figureSections as staticSections, type FigureSection } from "@/data/figures";
 import { getAllFiguresGroupedByPaper, type PaperFigure } from "@/lib/livePapers";
+import { usesSupabaseFigures } from "@/lib/supabaseFigures";
 import { researchPrograms } from "@/data/papers";
 import { Band, PageHeader } from "@/components/primitives";
 import { FigureExplorer } from "./FigureExplorer";
@@ -20,7 +21,7 @@ const SECTION_ORDER: Array<{ slug: string; title: string }> = [
   { slug: "paper-5", title: "Paper 5 — DESI chirality x cosmic-web environment" },
 ];
 
-function sectionsFromConvex(grouped: Record<string, PaperFigure[]>): FigureSection[] {
+function sectionsFromFigures(grouped: Record<string, PaperFigure[]>, preservePublishedLabels: boolean): FigureSection[] {
   const sections: FigureSection[] = [];
   for (const { slug, title } of SECTION_ORDER) {
     const rows = (grouped[slug] || [])
@@ -28,16 +29,22 @@ function sectionsFromConvex(grouped: Record<string, PaperFigure[]>): FigureSecti
       .slice()
       .sort((a, b) => a.ordinal - b.ordinal);
     if (rows.length === 0) continue;
+    const paper = title.split("—")[0].trim();
+    const publishedTitle = preservePublishedLabels
+      ? staticSections.find(section => section.title.startsWith(`${paper} —`))?.title
+      : undefined;
     sections.push({
-      title,
+      title: publishedTitle ?? title,
       count: `${rows.length} figure${rows.length === 1 ? "" : "s"}`,
       items: rows.map((r) => ({
         src: r.src,
         alt: r.alt,
-        number: r.status === "candidate" ? `Candidate #${r.ordinal - 100}` : `Figure ${r.ordinal}`,
+        number: r.status === "candidate"
+          ? `Candidate #${r.ordinal - 100}`
+          : `Figure ${r.ordinal}${preservePublishedLabels && r.citationLabel ? ` (${r.citationLabel})` : ""}`,
         title: r.title,
         desc: r.desc,
-        source: `${title.split("—")[0].trim()} · ${r.status === "candidate" ? "candidate pool" : r.paperVersion}`,
+        source: `${paper} · ${r.status === "candidate" ? "candidate pool" : r.paperVersion}`,
       })),
     });
   }
@@ -45,14 +52,10 @@ function sectionsFromConvex(grouped: Record<string, PaperFigure[]>): FigureSecti
 }
 
 export default async function ExploreFiguresPage() {
-  let sections: FigureSection[] = staticSections;
-  try {
-    const grouped = await getAllFiguresGroupedByPaper();
-    const live = sectionsFromConvex(grouped);
-    if (live.length > 0) sections = live;
-  } catch {
-    // static fallback already set
-  }
+  const useSupabase = usesSupabaseFigures();
+  const grouped = await getAllFiguresGroupedByPaper();
+  const live = grouped ? sectionsFromFigures(grouped, useSupabase) : [];
+  const sections = useSupabase || live.length > 0 ? live : staticSections;
 
   const totalFigures = sections.reduce((s, sec) => s + sec.items.length, 0);
   const trackCount = researchPrograms.length;
@@ -63,11 +66,11 @@ export default async function ExploreFiguresPage() {
         <PageHeader
           eyebrow="Explore · Figures"
           title="Figures"
-          lead={`${totalFigures} research figures across the portfolio's ${trackCount} research tracks. In-paper figures sync from each work's current LaTeX source on every build; candidate figures are validated analysis outputs not yet included in a draft.`}
+          lead={grouped === null ? "The figure gallery is temporarily unavailable." : `${totalFigures} research figures across the portfolio's ${trackCount} research tracks. In-paper figures sync from each work's current LaTeX source on every build; candidate figures are validated analysis outputs not yet included in a draft.`}
         />
       </Band>
       <Band width="content">
-        <FigureExplorer sections={sections} />
+        {grouped === null ? null : <FigureExplorer sections={sections} />}
       </Band>
     </>
   );

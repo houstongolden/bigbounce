@@ -1,0 +1,9 @@
+# BigBounce public figure source
+
+The portfolio figure gallery, Explore count, and paper galleries can use the hosted `public.paper_figures` table through the anonymous REST API. The reader selects only the display fields, checks the exact response count, and filters retractions. The December 5 parity rehearsal matched all 63 figures across five papers between two stable Convex reads, the hosted anonymous Supabase API, and the published gallery. The direct backend comparison includes paper version, citation label, status, ordinal, asset path, title, alt text, and caption.
+
+For a preview, set `BIGBOUNCE_FIGURES_SOURCE=supabase` and provide the approved project origin and publishable key using the two server variables in `.env.example`. In Supabase mode the Next.js pages skip the old Convex figure fetch and the build skips refreshing the Convex-backed bundled snapshot. Empty results display no figures. Failed or partial reads display an unavailable state. Other paper, activity, review, readiness, and publication reads use their existing sources.
+
+Run the reader regression with `node --experimental-strip-types --test scripts/test-supabase-figures.test.mjs`. Verify the preview gallery order, source versions, citation labels, paper galleries, and asset paths against the published site. Follow the paper-figure publication workflow and confirm retractions are applied to the selected source before switching production or reverting the source.
+
+The hosted figures audited on December 5 all shared the same December 2 ingestion timestamp. The two checked-in figure seed scripts still write to Convex. Before production selects Supabase, wire and verify publication and retraction from those paths, then prove a new figure and a withdrawal round-trip through the intended authority. Matching an imported snapshot is the preview gate.
