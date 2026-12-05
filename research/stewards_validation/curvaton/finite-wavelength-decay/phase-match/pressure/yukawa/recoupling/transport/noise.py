@@ -99,15 +99,15 @@ def equilibrium_control():
                 adjoint_covariance_max_error=float(np.max(abs(propagated-selected))))
 
 
-def history():
+def history(start_ratio=.1, transport_points=1801):
     trajectory = evolve(MODEL.y,REFIT["exchange"],
-                        fermion_degrees=MODEL.degrees,transport_points=1801)["transport"]
+                        fermion_degrees=MODEL.degrees,transport_points=transport_points)["transport"]
     n = trajectory["N"]
     h,tv,tf,cond,hid = [PchipInterpolator(n,trajectory[key]) for key in (
         "H_over_m","visible_temperature_over_m","fermion_temperature_over_m",
         "condensate_fraction","hidden_fraction",
     )]
-    start = brentq(lambda a:h(a)/D-.1,n[0],n[-1])
+    start = brentq(lambda a:h(a)/D-start_ratio,n[0],n[-1])
     end = n[-1]
     return h,tv,tf,cond,hid,trajectory["exchange_prefactor"],start,end
 
