@@ -1,0 +1,88 @@
+{
+  "cross_1": {
+    "realized_change_rms": 39.11868597585249,
+    "bound_hits": 0,
+    "max_derivative_check_error": 2.285793243572698e-08,
+    "interior_ties": [
+      {
+        "region": "low",
+        "seed": 472016,
+        "path_fraction": 0.9308662690842128,
+        "jump_in_f": 82.89457117751299
+      }
+    ],
+    "tangent": {
+      "contrast_error_rms": 21.05045491614041,
+      "paired_bootstrap": [
+        13.574880959087968,
+        28.2675315669667
+      ],
+      "mean_predicted_contrast_change": -10.361530135755695,
+      "mean_actual_contrast_change": -6.9141064680271,
+      "regional_rms_at_bound": null,
+      "regional_rms_interior": 15.262150356070316,
+      "predicted_hits": 0
+    },
+    "clipped_tangent": {
+      "contrast_error_rms": 21.05045491614041,
+      "paired_bootstrap": [
+        13.574880959087968,
+        28.2675315669667
+      ],
+      "mean_predicted_contrast_change": -10.361530135755695,
+      "mean_actual_contrast_change": -6.9141064680271,
+      "regional_rms_at_bound": null,
+      "regional_rms_interior": 15.262150356070316,
+      "predicted_hits": 0
+    }
+  },
+  "cross_0.1": {
+    "realized_change_rms": 181.68190247540014,
+    "bound_hits": 11,
+    "max_derivative_check_error": 2.0213126390444813e-05,
+    "interior_ties": [
+      {
+        "region": "high",
+        "seed": 472001,
+        "path_fraction": 0.5460011011183955,
+        "jump_in_f": 192.40125315604772
+      },
+      {
+        "region": "high",
+        "seed": 472013,
+        "path_fraction": 0.24682548984031744,
+        "jump_in_f": 173.70165220891786
+      },
+      {
+        "region": "high",
+        "seed": 472027,
+        "path_fraction": 0.5045653835289062,
+        "jump_in_f": 211.25216407891747
+      }
+    ],
+    "tangent": {
+      "contrast_error_rms": 417.52516753706027,
+      "paired_bootstrap": [
+        250.12877087025404,
+        574.0843904853863
+      ],
+      "mean_predicted_contrast_change": 33.35584593158114,
+      "mean_actual_contrast_change": -37.81281611015948,
+      "regional_rms_at_bound": 212.71080785229026,
+      "regional_rms_interior": 262.60170838380515,
+      "predicted_hits": 26
+    },
+    "clipped_tangent": {
+      "contrast_error_rms": 158.05893285735047,
+      "paired_bootstrap": [
+        116.22057131787116,
+        198.97199754165376
+      ],
+      "mean_predicted_contrast_change": -3.7342433890242495,
+      "mean_actual_contrast_change": -37.81281611015948,
+      "regional_rms_at_bound": 145.64689776022672,
+      "regional_rms_interior": 82.2513811809676,
+      "predicted_hits": 26
+    }
+  }
+}
