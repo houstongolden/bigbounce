@@ -199,15 +199,20 @@ export default async function StatusPage() {
 
       <Band tone="alt">
         <PageHeader level="h2" eyebrow="Compute" title="Active compute" />
-        {runningPods.length === 0 ? (
-          <p className="row-purpose">0 pods running · $0/hr. All compute jobs idle.</p>
+        {runningPods === null ? (
+          <p className="row-purpose">Compute telemetry is unavailable.</p>
+        ) : runningPods.length === 0 ? (
+          <p className="row-purpose">The compute source reported zero running pods when this page was built.</p>
         ) : (
-          <StatRow
-            items={runningPods.map((pod) => ({
-              value: `$${pod.hourlyCostUsd.toFixed(2)}/hr`,
-              label: `${pod.name} · ${pod.gpu}`,
-            }))}
-          />
+          <>
+            <p className="row-purpose">Running pods reported by the compute source at build time.</p>
+            <StatRow
+              items={runningPods.map((pod) => ({
+                value: `$${pod.hourlyCostUsd.toFixed(2)}/hr`,
+                label: `${pod.name} · ${pod.gpu}`,
+              }))}
+            />
+          </>
         )}
       </Band>
 

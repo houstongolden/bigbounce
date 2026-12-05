@@ -277,8 +277,8 @@ export type ComputePod = {
   jobs?: PodJob[];
 };
 
-export async function getRunningPods(): Promise<ComputePod[]> {
-  if (!CONVEX_URL) return [];
+export async function getRunningPods(): Promise<ComputePod[] | null> {
+  if (!CONVEX_URL) return null;
   try {
     const { ConvexHttpClient } = await import("convex/browser");
     const client = new ConvexHttpClient(CONVEX_URL);
@@ -288,7 +288,7 @@ export async function getRunningPods(): Promise<ComputePod[]> {
     return rows;
   } catch (err) {
     console.warn("[livePapers] pods:listRunning fetch failed:", err);
-    return [];
+    return null;
   }
 }
 
