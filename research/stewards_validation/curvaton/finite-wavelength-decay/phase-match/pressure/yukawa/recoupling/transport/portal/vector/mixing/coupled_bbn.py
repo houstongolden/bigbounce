@@ -58,6 +58,8 @@ def main():
     parser.add_argument("--samples", type=int, default=1200)
     parser.add_argument("--weak-samples", type=int, default=50)
     parser.add_argument("--nodes", type=int, default=56)
+    parser.add_argument("--additional-charge", type=float, nargs="+", default=[],
+                        help="Additional direct charges in units of the electron charge")
     args = parser.parse_args()
 
     package = args.prym_source.resolve()
@@ -85,9 +87,22 @@ def main():
     thermal = json.loads(history)["central"]
     budget = thermal["diagnostic_threshold"]["electric_charge_over_e"]
 
+    scenarios = [("lcdm", False, 0.0), ("hidden_bath", True, 0.0),
+                 ("budget_mixing", True, budget), ("charge_1e9", True, 1e-9)]
+    tested = {point[2] for point in scenarios}
+    labels = {point[0] for point in scenarios}
+    for charge in args.additional_charge:
+        if not np.isfinite(charge) or charge <= 0 or charge in tested:
+            parser.error("Additional charges must be finite, positive and distinct from benchmark charges")
+        label = f"scan_{charge:.12g}"
+        if label in labels:
+            parser.error("Additional charges resolve to the same case label")
+        labels.add(label)
+        scenarios.append((label, True, charge))
+        tested.add(charge)
+
     results = []
-    for label, hidden, charge in [("lcdm", False, 0.0), ("hidden_bath", True, 0.0),
-                                  ("budget_mixing", True, budget), ("charge_1e9", True, 1e-9)]:
+    for label, hidden, charge in scenarios:
         config.NP_thermo_flag = hidden
 
         def transfer(t_gamma, _t_nue, _t_numu, t_hidden):

@@ -199,7 +199,15 @@ def main():
     mode.add_argument("--points-only", action="store_true")
     mode.add_argument("--refine-from", type=Path,
                       help="Recenter and recompute each local response around an exact receipt")
+    mode.add_argument("--scan-from", type=Path,
+                      help="Fit additional charges in the network grid, starting from the benchmark fit")
+    parser.add_argument("--scan-charge", nargs="+", type=float,
+                        help="In a check run, fit only these charges and the two zero-charge references")
     args = parser.parse_args()
+    if args.scan_charge and not args.scan_from:
+        parser.error("--scan-charge requires --scan-from")
+    if args.scan_from and not args.coupled_bbn_grid:
+        parser.error("A charge scan requires a coupled BBN grid")
     if args.coupled_bbn_grid and args.charge_history:
         parser.error("The coupled BBN grid already includes neutrino heating")
     os.environ.setdefault("OMP_NUM_THREADS", "2")
@@ -287,6 +295,27 @@ def main():
     rows = []
     cases = [(item["case"], item["hidden_fluid"], item["additional_free_streaming"])
              for item in sliced["results"]]
+    charges = {}
+    if args.scan_from:
+        grid_entries = [json.loads(path.read_text()) for path in args.coupled_bbn_grid]
+        by_case = [{row["case"]: row for row in grid["results"]} for grid in grid_entries]
+        charges = {label: row["charge_over_e"] for label, row in by_case[0].items()}
+        if any({label: row["charge_over_e"] for label, row in grid.items()} != charges
+               for grid in by_case):
+            raise ValueError("Each baryon density must contain the same charge scan")
+        pivot_index = np.argmin([abs(grid["omega_b"] - reference["omega_b"]) for grid in grid_entries])
+        pivot_rows = by_case[pivot_index]
+        extra_labels = set(charges) - {label for label, _, _ in cases}
+        for label in sorted(extra_labels, key=charges.get):
+            point = pivot_rows[label]
+            cases.append((label, point["N_interacting"],
+                          point["N_free_streaming"] - pivot_rows["lcdm"]["N_free_streaming"]))
+        if args.scan_charge:
+            chosen = set(args.scan_charge)
+            if not chosen <= set(charges.values()) or min(chosen) <= 0:
+                raise ValueError("Each selected charge must be positive and present in the network")
+            cases = [case for case in cases if case[0] in ("lcdm", "hidden_bath")
+                     or charges[case[0]] in chosen]
     center = np.zeros(len(STEPS))
 
     temperature_ratios = {label: 1.0 for label, _, _ in cases}
@@ -305,13 +334,26 @@ def main():
 
     case_references = [reference] * len(cases)
     previous_rows = {}
-    if args.refine_from:
-        previous = json.loads(args.refine_from.read_text())
+    initialization = args.refine_from or args.scan_from
+    if initialization:
+        previous = json.loads(initialization.read_text())
         previous_rows = {row["case"]: row for row in previous["results"]}
         case_references = []
         if previous["reference"] != reference:
             raise ValueError("The refinement requires the same benchmark reference")
         for label, hidden, free in cases:
+            if label not in previous_rows and args.scan_from:
+                anchor_labels = (set(previous_rows) & set(charges) - {"lcdm"} if args.scan_charge
+                                 else {"hidden_bath", "charge_1e9"})
+                anchors = sorted((charges[key]**2, previous_rows[key]["cosmology"])
+                                 for key in anchor_labels)
+                squared = [value for value, _ in anchors]
+                start = {
+                    key: float(np.interp(charges[label]**2, squared, [row[key] for _, row in anchors]))
+                    for key in anchors[0][1]
+                }
+                case_references.append({**reference, **start})
+                continue
             row = previous_rows[label]
             if (row["N_idr"], row["delta_N_ur"]) != (hidden, free):
                 raise ValueError(f"Radiation components changed for {label}")
@@ -339,7 +381,7 @@ def main():
         derivatives = [None] * len(cases)
         if not args.points_only:
             unit_offsets = np.eye(len(STEPS))
-            if args.refine_from:
+            if initialization:
                 # The centers are already close to the optima. Use smaller one-sided
                 # steps and an independent finite-difference response for each case.
                 jobs = [class_job(index, 0.3 * offset)
@@ -356,7 +398,7 @@ def main():
                 derivatives = [(trials[1::2] - trials[::2]) / 2] * len(cases)
 
         offsets, calibrations, local_values = [], [], []
-        radius = 2 if args.refine_from else 7
+        radius = 2 if initialization else 7
         for case, base, derivative in zip(cases, bases, derivatives, strict=True):
             print(f"Local fit for {case[0]}", flush=True)
             fitted_cal = fit(lambda cal: total(base, cal), [1, 1], CALIBRATION_BOUNDS)
@@ -399,7 +441,9 @@ def main():
                 "delta_chi2_exact_vs_lcdm": measured - (rows[0]["chi2_exact"] if i else measured),
                 "cosmology_bound_hit": bool(np.any(np.abs(offset) >= radius - 0.001)),
             }
-            if previous_rows:
+            if charges:
+                row["charge_over_e"] = charges[label]
+            if label in previous_rows:
                 row["chi2_previous_exact"] = previous_rows[label]["chi2_exact"]
             rows.append(row)
             print(f"{label}: chi2={measured:.5f}, local={predicted:.5f}", flush=True)
@@ -407,6 +451,8 @@ def main():
     method = "shared LCDM response, exact theory readback"
     if args.points_only:
         method = "fixed cosmology"
+    elif args.scan_from:
+        method = "charge scan with case-specific responses and exact theory readback"
     elif args.refine_from:
         method = "recentered case-specific responses, exact theory readback"
     args.output.write_text(json.dumps({
