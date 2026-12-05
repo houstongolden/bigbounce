@@ -1,7 +1,7 @@
 \documentclass[10pt]{article}
 \usepackage[letterpaper,margin=.82in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,booktabs,amsmath,microtype}
+\usepackage{lmodern,booktabs,amsmath,microtype,graphicx}
 \usepackage[colorlinks=true,urlcolor=blue]{hyperref}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
 \newcommand{\fn}{f_{\rm NL}}
@@ -37,4 +37,20 @@ Transfer is half the difference between the ensemble mean fitted contrasts at in
 \href{\src/response-calibration}{Response calculation}\quad
 \href{https://arxiv.org/abs/2602.12357}{Fondi et al., Eq. 2}\quad
 \href{https://doi.org/10.5281/zenodo.18469267}{Figure 2 data}}
+
+\newpage
+{\small TECHNICAL REFEREE NOTE\quad /\quad COUNTING NOISE}\par
+{\LARGE\bfseries What changes when noise follows the tracers?}\par
+\textbf{Local projection.} At regional inputs $(f_{\rm low},f_{\rm high})=(-30,70)$, differentiate the fixed-bias joint fit at the trained mean. Give each independent count half a scalar noise amplitude $2/N_{\rm eff}$. Use the true object line of sight before mesh assignment and average both first-point orderings. For pure counting noise at zero signal, the nine monopole bins give a native contrast SD of 54.104. Including all nine quadrupole bins and their covariance gives 54.136, versus 55.517 on scalar-matched selection support. Native monopole variance, quadrupole variance and twice their covariance contribute 2927.202, 1.987 and $+1.511$ in squared fit units. This conditional SD omits signal fluctuations, signal--count coupling and nonlinear fitting.
+
+\textbf{Nonlinear recovery.} A different test deposited the same fluctuating signal on support in both cases. Its two independent Poisson count residuals lived either at native tracer positions or on scalar-matched support. Across 64 evaluation phases, the field-level mean fitted contrast was $-0.09$ versus $-0.43$ at input zero and 102.73 versus 101.51 at input $+100$ (native versus support). Both geometries passed the specified mean-recovery test. At $+100$, RMSE rose from 23.69 without count noise to 67.28 and 64.84. The paired 95\% bootstrap interval for the difference of means was $[-22.95,24.55]$; for the RMSE ratio it was $[0.800,1.349]$. Neither fits inside the frozen equivalence margins ($\pm20$ and $[0.8,1.25]$). Sixty-four phases thus leave equivalence unresolved; no regional fit ended at a bound. Training templates stayed fixed in the resampling.
+
+\begin{center}\includegraphics[width=.85\linewidth]{../poisson-sampling/fit-curvature/interior-switch.png}\end{center}
+{\small\textbf{Figure 1. A separate synthetic occupancy experiment.} In low-latitude phase 472016, interpolate the spectrum from continuous signal to the archived one-count-per-support-site perturbation. At 93.09\% of that perturbation, two interior minima tie; the preferred amplitude jumps from $-13.03$ to $-95.92$. The right panel shows the weighted loss at the crossing.}
+
+For $x=\fn/100$, the mean spectrum is quadratic in $x$; its diagonal-weighted squared loss is quartic. A local derivative follows one minimum and can miss a change in which minimum is deepest. One of 64 regional paths switched at occupancy one; three switched at occupancy 0.1. This is a demonstrated failure mode for the synthetic occupancy paths. No such switch was established in the native-position recovery experiment. A test of its frequency there would trace each native loss path and verify competing minima directly.
+
+{\small\href{https://github.com/houstongolden/bigbounce/tree/81e20e4e/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/spatial-profile/joint-count-projection}{Joint count projection}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/7e8a5bd6/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/profile-recovery}{Native-position fits}\quad
+\href{https://github.com/houstongolden/bigbounce/tree/a6f01b4e/research/stewards_validation/desi/finite-wave-los/amplitude-recovery/poisson-sampling/fit-curvature}{Loss paths, figure and numerical checks}}
 \end{document}
