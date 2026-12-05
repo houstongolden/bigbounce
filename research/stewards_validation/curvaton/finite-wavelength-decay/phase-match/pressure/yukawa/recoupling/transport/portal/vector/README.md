@@ -40,3 +40,5 @@ subtracting the matching pole window from the two-body term so real inverse deca
 The additional visible degrees, their visible decay channels, the vector symmetry-breaking history, thermal screening and quantum statistics, and possible mixing into a massless gauge interaction remain open. The calculation does not apply the ACT likelihood directly.
 
 `vector_portal.py --mass 3e8` produces the fitted history. `--samples 801` refines the collision table. `mediator_storage.py` accepts a saved per-mass output to evolve the mediator distribution. `results.json` contains four mass histories and both phase-space controls, and `figure.py` renders the comparison. Calculations were run on the Pro with Python, NumPy and SciPy. No cloud compute was used.
+
+[Follow-up with the real mediator during active curvaton decay](active-mediator.md)
