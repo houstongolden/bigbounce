@@ -1,0 +1,10 @@
+{
+  "seed": 884613,
+  "n_draws": 262144,
+  "analytic_variance": 0.273946631077025,
+  "mc_second_moment": 0.27720705175892035,
+  "mc_second_moment_se": 0.0013648863709235788,
+  "z": 2.38878543397655,
+  "wrong_center_ratio": 3.8801628032314865,
+  "wrong_voxel_los_ratio": 0.6876892604237692
+}
