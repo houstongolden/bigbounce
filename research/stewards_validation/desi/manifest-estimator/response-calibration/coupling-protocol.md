@@ -1,0 +1,5 @@
+# Published-marginal transport sensitivity
+
+Use both published one-column Figure 4 response samples from Zenodo 18469267. Check the authors' archive checksum, finite numerical values, support and sample size. Treat each raw entry with equal weight. For each redshift ensemble separately, **hypothesize** that each regional effective p has this same marginal distribution, and hold the three development fits fixed. This transport assumption is a stress test. The release supplies no latitude labels or joint regional prior.
+
+Before reading sign results, specify three comparisons for high-minus-low amplitude strictly greater than zero: identical p in both regions, independent draws with replacement, and the exact minimum and maximum over all couplings of those finite marginals. Compute the extrema with a binary linear assignment and cross-check with ordered matching. Keep zero contrasts separate from strict positivity. Results are conditional on the fixed mock fit and marginal hypothesis, with no posterior interpretation for the sky. Include the source's upper response bound when interpreting the earlier symmetric-shift examples.
