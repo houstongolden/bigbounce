@@ -1,0 +1,42 @@
+{
+  "max_abs_power_error": 0.0,
+  "fits": {
+    "low": {
+      "b": 2.243675476718882,
+      "fnl": -50.856373431058955,
+      "rms_power_residual": 15212.962228920289
+    },
+    "high": {
+      "b": 2.4779128424053933,
+      "fnl": -40.571511291159844,
+      "rms_power_residual": 10540.315727240395
+    }
+  },
+  "input_bytes": 2404820160,
+  "native_wall_seconds": 34.155285291024484,
+  "total_wall_seconds": 38.319789041008335,
+  "peak_rss_bytes_macos": 14582644736,
+  "source_commit": "451bff0207a992d2a98b6e2a4a78e7b93d8e4e6c",
+  "fixture": "clean git archive with four hash-pinned development catalogues, four portable windows, archived measurements and CAMB model",
+  "observed_or_external_realizations_accessed": 0,
+  "checked_bandpowers": 72,
+  "csv_sha256": "079dad830e4687fdd31a31f8f8e6a19e1b79f67b97c4325428e2fa6c6adc6c14",
+  "host_cached_file": "QSO_ffa_NGC_clustering.dat.fits",
+  "host_cached_input_bytes": 232058880,
+  "restored_public_mock1_bytes": 2172761280,
+  "threads": 1,
+  "mpi_ranks": 1,
+  "versions": {
+    "numpy": "2.5.5",
+    "astropy": "8.0.3",
+    "scipy": "1.18.1",
+    "camb": "2.0.5",
+    "pypower": "1.0.0",
+    "pmesh": "0.1.58",
+    "mpi4py": "4.1.2"
+  },
+  "fnl_minus_archived": {
+    "low": 0.0,
+    "high": 0.0
+  }
+}
