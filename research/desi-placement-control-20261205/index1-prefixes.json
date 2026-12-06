@@ -1,0 +1,50 @@
+{
+  "LRG_ffa_NGC_1_clustering.ran.fits": {
+    "source_url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/LRG_ffa_NGC_1_clustering.ran.fits",
+    "prefix_bytes": 131072,
+    "prefix_sha256": "db4d5e42786f7eeeedc0dbe2b5c33a6723708ee46ca5ce3fc8781d9afd29beef",
+    "remote_size_bytes": 1279368000,
+    "header_row_count": 11321739,
+    "sampled_rows": 512,
+    "expected_whole_file_sha256": "efb1fd1e898fd811d79f274f3b6a8aadb694c030521200f02f094374c2f11aa5",
+    "whole_file_verified": false,
+    "named_donor_matches": 512,
+    "exact_redshift_matches": 512
+  },
+  "LRG_ffa_SGC_1_clustering.ran.fits": {
+    "source_url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/LRG_ffa_SGC_1_clustering.ran.fits",
+    "prefix_bytes": 131072,
+    "prefix_sha256": "0a35056cc2345c26e2ff46c4b0a9f930cf8e3850bf92695d9fd19fc797e0f09e",
+    "remote_size_bytes": 721025280,
+    "header_row_count": 6380657,
+    "sampled_rows": 512,
+    "expected_whole_file_sha256": "069c36d7ff0938788e109619eea7ac3a9d65fa256ff3460bb3543266b981664d",
+    "whole_file_verified": false,
+    "named_donor_matches": 512,
+    "exact_redshift_matches": 512
+  },
+  "QSO_ffa_NGC_1_clustering.ran.fits": {
+    "source_url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_NGC_1_clustering.ran.fits",
+    "prefix_bytes": 131072,
+    "prefix_sha256": "54069078b0d9f026f879c4c78ba758d984c1250943af5171eaf7e6444faa1c3a",
+    "remote_size_bytes": 1312047360,
+    "header_row_count": 11610946,
+    "sampled_rows": 512,
+    "expected_whole_file_sha256": "32424734d480a77e56f42e9b32cf3365d22d0285ce5aacbe26140a1f3b2af115",
+    "whole_file_verified": false,
+    "named_donor_matches": 512,
+    "exact_redshift_matches": 512
+  },
+  "QSO_ffa_SGC_1_clustering.ran.fits": {
+    "source_url": "https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/QSO_ffa_SGC_1_clustering.ran.fits",
+    "prefix_bytes": 131072,
+    "prefix_sha256": "c09f8138d2c95b7f6736837aa104de2b1889639bda6cef4b1b002e65ea7113e7",
+    "remote_size_bytes": 736217280,
+    "header_row_count": 6515118,
+    "sampled_rows": 512,
+    "expected_whole_file_sha256": "ed4ea5af687e11fd16c432b385b581ab36e8269905cf8990c3948051d00d4a8d",
+    "whole_file_verified": false,
+    "named_donor_matches": 512,
+    "exact_redshift_matches": 512
+  }
+}
