@@ -31,3 +31,5 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python plan.py > replay.json
 cmp result.json replay.json
 python plot.py
 ```
+
+[Follow-up using a globally calibrated exact test](nuisance-envelope/RESULTS.md)
