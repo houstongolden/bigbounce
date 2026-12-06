@@ -1,0 +1,21 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "backend": "local CPU, one MPI rank",
+  "exit_status": 0,
+  "paired_wall_seconds": 113.97,
+  "paired_user_seconds": 80.88,
+  "paired_system_seconds": 30.83,
+  "diagnostic_wall_seconds": 40.52,
+  "diagnostic_user_seconds": 29.04,
+  "diagnostic_system_seconds": 10.04,
+  "paid_compute": false,
+  "sha256": {
+    "band-mesh-frozen.sha256": "16b9eeac12aec61ce416e97135d8514d36bfb0fb919ec442b5bbc595da9cc14d",
+    "band-mesh.json": "3719a082796cf269ca3f6f474808230658959725c166f03a70de8eb562448838",
+    "band-mesh-summary.json": "0882f73088196170f43ae2bb11d1eff83e1298918374cf508e53c1369524ad72",
+    "desi-band-mesh.png": "06869058d67435d804dbb82d8132a3048e9c87138245fd9772cf8e7e6426adb3",
+    "band-mesh-replay-frozen.sha256": "5a9a92fb3ccb765d0bd8b9539d63a9a1b3fdb1b37ea0dcca7bcce67ae71d72ce",
+    "band-mesh-replay.json": "f2d5cde5b5a2155d37c285418928074278f302cde5f12e1a500ced214b2ccb41",
+    "band-mesh-replay-summary.json": "639ce7a44c341a4fe71e8d95dc4066d2a0b6f48ed5dee1b824239c6a7f3cf6aa"
+  }
+}

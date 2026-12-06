@@ -51,3 +51,6 @@ kernel and emphasized equality between the sampled control's
 expectation and its deterministic reference. Grok Bot identified
 independent forward injection-recovery and actual survey mask
 and weight parity as requirements for a likelihood application.
+
+[Paired 96 and 128 mesh comparison](paired-grid/README.md)
+checks both adjacent bands, the wider pair of bands, and three output bins.
