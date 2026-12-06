@@ -1,0 +1,34 @@
+{
+  "id": "alp-rotation-history",
+  "title": "Can ACT and Planck distinguish evolving rotation?",
+  "result": "Two ALP histories change the predicted rotation by 0.25–0.26° between recombination and z=7.7, yet the largest absolute Planck score difference is 0.342 χ². ACT’s differences are smaller.",
+  "scope": "The five histories use a common reference cosmology and a constant control matched at recombination. Planck score ranges vary the assumed detector angle. Each experiment is scored separately.",
+  "figure": {
+    "width": 1645,
+    "height": 752,
+    "alt": "Five ALP histories show rotation at recombination and z=7.7 on the left, and Planck evolving-minus-constant score changes on the right. The largest changes occur at the two highest sampled masses.",
+    "src": "/images/alp-rotation-history.png"
+  },
+  "table": {
+    "caption": "Recombination minus z=7.7 rotation. Planck scores use zero added detector angle.",
+    "columns": [
+      "Nominal mass",
+      "Rotation change",
+      "Planck Δχ²"
+    ],
+    "rows": [
+      [
+        "10⁻³¹ eV",
+        "+0.258°",
+        "−0.331"
+      ],
+      [
+        "10⁻³⁰ eV",
+        "+0.248°",
+        "−0.303"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/7977f40c6e917f085cdebd4d5989206197d643b2/research/alp-grid-polarization-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/7977f40c6e917f085cdebd4d5989206197d643b2/research/alp-grid-polarization-20261206/summary.json"
+}

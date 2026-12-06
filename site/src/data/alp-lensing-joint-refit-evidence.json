@@ -1,0 +1,34 @@
+{
+  "id": "alp-lensing-joint-refit",
+  "title": "How CMB lensing changes the ALP fit",
+  "result": "Adding lensing reconstruction reduced the fixed ALP draw’s fit advantage by 0.10–0.13 χ² across the two supernova samples. The full score differences stayed below one χ² unit.",
+  "scope": "Each row refits six cosmological parameters for one previously selected ALP history. The primary CMB and reconstruction likelihoods are treated as additive. The two supernova fits share the same CMB and BAO data.",
+  "figure": {
+    "width": 1487,
+    "height": 665,
+    "alt": "The joint Δχ² moves toward zero when the lensing reconstruction enters both fits.",
+    "src": "/images/alp-lensing-joint-refit.png"
+  },
+  "table": {
+    "caption": "Fits without and with ACT + Planck lensing reconstruction. Negative Δχ² favors ALP draw 17751 over flat ΛCDM.",
+    "columns": [
+      "Supernova sample",
+      "Without",
+      "With"
+    ],
+    "rows": [
+      [
+        "Corrected Pantheon+",
+        "−0.612",
+        "−0.508"
+      ],
+      [
+        "DES-Dovekie",
+        "−0.585",
+        "−0.456"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/1879fc004261f9942cdf6bb3ba4723c81fba1aad/research/alp-lensing-joint-refit-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/1879fc004261f9942cdf6bb3ba4723c81fba1aad/research/alp-lensing-joint-refit-20261206/summary.json"
+}

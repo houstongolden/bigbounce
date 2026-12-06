@@ -1,3 +1,5 @@
+import alpLensingJointEvidence from "@/data/alp-lensing-joint-refit-evidence.json";
+import alpRotationHistoryEvidence from "@/data/alp-rotation-history-evidence.json";
 import alpSupernovaRefitEvidence from "@/data/alp-supernova-refit-evidence.json";
 import alpJointEvidence from "@/data/alp-joint-evidence.json";
 import alpRadiationEvidence from "@/data/alp-radiation-evidence.json";
@@ -414,6 +416,8 @@ export default async function ResearchPage() {
                 <ResearchEvidence evidence={alpRadiationEvidence} heading="h4" />
                 <ResearchEvidence evidence={alpJointEvidence} heading="h4" />
                 <ResearchEvidence evidence={alpSupernovaRefitEvidence} heading="h4" />
+                <ResearchEvidence evidence={alpLensingJointEvidence} heading="h4" />
+                <ResearchEvidence evidence={alpRotationHistoryEvidence} heading="h4" />
               </>
             )}
             {track.slug === "track-b" && (
