@@ -55,6 +55,9 @@ export function configuredSource(): Source {
 }
 
 type Raw = Record<string, unknown>;
+const AUTOMATED_REVIEW_SOURCE = "internal-stage3";
+const REVIEW_FIELDS = "reviewer_label,received_at,recommendation,major_count,minor_count,paper_version_reviewed";
+
 const str = (v: unknown) => (v == null ? "" : String(v));
 const num = (v: unknown) => (typeof v === "number" ? v : Number(v) || 0);
 
@@ -81,7 +84,10 @@ function toReview(r: Raw): ReviewRow {
 
 async function rest<T>(path: string): Promise<T> {
   const res = await fetch(`${REST}/${path}`, {
-    headers: ANON ? { apikey: ANON, authorization: `Bearer ${ANON}` } : {},
+    headers: ANON ? {
+      apikey: ANON,
+      ...(ANON.startsWith("sb_publishable_") ? {} : { authorization: `Bearer ${ANON}` }),
+    } : {},
     cache: "force-cache",
   });
   if (!res.ok) throw new Error(`supabase ${res.status} on ${path}`);
@@ -92,7 +98,7 @@ async function fromSupabase(slug: string): Promise<PaperLive> {
   const s = encodeURIComponent(slug);
   const [v, r] = await Promise.all([
     rest<Raw[]>(`paper_versions?paper_slug=eq.${s}&order=created_at.desc&limit=12`),
-    rest<Raw[]>(`papers_external_reviews?paper_slug=eq.${s}&order=received_at.desc&limit=12`),
+    rest<Raw[]>(`papers_external_reviews?select=${REVIEW_FIELDS}&paper_slug=eq.${s}&source=eq.${AUTOMATED_REVIEW_SOURCE}&order=received_at.desc&limit=12`),
   ]);
   return { source: "supabase", versions: v.map(toVersion), reviews: r.map(toReview) };
 }
@@ -108,13 +114,13 @@ async function fromConvex(slug: string): Promise<PaperLive> {
   return {
     source: "convex",
     versions: v.map(toVersion).sort((a, b) => b.createdAt - a.createdAt).slice(0, 12),
-    reviews: r.map(toReview).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 12),
+    reviews: r.filter((row) => row.source === AUTOMATED_REVIEW_SOURCE).map(toReview).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 12),
   };
 }
 
 function fromSnapshot(slug: string): PaperLive {
   const v = (versionsSnap as Raw[]).filter((x) => x.paperSlug === slug).map(toVersion);
-  const r = (reviewsSnap as Raw[]).filter((x) => x.paperSlug === slug).map(toReview);
+  const r = (reviewsSnap as Raw[]).filter((row) => row.paperSlug === slug && row.source === AUTOMATED_REVIEW_SOURCE).map(toReview);
   return {
     source: "snapshot",
     versions: v.sort((a, b) => b.createdAt - a.createdAt).slice(0, 12),
