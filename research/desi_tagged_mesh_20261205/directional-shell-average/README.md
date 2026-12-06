@@ -45,3 +45,7 @@ verifier. [Replay verification](replay-verification.json)
 [Lean direction certificate](lean-certificate/README.md) checks the exact
 integer-lattice lists used by both grids and includes the independently
 verified exports.
+
+[Fixed-wavelength spherical-rule check](spherical-angle-check/README.md)
+compares the discrete lattice result with two angular quadrature orders
+and a rotated grid.

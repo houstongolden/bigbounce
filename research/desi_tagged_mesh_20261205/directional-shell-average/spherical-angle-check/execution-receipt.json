@@ -1,0 +1,10 @@
+{
+  "host": "Pro Mac",
+  "MPI_ranks": 1,
+  "wall_seconds": 244.17,
+  "user_cpu_seconds": 188.13,
+  "system_cpu_seconds": 51.29,
+  "unique_antipodal_directions": 128,
+  "run_status": "completed",
+  "receipt_source": "local execution process timing and raw result"
+}

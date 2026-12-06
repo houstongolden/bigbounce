@@ -1,0 +1,36 @@
+{
+  "registered_output_k": 0.011055702375346097,
+  "channels": {
+    "P0": {
+      "reference_peak": 14553697.185766289,
+      "rules_normalized_at_registered_bin": [
+        0.8592298887001735,
+        0.861450461339187,
+        0.8627046225581488
+      ],
+      "max_pairwise_percent_at_registered_bin": 0.3474733857975394,
+      "max_pairwise_percent_across_output_bins": 1.0020838510208057
+    },
+    "P2 QSO first": {
+      "reference_peak": 2431054.575475622,
+      "rules_normalized_at_registered_bin": [
+        -0.5572161674836505,
+        -0.5438588088159018,
+        -0.5488028995897232
+      ],
+      "max_pairwise_percent_at_registered_bin": 1.3357358667748824,
+      "max_pairwise_percent_across_output_bins": 10.2588737864074
+    },
+    "P2 LRG first": {
+      "reference_peak": 3186013.970672895,
+      "rules_normalized_at_registered_bin": [
+        -0.5060169598877852,
+        -0.4949381629346315,
+        -0.49768102864588665
+      ],
+      "max_pairwise_percent_at_registered_bin": 1.1078796953153642,
+      "max_pairwise_percent_across_output_bins": 7.5565794842417295
+    }
+  },
+  "raw_sha256": "b837743216954eb33553cd585f778c95bf64bd83bba82fa7e9990aa7e02d9d02"
+}
