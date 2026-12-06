@@ -20,6 +20,7 @@ test("only fresh, complete, registered provider telemetry contributes", () => {
   assert.deepEqual(summarizeRegisteredPods([running],{registered:{},stopped:historic},now), {
     p_observed_at:now,p_running_pods:1,p_hourly_cost_usd:1.25,
   });
+  assert.equal(summarizeRegisteredPods([running],{registered:historic},now).p_running_pods,1);
   assert.throws(()=>summarizeRegisteredPods([],registry,now), /omits an unresolved registered pod/);
   assert.throws(()=>summarizeRegisteredPods([running],registry,now), /omits an unresolved registered pod/);
   for (const stoppedAt of ["invalid", "2024-12-01T00:00:00Z", "9999-01-01T00:00:00Z"]) {
@@ -108,6 +109,7 @@ test("publisher checks ownership and roster coverage before writing only the agg
   assert.equal(published.status,0,published.stderr);
   assert.equal(JSON.parse(published.stdout).published,true);
 
+  env.FIXTURE_ALLOW_WRITE = "no";
   env.FIXTURE_REGISTRY = JSON.stringify({pending:{startedAt:historic.startedAt}});
   const incomplete = launch("--apply");
   assert.equal(incomplete.status,1);
