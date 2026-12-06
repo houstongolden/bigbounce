@@ -1,0 +1,39 @@
+{
+  "id": "alp-radiation-sensitivity",
+  "title": "Do axion-like particle rotation matches survive radiation?",
+  "result": "Adding photon and neutrino radiation retained 58 of 59 previous matches. All 59 stayed in the ACT–Planck rotation band. One exceeded the 1% cap on the particle’s share of the total energy density. The largest rotation shift was 0.0000721°.",
+  "scope": "These are 100,000 paired draws from a specified prior, with the energy cap checked from redshift 3,000 to today. The calculation models homogeneous expansion. A test against the observational likelihood and perturbations remains open.",
+  "figure": {
+    "src": "/images/alp-radiation-sensitivity.png",
+    "width": 1462,
+    "height": 858,
+    "alt": "The plot pairs each earlier match with its change in rotation in microdegrees. Adding radiation on its own shifts rotation by at most 72.1 microdegrees. A ring marks the one draw that exceeds the energy cap."
+  },
+  "table": {
+    "caption": "Draws passing the 1% energy cap and the rotation band",
+    "columns": [
+      "Expansion model",
+      "Passes",
+      "Draws tested"
+    ],
+    "rows": [
+      [
+        "Without radiation",
+        "59",
+        "100,000"
+      ],
+      [
+        "With radiation",
+        "58",
+        "100,000"
+      ],
+      [
+        "With radiation and matched present-day Hubble rate",
+        "58",
+        "59"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/blob/7479458e2a8d8d03bd5dde0a4f52755f1541cd46/research/alp-radiation-expansion-20261206/README.md",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/7479458e2a8d8d03bd5dde0a4f52755f1541cd46/research/alp-radiation-expansion-20261206/paired-rotations.csv"
+}

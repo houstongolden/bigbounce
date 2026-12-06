@@ -262,6 +262,7 @@
 /* ── Reset ── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+html:has(:target) { scroll-behavior: auto; }
 
 body {
   background:

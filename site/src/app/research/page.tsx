@@ -1,3 +1,4 @@
+import alpRadiationEvidence from "@/data/alp-radiation-evidence.json";
 import cmbWeightEvidence from "@/data/cmb-weight-evidence.json";
 import { ResearchEvidence } from "@/components/research-evidence";
 import desiMatchedEvidence from "@/data/desi-matched-evidence.json";
@@ -406,7 +407,10 @@ export default async function ResearchPage() {
               </figure>
             )}
             {track.slug === "track-a" && (
-              <ResearchEvidence evidence={cmbWeightEvidence} heading="h4" />
+              <>
+                <ResearchEvidence evidence={cmbWeightEvidence} heading="h4" />
+                <ResearchEvidence evidence={alpRadiationEvidence} heading="h4" />
+              </>
             )}
             {track.slug === "track-b" && (
               <section id="bianchi-curvature-envelope" aria-labelledby="bianchi-curvature-envelope-title"
