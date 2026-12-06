@@ -1,0 +1,19 @@
+{
+  "zero_radiation_regression_draws": 64,
+  "full_scan_reference": {
+    "draws": 96,
+    "agree": 96,
+    "indeterminate": 0,
+    "max_delta_theta_difference_rad": 4.839992011618222e-07,
+    "max_today_fraction_difference": 6.335042723737416e-07,
+    "max_h0_ratio_difference": 4.045929053564379e-06
+  },
+  "matched_h0_reference": {
+    "draws": 59,
+    "agree": 59,
+    "indeterminate": 0,
+    "max_delta_theta_difference_rad": 9.269085499141738e-12,
+    "max_today_fraction_difference": 3.939448918986732e-11,
+    "max_h0_ratio_difference": 1.9732770972780145e-11
+  }
+}

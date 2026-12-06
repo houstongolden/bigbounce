@@ -1,0 +1,86 @@
+{
+  "lost_original_hits": [
+    {
+      "draw_index": 68417,
+      "no_radiation_history_bounds": [
+        0.009995260693723449,
+        0.009999946162159146
+      ],
+      "radiation_history_bounds": [
+        0.010055744205907139,
+        0.010890308065252628
+      ],
+      "beta_radiation_deg": 0.24933710669128384
+    }
+  ],
+  "m_equals_three_h_indication_redshift": {
+    "min": 0.037440496147945056,
+    "median": 2.3354749474518366,
+    "max": 50.197224695900715,
+    "max_abs": 50.197224695900715
+  },
+  "draws": 100000,
+  "cmb_temperature_kelvin": 2.72548,
+  "massless_neutrino_neff": 3.046,
+  "radiation_density_reference": 9.220275829929418e-05,
+  "vacuum_density_reference": 0.6849077972417008,
+  "radiation_to_dust_at_z_1089_8": 0.3192849801678415,
+  "counts": {
+    "no_radiation": {
+      "today": 34948,
+      "history": 32552,
+      "uncertain": 0,
+      "today_band": 721,
+      "history_band": 59,
+      "history_band_c8": 0
+    },
+    "radiation": {
+      "today": 34925,
+      "history": 32548,
+      "uncertain": 0,
+      "today_band": 716,
+      "history_band": 58,
+      "history_band_c8": 0
+    }
+  },
+  "paired_history_cut": {
+    "retained": 32548,
+    "lost": 4,
+    "gained": 0
+  },
+  "paired_history_cut_and_band": {
+    "retained": 58,
+    "lost": 1,
+    "gained": 0
+  },
+  "radiation_minus_no_radiation_deg_original_hits": {
+    "min": -7.138653149285634e-05,
+    "median": 8.950857176670546e-06,
+    "max": 7.209738369909346e-05,
+    "max_abs": 7.209738369909346e-05
+  },
+  "radiation_matched_h0_minus_no_radiation_deg_original_hits": {
+    "min": -4.632610668456327e-05,
+    "median": 9.101818904788672e-06,
+    "max": 0.0003036899955718708,
+    "max_abs": 0.0003036899955718708
+  },
+  "targeted_original_59_matched_h0": {
+    "today": 59,
+    "history": 58,
+    "uncertain": 0,
+    "today_band": 59,
+    "history_band": 58,
+    "history_band_c8": 0
+  },
+  "software": {
+    "python": "3.12.12",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "artifact_sha256": {
+    "fixed": "9514af91929aa2212c167905c53681ee22cd73f24a45b31c650138114bf006e1",
+    "no_radiation": "c28cc9ecbded9823bc586b9473d484bcd477716f6d7059f42096415ae34c15c0",
+    "radiation": "aaca63044c2fefcd1518167d56173e0d5678015acd592427903921e9c4745182"
+  }
+}
