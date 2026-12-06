@@ -57,3 +57,6 @@ checks both adjacent bands, the wider pair of bands, and three output bins.
 
 [Full-mask forward injection](forward-repaint/README.md)
 checks both registered bands without the sampled-pair lookup.
+
+[Input quadrupole](input-quadrupole/README.md) adds a second input
+multipole using a symmetric endpoint prescription on the two registered bands.

@@ -1,0 +1,26 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "backend": "local CPU and one MPI rank per process",
+  "point_control_wall_seconds": [
+    197.89,
+    194.77
+  ],
+  "point_controls_ran_concurrently": true,
+  "profile_wall_seconds": 198.91,
+  "profile_user_seconds": 120.01,
+  "profile_sys_seconds": 76.26,
+  "paid_compute": false,
+  "exit_status": 0,
+  "sha256": {
+    "input-p2-protocol.md": "322cdd863353250dde62170d5cd9462b26cfe37382473ef607dc6f0b8fa2f258",
+    "input-p2-analysis.md": "f65d3544b238221159bfc09ca6a3dff84d14234363c40b0648c02157497015c5",
+    "input-p2-frozen.sha256": "b2dc866d8f67e2bc0322f3b09e11d22db0cc132e59d87da0d4241d01c3c23535",
+    "input-p2-control-1.json": "a28916569f1acde7bb4749a0946d9356fefb1406ae99b0f7aef76ac126b10111",
+    "input-p2-control-2.json": "f59d44a65dde7100137b5b31149951124c6806905faab99175a1278d413b1347",
+    "input-p2-profile.json": "12b0b348f8b928a525a004379c6406b691037014f4ba4cbd096abecad89f3bc7",
+    "verify_input_p2.py": "b9522df785388f64239c3fbba36ea45b28f1a0ae50c6536deb02ad2158ec9afb",
+    "input-p2-summary.json": "ce789a5e8d993c91a87c56f906a2aeaa673b87e098df0364d0b8e83f282b3027",
+    "desi-input-p2.png": "4c90438e9d18e20a58365f13c79c60c01a9926c4b27fc41c925a8c07b4c4e1cd"
+  },
+  "post_run_verifier_fix": "Cast SciPy t quantiles to Python floats so the resolved-sign count serializes to JSON. No change to the estimator or comparisons."
+}

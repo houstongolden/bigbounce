@@ -1,0 +1,78 @@
+{
+  "primary": [
+    {
+      "input_band": 0,
+      "output_order": 1,
+      "monopole_input": 0.0960395752872001,
+      "quadrupole_input": 2.9262042683846836,
+      "quadrupole_input_interval": [
+        2.9256429158886434,
+        2.926765620880724
+      ],
+      "cancellation_ratio": -0.032820530106128114,
+      "cancellation_ratio_interval": [
+        -0.0331707587817354,
+        -0.03247030384619102
+      ],
+      "input_endpoint_QSO": 3.001260070097655,
+      "input_endpoint_LRG": 2.8511484666717117,
+      "input_endpoint_difference_se": 0.00035408543642468575
+    },
+    {
+      "input_band": 0,
+      "output_order": 2,
+      "monopole_input": 0.16002490274584694,
+      "quadrupole_input": 2.1894294451149143,
+      "quadrupole_input_interval": [
+        2.188995918725881,
+        2.1898629715039477
+      ],
+      "cancellation_ratio": -0.07308977373210027,
+      "cancellation_ratio_interval": [
+        -0.0735001750428069,
+        -0.0726793781527287
+      ],
+      "input_endpoint_QSO": 2.1607891419149663,
+      "input_endpoint_LRG": 2.218069748314863,
+      "input_endpoint_difference_se": 0.00024320909160403402
+    },
+    {
+      "input_band": 1,
+      "output_order": 1,
+      "monopole_input": -0.5414824439146098,
+      "quadrupole_input": 3.129820611755025,
+      "quadrupole_input_interval": [
+        3.128982923178763,
+        3.130658300331287
+      ],
+      "cancellation_ratio": 0.1730075014142671,
+      "cancellation_ratio_interval": [
+        0.172509851886196,
+        0.17350517572918336
+      ],
+      "input_endpoint_QSO": 3.2177352651402877,
+      "input_endpoint_LRG": 3.0419059583697616,
+      "input_endpoint_difference_se": 0.00035813037230903464
+    },
+    {
+      "input_band": 1,
+      "output_order": 2,
+      "monopole_input": -0.49043018791240356,
+      "quadrupole_input": 2.3622331755065478,
+      "quadrupole_input_interval": [
+        2.3614194708674594,
+        2.363046880145636
+      ],
+      "cancellation_ratio": 0.20761294566411195,
+      "cancellation_ratio_interval": [
+        0.2069765145533025,
+        0.20824942604378366
+      ],
+      "input_endpoint_QSO": 2.3063848521055688,
+      "input_endpoint_LRG": 2.418081498907527,
+      "input_endpoint_difference_se": 0.0003542358535769088
+    }
+  ],
+  "resolved_symmetric_quadrupole_signs": 36,
+  "max_covariance_element_recompute_difference": 1.5881867761018131e-22
+}
