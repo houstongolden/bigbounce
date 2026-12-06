@@ -19,3 +19,5 @@ and blinded-fit checks. Claude Code Sonnet 5.5 independently reviewed the
 sign, nuisance projection and inference boundary on Pro using first-party
 OAuth. The insert incorporates its findings on retained information,
 active constraints, the choice of model and covariance, and paired refits.
+
+[Likelihood intake](intake/README.md) documents release availability and validates the fitted axes and covariance treatment.

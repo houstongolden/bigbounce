@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-06T07:04:29.546489+00:00",
+  "cross_power": {
+    "paper": "https://arxiv.org/html/2604.05213v1#S6",
+    "linked_destination": "https://zenodo.org/uploads/",
+    "exact_package_verified": false
+  },
+  "auto_power": {
+    "paper": "https://arxiv.org/abs/2411.17623",
+    "doi": "10.5281/zenodo.15185404",
+    "archive_sha256": "14225414062bb795d9911b56803ba786b188a885c413bf78149bd782b477db28",
+    "published_md5": "663a8b9b65aca05d952a9f8e91f84f16",
+    "archive_kind": "gzip tar with .zip filename",
+    "figure_text_members": 61,
+    "other_members": [
+      "Readme.md"
+    ]
+  },
+  "configuration_space": {
+    "paper": "https://arxiv.org/abs/2606.24651",
+    "record": "https://zenodo.org/records/20751024",
+    "checked": "paper data statement and Zenodo metadata",
+    "archive_browsed": false
+  },
+  "full_shape": {
+    "documentation": "https://data.desi.lbl.gov/doc/releases/dr1/vac/full-shape-bao-clustering/",
+    "relation": "separate key-project full-shape likelihood"
+  }
+}

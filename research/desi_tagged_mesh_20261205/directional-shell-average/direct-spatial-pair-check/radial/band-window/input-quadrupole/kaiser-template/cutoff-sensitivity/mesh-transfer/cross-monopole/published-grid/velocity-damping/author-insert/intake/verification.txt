@@ -1,0 +1,9 @@
+test_cli_end_to_end_known_injection (__main__.IntakeTest.test_cli_end_to_end_known_injection) ... ok
+test_digest_noise_precision_and_scope (__main__.IntakeTest.test_digest_noise_precision_and_scope) ... ok
+test_equal_shape_wrong_order_and_wrong_inputs_rejected (__main__.IntakeTest.test_equal_shape_wrong_order_and_wrong_inputs_rejected) ... ok
+test_released_case_rejects_omitted_bins_and_arbitrary_nuisances (__main__.IntakeTest.test_released_case_rejects_omitted_bins_and_arbitrary_nuisances) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.090s
+
+OK
