@@ -720,7 +720,46 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/kaiser-monopole.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/kaiser-monopole.json"
+  },
+  {
+    "id": "desi-observable-geometry",
+    "title": "Testing cross-monopole leakage on the published DESI grid",
+    "result": "With input through 0.080 h/Mpc, 3 of three new-shell leakage intervals lie below zero and 3 paired geometry changes exclude zero.",
+    "scope": "One QSO–LRG development mask, with the published box and cell size and three half-width output bins. Intervals quantify pair integration.",
+    "figure": {
+      "width": 1942,
+      "height": 840,
+      "alt": "Cross-monopole leakage at two input cutoffs, comparing the old geometry with the published box, cell size, and bin width at three output scales.",
+      "src": "/images/desi-observable-geometry.png"
+    },
+    "table": {
+      "caption": "Fixed linear input through 0.080 h/Mpc. Values use the original normalization.",
+      "columns": [
+        "Old and new output k",
+        "New leakage",
+        "Paired change, 95% interval"
+      ],
+      "rows": [
+        [
+          "0.009081 · 0.009529",
+          "-0.3800",
+          "[+0.0050, +0.0082]"
+        ],
+        [
+          "0.011056 · 0.011568",
+          "-0.3148",
+          "[-0.0078, -0.0037]"
+        ],
+        [
+          "0.013053 · 0.013524",
+          "-0.8666",
+          "[+0.0014, +0.0062]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/observable-geometry.json"
   }
 ]
