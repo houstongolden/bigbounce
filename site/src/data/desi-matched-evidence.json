@@ -340,5 +340,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/results.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/summary.json"
+  },
+  {
+    "id": "desi-directional-shell-average",
+    "title": "Directional averaging changes the sign of the DESI quadrupole response",
+    "result": "On the higher input shell, the single-direction response was positive in both tracer orders at output k = 0.011056 h/Mpc. The average over 36 antipodal pairs was negative on both the 96³ and 128³ meshes. The averaged curves changed by at most 1.59% of their 96³ peaks across meshes.",
+    "scope": "Two discrete periodic input shells on the southern low-latitude QSO–LRG random masks from public DESI development mock 1. Full survey-window and held-out validation remain open.",
+    "figure": {
+      "width": 2376,
+      "height": 1206,
+      "alt": "At the higher input radius, both dashed single-direction quadrupoles are positive near the center, while both solid direction-averaged quadrupoles are negative. The monopole changes much less.",
+      "src": "/images/desi-shell-averages.png"
+    },
+    "table": {
+      "caption": "Response at output k = 0.011056 h/Mpc in units of each channel’s shell-average peak on that mesh.",
+      "columns": [
+        "Mesh and first tracer",
+        "One direction",
+        "Shell average"
+      ],
+      "rows": [
+        [
+          "96³ QSO",
+          "+3.188",
+          "−0.597"
+        ],
+        [
+          "128³ QSO",
+          "+3.189",
+          "−0.580"
+        ],
+        [
+          "96³ LRG",
+          "+2.351",
+          "−0.534"
+        ],
+        [
+          "128³ LRG",
+          "+2.342",
+          "−0.532"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0eb77a7fc491917bcfc624e8d5b745b9bcc71710/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0eb77a7fc491917bcfc624e8d5b745b9bcc71710/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
   }
 ]
