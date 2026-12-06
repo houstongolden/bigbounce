@@ -32,3 +32,6 @@ uncompressed CLASS table in the directory of bound inputs.
 "$PYTHON" verify_kaiser_cutoff.py kaiser-cutoff.json ../kaiser-window.json
 "$PYTHON" plot_kaiser_cutoff.py kaiser-cutoff.json ../kaiser-window.json desi-kaiser-cutoff.png 0.0335103216383
 ```
+
+[Paired mesh transfer](mesh-transfer/README.md) compares the exact
+cutoff calculation on 96, 128, and 256 cells per axis.

@@ -1,0 +1,1568 @@
+{
+  "broadband": [
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.55532905653337,
+      "interval": [
+        0.5183581923479621,
+        0.5922999207187778
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.555929319951199,
+      "interval": [
+        0.5189194056475618,
+        0.5929392342548362
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.5565134146227272,
+      "interval": [
+        0.5194587881651705,
+        0.5935680410802838
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6173555655233041,
+      "interval": [
+        0.5589106269188797,
+        0.6758005041277284
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6179280414802178,
+      "interval": [
+        0.559451396934417,
+        0.6764046860260187
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6185433900127697,
+      "interval": [
+        0.5600048911182809,
+        0.6770818889072585
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.0620265089899341,
+      "interval": [
+        0.005872353692206782,
+        0.11818066428766141
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.06199872152901888,
+      "interval": [
+        0.005821127168455176,
+        0.11817631588958258
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "mean": 0.062029975390042465,
+      "interval": [
+        0.005800246952574702,
+        0.11825970382751022
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6822489048403749,
+      "interval": [
+        0.6475279310044572,
+        0.7169698786762927
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6829418360915398,
+      "interval": [
+        0.6481465053616895,
+        0.7177371668213901
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6836305831276043,
+      "interval": [
+        0.6487954872671824,
+        0.7184656789880262
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.7617721133266909,
+      "interval": [
+        0.6890277626445779,
+        0.834516464008804
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.7624085131842312,
+      "interval": [
+        0.6896460766591654,
+        0.835170949709297
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.7631562862382483,
+      "interval": [
+        0.6903180019627952,
+        0.8359945705137013
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07952320848631601,
+      "interval": [
+        0.00119207672100613,
+        0.1578543402516259
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07946667709269142,
+      "interval": [
+        0.0011350849902954374,
+        0.1577982691950874
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07952570311064401,
+      "interval": [
+        0.0011296156929422319,
+        0.1579217905283458
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7194692656584529,
+      "interval": [
+        0.6760633692364952,
+        0.7628751620804106
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7201730138114248,
+      "interval": [
+        0.6766990341065265,
+        0.7636469935163231
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7208903587166426,
+      "interval": [
+        0.677363922828401,
+        0.7644167946048843
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8758043598827354,
+      "interval": [
+        0.7892312469899403,
+        0.9623774727755305
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8764417945237547,
+      "interval": [
+        0.7898520534793382,
+        0.9630315355681712
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8773039346441156,
+      "interval": [
+        0.790604468113594,
+        0.9640034011746372
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.15633509422428246,
+      "interval": [
+        0.07337934239670608,
+        0.23929084605185885
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.15626878071232986,
+      "interval": [
+        0.07333271377233716,
+        0.23920484765232256
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "mean": 0.15641357592747296,
+      "interval": [
+        0.07337462795915148,
+        0.23945252389579444
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.5587477511443458,
+      "interval": [
+        0.5215234354247843,
+        0.5959720668639074
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.5587154767469986,
+      "interval": [
+        0.521491678529226,
+        0.5959392749647713
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.5587192551691365,
+      "interval": [
+        0.5214928928714343,
+        0.5959456174668386
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6210469515416144,
+      "interval": [
+        0.5622351607686197,
+        0.6798587423146091
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6209836811881755,
+      "interval": [
+        0.5621927589615637,
+        0.6797746034147872
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.6209937901467482,
+      "interval": [
+        0.5621951403932566,
+        0.6797924399002397
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.06229920039726857,
+      "interval": [
+        0.0057984707424836995,
+        0.11879993005205344
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.06226820444117685,
+      "interval": [
+        0.005792868319286666,
+        0.11874354056306705
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "mean": 0.06227453497761165,
+      "interval": [
+        0.005793045173255587,
+        0.11875602478196771
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6864710752094942,
+      "interval": [
+        0.6515071821027335,
+        0.721434968316255
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6864170022845865,
+      "interval": [
+        0.6514201616697477,
+        0.7214138428994252
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.6864235945913172,
+      "interval": [
+        0.65142972640636,
+        0.7214174627762744
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.7658581944675718,
+      "interval": [
+        0.6927642493599486,
+        0.8389521395751949
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.765730114364942,
+      "interval": [
+        0.6926612866068387,
+        0.8387989421230453
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.7657500460913721,
+      "interval": [
+        0.6926651213596496,
+        0.8388349708230946
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07938711925807754,
+      "interval": [
+        0.0006821132725286227,
+        0.15809212524362645
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07931311208035553,
+      "interval": [
+        0.0006478843277435697,
+        0.1579783398329675
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.07932645150005489,
+      "interval": [
+        0.0006486657887774389,
+        0.15800423721133233
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7236978656403086,
+      "interval": [
+        0.6801197305419523,
+        0.7672760007386649
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7236178125038675,
+      "interval": [
+        0.6800127614545011,
+        0.7672228635532339
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.7236272289017925,
+      "interval": [
+        0.6800206941585367,
+        0.7672337636450484
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8798581014770236,
+      "interval": [
+        0.7929588775536381,
+        0.966757325400409
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8796292151985245,
+      "interval": [
+        0.7927573688715593,
+        0.9665010615254898
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.8796639220965708,
+      "interval": [
+        0.7927624445481932,
+        0.9665653996449485
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.156160235836715,
+      "interval": [
+        0.0729814074593056,
+        0.23933906421412443
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.15601140269465708,
+      "interval": [
+        0.07290568957147286,
+        0.23911711581784129
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "mean": 0.1560366931947784,
+      "interval": [
+        0.07289849475131874,
+        0.23917489163823805
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027766452826668498,
+      "margin_outcome": "inside",
+      "mean": 0.0006002634178290164,
+      "interval": [
+        0.0005189351385824407,
+        0.0006815916970755921
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027766452826668498,
+      "margin_outcome": "inside",
+      "mean": 0.0011843580893572993,
+      "interval": [
+        0.001057845516620324,
+        0.0013108706620942746
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027766452826668498,
+      "margin_outcome": "inside",
+      "mean": 0.0005840946715282829,
+      "interval": [
+        0.000524643027955723,
+        0.0006435463151008428
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": 0.0005724759569137906,
+      "interval": [
+        0.00044060650022873004,
+        0.0007043454135988512
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": 0.0011878244894656716,
+      "interval": [
+        0.0009973027936093172,
+        0.001378346185322026
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": 0.000615348532551881,
+      "interval": [
+        0.0005197730464978467,
+        0.0007109240186059154
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": -2.778746091522871e-05,
+      "interval": [
+        -0.00016689818845847077,
+        0.00011132326662801335
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": 3.4664001083654493e-06,
+      "interval": [
+        -0.00019172323751902342,
+        0.00019865603773575432
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.030867778276165204,
+      "margin_outcome": "inside",
+      "mean": 3.125386102359416e-05,
+      "interval": [
+        -6.50739778236059e-05,
+        0.00012758169987079422
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03411244524201875,
+      "margin_outcome": "inside",
+      "mean": 0.0006929312511648675,
+      "interval": [
+        0.0005579350085718257,
+        0.0008279274937579092
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03411244524201875,
+      "margin_outcome": "inside",
+      "mean": 0.0013816782872293869,
+      "interval": [
+        0.0012065016659045843,
+        0.0015568549085541894
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03411244524201875,
+      "margin_outcome": "inside",
+      "mean": 0.0006887470360645194,
+      "interval": [
+        0.0006205706457750671,
+        0.0007569234263539717
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": 0.0006363998575402742,
+      "interval": [
+        0.00040331852707880536,
+        0.000869481188001743
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": 0.001384172911557388,
+      "interval": [
+        0.0010847771015579898,
+        0.0016835687215567864
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": 0.0007477730540171139,
+      "interval": [
+        0.0005991703812456568,
+        0.000896375726788571
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": -5.6531393624593225e-05,
+      "interval": [
+        -0.00029579590459765005,
+        0.0001827331173484636
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": 2.4946243279954505e-06,
+      "interval": [
+        -0.0002874557349671301,
+        0.00029244498362312104
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03808860566633455,
+      "margin_outcome": "inside",
+      "mean": 5.9026017952588675e-05,
+      "interval": [
+        -8.722083589902075e-05,
+        0.0002052728718041981
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03597346328292265,
+      "margin_outcome": "inside",
+      "mean": 0.0007037481529719343,
+      "interval": [
+        0.0005066412803447156,
+        0.000900855025599153
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03597346328292265,
+      "margin_outcome": "inside",
+      "mean": 0.0014210930581897256,
+      "interval": [
+        0.0011918349686598653,
+        0.001650351147719586
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03597346328292265,
+      "margin_outcome": "inside",
+      "mean": 0.0007173449052177913,
+      "interval": [
+        0.0006215019526209563,
+        0.0008131878578146263
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": 0.0006374346410193479,
+      "interval": [
+        0.00021984500309065006,
+        0.0010550242789480458
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": 0.0014995747613802332,
+      "interval": [
+        0.0010005384251545032,
+        0.001998611097605963
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": 0.0008621401203608853,
+      "interval": [
+        0.0006224958815139066,
+        0.001101784359207864
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": -6.631351195259043e-05,
+      "interval": [
+        -0.0004940429159418001,
+        0.00036141589203661923
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": 7.848170319051486e-05,
+      "interval": [
+        -0.00040188058565248334,
+        0.0005588439920335131
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04379021799413677,
+      "margin_outcome": "inside",
+      "mean": 0.0001447952151431053,
+      "interval": [
+        -9.49153904400355e-05,
+        0.00038450582072624607
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027937387557217294,
+      "margin_outcome": "inside",
+      "mean": -3.227439734715745e-05,
+      "interval": [
+        -8.173454964460322e-05,
+        1.7185754950288305e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027937387557217294,
+      "margin_outcome": "inside",
+      "mean": -2.8495975209347213e-05,
+      "interval": [
+        -7.435633406153769e-05,
+        1.7364383642843268e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.027937387557217294,
+      "margin_outcome": "inside",
+      "mean": 3.778422137810239e-06,
+      "interval": [
+        -1.7641405876636194e-05,
+        2.519825015225667e-05
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": -6.327035343888128e-05,
+      "interval": [
+        -0.0001760859896865751,
+        4.954528280881254e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": -5.3161394866253764e-05,
+      "interval": [
+        -0.00016554181318524625,
+        5.921902345273874e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": 1.0108958572627516e-05,
+      "interval": [
+        -3.483802058359451e-05,
+        5.505593772884954e-05
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": -3.09959560917183e-05,
+      "interval": [
+        -0.00014503744167472591,
+        8.304552949128932e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": -2.4665419656919426e-05,
+      "interval": [
+        -0.00013377915418020034,
+        8.444831486636147e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.009080941777185977,
+      "relative_margin": 0.03105234757708072,
+      "margin_outcome": "inside",
+      "mean": 6.330536434798873e-06,
+      "interval": [
+        -3.747014853786768e-05,
+        5.0131221407465426e-05
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03432355376047471,
+      "margin_outcome": "inside",
+      "mean": -5.407292490777413e-05,
+      "interval": [
+        -0.00014723739209091577,
+        3.9091542275367496e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03432355376047471,
+      "margin_outcome": "inside",
+      "mean": -4.748061817700863e-05,
+      "interval": [
+        -0.00013208774747063782,
+        3.712651111662054e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03432355376047471,
+      "margin_outcome": "inside",
+      "mean": 6.592306730765496e-06,
+      "interval": [
+        -3.5477954401707695e-05,
+        4.866256786323869e-05
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": -0.00012808010262977884,
+      "interval": [
+        -0.00035890547769569536,
+        0.00010274527243613765
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": -0.00010814837619966058,
+      "interval": [
+        -0.00034175871137253163,
+        0.00012546195897321046
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": 1.9931726430118257e-05,
+      "interval": [
+        -7.187505246776726e-05,
+        0.00011173850532800377
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": -7.400717772199639e-05,
+      "interval": [
+        -0.00030971617565708786,
+        0.0001617018202130951
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": -6.066775802264169e-05,
+      "interval": [
+        -0.00028690178585445675,
+        0.0001655662698091734
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "relative_margin": 0.03829290972337859,
+      "margin_outcome": "inside",
+      "mean": 1.33394196993547e-05,
+      "interval": [
+        -7.579384770503029e-05,
+        0.00010247268710373969
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03618489328201543,
+      "margin_outcome": "inside",
+      "mean": -8.00531364411397e-05,
+      "interval": [
+        -0.00023836005734574189,
+        7.825378446346248e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03618489328201543,
+      "margin_outcome": "inside",
+      "mean": -7.063673851605626e-05,
+      "interval": [
+        -0.00021206420964631632,
+        7.07907326142038e-05
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.03618489328201543,
+      "margin_outcome": "inside",
+      "mean": 9.416397925083447e-06,
+      "interval": [
+        -6.492357148654353e-05,
+        8.375636733671042e-05
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": -0.00022888627849908944,
+      "interval": [
+        -0.000665587968351493,
+        0.00020781541135331418
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": -0.00019417938045269978,
+      "interval": [
+        -0.0006406942349930262,
+        0.00025233547408762654
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "through 0.080",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": 3.4706898046389656e-05,
+      "interval": [
+        -0.00013239627532215923,
+        0.00020181007141493855
+      ]
+    },
+    {
+      "mesh_contrast": "128 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": -0.00014883314205793775,
+      "interval": [
+        -0.0005951874720182264,
+        0.00029752118790235093
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 96",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": -0.00012354264193663918,
+      "interval": [
+        -0.0005537985389813444,
+        0.000306713255108066
+      ]
+    },
+    {
+      "mesh_contrast": "256 minus 128",
+      "target": "0.080 minus 0.020",
+      "geometry": "physical midpoint",
+      "output_k": 0.01305295257223894,
+      "relative_margin": 0.04399290507385118,
+      "margin_outcome": "inside",
+      "mean": 2.5290500121298565e-05,
+      "interval": [
+        -0.0001383722450403989,
+        0.00018895324528299604
+      ]
+    }
+  ],
+  "narrow": [
+    {
+      "mesh": 96,
+      "target": "lower monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.14992868717265162,
+      "interval": [
+        0.14869953754344253,
+        0.1511578368018607
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "upper monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": -0.5938541218657514,
+      "interval": [
+        -0.5954284097099708,
+        -0.592279834021532
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "lower full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.711336716183671,
+      "interval": [
+        1.7096123144103013,
+        1.7130611179570407
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "upper full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.1039796682381322,
+      "interval": [
+        1.1018265801193254,
+        1.106132756356939
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "lower monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.15586767182657196,
+      "interval": [
+        0.15453809016543268,
+        0.15719725348771124
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "upper monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": -0.5873095801493977,
+      "interval": [
+        -0.5889151784644052,
+        -0.5857039818343902
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "lower full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.7166091894416615,
+      "interval": [
+        1.714804852463163,
+        1.71841352642016
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "upper full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.1100384703232455,
+      "interval": [
+        1.1078604919536703,
+        1.1122164486928208
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "lower monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 0.16134702565525244,
+      "interval": [
+        0.15997378408271276,
+        0.16272026722779212
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "upper monopole",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": -0.5812937875111248,
+      "interval": [
+        -0.5829087267831904,
+        -0.5796788482390592
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "lower full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.7215654361546413,
+      "interval": [
+        1.7197469488896309,
+        1.7233839234196517
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "upper full",
+      "geometry": "assignment-cell endpoint average",
+      "output_k": 0.011055702375346097,
+      "mean": 1.115724125270326,
+      "interval": [
+        1.1135636810019374,
+        1.1178845695387147
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "lower monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.26229021999381164,
+      "interval": [
+        0.2607544402475671,
+        0.26382599974005616
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "upper monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": -0.6162430311101996,
+      "interval": [
+        -0.6181641286499372,
+        -0.614321933570462
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "lower full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.8191328164160216,
+      "interval": [
+        1.8173339497313274,
+        1.8209316831007158
+      ]
+    },
+    {
+      "mesh": 96,
+      "target": "upper full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.1100796076235007,
+      "interval": [
+        1.1078574953215021,
+        1.1123017199254992
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "lower monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.26232774421443433,
+      "interval": [
+        0.2607137974352563,
+        0.26394169099361237
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "upper monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": -0.6162283648725528,
+      "interval": [
+        -0.6181556406239919,
+        -0.6143010891211138
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "lower full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.8191542841446093,
+      "interval": [
+        1.8172723053018143,
+        1.8210362629874044
+      ]
+    },
+    {
+      "mesh": 128,
+      "target": "upper full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.1100762333341112,
+      "interval": [
+        1.1078247586600642,
+        1.1123277080081582
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "lower monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 0.26234252673652875,
+      "interval": [
+        0.26073778386779417,
+        0.2639472696052633
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "upper monopole",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": -0.6162118210622466,
+      "interval": [
+        -0.6181378588481317,
+        -0.6142857832763615
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "lower full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.8191725910913015,
+      "interval": [
+        1.8173079085457657,
+        1.8210372736368372
+      ]
+    },
+    {
+      "mesh": 256,
+      "target": "upper full",
+      "geometry": "physical midpoint",
+      "output_k": 0.011055702375346097,
+      "mean": 1.1100969001827135,
+      "interval": [
+        1.1078559250390858,
+        1.112337875326341
+      ]
+    }
+  ]
+}

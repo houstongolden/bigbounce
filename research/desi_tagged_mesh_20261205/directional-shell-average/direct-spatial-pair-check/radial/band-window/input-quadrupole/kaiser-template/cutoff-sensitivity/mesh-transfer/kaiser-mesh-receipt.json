@@ -1,0 +1,60 @@
+{
+  "compute": "MacBook Pro CPU",
+  "wall_seconds": 212.81,
+  "paid_external_jobs": 0,
+  "pilot_pairs": 8192,
+  "validation_pairs": 131072,
+  "coarse_replay_errors": [
+    1.2434497875801753e-14,
+    1.2878587085651816e-14,
+    1.021405182655144e-14
+  ],
+  "condition": "Same mask and fixed radial quadrature references",
+  "preflight": [
+    {
+      "mesh": 128,
+      "bin_index": 3,
+      "max_sparse_absolute_error": 8.881784197001252e-16,
+      "max_pair_swap_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "mesh": 256,
+      "bin_index": 3,
+      "max_sparse_absolute_error": 4.440892098500626e-16,
+      "max_pair_swap_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "mesh": 128,
+      "bin_index": 4,
+      "max_sparse_absolute_error": 8.881784197001252e-16,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "mesh": 256,
+      "bin_index": 4,
+      "max_sparse_absolute_error": 6.661338147750939e-16,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "mesh": 128,
+      "bin_index": 5,
+      "max_sparse_absolute_error": 2.4424906541753444e-15,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "mesh": 256,
+      "bin_index": 5,
+      "max_sparse_absolute_error": 1.3322676295501878e-15,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    }
+  ],
+  "artifacts": {
+    "kaiser-mesh-protocol.md": "722db3d2bacb6d9e6c2e77c4e34b796d0c363f23e7fc907b7bd47c848509e86e",
+    "kaiser-mesh.json": "6112b59123d647c77f955f731b420635e624051dcc7a030dbf9bfae8090dd52c",
+    "kaiser-mesh-summary.json": "a986fd90a6e63fd91022bf7823822cd40a6c70cefc26d766100604fd8a43f7c8",
+    "kaiser_mesh_transfer.py": "772103ca38be5560a31eef2a193f3ec8efab36e8563c08d76d1cee10453036e7",
+    "verify_kaiser_mesh.py": "ea77b3c54d5400e6f4accf26c746d59902cc1829181bfcaff209b98110e56170",
+    "plot_kaiser_mesh.py": "c82d0bd39e5088f2129aa7d8a793d64c9fe5dacdd2e88dc0d49205d8accc3cbf",
+    "desi-kaiser-mesh.png": "f018f137608de4cdd93b6a9c50b6b388c542e4280c93e195210ddc094c6e7396"
+  }
+}
