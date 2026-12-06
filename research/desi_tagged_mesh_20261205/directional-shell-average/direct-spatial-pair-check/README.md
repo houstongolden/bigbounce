@@ -36,3 +36,6 @@ To replay it, launch Python with the installed paths above, set
 `direct_pairs.SEED = 20261205675`, then call
 `direct_pairs.main(catalogue, anchor, output)` with `Path` arguments.
 The scripts refuse to overwrite an existing result.
+
+[Four input radii](radial/README.md) extend the exact spatial-pair
+calculation across wavelengths and quantify the changes in sign.

@@ -1,0 +1,25 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "backend": "local CPU, one MPI rank",
+  "external_compute": false,
+  "exit_status": 0,
+  "reference_wall_seconds_by_input_index": {
+    "0": 106.45,
+    "1": 104.38,
+    "3": 114.25
+  },
+  "profile_wall_seconds": 119.11,
+  "profile_user_seconds": 71.56,
+  "profile_system_seconds": 42.6,
+  "sha256": {
+    "radial-protocol.md": "8431e2865afff66c8fdda195ce0aaed7097d2a2aef5e82d78c9a248040756eeb",
+    "radial_baseline.py": "40979f32aa66c7f264457ba9b069ede2f37001adce377929e0f1ff2c3e22b049",
+    "radial_profile.py": "5d4707a504e043eeb4630909a34e2edf061f486a6a1dfbbed6beedee2bf6b92f",
+    "radial-reference-0.json": "ecffb1ab75793f7eade4f05216ab9491d7a4bf81f9ddecca05836d9ec0e6f930",
+    "radial-reference-1.json": "10aea50202d63e77bc72323d6aabf678a3405b52e57f46fe3dff8b045bb6a98e",
+    "radial-reference-3.json": "c64a1f7ada2c5ae0005b3e5139dae066253f21e17d4d65a50f94d8ade420c2bb",
+    "radial-profile.json": "0b7c7595c6f652b4bfcb494f4c6c77be33f79b8f94beb5b684584695bfda637f",
+    "radial-summary.json": "2cd6c92c57827156883536d3ec5f897f704cdfae17bf346c623905977026f06a",
+    "desi-radial-profile.png": "fd86524cc308af87fa1fe47b68ddf9d4a3a7ddcd7049eaf19f131424e336c725"
+  }
+}
