@@ -681,7 +681,46 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/kaiser-mesh.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/kaiser-mesh.json"
+  },
+  {
+    "id": "desi-kaiser-monopole",
+    "title": "Input anisotropy lowers the DESI development cross-monopole",
+    "result": "At 256³ with input through 0.080 h/Mpc, the input quadrupole and hexadecapole lower all three cross-monopole estimates. The simultaneous paired intervals exclude zero in each bin.",
+    "scope": "One QSO–LRG development mask, fixed linear spectrum and original input mass normalization. Intervals capture pair Monte Carlo uncertainty.",
+    "figure": {
+      "width": 1440,
+      "height": 594,
+      "alt": "Added cross-monopole for three output bins at two upper input cutoffs. At the wider cutoff all three intervals are below zero.",
+      "src": "/images/desi-kaiser-monopole.png"
+    },
+    "table": {
+      "caption": "Output monopole at 256³ with input k through 0.080 h/Mpc.",
+      "columns": [
+        "Output k (h/Mpc)",
+        "Input P0 only",
+        "Added P2 and P4, 95% interval"
+      ],
+      "rows": [
+        [
+          "0.009081",
+          "+2.9919",
+          "[-0.6693, -0.1040]"
+        ],
+        [
+          "0.011056",
+          "-1.6061",
+          "[-0.5809, -0.0373]"
+        ],
+        [
+          "0.013053",
+          "-8.0921",
+          "[-1.1349, -0.6067]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0fb9550a794b021b30bfe9879ebe5a8634849fe5/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/kaiser-monopole.json"
   }
 ]
