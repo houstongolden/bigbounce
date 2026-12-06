@@ -1,0 +1,34 @@
+{
+  "id": "alp-mass-angle-scan",
+  "title": "Which ALP histories fit the gravity data best?",
+  "result": "Both supernova fits favored the same sampled history, with mass 5.01 × 10⁻³³ eV and initial angle 0.14730 rad. Its joint score improved by less than one χ² unit versus flat ΛCDM.",
+  "scope": "Twenty-one mass–angle points were fit separately for each supernova sample. The lowest score fell at the largest angle sampled for that mass, with a fitted peak ALP energy fraction of 0.954%. Alternate starts shifted the paired score by at most 0.046. The fits share CMB and BAO data, and the scan leaves the continuous optimum and family-wide significance unresolved.",
+  "figure": {
+    "width": 1645,
+    "height": 787,
+    "alt": "Two mass–angle panels show joint score differences for corrected Pantheon+ and DES-Dovekie. Both have their lowest sampled scores at 5.01 × 10⁻³³ eV.",
+    "src": "/images/alp-mass-angle-scan.png"
+  },
+  "table": {
+    "caption": "Δχ² versus flat ΛCDM, without and with lensing reconstruction. Negative values favor the sampled ALP. The comparison refits the same mass and angle.",
+    "columns": [
+      "Supernova sample",
+      "Without",
+      "With"
+    ],
+    "rows": [
+      [
+        "Corrected Pantheon+",
+        "−1.061",
+        "−0.843"
+      ],
+      [
+        "DES-Dovekie",
+        "−0.990",
+        "−0.772"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/4e6ed7d97b0668b718d10f3394e8ffc83ac39ef6/research/alp-joint-family-scan-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/4e6ed7d97b0668b718d10f3394e8ffc83ac39ef6/research/alp-joint-family-scan-20261206/summary.json"
+}

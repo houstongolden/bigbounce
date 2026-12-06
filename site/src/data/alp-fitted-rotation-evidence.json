@@ -1,0 +1,39 @@
+{
+  "id": "alp-fitted-rotation",
+  "title": "Does large rotation survive the gravity fit?",
+  "result": "Two heavier histories kept a 0.246–0.261° rotation change between recombination and z=7.7. Their gravity-fit scores were 7.38–11.19 χ² higher than flat ΛCDM. The lowest-scoring sampled history changed by just 0.00123°.",
+  "scope": "The polarization follow-up covers ten fitted survey–history combinations. Across the sampled detector-angle cases, the largest absolute evolving-minus-constant score change was 0.4033 for Planck and 0.0000634 in the refined ACT evaluation. These polarization comparisons are separate from each other and from the gravity score.",
+  "figure": {
+    "width": 1400,
+    "height": 822,
+    "alt": "Two separately fitted supernova samples have nearly identical results. The lowest-scoring sampled history has very little rotation change. The heavier histories have more rotation and substantially higher gravity scores.",
+    "src": "/images/alp-fitted-rotation.png"
+  },
+  "table": {
+    "caption": "Rotation change and gravity-fit Δχ² for three sampled histories. Ranges span the two supernova fits. Values are rounded.",
+    "columns": [
+      "Nominal mass",
+      "Rotation change",
+      "Gravity Δχ²"
+    ],
+    "rows": [
+      [
+        "5.01 × 10⁻³³ eV",
+        "+0.00123°",
+        "−0.843 to −0.772"
+      ],
+      [
+        "10⁻³¹ eV",
+        "+0.2609°",
+        "+7.38 to +7.40"
+      ],
+      [
+        "10⁻³⁰ eV",
+        "+0.24603°",
+        "+11.15 to +11.19"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/ec57080ce4df5e70ea601022c63a9ad664014a73/research/alp-grid-polarization-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/ec57080ce4df5e70ea601022c63a9ad664014a73/research/alp-grid-polarization-20261206/endpoint-comparison.json"
+}
