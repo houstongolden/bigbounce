@@ -1,0 +1,177 @@
+{
+  "resolved_absolute_coefficients": 48,
+  "resolved_consecutive_differences": 35,
+  "max_abs_paired_difference": 0.2189199481841652,
+  "max_covariance_recompute_error": 1.7112712512497037e-20,
+  "joint_ratio_multiplier": 2.9338135658412194,
+  "registered": [
+    {
+      "band": 0,
+      "geometry": 0,
+      "name": "assignment-cell endpoint average",
+      "monopole_input": 0.15257034731889751,
+      "quadrupole_input": 2.9092374220289448,
+      "pair_mc_correlation": 0.06346534330558717,
+      "ratio": -0.05244341563999707,
+      "ratio_joint_95": [
+        -0.052937389025175814,
+        -0.05194943374887207
+      ],
+      "monopole_interval": [
+        0.1507958681736014,
+        0.15434482646419362
+      ],
+      "quadrupole_interval": [
+        2.908493546739578,
+        2.9099812973183115
+      ]
+    },
+    {
+      "band": 0,
+      "geometry": 1,
+      "name": "physical endpoint average",
+      "monopole_input": 0.16531996577267333,
+      "quadrupole_input": 2.9069576350364383,
+      "pair_mc_correlation": -0.09052830398594945,
+      "ratio": -0.05687044206634992,
+      "ratio_joint_95": [
+        -0.057404162765821685,
+        -0.056336745385279406
+      ],
+      "monopole_interval": [
+        0.16341062960203478,
+        0.16722930194331187
+      ],
+      "quadrupole_interval": [
+        2.906235927719049,
+        2.907679342353828
+      ]
+    },
+    {
+      "band": 0,
+      "geometry": 2,
+      "name": "midpoint",
+      "monopole_input": 0.26522166718853946,
+      "quadrupole_input": 2.9001144222329116,
+      "pair_mc_correlation": -0.3012720906010997,
+      "ratio": -0.09145213897606665,
+      "ratio_joint_95": [
+        -0.09207300404254594,
+        -0.09083142388417591
+      ],
+      "monopole_interval": [
+        0.263038115813053,
+        0.26740521856402594
+      ],
+      "quadrupole_interval": [
+        2.8988710070852854,
+        2.9013578373805378
+      ]
+    },
+    {
+      "band": 0,
+      "geometry": 3,
+      "name": "angular bisector",
+      "monopole_input": 0.2722160642509825,
+      "quadrupole_input": 2.895252841658943,
+      "pair_mc_correlation": -0.41220317285090763,
+      "ratio": -0.09402151699297051,
+      "ratio_joint_95": [
+        -0.094707459156083,
+        -0.09333577995489073
+      ],
+      "monopole_interval": [
+        0.2698151816232601,
+        0.27461694687870486
+      ],
+      "quadrupole_interval": [
+        2.894065373148547,
+        2.8964403101693392
+      ]
+    },
+    {
+      "band": 1,
+      "geometry": 0,
+      "name": "assignment-cell endpoint average",
+      "monopole_input": -0.5929787098935229,
+      "quadrupole_input": 3.165883832273666,
+      "pair_mc_correlation": 0.006330517266547557,
+      "ratio": 0.18730273797433022,
+      "ratio_joint_95": [
+        0.18673757599794677,
+        0.18786793458772466
+      ],
+      "monopole_interval": [
+        -0.5951735996089697,
+        -0.5907838201780761
+      ],
+      "quadrupole_interval": [
+        3.1647330434446177,
+        3.1670346211027143
+      ]
+    },
+    {
+      "band": 1,
+      "geometry": 1,
+      "name": "physical endpoint average",
+      "monopole_input": -0.5787587390460657,
+      "quadrupole_input": 3.1643963774509674,
+      "pair_mc_correlation": -0.05514531048676337,
+      "ratio": 0.18289704259877715,
+      "ratio_joint_95": [
+        0.18232084090627157,
+        0.1834732566556402
+      ],
+      "monopole_interval": [
+        -0.5810094383829569,
+        -0.5765080397091744
+      ],
+      "quadrupole_interval": [
+        3.163263360748695,
+        3.1655293941532396
+      ]
+    },
+    {
+      "band": 1,
+      "geometry": 2,
+      "name": "midpoint",
+      "monopole_input": -0.614980809020296,
+      "quadrupole_input": 3.2204862179202296,
+      "pair_mc_correlation": -0.1526665519880977,
+      "ratio": 0.1909589942035047,
+      "ratio_joint_95": [
+        0.19032524599214104,
+        0.1915927230550963
+      ],
+      "monopole_interval": [
+        -0.6175257689594632,
+        -0.6124358490811287
+      ],
+      "quadrupole_interval": [
+        3.2189839251751713,
+        3.221988510665288
+      ]
+    },
+    {
+      "band": 1,
+      "geometry": 3,
+      "name": "angular bisector",
+      "monopole_input": -0.6294557646744817,
+      "quadrupole_input": 3.218922155376446,
+      "pair_mc_correlation": -0.22136847484729644,
+      "ratio": 0.19554861357026768,
+      "ratio_joint_95": [
+        0.1948757536797082,
+        0.19622141521506475
+      ],
+      "monopole_interval": [
+        -0.6321740762189426,
+        -0.6267374531300208
+      ],
+      "quadrupole_interval": [
+        3.2175251450795455,
+        3.2203191656733465
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "compute": "local CPU, one MPI rank",
+  "exit_status": 0,
+  "wall_seconds": 63.16,
+  "user_seconds": 44.57,
+  "system_seconds": 16.88,
+  "paid_compute": false,
+  "sha256": {
+    "output-p2-sightline-protocol.md": "a451fcef832c52f1026d275c1bfaf19339a5d55433e7de9e0565f1501f64c14e",
+    "output-p2-sightline.json": "90ea5a66734084dd035ec01b9a72722c4fab90deab483f8dade4aaf1185f3bd2",
+    "output_p2_sightline.py": "b6377605e40c8b08814ce2bf7666f7f081bbf7a2989a3e59d46b6522eca7d54c",
+    "output-p2-sightline-summary.json": "5efce1bc78005172ae77e3a21d2ce4c916902694209018f8e3bb96b1b54eb63b",
+    "output-p2-sightline-bridge.json": "dddef8144bfb1906057f02d2f9b4d95ade0b7d4b2b3920ac8a0f3fdbf2f64ec5",
+    "desi-output-p2-sightline.png": "a38ba1494e7ba92d168292a115cbefaeca133363926f7394c0e8ed7c32f76bc8"
+  }
+}
