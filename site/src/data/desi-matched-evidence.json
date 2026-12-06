@@ -690,5 +690,42 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/7d06750d2312fbe4b6bb79132fc906a118ba46da/research/desi-qso-tile-attribution-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/7d06750d2312fbe4b6bb79132fc906a118ba46da/research/desi-qso-tile-attribution-20261206/result.json"
+  },
+  {
+    "id": "desi-qso-mode-leverage",
+    "figure": {
+      "width": 1702,
+      "height": 1073,
+      "src": "/images/desi-qso-mode-leverage.png",
+      "alt": "Worst-case remaining response by share of Fourier mode pairs removed. The southern low-latitude shell falls below half at 31.3%, and the high-latitude shell at 9.6%."
+    },
+    "title": "The southern DESI response spans many Fourier modes",
+    "result": "At low latitude, all 1,877 single-pair deletions kept the sign and at least 99.79% of the full response.",
+    "scope": "One public development mock. The deletion test measures mode leverage within that mock.",
+    "table": {
+      "caption": "Minimum response retained after one deletion, and the share of pairs needed to push it below half.",
+      "columns": [
+        "Region",
+        "Pairs",
+        "One pair",
+        "Below half"
+      ],
+      "rows": [
+        [
+          "South low",
+          "1,877",
+          "99.79%",
+          "31.3%"
+        ],
+        [
+          "South high",
+          "925",
+          "99.13%",
+          "9.6%"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/e1b303a9f28a55484ad3dc4ad0e6c2562cfa7398/research/desi-qso-mode-leverage-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/e1b303a9f28a55484ad3dc4ad0e6c2562cfa7398/research/desi-qso-mode-leverage-20261206/summary.json"
   }
 ]
