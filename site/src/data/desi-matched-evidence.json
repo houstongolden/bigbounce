@@ -800,5 +800,44 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/68228cbe89acfd625c343ced750c5f2851e3872f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/68228cbe89acfd625c343ced750c5f2851e3872f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/velocity-damping.json"
+  },
+  {
+    "id": "desi-cross-mean",
+    "title": "Projecting out both weighted means in the DESI cross-monopole",
+    "result": "After mean subtraction, 4 of six broadband damping shifts have simultaneous intervals above zero.",
+    "scope": "One public QSO–LRG development mask, three fixed output shells and the exact discrete weighted-mean projection. Intervals quantify pair integration.",
+    "figure": {
+      "width": 2124,
+      "height": 954,
+      "alt": "The total cross-monopole mean-removal correction and velocity-damping response in three DESI development bins.",
+      "src": "/images/desi-cross-mean.png"
+    },
+    "table": {
+      "caption": "Input through 0.080 h/Mpc. Values are in fixed-reference peak units.",
+      "columns": [
+        "Output k",
+        "Mean-removal correction at (10,10)",
+        "Damping change after mean removal"
+      ],
+      "rows": [
+        [
+          "0.00953",
+          "-0.0359",
+          "-0.0347 [-0.2483, +0.1790]"
+        ],
+        [
+          "0.01157",
+          "+0.0099",
+          "+0.2826 [+0.0689, +0.4962]"
+        ],
+        [
+          "0.01352",
+          "-0.0022",
+          "+0.8487 [+0.6388, +1.0586]"
+        ]
+      ]
+    },
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/bec0a713b0b6c2ae49fc237a250ea0be84842b5f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/cross-mean.json",
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/bec0a713b0b6c2ae49fc237a250ea0be84842b5f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/README.md"
   }
 ]
