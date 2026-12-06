@@ -184,3 +184,10 @@ wildcard review query predates this database boundary and is not a
 compatible rollback target.
 
 Hosted verification after migration 20261206004127 preserved all twelve paper representations and the 212-record publication evidence response. The hosted anonymous reader excludes pasted review records and rejects wildcard and ungranted column requests.
+
+The hosted activity-metadata grant migration is
+`20261206004454_limit_public_activity_metadata.sql`. It preserves the public
+portfolio and activity RPCs and limits direct general-reader access to the
+columns those invoker functions need. Both hosted RPC responses matched the
+pre-migration content exactly, and the dedicated service role retained its
+operational access.
