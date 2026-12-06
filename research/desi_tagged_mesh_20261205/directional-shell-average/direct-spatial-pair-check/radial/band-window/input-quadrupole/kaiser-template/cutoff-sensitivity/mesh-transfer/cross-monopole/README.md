@@ -21,3 +21,6 @@ pdfLaTeX twice from the manuscript directory.
 
 The existing QSO latitude fit uses different objects and outputs.
 This insert relates the methodologies while preserving each claim's scope.
+
+[Published-grid cross-monopole](published-grid/README.md) repeats the
+leakage calculation with narrower output shells and 6 Mpc/h cells.

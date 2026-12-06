@@ -1,0 +1,30 @@
+{
+  "compute": "Pro CPU",
+  "wall_seconds": 62.56,
+  "paid_external_jobs": 0,
+  "validation_pairs": 131072,
+  "manufactured_native_fft_error": 7.07151934311331e-15,
+  "mode_bridge_checks": [
+    {
+      "prior_geometry_max_absolute_error": 2.3314683517128287e-15,
+      "paired_bridge_max_absolute_error": 3.760880495917718e-15
+    },
+    {
+      "prior_geometry_max_absolute_error": 3.774758283725532e-15,
+      "paired_bridge_max_absolute_error": 3.2213814948889308e-15
+    },
+    {
+      "prior_geometry_max_absolute_error": 2.9976021664879227e-15,
+      "paired_bridge_max_absolute_error": 4.440892098500626e-15
+    }
+  ],
+  "preflight_adjustment": "Original oracle stores one representative per antipodal pair. Use explicit equal multiplicities for its legacy support; new support uses a full transverse zero plane.",
+  "artifacts": {
+    "observable-geometry.json": "bf72c40637e29657e97e752d13da8b3ac3a57dab7bc80f56ed8774f8ed8f3e98",
+    "observable-geometry-summary.json": "a001b0b57491df91940a75a7eb8bf12037e6e2e77edd40befbaab76d42e567a7",
+    "observable_geometry.py": "9819e1439c5ee0cf2e635d8db0ae16b927eee5d9bbcf42c9d2ac90e79df6c4d1",
+    "verify_observable_geometry.py": "4f0730873680f52c868d06eb361336879b1e46e7a7874214eaf9f633de3ed8f8",
+    "plot_observable_geometry.py": "92e32005856dce97e41f0fe2b26b001700b6c9942d6f5e99097989d3611f94fe",
+    "desi-observable-geometry.png": "488f40dce8f2698e6a0299082dfe573d28a04dd75527154e2002a08df80e857e"
+  }
+}
