@@ -41,3 +41,7 @@ material, or production action is part of this packet.
 The package replay on the Pro reproduced both archived JSON files byte
 for byte in 242.05 seconds, including both input checks and the output
 verifier. [Replay verification](replay-verification.json)
+
+[Lean direction certificate](lean-certificate/README.md) checks the exact
+integer-lattice lists used by both grids and includes the independently
+verified exports.

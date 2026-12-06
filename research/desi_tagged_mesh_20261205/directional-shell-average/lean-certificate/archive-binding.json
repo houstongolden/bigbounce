@@ -1,0 +1,11 @@
+{
+  "scope": "certificate-source binding to both DESI mesh archives",
+  "antipodal_pairs": {
+    "10": 12,
+    "214": 36
+  },
+  "mesh_archive_sha256": {
+    "96": "a781dbc59ca39c4169c5cd2d40304c2f1479e8e343955aafed19e1f9874b84c3",
+    "128": "37ca36b5beba81dc52f01c25e27275d5ab15a3013f598f4d047687898bc6d4b8"
+  }
+}

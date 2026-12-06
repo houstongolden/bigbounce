@@ -1,0 +1,8 @@
+{
+  "challenge_source_sha256": "638418fddabf6a1eff630a386e042e2e5227579714a4beb9d4bc88bad3ce6a2f",
+  "solution_source_sha256": "206f47df5bc8255de11546e140024b2bf56d5934d1843a348935fd4cdf43496b",
+  "comparator_logged_receipt_sha256": "a6b2d68fb1ee42427d5c7453489f43044d69290a4a101ad79b4c23c55774f5f6",
+  "two_solution_exports_byte_identical": true,
+  "host": "Pro Mac",
+  "worker": "Offline Debian 13 ARM64"
+}
