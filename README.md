@@ -138,6 +138,8 @@ npm install && node server.js
 open index.html
 ```
 
+The [public figure migration runbook](site/SUPABASE_PUBLIC_FIGURES.md) covers the gallery’s Supabase read and publication paths.
+
 ### Deploy
 
 Push to `main` — Vercel auto-deploys to [bigbounce.hubify.app](https://bigbounce.hubify.app).

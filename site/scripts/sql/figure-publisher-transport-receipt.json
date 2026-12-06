@@ -1,0 +1,30 @@
+{
+  "machine": "Pro",
+  "database": "disposable PostgreSQL 17.12",
+  "gateway": "PostgREST 16.6",
+  "transport": "Loopback TLS with a trusted test certificate and locally signed fixture JWTs",
+  "tested_code_commit": "10fc826f732dfcf9101ca21f5344a31ae237e8d5",
+  "http": {
+    "inPaperCreatedAndRetried": 3,
+    "candidateCreatedAndRetried": 2,
+    "deniedHttp": {
+      "anonymous": 401,
+      "authenticated": 403
+    },
+    "withdrawn": 4,
+    "staleHttp": 409,
+    "publicOrdinals": [
+      101
+    ],
+    "withdrawnOrdinalsVisibleToPublisher": [
+      1,
+      2,
+      102
+    ]
+  },
+  "gallery_visible_ordinals": [
+    101
+  ],
+  "hosted_mutations": 0,
+  "runpod_credits_used": 0
+}
