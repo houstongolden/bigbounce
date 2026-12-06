@@ -1,0 +1,91 @@
+{
+  "scope": "Public DESI development mock 1, SGC low-latitude random support",
+  "draws": 647,
+  "registered_shell_h_per_Mpc": [
+    0.018,
+    0.02
+  ],
+  "grid_change_percentage_points": 0.004561208691126195,
+  "pointwise_95_percent_interval": [
+    0.0022198426404574294,
+    0.00690257474179496
+  ],
+  "tolerance_percentage_points": 0.01,
+  "fixed_alternate_origins": {
+    "half_cell_x": {
+      "grid_change_percentage_points": {
+        "mean": 0.004560485684958369,
+        "mc_se": 0.0011923355526265251,
+        "bonferroni_95_interval": [
+          0.0016986043904388655,
+          0.007422366979477873
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": -7.230061678257588e-07,
+        "mc_se": 1.0888486718510107e-06,
+        "bonferroni_95_interval": [
+          -3.3364949962586765e-06,
+          1.890482660607159e-06
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 9.592966962344851e-05,
+      "within_fixed_tolerance": true
+    },
+    "half_y_quarter_z": {
+      "grid_change_percentage_points": {
+        "mean": 0.004572073535669202,
+        "mc_se": 0.0011924515290450063,
+        "bonferroni_95_interval": [
+          0.0017099138709023923,
+          0.007434233200436012
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": 1.086484454300761e-05,
+        "mc_se": 7.990052967163217e-06,
+        "bonferroni_95_interval": [
+          -8.313131890365555e-06,
+          3.0042820976380775e-05
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 0.0006566605103575582,
+      "within_fixed_tolerance": true
+    },
+    "half_cell_diagonal": {
+      "grid_change_percentage_points": {
+        "mean": 0.004561208691126195,
+        "mc_se": 0.001192358308476482,
+        "bonferroni_95_interval": [
+          0.0016992727772999127,
+          0.0074231446049524774
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": 0.0,
+        "mc_se": 0.0,
+        "bonferroni_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 0.0,
+      "within_fixed_tolerance": true
+    }
+  },
+  "released_pair_whole_cell_control_raw_max": 6.874229849573865e-05,
+  "same_control_with_only_wrapped_cells_zeroed": 4.440892098500626e-16,
+  "wave_probe_max_relative_quadrupole_discrepancy": 7.4837456570749175e-06,
+  "synthetic_draws_per_case": 131072,
+  "empirical_marginal_coverage_range": [
+    0.94091796875,
+    0.94970703125
+  ],
+  "sha256": {
+    "corrected-results.json": "fcf482c2b854c942b66461f96342b3e65546d77053fe8ff1015afd398f60747f",
+    "phase-results.json": "bf0c65475090d22c6650d2e93b277007b42b3aed30202ca1a8c6a20d2c853fcc",
+    "dense-results.json": "0665cbde7d26096379b3a55bd9b793ec546959681b75931f5ba5b7a9b4b3a2c6",
+    "stochastic-replay.json": "ccd5d4a94b8c29fae8ec5b0277d97a68aedf0e0f94a50495fb3dde2396ff0a11",
+    "released-pair-wrap-results.json": "dbf17031ab72abde477f7aedd9421c6149c6898540d258f4baa697bd3f9b8810"
+  }
+}

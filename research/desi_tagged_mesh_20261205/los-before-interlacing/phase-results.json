@@ -1,0 +1,69 @@
+{
+  "scope": "fixed released mock-1 candidate phase test",
+  "draws": 647,
+  "baseline_sha256": "fcf482c2b854c942b66461f96342b3e65546d77053fe8ff1015afd398f60747f",
+  "familywise_confidence": 0.95,
+  "grid_change_tolerance_percentage_points": 0.01,
+  "phases": {
+    "half_cell_x": {
+      "grid_change_percentage_points": {
+        "mean": 0.004560485684958369,
+        "mc_se": 0.0011923355526265251,
+        "bonferroni_95_interval": [
+          0.0016986043904388655,
+          0.007422366979477873
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": -7.230061678257588e-07,
+        "mc_se": 1.0888486718510107e-06,
+        "bonferroni_95_interval": [
+          -3.3364949962586765e-06,
+          1.890482660607159e-06
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 9.592966962344851e-05,
+      "within_fixed_tolerance": true
+    },
+    "half_y_quarter_z": {
+      "grid_change_percentage_points": {
+        "mean": 0.004572073535669202,
+        "mc_se": 0.0011924515290450063,
+        "bonferroni_95_interval": [
+          0.0017099138709023923,
+          0.007434233200436012
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": 1.086484454300761e-05,
+        "mc_se": 7.990052967163217e-06,
+        "bonferroni_95_interval": [
+          -8.313131890365555e-06,
+          3.0042820976380775e-05
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 0.0006566605103575582,
+      "within_fixed_tolerance": true
+    },
+    "half_cell_diagonal": {
+      "grid_change_percentage_points": {
+        "mean": 0.004561208691126195,
+        "mc_se": 0.001192358308476482,
+        "bonferroni_95_interval": [
+          0.0016992727772999127,
+          0.0074231446049524774
+        ]
+      },
+      "shift_from_original_percentage_points": {
+        "mean": 0.0,
+        "mc_se": 0.0,
+        "bonferroni_95_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "max_absolute_pair_shift_percentage_points": 0.0,
+      "within_fixed_tolerance": true
+    }
+  }
+}
