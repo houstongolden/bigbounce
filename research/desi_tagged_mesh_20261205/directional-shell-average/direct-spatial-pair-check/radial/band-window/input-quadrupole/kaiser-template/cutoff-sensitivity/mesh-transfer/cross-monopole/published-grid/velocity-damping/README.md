@@ -13,3 +13,6 @@ At the 0.020 h/Mpc input cutoff, anisotropic changes resolve with signs (+, −,
 The undamped case reproduces the archived fixed-grid paired batches to 6.1×10⁻¹¹ peak units. Independent Codex/Astra reduction reproduced all 150 simultaneous intervals within 3.3×10⁻¹⁵. Angular projection, radial quadrature, tracer exchange, the independent small-grid native FFT and the monopole-plus-anisotropy identity passed. The run took 72.39 s on the Pro and used no paid compute.
 
 The intervals quantify numerical integration on this mask. Survey weighting and covariance, radial and angular integral constraints, observed fNL and transfer to blinded mocks remain open. The stress points are fixed model settings.
+
+[Author-review insert](author-insert/note.pdf) and its synthetic tests specify
+how to evaluate the damping response with the fitted likelihood.

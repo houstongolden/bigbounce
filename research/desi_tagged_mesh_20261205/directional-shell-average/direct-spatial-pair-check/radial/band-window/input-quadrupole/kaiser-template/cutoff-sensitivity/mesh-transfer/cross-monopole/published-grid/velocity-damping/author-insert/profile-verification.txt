@@ -1,0 +1,9 @@
+test_active_bound_can_reverse_the_linear_shift (__main__.ProfilingTest.test_active_bound_can_reverse_the_linear_shift) ... ok
+test_rank_boundaries (__main__.ProfilingTest.test_rank_boundaries) ... ok
+test_seeded_colored_covariances (__main__.ProfilingTest.test_seeded_colored_covariances) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.295s
+
+OK
+{"cases": 96, "paired_injections": 288, "max_absolute_shift_or_sigma_discrepancy": 2.3314683517128287e-15}

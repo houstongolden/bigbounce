@@ -1,0 +1,75 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,booktabs,graphicx,microtype,xcolor}
+\usepackage[colorlinks=true,allcolors=blue!58!black,pdfnewwindow=true]{hyperref}
+\definecolor{ink}{HTML}{142538}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.46em}
+\newcommand{\unitk}{h\,\mathrm{Mpc}^{-1}}
+\newcommand{\fnl}{f_{\mathrm{NL}}^{\rm loc}}
+\newcommand{\eyebrow}{{\footnotesize\sffamily BIGBOUNCE LAB \quad / \quad AUTHOR REVIEW}\par}
+\newcommand{\head}[1]{\par\vspace{.2em}{\large\bfseries\color{ink} #1}\par}
+\hypersetup{pdftitle={Velocity damping and the DESI cross-monopole},pdfauthor={BigBounce Lab}}
+\begin{document}
+\eyebrow
+{\LARGE\bfseries\color{ink} Velocity damping and the DESI cross-monopole}\par
+On one public QSO--LRG development mask, the effect of velocity damping on the two higher output shells depends on the input support. This compares fixed forward models under the same window and pair draws.
+
+\head{Development-mask result}
+We used the two damping factors \(G_i=[1+(k\mu\Sigma_i)^2/2]^{-1}\)
+in the \href{https://arxiv.org/html/2604.05213v1\#S3.SS2}{DESI cross-tracer model}. The fixed CLASS spectrum and the two Kaiser factors are the same across settings. The window uses a \(6000\,h^{-1}\mathrm{Mpc}\) box, \(6\,h^{-1}\mathrm{Mpc}\) cells and three \(0.001\,\unitk\) output shells. We propagated even input multipoles through \(\ell=16\) and kept the same undamped reference peak. For input through \(0.080\,\unitk\), the four nonzero damping settings increased the total cross-monopole prediction in the two higher shells. The four changes in the lowest shell have intervals that include zero.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Output centroid \((\unitk)\) & Input through \(0.020\,\unitk\) & Input through \(0.080\,\unitk\)\\
+\midrule
+\input{table-rows.tex}
+\end{tabular}
+\end{table}
+At \((\Sigma_{\rm QSO},\Sigma_{\rm LRG})=(10,10)\,h^{-1}\mathrm{Mpc}\), entries give the damped-minus-undamped total response in fixed-peak units. Brackets show simultaneous 95\% pair-integration intervals across the registered family.
+
+\begin{center}
+\includegraphics[width=\linewidth]{../desi-velocity-damping.png}
+\end{center}
+Independent reduction reproduced all 150 intervals. Joint survey covariance and independent mock transfer remain unmeasured in this calculation.
+
+\newpage
+\eyebrow
+{\LARGE\bfseries\color{ink} From a forward-model shift to a likelihood test}\par
+The development-mask response identifies a component that needs to be propagated through the fitted data vector. The first-order effect on \(\fnl\) depends on the part that remains after fitting the nuisance parameters.
+
+\head{Define the paired model difference}
+Let \(m_0(\theta)\) be the fitted baseline prediction and let \(m_1(\theta)\) include the change being tested. Use \(\delta=m_1(\theta_0)-m_0(\theta_0)\) in the \emph{full ordered fitted data vector}. Apply the same survey selection, window, radial and angular integral constraints, binning and units in both evaluations. The fixed covariance \(C=LL^\top\), target derivative \(g=\partial m_0/\partial\fnl\) and nuisance Jacobian \(N\) must use that identical data basis. Use the corresponding joint auto- and cross-spectrum covariance treatment for the chosen likelihood.
+
+\head{Profile the nuisance directions}
+Define \(v=L^{-1}\delta\) and \(r=(I-QQ^\top)L^{-1}g\), where \(Q\) has orthonormal columns spanning \(L^{-1}N\). For fixed \(C\), locally linear predictions and unconstrained nuisance shifts the whitened least-squares residual is \(v-L^{-1}g\,\Delta\fnl-L^{-1}N\,\Delta\eta\). Eliminating \(\Delta\eta\) and solving the remaining normal equation yields
+\[
+\Delta\fnl=\frac{r^\top v}{r^\top r},
+\quad
+\sigma_{\fnl}=\frac{1}{\lVert r\rVert},
+\quad
+\frac{\Delta\fnl}{\sigma_{\fnl}}=\frac{r^\top v}{\lVert r\rVert}.
+\]
+The sign is recovered fit minus injected truth. The result vanishes when the shift lies in the nuisance span. We report the retained information fraction \(\lVert r\rVert^2/\lVert L^{-1}g\rVert^2\). A vanishing \(r\) makes the target unidentifiable. Near-degeneracy produces an unstable shift in parameter units. The forecast is conditional on the injected discrepancy, the choice of fiducial model and the covariance.
+
+A derivative in squared dispersion is defined on the physical side of zero. An active bound changes the feasible nuisance directions, so the formula above requires an interior solution. Use the full constrained likelihood to test that case, nuisance priors and finite changes to the forward model.
+
+\head{Test on blinded, matched realizations}
+\begin{enumerate}
+\setlength{\itemsep}{.16em}
+\item Freeze the named catalogue realization list, estimator, weights, corrected window, bin order, covariance method, nuisance treatment and effect tolerance before viewing held-out estimates.
+\item Calibrate on development mocks. Use no-shift and injected-shift controls to verify signs, finite-difference stability, nuisance projection and usable linear range.
+\item On custody-verified matched realizations, refit the baseline and shifted mock using the same noise realization and full likelihood. Compare the paired fitted shifts with the forecast frozen before unblinding and measure simultaneous uncertainty and coverage across the frozen settings. Use actual nuisance priors and parameter bounds in these refits.
+\end{enumerate}
+The implementation recovered synthetic injections with 96 independently drawn correlated covariances. This validates the fixed-covariance calculation. The observed \(\fnl\) shift requires the real likelihood inputs and blinded refits.
+
+\head{Sources}
+\small
+\href{https://arxiv.org/html/2604.05213v1\#S3}{Rosado-Mar\'in et al., DESI DR1 analysis methods}
+\quad
+\href{https://arxiv.org/abs/1104.2933}{Blas et al., CLASS II}
+\end{document}
