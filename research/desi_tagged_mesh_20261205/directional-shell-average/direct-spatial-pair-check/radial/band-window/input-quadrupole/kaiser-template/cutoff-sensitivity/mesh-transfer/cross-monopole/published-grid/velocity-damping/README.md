@@ -16,3 +16,6 @@ The intervals quantify numerical integration on this mask. Survey weighting and 
 
 [Author-review insert](author-insert/note.pdf) and its synthetic tests specify
 how to evaluate the damping response with the fitted likelihood.
+
+[Global mean removal](global-mean/README.md) tests the same damping
+responses with both tracers' weighted means projected out.
