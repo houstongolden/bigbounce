@@ -1,0 +1,78 @@
+{
+  "NGC": [
+    {
+      "mock": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 2.7755575615628914e-17,
+        "column_error": 6.938893903907228e-18,
+        "log_cross_ratio_error": 1.7763568394002505e-15
+      },
+      "dr1_fkp": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 2.7755575615628914e-17,
+        "column_error": 1.0408340855860843e-17,
+        "log_cross_ratio_error": 2.6645352591003757e-15
+      }
+    },
+    {
+      "mock": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 1.3877787807814457e-17,
+        "column_error": 1.0408340855860843e-17,
+        "log_cross_ratio_error": 2.6645352591003757e-15
+      },
+      "dr1_fkp": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 4.440892098500626e-16,
+        "iterations": 1,
+        "row_error": 5.551115123125783e-17,
+        "column_error": 8.673617379884035e-18,
+        "log_cross_ratio_error": 3.552713678800501e-15
+      }
+    }
+  ],
+  "SGC": [
+    {
+      "mock": {
+        "max_cell_probability_error": 1.0408340855860843e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 5.551115123125783e-17,
+        "column_error": 6.938893903907228e-18,
+        "log_cross_ratio_error": 1.7763568394002505e-15
+      },
+      "dr1_fkp": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 5.551115123125783e-17,
+        "column_error": 6.938893903907228e-18,
+        "log_cross_ratio_error": 3.552713678800501e-15
+      }
+    },
+    {
+      "mock": {
+        "max_cell_probability_error": 1.0408340855860843e-17,
+        "max_inverse_redshift_error": 2.220446049250313e-16,
+        "iterations": 1,
+        "row_error": 2.7755575615628914e-17,
+        "column_error": 6.938893903907228e-18,
+        "log_cross_ratio_error": 2.6645352591003757e-15
+      },
+      "dr1_fkp": {
+        "max_cell_probability_error": 1.3877787807814457e-17,
+        "max_inverse_redshift_error": 4.440892098500626e-16,
+        "iterations": 1,
+        "row_error": 5.551115123125783e-17,
+        "column_error": 6.938893903907228e-18,
+        "log_cross_ratio_error": 2.6645352591003757e-15
+      }
+    }
+  ]
+}

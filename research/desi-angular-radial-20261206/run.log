@@ -1,0 +1,22 @@
+Verified NGC_low
+Verified NGC_high
+Verified SGC_low
+Verified SGC_high
+      149.80 real       132.68 user        12.66 sys
+          2802941952  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              480938  page reclaims
+                2297  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1997  voluntary context switches
+              118499  involuntary context switches
+       1706768685521  instructions retired
+        451820495712  cycles elapsed
+           834130752  peak memory footprint
