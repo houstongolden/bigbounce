@@ -1,0 +1,8 @@
+{
+  "author_head": "615f899464e937282ed35e4556ebff35ac500dcc",
+  "joint_required_path": "data/computed/joint/likelihood_data_pa4f220_pa5f090_pa5f150_pa6f090_pa6f150_30_44_70_100_143_217_353_sacc.npz",
+  "joint_present": false,
+  "act_full_sacc_required_path": "data/act_dr6/v1.0/dr6_data.fits",
+  "act_full_sacc_present": false,
+  "scope": "Pinned upstream source tree. The existing local ACT CMB-only FITS products are different from this input."
+}
