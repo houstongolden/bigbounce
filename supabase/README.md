@@ -191,3 +191,22 @@ portfolio and activity RPCs and limits direct general-reader access to the
 columns those invoker functions need. Both hosted RPC responses matched the
 pre-migration content exactly, and the dedicated service role retained its
 operational access.
+
+## Public compute observation
+
+The default /status reader refreshes `compute_observation` from the browser and
+only displays observations within 15 minutes. It displays the original observation timestamp. A missing, expired or malformed record is unavailable.
+A valid record can establish zero registered running pods. Operator snapshots
+and the Convex reader remain explicit rollback modes.
+
+`node tools/pod_status_sync.mjs --supabase-observation` previews a fresh RunPod
+read limited to the registered BigBounce IDs in `project-context/SSOT/compute-queue.json`.
+The registry must be nonempty. Set `BIGBOUNCE_RUNPOD_ACCOUNT_ID` to the
+verified owning account ID. A key for a different account is rejected.
+An ambiguous or incomplete provider response aborts. Only the observation time,
+running count and aggregate hourly rate reach the public role. Storage charges,
+balance, pod IDs, job details and total spend are outside the projection.
+`--apply` explicitly publishes through the service-only
+`record_compute_observation` RPC. Older and exact-time writes cannot replace the
+current observation. The preview has no database write. Review the roster and
+verify a named account before enabling a publisher.

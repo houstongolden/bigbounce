@@ -1,7 +1,6 @@
 #!/usr/bin/env node
 /**
- * Sync RunPod pod state into the Convex `pods` table so the site's
- * /status "Active Compute" panel stays fresh.
+ * Sync RunPod pod state, or prepare the public BigBounce compute observation.
  *
  * Polls RunPod GraphQL (direct REST — the Python SDK is unreliable),
  * upserts every pod, and optionally attaches a per-job manifest from
@@ -11,14 +10,14 @@
  * Usage:
  *   node tools/pod_status_sync.mjs                 # sync to dev + prod
  *   node tools/pod_status_sync.mjs --prod-only
+ *   node tools/pod_status_sync.mjs --supabase-observation          # read-only preview
+ *   node tools/pod_status_sync.mjs --supabase-observation --apply  # publish
  *
  * Idempotent. Safe to run from cron/loop.
  */
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -33,15 +32,16 @@ function loadEnv() {
   return out;
 }
 
-async function fetchPods(apiKey) {
+async function fetchPods(apiKey, expectedAccount) {
   const res = await fetch("https://api.runpod.io/graphql", {
     method: "POST",
+    signal: AbortSignal.timeout(15000),
     headers: {
       Authorization: `Bearer ${apiKey}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      query: `query { myself { pods {
+      query: `query { myself { id pods {
         id name desiredStatus costPerHr gpuCount
         containerDiskInGb volumeInGb
         runtime { uptimeInSeconds }
@@ -51,8 +51,14 @@ async function fetchPods(apiKey) {
   });
   if (!res.ok) throw new Error(`RunPod GraphQL ${res.status}`);
   const json = await res.json();
-  if (json.errors) throw new Error(JSON.stringify(json.errors));
-  return json.data.myself.pods || [];
+  if ((json.errors != null && (!Array.isArray(json.errors) || json.errors.length)) ||
+      !Array.isArray(json.data?.myself?.pods)) {
+    throw new Error("RunPod did not return a complete pod inventory");
+  }
+  if (expectedAccount && json.data.myself.id !== expectedAccount) {
+    throw new Error("RunPod account does not match the registered owning account");
+  }
+  return json.data.myself.pods;
 }
 
 function loadJobManifest() {
@@ -65,7 +71,59 @@ function loadJobManifest() {
   }
 }
 
+export function summarizeRegisteredPods(pods, registry, observedAt) {
+  if (!registry || Array.isArray(registry) || typeof registry !== "object" || !Object.keys(registry).length) {
+    throw new Error("BigBounce compute registry is missing or empty");
+  }
+
+  let running = 0;
+  let cost = 0;
+  const seen = new Set();
+  for (const pod of pods) {
+    if (typeof pod?.id !== "string" || !pod.id || seen.has(pod.id)) {
+      throw new Error("RunPod inventory contains missing or duplicate pod identities");
+    }
+    seen.add(pod.id);
+    if (!Object.hasOwn(registry, pod.id)) continue;
+    if (pod.desiredStatus === "EXITED" || pod.desiredStatus === "TERMINATED") continue;
+    if (pod.desiredStatus !== "RUNNING" ||
+        !Number.isFinite(pod.runtime?.uptimeInSeconds) || pod.runtime.uptimeInSeconds < 0 ||
+        !Number.isFinite(pod.costPerHr) || pod.costPerHr < 0) {
+      throw new Error("A registered pod has ambiguous runtime or cost telemetry");
+    }
+    running++;
+    cost += pod.costPerHr;
+  }
+  if (cost > 1_000_000) throw new Error("Aggregate compute rate is outside the supported range");
+  return { p_observed_at: observedAt, p_running_pods: running, p_hourly_cost_usd: cost };
+}
+
+async function publishObservation(observation, env) {
+  const base = env.SUPABASE_REST_URL || (env.SUPABASE_URL && env.SUPABASE_URL.replace(/\/$/, "") + "/rest/v1");
+  const key = env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!base || !key) throw new Error("Supabase REST URL and service-role key are required to publish");
+  const response = await fetch(base.replace(/\/$/, "") + "/rpc/record_compute_observation", {
+    method: "POST",
+    headers: {
+      apikey: key,
+      ...(key.startsWith("sb_secret_") ? {} : { Authorization: `Bearer ${key}` }),
+      "Content-Type": "application/json",
+    },
+    signal: AbortSignal.timeout(10000),
+    body: JSON.stringify(observation),
+  });
+  if (!response.ok) throw new Error(`Supabase compute observation write failed (${response.status})`);
+  if (await response.json() !== true) throw new Error("Compute observation was superseded or already recorded");
+}
+
 async function main() {
+  const args = process.argv.slice(2);
+  const observe = args.includes("--supabase-observation");
+  const apply = args.includes("--apply");
+  const allowed = observe ? ["--supabase-observation", "--apply"] : ["--prod-only"];
+  if (args.some((arg) => !allowed.includes(arg)) || new Set(args).size !== args.length) {
+    throw new Error("Use --prod-only, or --supabase-observation with optional --apply");
+  }
   const env = loadEnv();
   const apiKey = env.RUNPOD_API_KEY || process.env.RUNPOD_API_KEY;
   if (!apiKey) {
@@ -73,7 +131,18 @@ async function main() {
     process.exit(1);
   }
 
-  const pods = await fetchPods(apiKey);
+  const account = observe ? (process.env.BIGBOUNCE_RUNPOD_ACCOUNT_ID || env.BIGBOUNCE_RUNPOD_ACCOUNT_ID) : undefined;
+  if (observe && !account?.trim()) throw new Error("BIGBOUNCE_RUNPOD_ACCOUNT_ID is required for observations");
+  const observedAt = new Date().toISOString();
+  const pods = await fetchPods(apiKey, account);
+  if (observe) {
+    const observation = summarizeRegisteredPods(pods, loadJobManifest(), observedAt);
+    if (apply) await publishObservation(observation, { ...env, ...process.env });
+    console.log(JSON.stringify({ published:apply, ...observation }));
+    return;
+  }
+  const { ConvexHttpClient } = await import("convex/browser");
+  const { api } = await import("../convex/_generated/api.js");
   const manifest = loadJobManifest(); // { "<podId>": { jobs: [...], startedAt, purpose } }
   console.log(`RunPod reports ${pods.length} pods`);
 
@@ -116,7 +185,9 @@ async function main() {
   console.log("Sync complete.");
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((e) => {
+    console.error(e.message);
+    process.exitCode = 1;
+  });
+}
