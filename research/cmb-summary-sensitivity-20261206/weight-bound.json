@@ -1,0 +1,1944 @@
+{
+  "limiting_alternative": "no-353",
+  "act_summary": "within-array",
+  "cases": [
+    {
+      "rho_ceiling": 0.0,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.0,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.04416316013379599,
+      "upper_margin": 2.9302739268389635,
+      "witness_margin": 2.930273926838963,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.0854489222836055,
+        "no-353": 2.930273926838963,
+        "filament-93": 3.1228233035563417,
+        "filament-90": 3.0560891475413294,
+        "filament-85": 2.97609964975291,
+        "filament-75": 2.942655424283968,
+        "filament-63": 3.040361207350982
+      }
+    },
+    {
+      "rho_ceiling": 0.01,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.01,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0409843810909689,
+      "upper_margin": 2.926640631631169,
+      "witness_margin": 2.926640631631169,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.0705234888889064,
+        "no-353": 2.926640631631169,
+        "filament-93": 3.105082640180867,
+        "filament-90": 3.043176632024397,
+        "filament-85": 2.969082701074348,
+        "filament-75": 2.9380931747814363,
+        "filament-63": 3.0287111398169673
+      }
+    },
+    {
+      "rho_ceiling": 0.02,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.02,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.037775946708419925,
+      "upper_margin": 2.923294494627649,
+      "witness_margin": 2.923294494627649,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.05580591405436,
+        "no-353": 2.923294494627649,
+        "filament-93": 3.0875465645946165,
+        "filament-90": 3.0305087916408024,
+        "filament-85": 2.962338420752086,
+        "filament-75": 2.9338166563228483,
+        "filament-63": 3.0172953943997225
+      }
+    },
+    {
+      "rho_ceiling": 0.03,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.03,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.03453744005219356,
+      "upper_margin": 2.92023475320314,
+      "witness_margin": 2.92023475320314,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.0412929638895942,
+        "no-353": 2.92023475320314,
+        "filament-93": 3.0702111673510823,
+        "filament-90": 3.01808240951859,
+        "filament-85": 2.9558650581653545,
+        "filament-75": 2.929824812875374,
+        "filament-63": 3.0061107627382913
+      }
+    },
+    {
+      "rho_ceiling": 0.04,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.04,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.03126843633578904,
+      "upper_margin": 2.9174609033820778,
+      "witness_margin": 2.9174609033820773,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.0269815477878863,
+        "no-353": 2.9174609033820773,
+        "filament-93": 3.05307267956969,
+        "filament-90": 3.0058944638330476,
+        "filament-85": 2.9496610991975225,
+        "filament-75": 2.926116845759363,
+        "filament-63": 2.9951542244798355
+      }
+    },
+    {
+      "rho_ceiling": 0.05,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.05,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.027968502734417127,
+      "upper_margin": 2.914972699740206,
+      "witness_margin": 2.9149726997402055,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 3.0128687152911806,
+        "no-353": 2.9149726997402055,
+        "filament-93": 3.036127469012916,
+        "filament-90": 2.993942124322065,
+        "filament-85": 2.9437252646605603,
+        "filament-75": 2.9226922131105666,
+        "filament-63": 2.984422943605859
+      }
+    },
+    {
+      "rho_ceiling": 0.06,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.06,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.02463719819395922,
+      "upper_margin": 2.9127701559558115,
+      "witness_margin": 2.9127701559558106,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9989516532200104,
+        "no-353": 2.9127701559558106,
+        "filament-93": 3.0193720364194614,
+        "filament-90": 2.9822227492219415,
+        "filament-85": 2.938056509285328,
+        "filament-75": 2.9195506299867824,
+        "filament-63": 2.973914265165904
+      }
+    },
+    {
+      "rho_ceiling": 0.07,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.07,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.02127407323445236,
+      "upper_margin": 2.9108535460157405,
+      "witness_margin": 2.9108535460157405,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.985227683061937,
+        "no-353": 2.9108535460157405,
+        "filament-93": 3.0028030120848874,
+        "filament-90": 2.9707338826161993,
+        "filament-85": 2.9326540212770493,
+        "filament-75": 2.9166920691225076,
+        "filament-63": 2.963625712410042
+      }
+    },
+    {
+      "rho_ceiling": 0.08,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.08,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.017878669747915698,
+      "upper_margin": 2.909223406084608,
+      "witness_margin": 2.909223406084608,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9716942586130775,
+        "no-353": 2.909223406084608,
+        "filament-93": 2.9864171526820256,
+        "filament-90": 2.9594732521917235,
+        "filament-85": 2.9275172224380275,
+        "filament-75": 2.9141167623383875,
+        "filament-63": 2.9535549843131856
+      }
+    },
+    {
+      "rho_ceiling": 0.09,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.09,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.014450520790327714,
+      "upper_margin": 2.907880537048969,
+      "witness_margin": 2.907880537048969,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.958348963868238,
+        "no-353": 2.907880537048969,
+        "filament-93": 2.9702113383143685,
+        "filament-90": 2.9484387673983186,
+        "filament-85": 2.922645768862403,
+        "filament-75": 2.9118252026155678,
+        "filament-63": 2.943699953485942
+      }
+    },
+    {
+      "rho_ceiling": 0.1,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.1,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.010989150367555739,
+      "upper_margin": 2.906826007751656,
+      "witness_margin": 2.906826007751656,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9451895111560775,
+        "no-353": 2.906826007751656,
+        "filament-93": 2.9541825697964548,
+        "filament-90": 2.937628518009519,
+        "filament-85": 2.918039552210487,
+        "filament-75": 2.909818146848407,
+        "filament-63": 2.934058664468372
+      }
+    },
+    {
+      "rho_ceiling": 0.11,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.11,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.007494073215031653,
+      "upper_margin": 2.9060611589350964,
+      "witness_margin": 2.906061158935096,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.932213739516657,
+        "no-353": 2.906061158935096,
+        "filament-93": 2.938327966156127,
+        "filament-90": 2.9270407730842565,
+        "filament-85": 2.913698701573124,
+        "filament-75": 2.908096619292566,
+        "filament-63": 2.9246293324047272
+      }
+    },
+    {
+      "rho_ceiling": 0.12,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.12,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.003964794570959446,
+      "upper_margin": 2.905587607916159,
+      "witness_margin": 2.9055876079161584,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.919419613319654,
+        "no-353": 2.9055876079161584,
+        "filament-93": 2.922644762354338,
+        "filament-90": 2.9166739803307817,
+        "filament-85": 2.9096235859394377,
+        "filament-75": 2.906661915729122,
+        "filament-63": 2.9154103420988617
+      }
+    },
+    {
+      "rho_ceiling": 0.13,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.00040080994283229733,
+      "upper_margin": 2.905407254019063,
+      "witness_margin": 2.905407254019063,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9068052211224185,
+        "no-353": 2.905407254019063,
+        "filament-93": 2.907130307218987,
+        "filament-90": 2.9065267658760523,
+        "filament-85": 2.905814817284465,
+        "filament-75": 2.905515608369251,
+        "filament-63": 2.9064002474517507
+      }
+    },
+    {
+      "rho_ceiling": 0.14,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.15,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.16,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.17,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.18,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.19,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.2,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.21,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.22,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.23,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.24,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.25,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.26,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.27,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.28,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.29,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.3,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.31,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.32,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.33,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.34,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.35,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.36,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.37,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.38,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.39,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.4,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.41,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.42,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.43,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.44,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.45,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.46,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.47,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.48,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.49,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.5,
+      "offset_bound_deg": 0.0,
+      "certificate_rho": 0.13111849390919159,
+      "sharp_threshold_rho": 0.13111849390919159,
+      "planck_weight": 0.0,
+      "upper_margin": 2.9054054054054057,
+      "witness_margin": 2.9054054054054057,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.9054054054054057,
+        "no-353": 2.9054054054054057,
+        "filament-93": 2.9054054054054057,
+        "filament-90": 2.9054054054054057,
+        "filament-85": 2.9054054054054057,
+        "filament-75": 2.9054054054054057,
+        "filament-63": 2.9054054054054057
+      }
+    },
+    {
+      "rho_ceiling": 0.0,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.0,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.02207833049760912,
+      "upper_margin": 2.2343014189911616,
+      "witness_margin": 2.234301418991162,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.3047051570787804,
+        "no-353": 2.234301418991162,
+        "filament-93": 2.3230003612394676,
+        "filament-90": 2.2917094639927105,
+        "filament-85": 2.2541581343171937,
+        "filament-75": 2.2403907684680178,
+        "filament-63": 2.294594508454683
+      }
+    },
+    {
+      "rho_ceiling": 0.01,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.01,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.01870851228605122,
+      "upper_margin": 2.23298696763215,
+      "witness_margin": 2.2329869676321508,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.292569332837472,
+        "no-353": 2.2329869676321508,
+        "filament-93": 2.30801702020501,
+        "filament-90": 2.2815277660620934,
+        "filament-85": 2.2497760795231985,
+        "filament-75": 2.238129424137094,
+        "filament-63": 2.283984829556177
+      }
+    },
+    {
+      "rho_ceiling": 0.02,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.02,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.015311021122266222,
+      "upper_margin": 2.231894724172384,
+      "witness_margin": 2.231894724172384,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2805976177880365,
+        "no-353": 2.231894724172384,
+        "filament-93": 2.2931958053816786,
+        "filament-90": 2.271537410873937,
+        "filament-85": 2.245605863180927,
+        "filament-75": 2.2360894035456877,
+        "filament-63": 2.2735585871884307
+      }
+    },
+    {
+      "rho_ceiling": 0.03,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.03,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.01188551472536049,
+      "upper_margin": 2.231024559551225,
+      "witness_margin": 2.2310245595512255,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2687873784277888,
+        "no-353": 2.2310245595512255,
+        "filament-93": 2.278533416187183,
+        "filament-90": 2.2617358904566283,
+        "filament-85": 2.241646459719015,
+        "filament-75": 2.234270289387723,
+        "filament-63": 2.263313038966594
+      }
+    },
+    {
+      "rho_ceiling": 0.04,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.04,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.008431645146270927,
+      "upper_margin": 2.2303765450424673,
+      "witness_margin": 2.230376545042467,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.257136093019513,
+        "no-353": 2.230376545042467,
+        "filament-93": 2.264026661713053,
+        "filament-90": 2.2521208477007932,
+        "filament-85": 2.2378970267110985,
+        "filament-75": 2.2326718636395273,
+        "filament-63": 2.2532455891744365
+      }
+    },
+    {
+      "rho_ceiling": 0.05,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.05,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.00494905864994619,
+      "upper_margin": 2.229950952864904,
+      "witness_margin": 2.229950952864905,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2456413489411076,
+        "no-353": 2.229950952864905,
+        "filament-93": 2.249672457294246,
+        "filament-90": 2.242690073585799,
+        "filament-85": 2.2343569041112317,
+        "filament-75": 2.2312941077351804,
+        "filament-63": 2.2433537856102497
+      }
+    },
+    {
+      "rho_ceiling": 0.06,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0014373955945767495,
+      "upper_margin": 2.2297482572993137,
+      "witness_margin": 2.229748257299314,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.234300840240621,
+        "no-353": 2.229748257299314,
+        "filament-93": 2.235467821276647,
+        "filament-90": 2.233441504729974,
+        "filament-85": 2.2310256139288915,
+        "filament-75": 2.230137203243443,
+        "filament-63": 2.2336353167476264
+      }
+    },
+    {
+      "rho_ceiling": 0.07,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.08,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.09,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.1,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.11,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.12,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.13,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.14,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.15,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.16,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.17,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.18,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.19,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.2,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.21,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.22,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.23,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.24,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.25,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.26,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.27,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.28,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.29,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.3,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.31,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.32,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.33,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.34,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.35,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.36,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.37,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.38,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.39,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.4,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.41,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.42,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.43,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.44,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.45,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.46,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.47,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.48,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.49,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    },
+    {
+      "rho_ceiling": 0.5,
+      "offset_bound_deg": 0.05,
+      "certificate_rho": 0.06406926406926408,
+      "sharp_threshold_rho": 0.06406926406926408,
+      "planck_weight": 0.0,
+      "upper_margin": 2.2297297297297294,
+      "witness_margin": 2.2297297297297294,
+      "attained": true,
+      "alternative_margins": {
+        "archived": 2.2297297297297294,
+        "no-353": 2.2297297297297294,
+        "filament-93": 2.2297297297297294,
+        "filament-90": 2.2297297297297294,
+        "filament-85": 2.2297297297297294,
+        "filament-75": 2.2297297297297294,
+        "filament-63": 2.2297297297297294
+      }
+    }
+  ]
+}

@@ -41,3 +41,57 @@ The separate verifier checks the archived numerical result, 84 sensitivity recor
 ## Review provenance
 
 Codex ran the calculation on the MacBook Pro. An independent Codex/Astra derivation checked the variance and 3σ threshold. A targeted Claude Code review on the Pro reported Sonnet 5.5 and independently checked the expanded-normal interval and common-offset degeneracy. Grok Bot on the Pro independently derived those results and suggested exact coverage inversion. Its serving model was undisclosed. The review responses predate the new numerical inversion and the separate verifier checks that addition. Signed-in Antigravity returned no usable review. The paper and live lab sites were outside this archive change.
+
+## Can a different weighting restore the 3σ margin?
+
+An extension allows any real Planck weight `w` and ACT weight `1-w`,
+including negative weights. A single weight must work across all seven
+alternative Planck summaries. The benchmark uses the smallest one-sided
+Gaussian summary margin over the foreground choices, an error correlation
+between zero and a specified ceiling, and an added shared offset bounded
+in absolute value. The alternatives reuse Planck data and enter one at a
+time. The optimization uses the published means and standard errors as
+inputs, so its output is a sensitivity bound for these inputs.
+
+| Correlation range | Absolute offset bound | Best worst-case margin | Planck weight |
+| --- | ---: | ---: | ---: |
+| 0 only | 0° | 2.93027σ | 0.04416 |
+| 0 to 0.50 | 0° | 2.90541σ | 0 |
+| 0 only | 0.05° | 2.23430σ | 0.02208 |
+| 0 to 0.50 | 0.05° | 2.22973σ | 0 |
+
+![Certified upper margins across correlation ceilings, with and without a shared calibration offset](weight-bound.png)
+
+An upper certificate uses the no-353 GHz Planck alternative. At adverse
+offset `B`, let `p=(0.08-B)/0.21` and `a=(0.215-B)/0.074`. With correlation
+`r`, Cauchy–Schwarz in the covariance inner product bounds the standardized
+margin of every affine weight by `sqrt(a² + (p-r*a)²/(1-r²))`. The tightest
+certificate in the allowed range takes `r=min(rho_ceiling,p/a)`. For
+`rho_ceiling >= p/a` the certificate equals ACT alone. The switch occurs at
+0.13112 for zero offset and 0.06407 for the 0.05° bound. Below the switch,
+the covariance-inverse mean direction supplies a nonnegative Planck weight.
+The no-353 alternative controls continuously. All other Planck means are
+higher and all but the 63% filament fit have equal or smaller standard errors.
+For that fit the weighted mean rises by `0.21w` and the weighted standard
+error rises by at most `0.07w` by the triangle inequality. Even at the largest
+certified margin, `2.930274 × 0.07w < 0.21w` for positive `w`.
+The independent verifier checks this dominance condition and all 102 sampled
+certificates and common-weight witnesses.
+
+The 3σ summary benchmark therefore depends on which foreground treatment is
+accepted. Even zero added offset and independent summary errors leave the
+best worst-case diagnostic below 3σ. The joint map analysis uses cross-spectra
+and instrument priors beyond these two marginal summaries. This bound does
+not limit the map analysis or assign a calibrated p-value to data-selected
+weights. [Planck PR4, Section V](https://arxiv.org/html/2201.07682v2#S5) ·
+[ACT DR6, Table 3](https://arxiv.org/html/2509.13654v2#S5) ·
+[Joint ACT–Planck analysis](https://arxiv.org/abs/2608.06480)
+
+    python3 weight-bound.py inputs.json weight-bound.replay.json
+    cmp weight-bound.json weight-bound.replay.json
+    python3 verify-weight-bound.py
+
+Codex implemented and replayed the extension on the MacBook Pro. Codex/Astra
+independently derived the covariance certificate and the four endpoint
+bounds. The earlier Claude Code and Grok Bot reviews apply to the underlying
+summary assumptions and shared-offset degeneracy.
