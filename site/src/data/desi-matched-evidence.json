@@ -423,5 +423,54 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/cf62ce161d8cf61c6a1cb935cd2ce57434e7fdf7/research/desi-placement-mesh-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/cf62ce161d8cf61c6a1cb935cd2ce57434e7fdf7/research/desi-placement-mesh-20261206/meshes.json"
+  },
+  {
+    "id": "desi-placement-width",
+    "figure": {
+      "width": 1890,
+      "height": 1260,
+      "src": "/images/desi-placement-width.png",
+      "alt": "Four region panels compare the broad redshift shuffle with two local shuffles. The curves cross in several shells."
+    },
+    "title": "How far can redshifts move before cross-power changes?",
+    "result": "Restricting redshift swaps reduced the peak RMS in all four regions. In both low-latitude regions the narrower restriction had a higher RMS peak than the wider restriction.",
+    "scope": "Eight draws share one released DESI mock and move already assigned redshift–weight tuples. Estimating the survey radial integral constraint requires independently generated randoms and a mock ensemble.",
+    "table": {
+      "caption": "Peak shell RMS as a percentage of each region’s baseline peak.",
+      "columns": [
+        "Region",
+        "Full overlap",
+        "Δz 0.05",
+        "Δz 0.0125"
+      ],
+      "rows": [
+        [
+          "NGC low",
+          "2.99%",
+          "2.27%",
+          "2.58%"
+        ],
+        [
+          "NGC high",
+          "8.27%",
+          "6.90%",
+          "4.37%"
+        ],
+        [
+          "SGC low",
+          "8.27%",
+          "4.52%",
+          "5.19%"
+        ],
+        [
+          "SGC high",
+          "7.02%",
+          "4.02%",
+          "3.57%"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/98b391a0fa81113d8ae374708012695b3883b049/research/desi-placement-width-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/98b391a0fa81113d8ae374708012695b3883b049/research/desi-placement-width-20261206/shifts.json"
   }
 ]
