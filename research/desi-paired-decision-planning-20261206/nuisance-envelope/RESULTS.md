@@ -29,3 +29,5 @@ python buffer_check.py > buffer-check-replay.json
 cmp buffer-check.json buffer-check-replay.json
 python plot.py
 ```
+
+[Directed-rounding verification for the six cutoffs through 2,000 pairs](ROUNDING-AUDIT.md)
