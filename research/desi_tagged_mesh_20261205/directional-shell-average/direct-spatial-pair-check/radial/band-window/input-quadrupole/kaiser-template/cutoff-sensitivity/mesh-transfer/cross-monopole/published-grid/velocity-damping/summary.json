@@ -1,0 +1,695 @@
+{
+  "broadband_negative_intervals": 10,
+  "broadband_negative_damped_intervals": 8,
+  "broadband_damped_cell_count": 12,
+  "narrow_signs": [
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "broadband_max_abs_anisotropy_change": 0.48486482108182966,
+  "broadband_max_abs_higher_multipoles": 8.128102629092202e-05,
+  "broadband_total_changes_excluding_zero": 8,
+  "broadband_total_changes": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -0.014673545203904813,
+      0.15435770039000918,
+      0.45066621032794446
+    ],
+    [
+      -0.005863062560680584,
+      0.08684305838049275,
+      0.2444062464815082
+    ],
+    [
+      -0.0052759137042243855,
+      0.07814769386325168,
+      0.21993389004693495
+    ],
+    [
+      -0.03331097124487791,
+      0.28118255805811515,
+      0.8460515101422099
+    ]
+  ],
+  "broadband_selection": [
+    {
+      "dispersion": [
+        0,
+        0
+      ],
+      "output_k": 0.009528688360881285,
+      "anisotropic contribution": {
+        "mean": -0.3800194000098483,
+        "interval": [
+          -0.7173139045148272,
+          -0.042724895504869354
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        0,
+        0
+      ],
+      "output_k": 0.011568059588669563,
+      "anisotropic contribution": {
+        "mean": -0.31476279216250247,
+        "interval": [
+          -0.6385394808462342,
+          0.009013896521229303
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        0,
+        0
+      ],
+      "output_k": 0.013523777271383885,
+      "anisotropic contribution": {
+        "mean": -0.8666218979989662,
+        "interval": [
+          -1.1808995225629804,
+          -0.552344273434952
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        0,
+        10
+      ],
+      "output_k": 0.009528688360881285,
+      "anisotropic contribution": {
+        "mean": -0.3060715130715101,
+        "interval": [
+          -0.5623652204248442,
+          -0.04977780571817608
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.07394788693833974,
+        "interval": [
+          -0.011956260191541529,
+          0.15985203406822102
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.08862143214224492,
+        "interval": [
+          -0.159181941487064,
+          -0.01806092279742584
+        ]
+      },
+      "change in total convolved power": {
+        "mean": -0.014673545203904813,
+        "interval": [
+          -0.13610075069728503,
+          0.10675366028947542
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 6.928202557427026e-05,
+        "interval": [
+          -1.2326986350014987e-06,
+          0.00013979674978354203
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        0,
+        10
+      ],
+      "output_k": 0.011568059588669563,
+      "anisotropic contribution": {
+        "mean": -0.15797479088664715,
+        "interval": [
+          -0.40220162858017217,
+          0.0862520468068779
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.15678800127585577,
+        "interval": [
+          0.07300505500968536,
+          0.24057094754202618
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.002430300885844075,
+        "interval": [
+          -0.07171741911124513,
+          0.06685681733955698
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.15435770039000918,
+        "interval": [
+          0.03438532015404512,
+          0.27433008062597325
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -8.117065420971151e-06,
+        "interval": [
+          -6.97144281671661e-05,
+          5.3480297325223804e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        0,
+        10
+      ],
+      "output_k": 0.013523777271383885,
+      "anisotropic contribution": {
+        "mean": -0.6013397419148666,
+        "interval": [
+          -0.8394667151754363,
+          -0.36321276865429697
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.2652821560840999,
+        "interval": [
+          0.1843757148641944,
+          0.34618859730400536
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.18538405424384377,
+        "interval": [
+          0.11799511035280803,
+          0.2527729981348795
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.45066621032794446,
+        "interval": [
+          0.3332786626992854,
+          0.5680537579566035
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -6.189567125865138e-06,
+        "interval": [
+          -5.8627962287413625e-05,
+          4.624882803568334e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        5,
+        5
+      ],
+      "output_k": 0.009528688360881285,
+      "anisotropic contribution": {
+        "mean": -0.3383382420187135,
+        "interval": [
+          -0.6309101268443719,
+          -0.04576635719305511
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.04168115799113473,
+        "interval": [
+          -0.005800920767328077,
+          0.08916323674959754
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.04754422055181666,
+        "interval": [
+          -0.08554189246761501,
+          -0.009546548636018302
+        ]
+      },
+      "change in total convolved power": {
+        "mean": -0.005863062560680584,
+        "interval": [
+          -0.07223359320837273,
+          0.06050746808701156
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 6.148408839235798e-05,
+        "interval": [
+          -4.192959648802256e-05,
+          0.00016489777327273852
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        5,
+        5
+      ],
+      "output_k": 0.011568059588669563,
+      "anisotropic contribution": {
+        "mean": -0.22518722233679903,
+        "interval": [
+          -0.505038982263342,
+          0.05466453758974396
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.08957556982570349,
+        "interval": [
+          0.04324792021061164,
+          0.13590321944079534
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.0027325114452109926,
+        "interval": [
+          -0.040026673725926235,
+          0.03456165083550425
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.08684305838049275,
+        "interval": [
+          0.021277118082481408,
+          0.1524089986785041
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -1.672484746549553e-05,
+        "interval": [
+          -0.00011024709951989962,
+          7.679740458890858e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        5,
+        5
+      ],
+      "output_k": 0.013523777271383885,
+      "anisotropic contribution": {
+        "mean": -0.7180595871503666,
+        "interval": [
+          -0.9902663233306105,
+          -0.4458528509701226
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.148562310848598,
+        "interval": [
+          0.10382350864983604,
+          0.19330111304735997
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.09584393563291002,
+        "interval": [
+          0.059581591245306875,
+          0.13210628002051317
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.2444062464815082,
+        "interval": [
+          0.18028320529752784,
+          0.30852928766548854
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -8.952051969208506e-06,
+        "interval": [
+          -9.086254513305763e-05,
+          7.295844119464061e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        6,
+        3
+      ],
+      "output_k": 0.009528688360881285,
+      "anisotropic contribution": {
+        "mean": -0.34251118274296055,
+        "interval": [
+          -0.6395236856156468,
+          -0.04549867987027434
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.03750821726688858,
+        "interval": [
+          -0.005218461710281626,
+          0.08023489624405877
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.04278413097111314,
+        "interval": [
+          -0.07697652782587397,
+          -0.008591734116352313
+        ]
+      },
+      "change in total convolved power": {
+        "mean": -0.0052759137042243855,
+        "interval": [
+          -0.06499961440337626,
+          0.054447786994927486
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 5.559547210795994e-05,
+        "interval": [
+          -3.815351456465042e-05,
+          0.00014934445878057032
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        6,
+        3
+      ],
+      "output_k": 0.011568059588669563,
+      "anisotropic contribution": {
+        "mean": -0.23415734169653363,
+        "interval": [
+          -0.5183740653552866,
+          0.05005938196221943
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.08060545046596863,
+        "interval": [
+          0.03891759201834333,
+          0.12229330891359394
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.002457756602716842,
+        "interval": [
+          -0.03601709796665159,
+          0.03110158476121791
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.07814769386325168,
+        "interval": [
+          0.019148049543504457,
+          0.1371473381829989
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -1.5135909928000024e-05,
+        "interval": [
+          -9.992989742267403e-05,
+          6.965807756667398e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        6,
+        3
+      ],
+      "output_k": 0.013523777271383885,
+      "anisotropic contribution": {
+        "mean": -0.7329379325755315,
+        "interval": [
+          -1.0093205966571221,
+          -0.4565552684939409
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.1336839654234344,
+        "interval": [
+          0.09342585078153261,
+          0.17394208006533618
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.08624992462350062,
+        "interval": [
+          0.05361906189075254,
+          0.1188807873562487
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.21993389004693495,
+        "interval": [
+          0.16223265884101012,
+          0.2776351212528598
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -8.144945731988038e-06,
+        "interval": [
+          -8.24235516505238e-05,
+          6.613366018654772e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        10,
+        10
+      ],
+      "output_k": 0.009528688360881285,
+      "anisotropic contribution": {
+        "mean": -0.24548472963855889,
+        "interval": [
+          -0.43493574779928956,
+          -0.056033711477828235
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.13453467037128958,
+        "interval": [
+          -0.024278907012515727,
+          0.2933482477550949
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.16784564161616522,
+        "interval": [
+          -0.3010271450663643,
+          -0.03466413816596617
+        ]
+      },
+      "change in total convolved power": {
+        "mean": -0.03331097124487791,
+        "interval": [
+          -0.2598484013397648,
+          0.19322645885000897
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 8.128102629092202e-05,
+        "interval": [
+          2.2121560266127817e-05,
+          0.00014044049231571622
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        10,
+        10
+      ],
+      "output_k": 0.011568059588669563,
+      "anisotropic contribution": {
+        "mean": -0.03300859504448265,
+        "interval": [
+          -0.21140668677473054,
+          0.14538949668576526
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.28175419711801913,
+        "interval": [
+          0.12691914266366688,
+          0.4365892515723714
+        ]
+      },
+      "change in monopole": {
+        "mean": -0.000571639059904749,
+        "interval": [
+          -0.1313947647690693,
+          0.13025148664925978
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.28118255805811515,
+        "interval": [
+          0.05734601890101282,
+          0.5050190972152175
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": 9.540880260899227e-06,
+        "interval": [
+          -3.5097122507413935e-05,
+          5.417888302921239e-05
+        ]
+      }
+    },
+    {
+      "dispersion": [
+        10,
+        10
+      ],
+      "output_k": 0.013523777271383885,
+      "anisotropic contribution": {
+        "mean": -0.38175707691713595,
+        "interval": [
+          -0.5572112109286717,
+          -0.20630294290560028
+        ]
+      },
+      "change in anisotropy": {
+        "mean": 0.48486482108182966,
+        "interval": [
+          0.3353536765386641,
+          0.6343759656249952
+        ]
+      },
+      "change in monopole": {
+        "mean": 0.36118668906037815,
+        "interval": [
+          0.2339201110481634,
+          0.4884532670725929
+        ]
+      },
+      "change in total convolved power": {
+        "mean": 0.8460515101422099,
+        "interval": [
+          0.6269571019777268,
+          1.0651459183066931
+        ]
+      },
+      "ell >= 6 contribution": {
+        "mean": -2.712496527169901e-06,
+        "interval": [
+          -3.691976859388317e-05,
+          3.1494775539543366e-05
+        ]
+      }
+    }
+  ],
+  "simultaneous_multiplier": 4.032918876509941
+}

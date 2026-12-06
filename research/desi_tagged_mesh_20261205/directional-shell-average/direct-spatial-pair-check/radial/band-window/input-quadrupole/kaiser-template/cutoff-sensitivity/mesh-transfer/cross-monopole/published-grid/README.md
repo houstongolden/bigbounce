@@ -35,3 +35,6 @@ For numerical replay use the checksum-bound source inputs and environment
 in the [Pro launcher](run-observable-geometry.sh). For independent
 reduction run the verifier with the raw result and parent raw monopole
 archive.
+
+[Velocity damping](velocity-damping/README.md) tests the published
+tracer-specific damping factors on the same development mask.
