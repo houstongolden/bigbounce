@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "target_region_draw_checks": 32,
+  "shell_archive_checks": 288,
+  "max_field_error": 1.0134220008461818e-12,
+  "max_shell_error": 9.782105681033215e-15
+}
