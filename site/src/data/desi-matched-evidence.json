@@ -382,14 +382,14 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/dc21944f45ad420ca89d81ca5b107e6422f305c9/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/dc21944f45ad420ca89d81ca5b107e6422f305c9/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
   },
   {
     "id": "desi-exact-angular-profile",
     "title": "Direct spatial pairs check the DESI quadrupole signs",
     "result": "At one input wavelength, the exact spherical kernel resolved 16 of 18 quadrupole signs. All 16 agree with the order-17 angular rule. Two QSO-first bins remain unresolved.",
-    "scope": "One released southern DESI mock-1 QSO–LRG mask on a 96³ grid. The intervals quantify pair-sampling uncertainty. A four-wavelength extension is linked in the methods. Held-out validation and a full radial window remain open.",
+    "scope": "One released southern DESI mock-1 QSO–LRG mask on a 96³ grid. The intervals quantify pair-sampling uncertainty. Four-wavelength and finite-band extensions are linked in the methods. Held-out validation and a full radial window remain open.",
     "figure": {
       "width": 2304,
       "height": 1152,
@@ -451,7 +451,41 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/dc21944f45ad420ca89d81ca5b107e6422f305c9/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/dc21944f45ad420ca89d81ca5b107e6422f305c9/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
+  },
+  {
+    "id": "desi-finite-band-window",
+    "title": "Finite input bands test the DESI sign reversal",
+    "result": "At the registered output bin, both tracer orders switch from positive to negative between two adjacent finite input bands. The nine-by-nine finite-band map resolves 143 of 162 ordered quadrupole signs.",
+    "scope": "One released southern DESI mock-1 mask, volume-weighted monopole input bands, and a 96³ grid. Pair uncertainty conditions on this mask. A held-out replay and likelihood verification are pending.",
+    "figure": {
+      "width": 2232,
+      "height": 1188,
+      "alt": "Two nine-by-nine heatmaps show ordered quadrupole signs by input and output bin. A separate panel shows the predeclared adjacent-band interval test.",
+      "src": "/images/desi-band-profile.png"
+    },
+    "table": {
+      "caption": "Approximate joint 95% intervals at output k = 0.011056 h/Mpc.",
+      "columns": [
+        "Input band (h/Mpc)",
+        "QSO first",
+        "LRG first"
+      ],
+      "rows": [
+        [
+          "0.008713–0.009713",
+          "[+0.095, +0.097]",
+          "[+0.159, +0.161]"
+        ],
+        [
+          "0.009713–0.010713",
+          "[−0.543, −0.540]",
+          "[−0.492, −0.489]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/band-profile.json"
   }
 ]
