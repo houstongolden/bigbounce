@@ -48,3 +48,6 @@ a physical midpoint and an angular bisector with shared draws.
 
 [Output sight-line comparison](output-sightline-comparison/README.md)
 keeps the physical midpoint input fixed and tests four output geometry choices.
+
+[Fixed linear redshift-space template](kaiser-template/README.md)
+combines the first three input multipoles in the same released mask.

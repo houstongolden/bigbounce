@@ -1,0 +1,48 @@
+{
+  "machine": "Pro MacBookPro18,4",
+  "compute": "local CPU",
+  "paid_external_jobs": 0,
+  "original_wall_seconds": 64.35,
+  "corrected_wall_seconds": 64.58,
+  "pilot_pairs": 8192,
+  "validation_pairs": 131072,
+  "seed": 20261205684,
+  "kernel_checks": {
+    "max_radial_error_against_independent_nodes": 1.1328993299031254e-12,
+    "max_mass_relative_check": 1.9497847780769462e-11,
+    "max_angular_error": 2.19824158875781e-14
+  },
+  "lookup_checks": [
+    {
+      "max_sparse_absolute_error": 9.992007221626409e-16,
+      "max_pair_swap_absolute_error": 3.3306690738754696e-16
+    },
+    {
+      "max_sparse_absolute_error": 7.771561172376096e-16,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "max_sparse_absolute_error": 6.522560269672795e-16,
+      "max_pair_swap_absolute_error": 2.220446049250313e-16
+    }
+  ],
+  "same_seed_fields_identical": [
+    "shared_response_batches",
+    "kaiser_band_responses",
+    "kaiser_broadband",
+    "kaiser_band_component_means",
+    "kaiser_broad_component_means"
+  ],
+  "first_reduction_sha256": "c35f8d8e13f3051e4ce4e885759b6e8ba304e6ae4242fa3b39856d73399c6e7f",
+  "corrected_reduction": "Explicit input-band axis selection before selecting the registered output bin",
+  "artifacts": {
+    "kaiser-protocol.md": "4f43a9c88f1ba0ad42269dd56cf4384a001cbacd3d9af187250714a3a7ac50bf",
+    "kaiser-template.json": "910963a466d775a7abfe10288a3f0e89b85386f08f93a40aea47fe607b4b6ad9",
+    "kaiser_window.py": "6707a95dfba8e0d482393487ab51a3bc04532bbabdcb67f39e224a6c0730923c",
+    "run-kaiser-window.sh": "6e7f341b491e60cef831d5f2b0bf42b79e3636160e90b5a27a8f38770c4c5b23",
+    "kaiser-window.json": "2bc1a2b2e089d3832fe58fe9bbad2f24ba9016569f86b108bdc0093710443e91",
+    "kaiser-summary.json": "5e1d076cabb1d0f74a52ba5fe94dc9cf7011051228b61b9476b6af871328f309",
+    "desi-kaiser-window.png": "03625ea852d59dfaad88fecd0de58159b96ae3f87c1a82e6b7f78ff6b645a52f",
+    "verify_kaiser_window.py": "66b28b7909dad137728bd7dfa2682f46826fd01714c7af47d6268a757dcec352"
+  }
+}
