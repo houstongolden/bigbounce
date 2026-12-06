@@ -839,5 +839,44 @@
     },
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/bec0a713b0b6c2ae49fc237a250ea0be84842b5f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/cross-mean.json",
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/bec0a713b0b6c2ae49fc237a250ea0be84842b5f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/README.md"
+  },
+  {
+    "id": "desi-radial-projection",
+    "title": "Testing radial mode removal in the DESI development cross-monopole",
+    "result": "36 of 36 total radial-projection changes have intervals excluding zero relative to global mean removal.",
+    "scope": "One public QSO–LRG development mask, three fixed output shells and two nested redshift partitions. Intervals quantify pair integration.",
+    "figure": {
+      "width": 2124,
+      "height": 954,
+      "alt": "Changes in predicted cross-monopole power for three and six redshift bins and their remaining velocity-damping shifts.",
+      "src": "/images/desi-radial-projection.png"
+    },
+    "table": {
+      "caption": "Input through 0.080 h/Mpc and dispersion (10,10) Mpc/h. Values are in fixed-reference peak units.",
+      "columns": [
+        "Output k",
+        "Six-bin change from global",
+        "Damping change within six bins"
+      ],
+      "rows": [
+        [
+          "0.00953",
+          "-0.0749",
+          "-0.0325 [-0.2465, +0.1816]"
+        ],
+        [
+          "0.01157",
+          "+0.0446",
+          "+0.2787 [+0.0643, +0.4932]"
+        ],
+        [
+          "0.01352",
+          "+0.1585",
+          "+0.8373 [+0.6259, +1.0487]"
+        ]
+      ]
+    },
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c44d48700f14dd8a164f23cf21fa8a9cd20b8260/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/radial-projection/radial-projection.json",
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/c44d48700f14dd8a164f23cf21fa8a9cd20b8260/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/global-mean/radial-projection/README.md"
   }
 ]
