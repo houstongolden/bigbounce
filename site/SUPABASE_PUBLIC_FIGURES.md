@@ -6,4 +6,17 @@ For a preview, set `BIGBOUNCE_FIGURES_SOURCE=supabase` and provide the approved 
 
 Run the reader regression with `node --experimental-strip-types --test scripts/test-supabase-figures.test.mjs`. Verify the preview gallery order, source versions, citation labels, paper galleries, and asset paths against the published site. Follow the paper-figure publication workflow and confirm retractions are applied to the selected source before switching production or reverting the source.
 
-The hosted figures audited on December 5 all shared the same December 2 ingestion timestamp. The two checked-in figure seed scripts still write to Convex. Before production selects Supabase, wire and verify publication and retraction from those paths, then prove a new figure and a withdrawal round-trip through the intended authority. Matching an imported snapshot is the preview gate.
+## Publication and withdrawal
+
+The hosted figures audited on December 5 all shared the same December 2 ingestion timestamp. The publication rehearsal adds `publish_paper_figure_pool` in `site/scripts/sql/publish-paper-figure-pool.sql`. Review and apply that additive SQL in the intended database before enabling the Supabase publisher. Its service-role-only function replaces one paper’s `in-paper` or `candidate` pool in a single transaction. Each request supplies the expected pool revision. A matching retry returns the existing revision. A stale revision or an ordinal owned by the other pool returns HTTP 409.
+
+With `BIGBOUNCE_FIGURES_SOURCE=supabase`, run the relevant seeder with `--paper` and `--expected-revision`. Supply the approved Supabase origin and `BIGBOUNCE_FIGURES_SUPABASE_PUBLISHER_KEY` only in the publisher’s environment. Revision zero is the starting point for a pool with no publication record. The seeders collect the complete pool before sending and fail on missing assets. Verify the assets on the target site before publishing a release.
+
+```sh
+BIGBOUNCE_FIGURES_SOURCE=supabase node tools/seed_paper_figures.mjs --paper paper-3 --expected-revision 0
+BIGBOUNCE_FIGURES_SOURCE=supabase node tools/seed_paper_figure_candidates.mjs --paper paper-3 --expected-revision 0
+```
+
+To withdraw individual figures, publish the approved source with those figures removed. The RPC leaves private tombstones and hides them from both anonymous and signed-in public reads, including direct Data API requests. The RPC accepts a deliberately empty pool only when the operator explicitly sets `p_allow_empty` in a reviewed publication. On a stale revision read back the current release and reconcile the intended contents before retrying. Never blindly advance a stale writer’s expected revision.
+
+Use a fresh local Postgres database for `psql -X -f site/scripts/sql/test-paper-figure-pool.sql` and run `node --test site/scripts/test-figure-publisher.test.mjs`. The SQL fixture checks exact retries, conflicting ordinals, superseded figures, permission boundaries and the restrictive withdrawal policy. The publisher and HTTP transport still need a hosted staging round trip. Verify one addition and one withdrawal through the same pipeline that will be used in production. Reconcile withdrawals against the legacy source before a rollback can reopen it. The production reader switch remains a separate action.

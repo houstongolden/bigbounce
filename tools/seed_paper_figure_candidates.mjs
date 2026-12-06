@@ -19,8 +19,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
+import { figurePublicationArgs, publishFigurePool } from "./publish_supabase_figure_pool.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -38,22 +37,30 @@ function loadEnv() {
 }
 
 async function main() {
-  const env = loadEnv();
-  const url =
-    process.env.NEXT_PUBLIC_CONVEX_URL ||
-    env.NEXT_PUBLIC_CONVEX_URL ||
-    env.CONVEX_URL;
-  if (!url) {
-    console.error("No NEXT_PUBLIC_CONVEX_URL in env or .env.local — abort");
-    process.exit(1);
+  const useSupabase = process.env.BIGBOUNCE_FIGURES_SOURCE === "supabase";
+  const publication = useSupabase ? figurePublicationArgs(process.argv.slice(2)) : null;
+  const manifestPath = resolve(REPO, "project-context/figure-candidates.json");
+  const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+  if (publication) {
+    const candidates = manifest.candidates[publication.paperSlug];
+    if (!Array.isArray(candidates)) throw new Error(`Missing candidate pool for ${publication.paperSlug}.`);
+    const rows = candidates.map((candidate) => {
+      if (typeof candidate.src !== "string" || !candidate.src.startsWith("/images/")
+        || !existsSync(resolve(REPO, "site/public" + candidate.src))) {
+        throw new Error(`Cannot publish a partial candidate pool. Missing asset for ordinal ${candidate.ordinal}.`);
+      }
+      return { ...candidate, paperVersion: "candidate-pool" };
+    });
+    const revision = await publishFigurePool({ ...publication, pool: "candidate", rows });
+    console.log(`Published ${rows.length} candidate figures at Supabase revision ${revision}.`);
+    return;
   }
 
-  const manifestPath = resolve(
-    REPO,
-    "project-context/figure-candidates.json",
-  );
-  const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
-
+  const env = loadEnv();
+  const url = process.env.NEXT_PUBLIC_CONVEX_URL || env.NEXT_PUBLIC_CONVEX_URL || env.CONVEX_URL;
+  if (!url) throw new Error("No NEXT_PUBLIC_CONVEX_URL in env or .env.local.");
+  const { ConvexHttpClient } = await import("convex/browser");
+  const { api } = await import("../convex/_generated/api.js");
   const client = new ConvexHttpClient(url);
 
   // Read current live papers so we can stamp candidate rows with the

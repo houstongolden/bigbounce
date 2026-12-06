@@ -21,8 +21,7 @@
 import { readFileSync, existsSync, copyFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname, basename, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ConvexHttpClient } from "convex/browser";
-import { api } from "../convex/_generated/api.js";
+import { figurePublicationArgs, publishFigurePool } from "./publish_supabase_figure_pool.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -30,7 +29,6 @@ const REPO = resolve(__dirname, "..");
 
 const CONVEX_URL =
   process.env.CONVEX_URL || "https://brilliant-panther-471.convex.cloud";
-const client = new ConvexHttpClient(CONVEX_URL);
 
 const paperFlagIndex = process.argv.indexOf("--paper");
 const requestedPaper = paperFlagIndex >= 0 ? process.argv[paperFlagIndex + 1] : null;
@@ -352,6 +350,12 @@ function loadPaperVersions() {
 // Main
 // ──────────────────────────────────────────────────────────────────
 async function main() {
+  const useSupabase = process.env.BIGBOUNCE_FIGURES_SOURCE === "supabase";
+  const publication = useSupabase ? figurePublicationArgs(process.argv.slice(2)) : null;
+  const { client, api } = useSupabase ? {} : {
+    client: new (await import("convex/browser")).ConvexHttpClient(CONVEX_URL),
+    api: (await import("../convex/_generated/api.js")).api,
+  };
   const versions = loadPaperVersions();
   const missing = [];
   let totalUpserted = 0;
@@ -367,6 +371,7 @@ async function main() {
   for (const paper of selectedPapers) {
     const texPath = join(REPO, paper.tex);
     if (!existsSync(texPath)) {
+      if (useSupabase) throw new Error(`Cannot publish without ${paper.tex}.`);
       console.warn(`✗ ${paper.label}: .tex not found at ${paper.tex}`);
       continue;
     }
@@ -376,20 +381,19 @@ async function main() {
       `in ${paper.tex}`
     );
 
-    // Prune stale in-paper rows before re-seeding (figures removed from .tex
-    // disappear). status="in-paper" filter preserves candidate rows seeded
-    // by tools/seed_paper_figure_candidates.mjs.
-    const removed = await client.mutation(api.figures.removeByPaper, {
-      paperSlug: paper.slug,
-      status: "in-paper",
-    });
-    if (removed > 0) console.log(`  ↳ pruned ${removed} stale in-paper rows`);
+    if (!useSupabase) {
+      const removed = await client.mutation(api.figures.removeByPaper, { paperSlug: paper.slug, status: "in-paper" });
+      if (removed > 0) console.log(`  ↳ pruned ${removed} stale in-paper rows`);
+    }
 
     const version = versions[paper.slug] || "unknown";
+    if (useSupabase && version === "unknown") throw new Error(`Cannot publish an unknown version of ${paper.slug}.`);
+    const rows = [];
     let kept = 0;
     for (const fig of figures) {
       const asset = resolveAsset(fig.figFile, paper.publicRoots);
       if (asset.missing) {
+        if (useSupabase) throw new Error(`Cannot publish a partial figure pool. Missing ${fig.figFile}.`);
         missing.push({ paper: paper.slug, figure: fig.figFile });
         console.log(`  ⚠ missing on disk: ${fig.figFile}`);
         continue;
@@ -397,7 +401,7 @@ async function main() {
       const title = captionTitle(fig.caption);
       const desc = truncate(fig.caption, 360);
       const alt = title || basename(fig.figFile);
-      await client.mutation(api.figures.upsertByOrdinal, {
+      const row = {
         paperSlug: paper.slug,
         ordinal: fig.ordinal,
         src: asset.publicPath,
@@ -407,9 +411,15 @@ async function main() {
         paperVersion: version,
         citationLabel: fig.label || undefined,
         status: "in-paper",
-      });
+      };
+      if (useSupabase) rows.push(row);
+      else await client.mutation(api.figures.upsertByOrdinal, row);
       kept++;
       totalUpserted++;
+    }
+    if (publication) {
+      const revision = await publishFigurePool({ ...publication, pool: "in-paper", rows });
+      console.log(`  ✔ published Supabase revision ${revision}`);
     }
     counts[paper.slug] = kept;
     console.log(`  ✔ ${kept} figures upserted (version=${version})`);
