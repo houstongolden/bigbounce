@@ -516,5 +516,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/177ff7173168066fa7179f9f1d6ba3eb289d1adc/research/desi-external-radial-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/177ff7173168066fa7179f9f1d6ba3eb289d1adc/research/desi-external-radial-20261206/result.json"
+  },
+  {
+    "id": "desi-angular-radial",
+    "figure": {
+      "width": 2090,
+      "height": 1368,
+      "src": "/images/desi-angular-radial.png",
+      "alt": "Four DESI mock regions compare the response with and without sky-dependent random redshifts. The largest difference is at low Galactic latitude in the southern cap."
+    },
+    "title": "The same redshift curve can give different DESI cross-power",
+    "result": "In the southern low-latitude region, the response shifted from −16.91 to −34.53 percentage points when random redshifts depended on sky group. Both assignments used the same weighted cap-wide targets.",
+    "scope": "Eight paired draws from one public mock. The conditional redshift model inherits structure from that mock. A survey calibration requires independent randoms and an ensemble.",
+    "table": {
+      "caption": "Largest signed interaction in percentage points of each region’s native peak. Uncertainty is the paired-draw standard error.",
+      "columns": [
+        "Region",
+        "k (h/Mpc)",
+        "Interaction"
+      ],
+      "rows": [
+        [
+          "NGC low",
+          "0.00316",
+          "+0.77 ± 0.02"
+        ],
+        [
+          "NGC high",
+          "0.00709",
+          "-4.96 ± 0.03"
+        ],
+        [
+          "SGC low",
+          "0.00709",
+          "-17.62 ± 0.06"
+        ],
+        [
+          "SGC high",
+          "0.00508",
+          "+8.53 ± 0.01"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/4987cce5c81798ebfb478429e731559e54da4fa6/research/desi-angular-radial-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/4987cce5c81798ebfb478429e731559e54da4fa6/research/desi-angular-radial-20261206/result.json"
   }
 ]
