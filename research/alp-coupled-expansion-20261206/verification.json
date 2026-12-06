@@ -1,0 +1,18 @@
+{
+  "fixed_physical_densities": {
+    "draws": 96,
+    "classification_agrees": 96,
+    "classification_inconclusive": 0,
+    "max_delta_theta_error_rad": 4.903400594447049e-07,
+    "max_today_fraction_error": 1.471852876910873e-06,
+    "max_h0_ratio_error": 2.5121362794422453e-06
+  },
+  "fixed_h0_on_original_hits": {
+    "draws": 58,
+    "classification_agrees": 58,
+    "classification_inconclusive": 0,
+    "max_delta_theta_error_rad": 9.556369584551305e-12,
+    "max_today_fraction_error": 3.68810808715897e-11,
+    "max_h0_ratio_error": 1.847255681752813e-11
+  }
+}

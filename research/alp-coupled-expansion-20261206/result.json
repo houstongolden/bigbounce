@@ -1,0 +1,67 @@
+{
+  "draws": 100000,
+  "counts": {
+    "fixed_background": {
+      "today_cut": 34947,
+      "history_cut": 32506,
+      "history_indeterminate": 0,
+      "today_joint": 730,
+      "history_joint": 58,
+      "history_historical": 15,
+      "history_joint_fixed_c8": 0
+    },
+    "coupled_fixed_physical_dust_and_vacuum": {
+      "today_cut": 34948,
+      "history_cut": 32552,
+      "history_indeterminate": 0,
+      "today_joint": 721,
+      "history_joint": 59,
+      "history_historical": 16,
+      "history_joint_fixed_c8": 0
+    }
+  },
+  "paired_full_history_cut": {
+    "retained": 32506,
+    "lost": 0,
+    "gained": 46
+  },
+  "paired_joint_band_and_full_history_cut": {
+    "retained": 58,
+    "lost": 0,
+    "gained": 1
+  },
+  "joint_band_frequencies_integrating_broad_c": {
+    "fixed_background": 0.0012106817848927922,
+    "coupled": 0.0012222981647294173
+  },
+  "original_58": {
+    "fixed_vacuum_max_abs_beta_shift_deg": 0.001103940828450745,
+    "fixed_vacuum_relative_h0_change": {
+      "min": 0.0006872894456597667,
+      "median": 0.0009100918063483787,
+      "max": 0.002202598829693647
+    },
+    "adjusted_vacuum_to_match_h0": {
+      "min": 0.6806073671104623,
+      "median": 0.6831790080252504,
+      "max": 0.6836236665558024
+    },
+    "fixed_h0_max_abs_beta_shift_deg": 0.000754155969076463,
+    "fixed_h0_still_in_joint_band_below_one_percent": 58,
+    "fixed_h0_still_below_one_percent": 58,
+    "fixed_h0_indeterminate": 0
+  },
+  "retained_joint_hits_h0_change": {
+    "min": 0.0006872894456597667,
+    "median": 0.0009100918063483787,
+    "max": 0.002202598829693647
+  },
+  "physical_vacuum_relative_to_reference_critical_density": 0.685,
+  "software": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "python": "3.12.12"
+  },
+  "input_sha256": "9514af91929aa2212c167905c53681ee22cd73f24a45b31c650138114bf006e1",
+  "output_trajectory_sha256": "c28cc9ecbded9823bc586b9473d484bcd477716f6d7059f42096415ae34c15c0"
+}
