@@ -382,8 +382,8 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
   },
   {
     "id": "desi-exact-angular-profile",
@@ -451,8 +451,8 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
   },
   {
     "id": "desi-finite-band-window",
@@ -485,7 +485,51 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/6d8f25b464a925d0ef15aff576ca8d4aa109d917/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/band-profile.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/band-profile.json"
+  },
+  {
+    "id": "desi-input-quadrupole-mixing",
+    "title": "Input quadrupole power changes the DESI mask response",
+    "result": "Positive input quadrupole power cancels the negative upper-band response at input P2/P0 of 0.173 for QSO first and 0.208 for LRG first. The calculation resolves 36 of 36 signs across two neighboring input bands.",
+    "scope": "Two narrow input bands on the released mock-1 mask with a symmetric input endpoint convention. The two ordered output quadrupoles retain their own end-point definitions. This measures mask coupling. The actual survey input and full wide-angle response remain open.",
+    "figure": {
+      "width": 1972,
+      "height": 1156,
+      "alt": "Two plots compare output quadrupoles from monopole and quadrupole inputs. The panels below show the input P2/P0 ratio at which each ordered output crosses zero.",
+      "src": "/images/desi-input-p2.png"
+    },
+    "table": {
+      "caption": "Approximate simultaneous intervals and input ratio at zero output for the registered bin.",
+      "columns": [
+        "Band and output order",
+        "P2 input response",
+        "P2/P0 at cancellation"
+      ],
+      "rows": [
+        [
+          "Lower · QSO first",
+          "[+2.926, +2.927]",
+          "-0.033"
+        ],
+        [
+          "Lower · LRG first",
+          "[+2.189, +2.190]",
+          "-0.073"
+        ],
+        [
+          "Upper · QSO first",
+          "[+3.129, +3.131]",
+          "+0.173"
+        ],
+        [
+          "Upper · LRG first",
+          "[+2.361, +2.363]",
+          "+0.208"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/1cd28bc0250ef0ff6f81200e0bc047de7dc2e3bf/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/input-p2-profile.json"
   }
 ]
