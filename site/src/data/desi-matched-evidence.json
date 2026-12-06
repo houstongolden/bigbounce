@@ -573,7 +573,61 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8c8afb277fc61687ca16650d119b49d16f713f99/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8c8afb277fc61687ca16650d119b49d16f713f99/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/kaiser-window.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/kaiser-window.json"
+  },
+  {
+    "id": "desi-kaiser-cutoff",
+    "title": "Testing the DESI response beyond the original input cutoff",
+    "result": "24 of 24 cumulative responses have simultaneous intervals above zero. 10 paired changes exclude zero as the upper input cutoff moves from 0.020 to 0.080 h/Mpc.",
+    "scope": "Same fixed linear template and one 96³ development mask. Power above the grid-axis Nyquist wavenumber can alias through this estimator. Intervals capture pair Monte Carlo uncertainty.",
+    "figure": {
+      "width": 2040,
+      "height": 918,
+      "alt": "Two panels show cumulative model quadrupoles and paired changes at five upper input cutoffs, with uncertainty across catalogue draws.",
+      "src": "/images/desi-kaiser-cutoff.png"
+    },
+    "table": {
+      "caption": "At input cutoff 0.080 h/Mpc. All values use the original integrated input mass.",
+      "columns": [
+        "Output k and sight line",
+        "Full response",
+        "Paired change interval"
+      ],
+      "rows": [
+        [
+          "0.009081 · Endpoints",
+          "+0.6174",
+          "[+0.0105, +0.1135]"
+        ],
+        [
+          "0.011056 · Endpoints",
+          "+0.7618",
+          "[+0.0077, +0.1514]"
+        ],
+        [
+          "0.013053 · Endpoints",
+          "+0.8758",
+          "[+0.0802, +0.2324]"
+        ],
+        [
+          "0.009081 · Midpoint",
+          "+0.6210",
+          "[+0.0105, +0.1141]"
+        ],
+        [
+          "0.011056 · Midpoint",
+          "+0.7659",
+          "[+0.0072, +0.1516]"
+        ],
+        [
+          "0.013053 · Midpoint",
+          "+0.8799",
+          "[+0.0798, +0.2325]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/kaiser-cutoff.json"
   }
 ]
