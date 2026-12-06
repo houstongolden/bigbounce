@@ -382,7 +382,76 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/29d78c29664729b76277b3f3677859f892cb809b/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/29d78c29664729b76277b3f3677859f892cb809b/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/42537e67a0d0aafd5c7ebf72f77d3069211f4b93/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/42537e67a0d0aafd5c7ebf72f77d3069211f4b93/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
+  },
+  {
+    "id": "desi-exact-angular-profile",
+    "title": "Direct spatial pairs check the DESI quadrupole signs",
+    "result": "At one input wavelength, the exact spherical kernel resolved 16 of 18 quadrupole signs. All 16 agree with the order-17 angular rule. Two QSO-first bins remain unresolved.",
+    "scope": "One released southern DESI mock-1 QSO–LRG mask on a 96³ grid. The intervals quantify pair-sampling uncertainty. Held-out masks and additional input wavelengths remain open.",
+    "figure": {
+      "width": 2304,
+      "height": 1152,
+      "alt": "Direct and finite-rule responses across nine output bins. Both tracer orders show a negative quadrupole near output k = 0.011056. Lower panels show the differences from the finite rule and pair-sampling uncertainty.",
+      "src": "/images/desi-exact-angular-profile.png"
+    },
+    "table": {
+      "caption": "Signs from approximate joint 95% intervals conditional on the fixed mask.",
+      "columns": [
+        "Output k (h/Mpc)",
+        "QSO first",
+        "LRG first"
+      ],
+      "rows": [
+        [
+          "0.003160",
+          "+",
+          "−"
+        ],
+        [
+          "0.005083",
+          "Unresolved",
+          "−"
+        ],
+        [
+          "0.007090",
+          "−",
+          "−"
+        ],
+        [
+          "0.009081",
+          "−",
+          "−"
+        ],
+        [
+          "0.011056",
+          "−",
+          "−"
+        ],
+        [
+          "0.013053",
+          "+",
+          "+"
+        ],
+        [
+          "0.015054",
+          "+",
+          "+"
+        ],
+        [
+          "0.017041",
+          "Unresolved",
+          "+"
+        ],
+        [
+          "0.019028",
+          "−",
+          "−"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/42537e67a0d0aafd5c7ebf72f77d3069211f4b93/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/42537e67a0d0aafd5c7ebf72f77d3069211f4b93/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
   }
 ]
