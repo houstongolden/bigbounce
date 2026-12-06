@@ -1,0 +1,15 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "backend": "local CPU, one MPI rank",
+  "exit_status": 0,
+  "wall_seconds": 194.86,
+  "user_seconds": 119.73,
+  "system_seconds": 71.92,
+  "paid_compute": false,
+  "sha256": {
+    "band-frozen.sha256": "3151928f6c6de2cf208ec6d5e03bff014ad2ee45e732c9772204f137d9e76a43",
+    "band-profile.json": "2f9e8dca051bd2be3117c1a1ad1af29ed59d4823b3d68e0324b85a302cf276cf",
+    "band-summary.json": "ba6a62d934999a891610d9c1a108b97de647e8fb05e8cd572a26e5928a350417",
+    "desi-band-profile.png": "46847e252185bf25ee6b1abd839451c3833f1091c4c28d3abe716b7e5ca55d01"
+  }
+}

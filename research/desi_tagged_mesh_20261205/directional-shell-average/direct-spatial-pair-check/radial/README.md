@@ -34,3 +34,6 @@ The covariance is of the Monte Carlo mean over pair draws. It has
 order. Its rank is at most 31. It cannot be used as an invertible
 survey or likelihood covariance. Every reported interval conditions
 on this one released mask, one mesh, and one fixed estimator.
+
+[Finite input bands](band-window/README.md) extend the point-radius
+result to the full finite monopole-input grid on this mask.
