@@ -1,0 +1,658 @@
+{
+  "sizes": [
+    499,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "alpha_discordance": 0.025,
+  "alpha_conditional_each_tail": 0.0125,
+  "alpha_directional": 0.05,
+  "verification": {
+    "0.01": {
+      "direct_acceptance_cells": 125250,
+      "monte_carlo": {
+        "trials": 200000,
+        "passed": 1398,
+        "probability": 0.00699
+      },
+      "exact": 0.006636851557994579,
+      "monte_carlo_standard_error": 0.00018155995923374357,
+      "exact_integer_multinomial_sum": 0.0066368515579945785
+    },
+    "0.02": {
+      "direct_acceptance_cells": 125250,
+      "monte_carlo": {
+        "trials": 200000,
+        "passed": 66278,
+        "probability": 0.33139
+      },
+      "exact": 0.3311551940279928,
+      "monte_carlo_standard_error": 0.001052357903700721,
+      "exact_integer_multinomial_sum": 0.33115519402799276
+    }
+  },
+  "results": {
+    "499": {
+      "zero_discordance_upper": 0.00736528635198835,
+      "scenarios": [
+        {
+          "discordance": 0.01,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.006636851557994579
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.006636851557994579
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.3311551940279928
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.3022226006956463
+            }
+          ],
+          "directional_realized_size": 0.012180398217245382,
+          "directional": {
+            "0.01": 0.5586254028011641
+          }
+        },
+        {
+          "discordance": 0.02,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 4.186120933211493e-05
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 4.186120933211493e-05
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.016909129098655176
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.01606746818620661
+            }
+          ],
+          "directional_realized_size": 0.023314587730169534,
+          "directional": {
+            "0.01": 0.3463921234815901,
+            "0.02": 0.9715067207085053
+          }
+        },
+        {
+          "discordance": 0.05,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 7.657359538357095e-12
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 7.657359538357095e-12
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 8.206543374325445e-08
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 8.094623892344828e-08
+            }
+          ],
+          "directional_realized_size": 0.03378797276092621,
+          "directional": {
+            "0.01": 0.20259031182510437,
+            "0.02": 0.5785966982470319
+          }
+        },
+        {
+          "discordance": 0.1,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 1.4689675772008928e-23
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 1.4689675772008928e-23
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 2.5811837674572157e-18
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 2.5704819645415704e-18
+            }
+          ],
+          "directional_realized_size": 0.03768552147113638,
+          "directional": {
+            "0.01": 0.14139833575164779,
+            "0.02": 0.35808530635086
+          }
+        }
+      ]
+    },
+    "1000": {
+      "zero_discordance_upper": 0.003682083896865672,
+      "scenarios": [
+        {
+          "discordance": 0.01,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.01705280923213579
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.013998991655832682
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9629655665145735
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.8167291960211926
+            }
+          ],
+          "directional_realized_size": 0.02334192124531277,
+          "directional": {
+            "0.01": 0.9713136000009948
+          }
+        },
+        {
+          "discordance": 0.02,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 7.297387608525195e-06
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 6.74832190794658e-06
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.6133070477783875
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.40405681615447714
+            }
+          ],
+          "directional_realized_size": 0.03239565043121192,
+          "directional": {
+            "0.01": 0.6726916477774159,
+            "0.02": 0.9999851455790936
+          }
+        },
+        {
+          "discordance": 0.05,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 7.664761325237575e-18
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 7.53925801658984e-18
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.007022367312490504
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.005840446433581925
+            }
+          ],
+          "directional_realized_size": 0.03769687961441304,
+          "directional": {
+            "0.01": 0.35864200850094113,
+            "0.02": 0.8654427644598306
+          }
+        },
+        {
+          "discordance": 0.1,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 4.547001370709587e-40
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 4.5263391302182074e-40
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 9.573243831439587e-14
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 9.10947851567513e-14
+            }
+          ],
+          "directional_realized_size": 0.04031337240256759,
+          "directional": {
+            "0.01": 0.22729281889098407,
+            "0.02": 0.6026500640216446
+          }
+        }
+      ]
+    },
+    "2000": {
+      "zero_discordance_upper": 0.0018427397934059368,
+      "scenarios": [
+        {
+          "discordance": 0.01,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.613389542057581
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.12357493475959275
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.999995401972584
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9961554950721199
+            }
+          ],
+          "directional_realized_size": 0.03239118128432382,
+          "directional": {
+            "0.01": 0.9999841271649691
+          }
+        },
+        {
+          "discordance": 0.02,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.06716179992062185
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.023971052822619618
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9936021561847935
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.8875359589224063
+            }
+          ],
+          "directional_realized_size": 0.03685308648843711,
+          "directional": {
+            "0.01": 0.9303610547891789,
+            "0.02": 0.9999999999996396
+          }
+        },
+        {
+          "discordance": 0.05,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 2.656707429379847e-13
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 2.1768085398417961e-13
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.710772235343331
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.5078852393919799
+            }
+          ],
+          "directional_realized_size": 0.04031365987597445,
+          "directional": {
+            "0.01": 0.6025737161437822,
+            "0.02": 0.9903180973750583
+          }
+        },
+        {
+          "discordance": 0.1,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 2.4400626155373495e-47
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 2.321115600542712e-47
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.1548128773576306
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.1217738115078552
+            }
+          ],
+          "directional_realized_size": 0.04321018940221376,
+          "directional": {
+            "0.01": 0.3821487948749371,
+            "0.02": 0.8702221204811731
+          }
+        }
+      ]
+    },
+    "4000": {
+      "zero_discordance_upper": 0.0009217947494830557,
+      "scenarios": [
+        {
+          "discordance": 0.01,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.992887888527056
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.40296980650546715
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9999999999999992
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9999998751063071
+            }
+          ],
+          "directional_realized_size": 0.03685211191183127,
+          "directional": {
+            "0.01": 0.9999999999995737
+          }
+        },
+        {
+          "discordance": 0.02,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.8327915858457227
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.20654274104541054
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9999998869917189
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9991387549505761
+            }
+          ],
+          "directional_realized_size": 0.03919926325550426,
+          "directional": {
+            "0.01": 0.9979528161413344,
+            "0.02": 1.0000000000000004
+          }
+        },
+        {
+          "discordance": 0.05,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.1475331782906231
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.05646522843801247
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9935944638001117
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9067723614255108
+            }
+          ],
+          "directional_realized_size": 0.04321421418339162,
+          "directional": {
+            "0.01": 0.8701504180388752,
+            "0.02": 0.9999765669733488
+          }
+        },
+        {
+          "discordance": 0.1,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 1.1398959859225227e-21
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 8.472515742357911e-22
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.8327606704306598
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.6407166319160766
+            }
+          ],
+          "directional_realized_size": 0.045097858432876434,
+          "directional": {
+            "0.01": 0.6207731722023817,
+            "0.02": 0.990013752271798
+          }
+        }
+      ]
+    },
+    "8000": {
+      "zero_discordance_upper": 0.0004610036369181537,
+      "scenarios": [
+        {
+          "discordance": 0.01,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.9999998846745036
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.8593526208698627
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 1.0
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 1.0
+            }
+          ],
+          "directional_realized_size": 0.03919947488031155,
+          "directional": {
+            "0.01": 1.0
+          }
+        },
+        {
+          "discordance": 0.02,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.9988004835607365
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.5485823118280905
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 1.0000000000000007
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9999999973927134
+            }
+          ],
+          "directional_realized_size": 0.042430730738676564,
+          "directional": {
+            "0.01": 0.9999993195332824,
+            "0.02": 1.0000000000000007
+          }
+        },
+        {
+          "discordance": 0.05,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.8289505212554586
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.2659087916065752
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9999996010649859
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9989610668496891
+            }
+          ],
+          "directional_realized_size": 0.045096702255649046,
+          "directional": {
+            "0.01": 0.9899955409675842,
+            "0.02": 0.9999999999567153
+          }
+        },
+        {
+          "discordance": 0.1,
+          "equivalence": [
+            {
+              "margin": 0.01,
+              "shift": 0.0,
+              "probability": 0.2953118527581815
+            },
+            {
+              "margin": 0.01,
+              "shift": 0.005,
+              "probability": 0.11430108282260898
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.0,
+              "probability": 0.9976762785147566
+            },
+            {
+              "margin": 0.02,
+              "shift": 0.005,
+              "probability": 0.9488202533110874
+            }
+          ],
+          "directional_realized_size": 0.04648545658874245,
+          "directional": {
+            "0.01": 0.8753224208984617,
+            "0.02": 0.9999694387551302
+          }
+        }
+      ]
+    }
+  }
+}
