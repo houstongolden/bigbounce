@@ -32,3 +32,6 @@ must be decompressed next to the original INI in the bound directory.
 ```bash
 "$PYTHON" verify_kaiser_mesh.py kaiser-mesh.json ../../kaiser-window.json ../kaiser-cutoff.json
 ```
+
+[Cross-monopole response](cross-monopole/README.md) measures input
+anisotropy leakage into the observable used in the DESI cross fit.

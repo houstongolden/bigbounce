@@ -1,0 +1,15 @@
+{
+  "machine": "Pro MacBookPro",
+  "wall_seconds": 73.57,
+  "external_paid_jobs": 0,
+  "validation_pairs": 131072,
+  "pdf_pages": 2,
+  "pdf_visual_audit": "Both pages rasterized and inspected; no unresolved references or overfull boxes.",
+  "artifacts": {
+    "kaiser-monopole.json": "da056a63022d14f123a8bd012f061a4d098152fe7b156a55b976baa135aed734",
+    "kaiser-monopole-summary.json": "daac79aee4dc3cc3c237e194c7dfbc74f3a25ea3bb21e63b56014da45440f28f",
+    "kaiser_monopole.py": "888981059befa38a8a865d44e6bef9488be75d70f1a88f7206e85875fc5c827a",
+    "desi-kaiser-monopole.png": "845b8524de2df13a8564154c9d9f4150d887969ecef3de887e935b05a8cdaa78",
+    "manuscript-window-transfer/note.pdf": "5c8ce02f6b3c9db80693506f900eb0ce646ece96ab72870b965471feedafc9ea"
+  }
+}

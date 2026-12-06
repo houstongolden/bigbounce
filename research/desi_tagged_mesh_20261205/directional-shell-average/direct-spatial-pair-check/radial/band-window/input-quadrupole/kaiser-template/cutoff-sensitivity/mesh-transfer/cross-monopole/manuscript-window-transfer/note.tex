@@ -1,0 +1,98 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.77in]{geometry}
+\usepackage{amsmath,booktabs,graphicx,microtype}
+\usepackage[colorlinks=true,allcolors=blue!58!black]{hyperref}
+\usepackage{xcolor}
+\usepackage[T1]{fontenc}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55em}
+\definecolor{ink}{HTML}{142538}
+\newcommand{\unitk}{h\,\mathrm{Mpc}^{-1}}
+\newcommand{\fnl}{f_{\mathrm{NL}}}
+\newcommand{\sectionlabel}[1]{\par\vspace{.3em}{\large\bfseries\color{ink} #1}\par}
+\begin{document}
+{\footnotesize\sffamily BIGBOUNCE LAB \quad / \quad AUTHOR REVIEW}\par
+{\LARGE\bfseries\color{ink} Window mixing in a DESI development mock}\par
+\vspace{.25em}
+The matched-window QSO fit and the QSO--LRG injection address different
+questions. This insert connects their implications for estimator design
+and reports their sample and inference boundaries.
+
+\sectionlabel{QSO latitude fits depend on the fitted window}
+For one previously inspected QSO development realization, the equal-weight
+high-minus-low fitted contrast was $\Delta\fnl=+10.28$ with
+latitude-matched windows and $-12.18$ with whole-cap windows. With the
+first output bin removed, the corresponding contrasts were $+54.70$
+and $+108.13$. The fit uses $0.8<z<2.1$ and both caps in each latitude
+half. The paired latitude covariance and integral-constraint calibration
+are needed before interpreting these contrasts statistically.
+
+\sectionlabel{A QSO--LRG injection isolates multipole mixing}
+On the southern low-latitude mask of publicly released development
+mock~1, we injected a linear cross-tracer spectrum
+\[
+ P_{QL}(k,\mu)=(b_Q+f\mu^2)(b_L+f\mu^2)P_m(k).
+\]
+At the DESI DR1 FKP effective redshift $z=0.956$ in the $0.8<z<1.1$
+overlap, the published fiducial bias laws and our fixed CLASS cosmology
+give $P_2/P_0=0.537834$ and $P_4/P_0=0.034550$. We evaluate the input
+line of sight at the pair midpoint and use real-space projection kernels
+$j_0$, $-j_2\mathcal{L}_2$, and $j_4\mathcal{L}_4$. In each band,
+the spectrum is integrated with normalized $k^2P_m(k)\,\mathrm{d}k$
+weights. Broadband sums retain the mass of the original input range in
+the normalization.
+
+At output $k=0.011056\,\unitk$, with $256^3$ cells in a
+$9000\,h^{-1}\mathrm{Mpc}$ box, the neighboring narrow-band
+monopole-only contributions have opposite signs. The full input
+template produces positive output in both bands under either output
+line of sight. The input quadrupole drives this change.
+
+\input{narrow-rows.tex}
+Lower band $0.008713$--$0.009713\,\unitk$.
+Upper band $0.009713$--$0.010713\,\unitk$.
+Table values normalize the output quadrupole to a common fixed peak.
+
+\sectionlabel{Broadband check}
+Adding $0.020$--$0.080\,\unitk$ input increases the predicted
+quadrupole in all three tested bins under both sight lines at $256^3$.
+All 54 simultaneous paired mesh intervals lie within the prespecified
+$\pm5\%$ reference margins. The largest interval endpoint is
+$0.236\%$ of its reference amplitude. The $256^3$ grid-axis
+Nyquist wavenumber is $0.08936\,\unitk$.
+
+\newpage
+{\footnotesize\sffamily BIGBOUNCE LAB \quad / \quad AUTHOR REVIEW}\par
+{\Large\bfseries\color{ink} The observable used in the DESI likelihood}\par
+\vspace{.22em}
+The published DR1 LRG$\times$QSO likelihood uses the cross-monopole.
+Our output-quadrupole injection checks the window operator on a
+specific mask. To connect the same physical template to the observable
+used in that likelihood, we also project onto the output monopole.
+\input{monopole-text.tex}
+
+\begin{center}
+\includegraphics[width=.92\linewidth]{../desi-kaiser-monopole.png}
+\end{center}
+
+
+\sectionlabel{The inference boundary}
+These experiments estimate conditional responses of one development
+mask and one fixed linear spectrum. The intervals quantify catalogue-pair
+Monte Carlo integration uncertainty, with 32 paired validation batches.
+The earlier QSO latitude fit and the QSO--LRG window experiment use
+different tracers, redshift selections, and targets. The present
+calculations leave observed $\fnl$ and the latitude contrast
+undetermined. A survey application needs the published estimator's
+selection, window and integral constraints, a relevant nuisance model,
+and independent matched mock realizations for covariance and coverage.
+
+\sectionlabel{Sources}
+\small
+\href{https://arxiv.org/html/2604.05213v1}{Rosado-Mar\'in et al., DESI DR1 cross-tracer analysis}
+\quad
+\href{https://arxiv.org/abs/1104.2933}{Blas et al., CLASS II}
+\quad
+\href{https://doi.org/10.1093/mnras/227.1.1}{Kaiser, 1987}\par
+\href{https://data.desi.lbl.gov/public/dr1/survey/catalogs/dr1/mocks/EZmock/dark/v1/mock1/}{DESI DR1 development mock 1}
+\end{document}
