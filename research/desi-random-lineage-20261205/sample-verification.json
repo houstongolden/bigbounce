@@ -1,0 +1,10 @@
+{
+  "method": "Python integer-key dictionary replay",
+  "rows_checked": 1028,
+  "by_group": {
+    "LRG/NGC": 257,
+    "LRG/SGC": 257,
+    "QSO/NGC": 257,
+    "QSO/SGC": 257
+  }
+}
