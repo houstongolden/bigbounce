@@ -573,11 +573,11 @@
     "result": "The largest cap-wide radial histogram mismatch fell by 53×. At the prespecified southern low-latitude shell, the interaction moved from -17.62 to -17.66 percentage points.",
     "scope": "Eight paired draws from one public mock per design. The tighter balance checks finite radial sampling error. A survey calibration needs independent randoms and additional mocks.",
     "table": {
-      "caption": "Interaction in percentage points of each region’s native peak, at the shell with the largest balanced effect.",
+      "caption": "Before and after balancing. Values are percentage points of the native regional peak at the shell with the largest balanced effect.",
       "columns": [
         "Region",
-        "Independent draws",
-        "Balanced draws"
+        "Before",
+        "Balanced"
       ],
       "rows": [
         [
