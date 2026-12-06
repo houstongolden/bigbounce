@@ -1,3 +1,4 @@
+import alpJointEvidence from "@/data/alp-joint-evidence.json";
 import alpRadiationEvidence from "@/data/alp-radiation-evidence.json";
 import cmbWeightEvidence from "@/data/cmb-weight-evidence.json";
 import { ResearchEvidence } from "@/components/research-evidence";
@@ -410,6 +411,7 @@ export default async function ResearchPage() {
               <>
                 <ResearchEvidence evidence={cmbWeightEvidence} heading="h4" />
                 <ResearchEvidence evidence={alpRadiationEvidence} heading="h4" />
+                <ResearchEvidence evidence={alpJointEvidence} heading="h4" />
               </>
             )}
             {track.slug === "track-b" && (

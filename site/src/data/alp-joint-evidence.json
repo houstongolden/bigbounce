@@ -1,0 +1,49 @@
+{
+  "id": "alp-joint-cmb-bao",
+  "title": "What changes when the ALP models fit CMB and DESI together?",
+  "result": "The four tested axion-like particle histories had DESI distance score differences of +3.02 to +25.86 at their CMB-only fits. In the joint fit those differences narrowed to −0.13 to +1.91. The joint scores were still +0.54 to +9.47 worse than ΛCDM, mostly because of the CMB fit.",
+  "scope": "All models fit the same six cosmological parameters and two calibrations. Each ALP history keeps its mass and initial field value fixed. This local comparison covers four selected histories and the public DESI DR2 BAO measurements.",
+  "figure": {
+    "src": "/images/alp-joint-cmb-bao.png",
+    "width": 1700,
+    "height": 731,
+    "alt": "The joint fits narrow DESI distance score differences in all four ALP histories. The CMB explains most of the remaining joint score difference."
+  },
+  "table": {
+    "caption": "Score differences relative to ΛCDM. Positive values indicate a worse fit.",
+    "columns": [
+      "ALP draw",
+      "BAO at CMB fit",
+      "BAO at joint fit",
+      "Joint total"
+    ],
+    "rows": [
+      [
+        "78555",
+        "+24.00",
+        "+1.77",
+        "+8.74"
+      ],
+      [
+        "91551",
+        "+25.86",
+        "+1.91",
+        "+9.47"
+      ],
+      [
+        "8244",
+        "+17.07",
+        "+1.35",
+        "+6.08"
+      ],
+      [
+        "17751",
+        "+3.02",
+        "−0.13",
+        "+0.54"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/99884fba3d8d56945607542025deffc21afb3a2f/research/alp-joint-cmb-bao-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/99884fba3d8d56945607542025deffc21afb3a2f/research/alp-joint-cmb-bao-20261206/summary.json"
+}
