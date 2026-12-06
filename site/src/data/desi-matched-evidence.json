@@ -531,5 +531,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/7eec77cedc895bd75dd7f4fd764b96fa19cee266/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/7eec77cedc895bd75dd7f4fd764b96fa19cee266/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/input-p2-profile.json"
+  },
+  {
+    "id": "desi-kaiser-template",
+    "title": "A linear clustering model reverses the negative DESI mask response",
+    "result": "Including the model’s input quadrupole and hexadecapole makes both registered bands positive under both output sight lines. For the upper band, the input monopole alone is negative.",
+    "scope": "One released QSO–LRG development mock on a 96³ mesh at fixed effective redshift 0.956. The broadband calculation includes input k from 0.002 to 0.020 h/Mpc. Intervals capture pair sampling on this mock.",
+    "figure": {
+      "width": 2006,
+      "height": 935,
+      "alt": "A signed component plot shows the positive input quadrupole outweighing the negative upper-band monopole. The combined input range gives positive output at all three plotted bins.",
+      "src": "/images/desi-kaiser-window.png"
+    },
+    "table": {
+      "caption": "Normalized response at output k = 0.011056 h/Mpc. Model intervals are simultaneous 95% Monte Carlo intervals.",
+      "columns": [
+        "Input band and output sight line",
+        "Monopole only",
+        "Full model interval"
+      ],
+      "rows": [
+        [
+          "Lower · Assignment-cell endpoints",
+          "+0.150",
+          "[1.7100, 1.7127]"
+        ],
+        [
+          "Upper · Assignment-cell endpoints",
+          "-0.594",
+          "[1.1023, 1.1057]"
+        ],
+        [
+          "Lower · Physical midpoint",
+          "+0.262",
+          "[1.8177, 1.8206]"
+        ],
+        [
+          "Upper · Physical midpoint",
+          "-0.616",
+          "[1.1083, 1.1118]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8c8afb277fc61687ca16650d119b49d16f713f99/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8c8afb277fc61687ca16650d119b49d16f713f99/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/kaiser-window.json"
   }
 ]
