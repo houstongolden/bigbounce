@@ -174,7 +174,7 @@ Convex rollback readers apply the same source filter. The public publication
 counts continue to use the existing invoker RPC.
 
 Deploy and verify the explicit-column site reader before applying
-`20261206005500_limit_public_review_columns.sql`. On the released site,
+`20261206004127_limit_public_review_columns.sql`. On the released site,
 check the paper and agent representations and the review evidence board.
 After applying the migration, verify that the approved metadata query and
 count RPC still work and that raw row reads, other review sources and
@@ -182,3 +182,12 @@ ungranted columns are inaccessible to both general reader roles. Confirm
 service-role review operations retain access. A deployment that uses a
 wildcard review query predates this database boundary and is not a
 compatible rollback target.
+
+Hosted verification after migration 20261206004127 preserved all twelve paper representations and the 212-record publication evidence response. The hosted anonymous reader excludes pasted review records and rejects wildcard and ungranted column requests.
+
+The hosted activity-metadata grant migration is
+`20261206004454_limit_public_activity_metadata.sql`. It preserves the public
+portfolio and activity RPCs and limits direct general-reader access to the
+columns those invoker functions need. Both hosted RPC responses matched the
+pre-migration content exactly, and the dedicated service role retained its
+operational access.
