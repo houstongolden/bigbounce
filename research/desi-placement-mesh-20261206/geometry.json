@@ -1,0 +1,27 @@
+{
+  "mesh_sizes": [
+    96,
+    128,
+    192
+  ],
+  "identical_mode_identities_and_multiplicity": true,
+  "hash_columns": [
+    "shell",
+    "n_x",
+    "n_y",
+    "n_z",
+    "multiplicity"
+  ],
+  "mode_identity_sha256": "bf700eed6f407586dd7ca278badfca275082039a9c1721bdbf1e164cd816a2b3",
+  "shell_counts": [
+    658,
+    1850,
+    3754,
+    5938,
+    8954,
+    12586,
+    16708,
+    21170,
+    26674
+  ]
+}
