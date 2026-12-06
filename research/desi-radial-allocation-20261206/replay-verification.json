@@ -1,0 +1,13 @@
+{
+  "numerical_payload_exact": true,
+  "allocation_paint_seconds": {
+    "balanced": [
+      87.3384663281031,
+      88.57608112803428
+    ],
+    "qso_heavy": [
+      64.22561291203601,
+      65.53227879299084
+    ]
+  }
+}
