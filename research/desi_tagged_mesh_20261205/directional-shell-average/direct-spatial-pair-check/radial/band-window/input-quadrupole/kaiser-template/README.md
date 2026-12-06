@@ -51,3 +51,6 @@ The directory of bound receipts must include the new
 `kaiser-template.json` and the existing six isotropic
 and quadrupolar deterministic point-control receipts
 used by the output sight-line study.
+
+[Input cutoff sensitivity](cutoff-sensitivity/README.md) follows the
+fixed linear model to 0.080 h/Mpc with paired catalogue draws.

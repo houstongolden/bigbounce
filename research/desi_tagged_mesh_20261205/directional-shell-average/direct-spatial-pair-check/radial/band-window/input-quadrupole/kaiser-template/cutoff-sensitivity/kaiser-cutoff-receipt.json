@@ -1,0 +1,23 @@
+{
+  "compute": "MacBook Pro CPU",
+  "wall_seconds": 71.38,
+  "paid_external_jobs": 0,
+  "baseline_sha256": "2bc1a2b2e089d3832fe58fe9bbad2f24ba9016569f86b108bdc0093710443e91",
+  "radial_checks": {
+    "maximum_radial_error": 3.209932319947484e-11,
+    "maximum_mass_relative_error": 2.972511126131394e-11
+  },
+  "paired_replay_max_error": 0.0,
+  "preflight_adjustment": "Fixed bandwidth broadcasting and reduced radial spacing from 0.25 to 0.125 before drawing pairs.",
+  "pilot_pairs": 8192,
+  "validation_pairs": 131072,
+  "artifacts": {
+    "kaiser-cutoff-protocol.md": "be507e501f7c93e2fa26365f1daf5768c7dc974bee043f59488d398666dc86f0",
+    "kaiser_cutoff.py": "4ce8fd2352056b317e0369dd9eaa66ddac78be9cf845d59e6cbee45b8292cc40",
+    "kaiser-cutoff.json": "0a2d3d89d7220d675b3a720d803febc4b2a325a92134cf1139ee000636ebbf2c",
+    "kaiser-cutoff-summary.json": "ffb2801d51ae05838da3586501247bf8a8d6fd9fc61bc0ead04020b7f69c45d4",
+    "desi-kaiser-cutoff.png": "9ae732abf6468185b7a21a957766899d96cd31ba3c7453e0c4e2f22d8adb62cb",
+    "verify_kaiser_cutoff.py": "45f4bae680398a5f47690a08ec313cd576102c7be12459efb0691c67c2e217aa",
+    "plot_kaiser_cutoff.py": "f31d773f01a688930539c93568278237184ceda891b1828f4c1f530a6fa53bb3"
+  }
+}
