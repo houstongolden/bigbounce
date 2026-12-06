@@ -1,0 +1,20 @@
+{
+  "angle_unit": "degree",
+  "planck_source": "https://arxiv.org/html/2201.07682v2",
+  "act_source": "https://arxiv.org/html/2509.13654v2",
+  "planck": [
+    {"id": "archived", "label": "93% sky, initial treatment", "mean": 0.30, "sd": 0.11, "locator": "Section V, initial JRE fit"},
+    {"id": "no-353", "label": "Without 353 GHz", "mean": 0.08, "sd": 0.21, "locator": "Section V, leave-one-channel fit"},
+    {"id": "filament-93", "label": "93% sky, filament model", "mean": 0.36, "sd": 0.11, "locator": "Table 1"},
+    {"id": "filament-90", "label": "90% sky, filament model", "mean": 0.26, "sd": 0.14, "locator": "Table 1"},
+    {"id": "filament-85", "label": "85% sky, filament model", "mean": 0.14, "sd": 0.17, "locator": "Table 1"},
+    {"id": "filament-75", "label": "75% sky, filament model", "mean": 0.10, "sd": 0.21, "locator": "Table 1"},
+    {"id": "filament-63", "label": "63% sky, filament model", "mean": 0.29, "sd": 0.28, "locator": "Table 1"}
+  ],
+  "act": {"id": "within-array", "mean": 0.215, "sd": 0.074, "locator": "Table 3, residual leakage, within-array 90% angle prior correlation"},
+  "archive": "13ee4a99ed254544d4a3de51124e141c61f0a7c6",
+  "fixed_angle": 0.27,
+  "rho_grid": [0.0, 0.25, 0.5],
+  "common_bias_grid": [0.0, 0.025, 0.05, 0.1],
+  "gls_counterexample_rho": 0.9999
+}
