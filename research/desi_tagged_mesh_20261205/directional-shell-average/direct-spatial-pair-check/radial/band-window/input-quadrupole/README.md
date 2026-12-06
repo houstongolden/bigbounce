@@ -41,3 +41,7 @@ done
 "$PYTHON" input_p2_profile.py "$VERIFIED_MOCK1" "$anchor" "$BOUND_RECEIPTS" input-p2-profile.json
 "$PYTHON" verify_input_p2.py input-p2-profile.json ../band-profile.json
 ```
+
+[Input sight-line comparison](sightline-comparison/README.md)
+holds the output estimator fixed and compares symmetric endpoints,
+a physical midpoint and an angular bisector with shared draws.

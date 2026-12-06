@@ -1,0 +1,311 @@
+{
+  "absolute_quad_signs_resolved": 108,
+  "paired_quad_changes_resolved": 101,
+  "largest_abs_paired_change": 0.09856954189194596,
+  "max_combined_mc_error_units_vs_old_symmetric": 2.0880890069243643,
+  "max_covariance_difference": 4.235164736271502e-22,
+  "registered": [
+    {
+      "band": 0,
+      "convention": 0,
+      "order": 1,
+      "quadrupole_input": 2.925606434919457,
+      "quadrupole_input_interval": [
+        2.9248517905953593,
+        2.926361079243555
+      ],
+      "root": -0.0328272368220451,
+      "root_joint_interval": [
+        -0.03323585729835237,
+        -0.0324186190737933
+      ]
+    },
+    {
+      "band": 0,
+      "convention": 0,
+      "order": 2,
+      "quadrupole_input": 2.189225672613209,
+      "quadrupole_input_interval": [
+        2.188603599535259,
+        2.1898477456911594
+      ],
+      "root": -0.07309657690740959,
+      "root_joint_interval": [
+        -0.07357534625336126,
+        -0.07261781493311023
+      ]
+    },
+    {
+      "band": 0,
+      "convention": 1,
+      "order": 1,
+      "quadrupole_input": 2.939544992185604,
+      "quadrupole_input_interval": [
+        2.9382863953590235,
+        2.9408035890121846
+      ],
+      "root": -0.032671578609107445,
+      "root_joint_interval": [
+        -0.03307835961543492,
+        -0.03226480508360065
+      ]
+    },
+    {
+      "band": 0,
+      "convention": 1,
+      "order": 2,
+      "quadrupole_input": 2.1964629046031736,
+      "quadrupole_input_interval": [
+        2.19558440468098,
+        2.197341404525367
+      ],
+      "root": -0.07285572745639336,
+      "root_joint_interval": [
+        -0.07333319799780248,
+        -0.07237827147176983
+      ]
+    },
+    {
+      "band": 0,
+      "convention": 2,
+      "order": 1,
+      "quadrupole_input": 2.93482024396128,
+      "quadrupole_input_interval": [
+        2.933699758889676,
+        2.935940729032884
+      ],
+      "root": -0.032724176373259056,
+      "root_joint_interval": [
+        -0.0331315806563137,
+        -0.03231677804797718
+      ]
+    },
+    {
+      "band": 0,
+      "convention": 2,
+      "order": 2,
+      "quadrupole_input": 2.1935732392087766,
+      "quadrupole_input_interval": [
+        2.1928020157616444,
+        2.1943444626559088
+      ],
+      "root": -0.07295170267648234,
+      "root_joint_interval": [
+        -0.07342967414981073,
+        -0.07247374246624697
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 0,
+      "order": 1,
+      "quadrupole_input": 3.1290681918755823,
+      "quadrupole_input_interval": [
+        3.1278865794176904,
+        3.130249804333474
+      ],
+      "root": 0.17304910302707144,
+      "root_joint_interval": [
+        0.17246866419217613,
+        0.17362957268358883
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 0,
+      "order": 2,
+      "quadrupole_input": 2.3621475809527746,
+      "quadrupole_input_interval": [
+        2.361082977385511,
+        2.3632121845200382
+      ],
+      "root": 0.20762046870695017,
+      "root_joint_interval": [
+        0.2068790360362133,
+        0.20836195405189756
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 1,
+      "order": 1,
+      "quadrupole_input": 3.1819171410275158,
+      "quadrupole_input_interval": [
+        3.180791350098418,
+        3.1830429319566136
+      ],
+      "root": 0.1701749039699231,
+      "root_joint_interval": [
+        0.16960437990431249,
+        0.17074545464274388
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 1,
+      "order": 2,
+      "quadrupole_input": 2.403293591071403,
+      "quadrupole_input_interval": [
+        2.402095591883929,
+        2.404491590258877
+      ],
+      "root": 0.20406586599923765,
+      "root_joint_interval": [
+        0.20333632402771779,
+        0.20479547130460302
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 2,
+      "order": 1,
+      "quadrupole_input": 3.179097881832408,
+      "quadrupole_input_interval": [
+        3.1780073653352123,
+        3.1801883983296038
+      ],
+      "root": 0.1703258169586472,
+      "root_joint_interval": [
+        0.16975490534704654,
+        0.17089675360269033
+      ]
+    },
+    {
+      "band": 1,
+      "convention": 2,
+      "order": 2,
+      "quadrupole_input": 2.402917173468853,
+      "quadrupole_input_interval": [
+        2.4017732461889723,
+        2.404061100748734
+      ],
+      "root": 0.2040978329704216,
+      "root_joint_interval": [
+        0.20336856359446678,
+        0.2048271601192168
+      ]
+    }
+  ],
+  "registered_differences": [
+    {
+      "band": 0,
+      "contrast": 0,
+      "order": 1,
+      "difference": 0.013938557266147147,
+      "interval": [
+        0.012937889852185193,
+        0.0149392246801091
+      ]
+    },
+    {
+      "band": 0,
+      "contrast": 0,
+      "order": 2,
+      "difference": 0.007237231989964707,
+      "interval": [
+        0.006476249448960268,
+        0.007998214530969145
+      ]
+    },
+    {
+      "band": 0,
+      "contrast": 1,
+      "order": 1,
+      "difference": 0.009213809041822858,
+      "interval": [
+        0.008386335225735135,
+        0.01004128285791058
+      ]
+    },
+    {
+      "band": 0,
+      "contrast": 1,
+      "order": 2,
+      "difference": 0.0043475665955675985,
+      "interval": [
+        0.003718616969604394,
+        0.004976516221530803
+      ]
+    },
+    {
+      "band": 0,
+      "contrast": 2,
+      "order": 1,
+      "difference": 0.004724748224324289,
+      "interval": [
+        0.004480928230606792,
+        0.0049685682180417865
+      ]
+    },
+    {
+      "band": 0,
+      "contrast": 2,
+      "order": 2,
+      "difference": 0.002889665394397108,
+      "interval": [
+        0.0026642446540855046,
+        0.003115086134708711
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 0,
+      "order": 1,
+      "difference": 0.05284894915193348,
+      "interval": [
+        0.052217353688980415,
+        0.05348054461488654
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 0,
+      "order": 2,
+      "difference": 0.04114601011862849,
+      "interval": [
+        0.04064982160694508,
+        0.041642198630311905
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 1,
+      "order": 1,
+      "difference": 0.05002968995682558,
+      "interval": [
+        0.049593906713847745,
+        0.050465473199803414
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 1,
+      "order": 2,
+      "difference": 0.04076959251607824,
+      "interval": [
+        0.040442949372147145,
+        0.04109623566000934
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 2,
+      "order": 1,
+      "difference": 0.002819259195107902,
+      "interval": [
+        0.002571714722682075,
+        0.0030668036675337287
+      ]
+    },
+    {
+      "band": 1,
+      "contrast": 2,
+      "order": 2,
+      "difference": 0.00037641760255025425,
+      "interval": [
+        0.00015816946951948337,
+        0.0005946657355810251
+      ]
+    }
+  ]
+}
