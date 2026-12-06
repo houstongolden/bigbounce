@@ -560,5 +560,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/4987cce5c81798ebfb478429e731559e54da4fa6/research/desi-angular-radial-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/4987cce5c81798ebfb478429e731559e54da4fa6/research/desi-angular-radial-20261206/result.json"
+  },
+  {
+    "id": "desi-balanced-radial",
+    "figure": {
+      "width": 1995,
+      "height": 1273,
+      "src": "/images/desi-balanced-radial.png",
+      "alt": "Four panels compare the DESI interaction before and after balancing weighted redshift draws."
+    },
+    "title": "The DESI sky–redshift interaction survives tighter redshift balance",
+    "result": "The largest cap-wide radial histogram mismatch fell by 53×. At the prespecified southern low-latitude shell, the interaction moved from -17.62 to -17.66 percentage points.",
+    "scope": "Eight paired draws from one public mock per design. The tighter balance checks finite radial sampling error. A survey calibration needs independent randoms and additional mocks.",
+    "table": {
+      "caption": "Interaction in percentage points of each region’s native peak, at the shell with the largest balanced effect.",
+      "columns": [
+        "Region",
+        "Independent draws",
+        "Balanced draws"
+      ],
+      "rows": [
+        [
+          "NGC low",
+          "+0.77",
+          "+0.78"
+        ],
+        [
+          "NGC high",
+          "-4.96",
+          "-4.97"
+        ],
+        [
+          "SGC low",
+          "-17.62",
+          "-17.66"
+        ],
+        [
+          "SGC high",
+          "+8.53",
+          "+8.53"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/ddd7776b306dc8d8096499819bb3b9f0bd36f3c7/research/desi-balanced-radial-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/ddd7776b306dc8d8096499819bb3b9f0bd36f3c7/research/desi-balanced-radial-20261206/result.json"
   }
 ]
