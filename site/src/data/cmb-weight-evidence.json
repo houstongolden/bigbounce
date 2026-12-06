@@ -1,0 +1,39 @@
+{
+  "id": "cmb-summary-weight-bound",
+  "title": "Can reweighting recover a 3σ CMB margin?",
+  "result": "The best worst-case margin was 2.930σ across seven Planck treatments with independent errors and no added offset. It fell to 2.230σ with correlation up to 0.50 and an added angle offset up to 0.05°.",
+  "scope": "Each treatment uses the same ACT summary and replaces the Planck summary. The bound covers signed weights and applies to these Gaussian summaries. The joint ACT–Planck map analysis uses additional cross-spectra and calibration information.",
+  "figure": {
+    "src": "/images/cmb-summary-weight-bound.png",
+    "width": 1470,
+    "height": 857,
+    "alt": "Both curves stay below the 3σ threshold. With no added offset the margin starts at 2.930σ and levels off at 2.905σ. With an added offset up to 0.05 degrees the margin stays near 2.230σ."
+  },
+  "table": {
+    "caption": "Best worst-case Gaussian summary margin",
+    "columns": [
+      "Assumptions",
+      "Margin"
+    ],
+    "rows": [
+      [
+        "Independent errors, no offset",
+        "2.930σ"
+      ],
+      [
+        "Correlation ≤0.50, no offset",
+        "2.905σ"
+      ],
+      [
+        "Independent errors, offset ≤0.05°",
+        "2.234σ"
+      ],
+      [
+        "Correlation ≤0.50, offset ≤0.05°",
+        "2.230σ"
+      ]
+    ]
+  },
+  "report": "https://github.com/houstongolden/bigbounce/blob/2cef60aba2f33005744dc8368854232972c787fe/research/cmb-summary-sensitivity-20261206/README.md#can-a-different-weighting-restore-the-3σ-margin",
+  "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/2cef60aba2f33005744dc8368854232972c787fe/research/cmb-summary-sensitivity-20261206/weight-bound.json"
+}
