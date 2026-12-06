@@ -50,17 +50,24 @@ da7b574ab930836fac2410394592d62f3f04a68d, and pypower 1.0.0.
 Use a one-rank MPI setup. The released mock-1 intake manifest and the
 native spectrum receipt must pass their embedded source-hash checks.
 
-Use the public main checkout at 41bdfdf0755ba359a3f391bfb1fe63324160edbe
-for the earlier published DESI precision and lattice helpers. Use the
-public stewards validation checkout at
-8f3321b5681581c2b9605762b5b3e25485d751a7 for the intake and FFT helpers.
-Then run:
+Use the pinned [BigBounce main checkout](https://github.com/Hubify-Projects/bigbounce/tree/41bdfdf0755ba359a3f391bfb1fe63324160edbe)
+for the precision and lattice helpers and the pinned [stewards validation checkout](https://github.com/houstongolden/bigbounce/tree/8f3321b5681581c2b9605762b5b3e25485d751a7)
+for the intake and FFT helpers. The [intake guide and receipts](https://github.com/houstongolden/bigbounce/tree/8f3321b5681581c2b9605762b5b3e25485d751a7/research/stewards_validation/desi/cross-tracer-intake)
+describe the official DESI inputs. Place the two committed sidecars
+alongside the verified released mock-1 FITS files before replay:
+
+```bash
+intake=/path/to/stewards-validation/research/stewards_validation/desi/cross-tracer-intake
+cp "$intake/mock1-lrg-official.json" "$intake/lrg-qso-native-results.json" /path/to/verified/mock1/
+```
+
+Then run in a fresh output directory:
 
 ```bash
 bash replay.sh /path/to/bigbounce-main /path/to/stewards-validation /path/to/verified/mock1 /path/to/output
 ```
 
-The output includes four JSON receipts. The SHA-256 entries in
+The output includes five JSON receipts, including the released-pair wrap diagnostic. The SHA-256 entries in
 [summary.json](summary.json) bind the archived results. Exact replay
 byte equality was verified on the producing machine. Compare numerical
 values and controls when moving across hardware and library versions.
