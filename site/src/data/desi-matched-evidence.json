@@ -382,8 +382,8 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/mesh-comparison.json"
   },
   {
     "id": "desi-exact-angular-profile",
@@ -451,14 +451,14 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/exact-angular-profile.json"
   },
   {
     "id": "desi-finite-band-window",
     "title": "Finite input bands test the DESI sign reversal",
     "result": "At the registered output bin, both tracer orders switch from positive to negative between two adjacent finite input bands. The nine-by-nine finite-band map resolves 143 of 162 ordered quadrupole signs.",
-    "scope": "One released southern DESI mock-1 mask, volume-weighted monopole input bands, and a 96³ grid. Pair uncertainty conditions on this mask. A held-out replay and likelihood verification are pending.",
+    "scope": "One released southern DESI mock-1 mask and volume-weighted monopole input bands. The full map uses 96³. The linked paired test compares four input bands across three output bins on 96³ and 128³. Held-out validation remains open.",
     "figure": {
       "width": 2232,
       "height": 1188,
@@ -485,7 +485,7 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/8f33f9ea08f5e9cc8be6a391a4ff5a6c9c24e3aa/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/band-profile.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/11bdf587f694ca640fa71d80e08baea16179d857/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/band-profile.json"
   }
 ]
