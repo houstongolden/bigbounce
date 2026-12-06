@@ -340,5 +340,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/results.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/summary.json"
+  },
+  {
+    "id": "desi-radial-placement",
+    "title": "How much does random radial placement change DESI cross-power?",
+    "result": "Reassigning the released random redshift and weight pairs within the same sky groups changed the cross-monopole by up to 13.66% of the region’s original peak. The largest binwise RMS was 8.27%.",
+    "scope": "Eight paired reassignments in public DESI development mock 1 preserve each group’s joint redshift and weight distribution. They measure placement sensitivity within one released, already shuffled realization. A paired radial integral constraint measurement still requires an independently assigned random catalogue.",
+    "figure": {
+      "width": 1854,
+      "height": 1152,
+      "alt": "Four regions compare the maximum and RMS changes in the DESI cross-monopole after eight within-group random reassignments. The changes are largest in the northern high-latitude and southern regions.",
+      "src": "/images/desi-radial-placement.png"
+    },
+    "table": {
+      "caption": "Largest binwise RMS across eight reassignments and largest absolute shift across all tested draws and bins. Both use the original regional cross-monopole peak.",
+      "columns": [
+        "Region",
+        "Largest RMS",
+        "Largest shift"
+      ],
+      "rows": [
+        [
+          "North, low latitude",
+          "2.99%",
+          "4.82%"
+        ],
+        [
+          "North, high latitude",
+          "8.27%",
+          "12.54%"
+        ],
+        [
+          "South, low latitude",
+          "8.27%",
+          "13.66%"
+        ],
+        [
+          "South, high latitude",
+          "7.02%",
+          "13.46%"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/5a3e897d87e0bf949af2e452444565d699e64698/research/desi-placement-control-20261205/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/5a3e897d87e0bf949af2e452444565d699e64698/research/desi-placement-control-20261205/placement.json"
   }
 ]
