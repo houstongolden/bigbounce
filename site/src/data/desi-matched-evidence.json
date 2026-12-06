@@ -379,5 +379,48 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/c379c411194e6544b091c0e01150f85eb35a3690/research/desi-crossed-radial-seeds-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c379c411194e6544b091c0e01150f85eb35a3690/research/desi-crossed-radial-seeds-20261206/summary.json"
+  },
+  {
+    "id": "desi-radial-minimax",
+    "title": "A 39/25 radial draw split lowered estimated error in nine DESI shells",
+    "result": "On fresh draws, estimated Monte Carlo error fell 6.2–8.0% across nine shells and selected-draw paint time fell 7.8%. Both error criteria held in 52.9% of fixed-prefix resamples and 64.8% of exchangeable-prefix resamples.",
+    "scope": "One released DESI mock with fixed sky, weights and radial curves. These estimates describe Monte Carlo precision on that mock. Survey covariance and transfer to other mocks remain open.",
+    "figure": {
+      "src": "/images/desi-radial-minimax.png",
+      "width": 1800,
+      "height": 1260,
+      "alt": "The pilot chose 39 QSO and 25 LRG draws. Fresh error ratios stayed below one across nine shells, while paired resampling bands often crossed one."
+    },
+    "table": {
+      "caption": "39 QSO / 25 LRG compared with 32 QSO / 32 LRG. Points are percentage points of the fixed native peak.",
+      "columns": [
+        "Measure",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Lowest-shell error",
+          "5.924 to 5.554 points"
+        ],
+        [
+          "Highest error ratio across shells",
+          "0.938"
+        ],
+        [
+          "Summed paint time",
+          "87.01 to 80.20 s"
+        ],
+        [
+          "Fixed-prefix resamples passing",
+          "52.9%"
+        ],
+        [
+          "Exchangeable-prefix resamples passing",
+          "64.8%"
+        ]
+      ]
+    },
+    "report": "https://github.com/houstongolden/bigbounce/blob/41a56e7d3ec52c41fd1917a7968db55c65143ef2/research/desi-radial-minimax-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/41a56e7d3ec52c41fd1917a7968db55c65143ef2/research/desi-radial-minimax-20261206/summary.json"
   }
 ]
