@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "published_summary_rows": 8,
+  "fixed_weight_sensitivity_comparisons": 84,
+  "analytic_coverage_cases": 1260,
+  "min_gaussian_coverage": 0.95,
+  "exact_interval_coverage_cases": 1260,
+  "min_exact_coverage": 0.9499999999999997,
+  "legacy_result_reproduced": true,
+  "negative_weight_counterexample": true
+}
