@@ -305,5 +305,40 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/5f4b896aea6b40d0810d15b91ad4f4fd2957174b/research/desi_tagged_mesh_20261205/precision/results.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/5f4b896aea6b40d0810d15b91ad4f4fd2957174b/research/desi_tagged_mesh_20261205/precision/results.json"
+  },
+  {
+    "id": "desi-los-before-interlacing",
+    "title": "Line-of-sight weighting before interlacing",
+    "result": "The candidate passed the whole-cell boundary control. Across 647 matched draws the 96³-to-128³ change in the QSO-first minus LRG-first quadrupole was +0.00456 percentage points of the fixed native 96³ peak, with an approximate 95% interval of [+0.00222, +0.00690]. All three alternate origins stayed inside the ±0.01-point tolerance.",
+    "scope": "Southern low-latitude selection in public DESI development mock 1. The comparison covers the fixed 0.018–0.020 h/Mpc shell. The full survey window and held-out validation remain open.",
+    "figure": {
+      "width": 1600,
+      "height": 880,
+      "alt": "Native and candidate grid changes and uncertainty intervals inside the fixed ±0.01-point tolerance.",
+      "src": "/images/desi-weighted-interlace.png"
+    },
+    "table": {
+      "caption": "The two original-origin rows use nominal 95% intervals. The candidate’s alternate-origin intervals account for three comparisons.",
+      "columns": [
+        "Check",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Corrected grid change",
+          "[+0.00222, +0.00690] percentage points"
+        ],
+        [
+          "Alternate origins inside tolerance",
+          "3 of 3"
+        ],
+        [
+          "Synthetic marginal 95% coverage",
+          "94.1% to 95.0%"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/results.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c1d29bbd83c5ebaadc745c6681c660efa90d5c0f/research/desi_tagged_mesh_20261205/los-before-interlacing/summary.json"
   }
 ]

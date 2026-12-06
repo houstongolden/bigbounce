@@ -1,0 +1,16 @@
+{
+  "0": {
+    "translated_first_field_linf": 0.0,
+    "translated_second_field_linf": 0.0,
+    "absolute_first_field_mass_on_wrapped_cells": 0.0,
+    "untrimmed_raw_quadrupole_linf": 2.220446049250313e-16,
+    "raw_quadrupole_linf_with_first_field_wrap_strips_zeroed": 2.220446049250313e-16
+  },
+  "2": {
+    "translated_first_field_linf": 2.7755575615628914e-17,
+    "translated_second_field_linf": 2.7755575615628914e-17,
+    "absolute_first_field_mass_on_wrapped_cells": 0.015603696924465876,
+    "untrimmed_raw_quadrupole_linf": 6.874229849573865e-05,
+    "raw_quadrupole_linf_with_first_field_wrap_strips_zeroed": 4.440892098500626e-16
+  }
+}
