@@ -761,5 +761,44 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/12a8392a40a915e02028d8d82ce68394497bf173/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/observable-geometry.json"
+  },
+  {
+    "id": "desi-velocity-damping",
+    "title": "Testing DESI velocity damping on the development cross-mask",
+    "result": "8 of 12 damped broadband leakage intervals lie below zero. The largest paired change in mean anisotropic leakage is 0.485 times the fixed reference peak.",
+    "scope": "One public QSO–LRG development mask and four prespecified damped settings. Intervals quantify numerical pair integration.",
+    "figure": {
+      "width": 2106,
+      "height": 1044,
+      "alt": "Paired cross-monopole responses to published tracer-specific velocity damping in three output shells.",
+      "src": "/images/desi-velocity-damping.png"
+    },
+    "table": {
+      "caption": "Input modes through 0.080 h/Mpc. Units are the fixed reference peak.",
+      "columns": [
+        "Output k",
+        "Leakage at dispersions (10, 10)",
+        "Total change with simultaneous 95% interval"
+      ],
+      "rows": [
+        [
+          "0.00953",
+          "-0.2455",
+          "-0.0333 [-0.2598, +0.1932]"
+        ],
+        [
+          "0.01157",
+          "-0.0330",
+          "+0.2812 [+0.0573, +0.5050]"
+        ],
+        [
+          "0.01352",
+          "-0.3818",
+          "+0.8461 [+0.6270, +1.0651]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/68228cbe89acfd625c343ced750c5f2851e3872f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/68228cbe89acfd625c343ced750c5f2851e3872f/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/cross-monopole/published-grid/velocity-damping/velocity-damping.json"
   }
 ]
