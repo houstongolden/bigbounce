@@ -54,3 +54,6 @@ and weight parity as requirements for a likelihood application.
 
 [Paired 96 and 128 mesh comparison](paired-grid/README.md)
 checks both adjacent bands, the wider pair of bands, and three output bins.
+
+[Full-mask forward injection](forward-repaint/README.md)
+checks both registered bands without the sampled-pair lookup.

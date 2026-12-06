@@ -1,0 +1,43 @@
+{
+  "primary": [
+    {
+      "input_band": 0,
+      "channel_index": 1,
+      "forward": 0.09688713851520114,
+      "direct_pair": 0.0960395752872001,
+      "residual": 0.0008475632280010442,
+      "endpoint_only": 0.07731239490455852,
+      "same_sign": true
+    },
+    {
+      "input_band": 0,
+      "channel_index": 2,
+      "forward": 0.15908683860110084,
+      "direct_pair": 0.16002490274584694,
+      "residual": -0.0009380641447460925,
+      "endpoint_only": 0.1415210098910676,
+      "same_sign": true
+    },
+    {
+      "input_band": 1,
+      "channel_index": 1,
+      "forward": -0.5388286288344012,
+      "direct_pair": -0.5414824439146098,
+      "residual": 0.002653815080208566,
+      "endpoint_only": -0.5101617369449738,
+      "same_sign": true
+    },
+    {
+      "input_band": 1,
+      "channel_index": 2,
+      "forward": -0.49082088372977006,
+      "direct_pair": -0.49043018791240356,
+      "residual": -0.00039069581736650427,
+      "endpoint_only": -0.4634595076804908,
+      "same_sign": true
+    }
+  ],
+  "max_angular_reduction_error": 6.661338147750939e-16,
+  "max_band_disagreement_with_archived_arithmetic": 2.220446049250313e-16,
+  "primary_crosscheck_holds": true
+}

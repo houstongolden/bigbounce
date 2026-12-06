@@ -1,0 +1,23 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "compute": "local CPU, three one-rank MPI processes",
+  "repaint_wall_seconds_by_boundary": [
+    111.73,
+    115.25,
+    114.79
+  ],
+  "assemble_wall_seconds": 8.13,
+  "waves_computed": 165,
+  "paid_compute": false,
+  "sha256": {
+    "dense-band-protocol.md": "2b4767cd742fcb8c159a6279bba2fee430d65e0f9779795495437723964af6a2",
+    "dense_band_check.py": "135c0384f323d319e37ca80bb33217c035ccb81765f6297a61ca7b25e7ac2cf6",
+    "dense-band-boundary-0.json": "8d522b2d042b0c0b530475cd49fcfae9ec7318be16694c71ba0461cae971620a",
+    "dense-band-boundary-1.json": "fc7cbb40e3bbbbf4254e41039a0c5ee3a838d4cef80f996a1c457ccbb7366e05",
+    "dense-band-boundary-2.json": "f9b2625523d42c3a668c8ecd51ae62954ffbf463964a362d087d8c805fa1694f",
+    "dense-band-result.json": "a56e3c3389c6dce4b2dfd1253ed03aefa36477dabec0c450712637f4768e3882",
+    "verify_dense_band.py": "8d8465c8ad51b7e59562ed2e5194a57497b5fd9e9f05793ee05f2410680374b3",
+    "dense-band-summary.json": "539999ed5e1f0ab1fee1a03cc824324adda9a925eeccc970144b04dc64e78205",
+    "desi-dense-band.png": "67fe2175e2baa42fdcbf8abfe9f7360971ff9463ca5dd6ecae2cdcbf689f554e"
+  }
+}
