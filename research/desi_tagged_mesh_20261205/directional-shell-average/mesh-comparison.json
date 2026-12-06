@@ -1,0 +1,154 @@
+{
+  "mesh_order": [
+    96,
+    128
+  ],
+  "response_order": [
+    "exhaustive",
+    "single"
+  ],
+  "per_radius": [
+    {
+      "radius_squared": 10,
+      "highest_96_mismatch_bin_by_channel": [
+        {
+          "channel": "P0",
+          "output_k": 0.0031595919060049544,
+          "normalized_response_by_mesh": [
+            [
+              1.0,
+              0.9624845354104826
+            ],
+            [
+              1.0,
+              0.9624845272749609
+            ]
+          ],
+          "opposite_sign_on_both_meshes": false
+        },
+        {
+          "channel": "P2 QSO first",
+          "output_k": 0.0031595919060049544,
+          "normalized_response_by_mesh": [
+            [
+              1.0,
+              1.876725488993133
+            ],
+            [
+              1.0,
+              1.871443681543145
+            ]
+          ],
+          "opposite_sign_on_both_meshes": false
+        },
+        {
+          "channel": "P2 LRG first",
+          "output_k": 0.0031595919060049544,
+          "normalized_response_by_mesh": [
+            [
+              0.994364019782408,
+              1.7969362948417813
+            ],
+            [
+              0.9962542156935871,
+              1.7987142935853302
+            ]
+          ],
+          "opposite_sign_on_both_meshes": false
+        }
+      ],
+      "exhaustive_peak_relative_mesh_change_by_channel": [
+        8.368706574027234e-08,
+        0.004033730013643415,
+        0.001473875840283027
+      ]
+    },
+    {
+      "radius_squared": 214,
+      "highest_96_mismatch_bin_by_channel": [
+        {
+          "channel": "P0",
+          "output_k": 0.005082925882647117,
+          "normalized_response_by_mesh": [
+            [
+              0.725486645328453,
+              0.6351881868394084
+            ],
+            [
+              0.7254865535509422,
+              0.6351880268330841
+            ]
+          ],
+          "opposite_sign_on_both_meshes": false
+        },
+        {
+          "channel": "P2 QSO first",
+          "output_k": 0.011055702375346097,
+          "normalized_response_by_mesh": [
+            [
+              -0.5966141041003187,
+              3.1876228186979048
+            ],
+            [
+              -0.5797259428553085,
+              3.188959410494528
+            ]
+          ],
+          "opposite_sign_on_both_meshes": true
+        },
+        {
+          "channel": "P2 LRG first",
+          "output_k": 0.011055702375346097,
+          "normalized_response_by_mesh": [
+            [
+              -0.5340787212540047,
+              2.350823930414487
+            ],
+            [
+              -0.5318837279443892,
+              2.341716796444719
+            ]
+          ],
+          "opposite_sign_on_both_meshes": true
+        }
+      ],
+      "exhaustive_peak_relative_mesh_change_by_channel": [
+        3.5153028993003414e-07,
+        0.015893156121137203,
+        0.005612335223648988
+      ]
+    }
+  ],
+  "mixture_recovery_by_mesh": [
+    {
+      "truth": [
+        0.35,
+        0.65
+      ],
+      "exhaustive_fit": [
+        0.3500000000000001,
+        0.65
+      ],
+      "single_direction_fit": [
+        0.24258695592854726,
+        0.055308442611046595
+      ],
+      "relative_single_direction_residual": 0.3569781763914397
+    },
+    {
+      "truth": [
+        0.35,
+        0.65
+      ],
+      "exhaustive_fit": [
+        0.35000000000000003,
+        0.6499999999999999
+      ],
+      "single_direction_fit": [
+        0.24274257307096808,
+        0.05627810602818561
+      ],
+      "relative_single_direction_residual": 0.35611499518539613
+    }
+  ]
+}

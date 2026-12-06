@@ -1,0 +1,26 @@
+{
+  "bigbounce": {
+    "research/desi_tagged_lattice_20261205/check.py": "8eb304d32fb53f81572532f91ee52c89d5788a6e46eedfe1d7ce0725b0a23a00",
+    "research/desi_tagged_mesh_20261205/precision/compare_resolution.py": "30001925e05040ac22c609161e8ae84400f222431b6996dc122d08aa4c4c61e4",
+    "research/desi_tagged_mesh_20261205/precision/confirm_sgc_low.py": "59a6bb6a4e39a4bc4193919a75cdc8d8a1f523978214bc23d91cc39f59ef194e"
+  },
+  "exhibit": {
+    "compare_origin.py": "e2304ded13e8c4ee57f17751da711a331ef6f3889ab9e2935570b52531d0a023",
+    "dense-results.json": "0665cbde7d26096379b3a55bd9b793ec546959681b75931f5ba5b7a9b4b3a2c6",
+    "dense_wave.py": "aabea423c804d4560893cd10cc2f7e1c4195099acc6cd96bb7f46b138625e6c5",
+    "explain_wrap.py": "4ab21ab61890c7204f777454492af875225037121941975c1b47afeac98e6bbf",
+    "test_weighted_interlace.py": "5429e28f0cf45c52ad5783c7623fab9fff021ef212237ccd34522da31521d9f5"
+  },
+  "stewards": {
+    "cross-tracer-intake/fft_closure.py": "d6ac85c75fe9ccb68c77c75e6e05460c08de5bd1354245b6228fee7590c949d8",
+    "cross-tracer-intake/lrg-qso-native-results.json": "0e8eb54796d8ab7e47421a07480e7a0849e5d5d899599c1ba763aa5e78e6d57d",
+    "cross-tracer-intake/lrg_qso_catalog_injection.py": "7e8dcc9ff91d7a7c344ce6869834f70e71c0a7e2421a1382599958ae7e1928f0",
+    "cross-tracer-intake/lrg_qso_gaussian_injection.py": "18a8e3419b88d75b1bdfbba98083010d146d9b35176fce7073b3b09781287a09",
+    "cross-tracer-intake/lrg_qso_native.py": "257ef94b3d5490af8c06bc9dd0c886a4d8c5d5a78425c7d35984ab3cba025249",
+    "cross-tracer-intake/mock1-lrg-official.json": "eef21f048433b87f6ed2620205c13176468c88e481f6f7405a8fa6375f0bf2b0",
+    "cross-tracer-intake/paired_fits_intake.py": "63cc80a1f2d0edf5ecfa023d8398d42ee953a16f8d3a5afd4ff0ef8ad96446c9",
+    "cross-tracer-intake/qso_overlap.py": "176fe342682715bcff1115a97406696bec4f9af73978de14fdb32474e564e505",
+    "cross-tracer-intake/radial_pairs.py": "0b97bb43b374fe4fc52178da50f8b0745123725f6609b1549a0545c7bc7ad94c",
+    "fit-dev/catalog_reduction.py": "a2a84951e0a8db18cdb24e47ec9a78b48a7ff35d1d141528c1c7880c1979a4b9"
+  }
+}
