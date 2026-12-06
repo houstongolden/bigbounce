@@ -472,5 +472,49 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/98b391a0fa81113d8ae374708012695b3883b049/research/desi-placement-width-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/98b391a0fa81113d8ae374708012695b3883b049/research/desi-placement-width-20261206/shifts.json"
+  },
+  {
+    "id": "desi-external-radial",
+    "figure": {
+      "width": 1892,
+      "height": 1276,
+      "src": "/images/desi-external-radial.png",
+      "alt": "Four regional plots show that dropping the FKP adjustment from the target redshift curve produces larger shifts at long wavelengths."
+    },
+    "title": "How much does the redshift selection curve change DESI cross-power?",
+    "result": "The choice of FKP adjustment changed the raw cross-power more than the observational-versus-mock curve comparison in all four regions. The largest paired mean was −235% of its regional baseline peak.",
+    "scope": "Eight paired draws use one released mock, a separate DR1 observational curve, and fixed sky positions and row weights. The matched survey calibration still requires independently generated random catalogues and a mock ensemble.",
+    "table": {
+      "caption": "Largest signed shell mean ± draw standard error, in percent of the regional baseline peak.",
+      "columns": [
+        "Region",
+        "Observed vs. mock",
+        "Counts vs. FKP"
+      ],
+      "rows": [
+        [
+          "NGC low",
+          "+16.3 ± 0.9",
+          "-177.6 ± 5.3"
+        ],
+        [
+          "NGC high",
+          "-53.5 ± 0.6",
+          "+228.7 ± 3.6"
+        ],
+        [
+          "SGC low",
+          "-31.1 ± 2.3",
+          "-91.5 ± 14.4"
+        ],
+        [
+          "SGC high",
+          "+20.4 ± 2.7",
+          "-235.4 ± 11.2"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/177ff7173168066fa7179f9f1d6ba3eb289d1adc/research/desi-external-radial-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/177ff7173168066fa7179f9f1d6ba3eb289d1adc/research/desi-external-radial-20261206/result.json"
   }
 ]
