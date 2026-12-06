@@ -384,5 +384,44 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/5a3e897d87e0bf949af2e452444565d699e64698/research/desi-placement-control-20261205/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/5a3e897d87e0bf949af2e452444565d699e64698/research/desi-placement-control-20261205/placement.json"
+  },
+  {
+    "id": "desi-placement-mesh",
+    "title": "Does DESI random-placement sensitivity survive a finer mesh?",
+    "result": "The largest placement shift remained 13.66% at 192³. Refining from 96³ to 192³ changed any matched shift by at most 0.0284 percentage points of the original regional peak.",
+    "scope": "Same public mock, pairs, eight reassignments and physical Fourier modes. All 288 shift comparisons per mesh pair met the 0.5-point numerical criterion. The independently assigned random arm is still required to measure the radial integral constraint.",
+    "figure": {
+      "width": 2340,
+      "height": 1206,
+      "alt": "In four regions, the placement curves overlap across the three meshes while all observed paired changes remain below the half-point line.",
+      "src": "/images/desi-placement-mesh.png"
+    },
+    "table": {
+      "caption": "Maximum paired shift difference in percentage points of the original 96³ regional peak.",
+      "columns": [
+        "Mesh comparison",
+        "Maximum change",
+        "Within criterion"
+      ],
+      "rows": [
+        [
+          "128³ minus 96³",
+          "0.02449 points",
+          "288 of 288"
+        ],
+        [
+          "192³ minus 128³",
+          "0.00857 points",
+          "288 of 288"
+        ],
+        [
+          "192³ minus 96³",
+          "0.02837 points",
+          "288 of 288"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/cf62ce161d8cf61c6a1cb935cd2ce57434e7fdf7/research/desi-placement-mesh-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/cf62ce161d8cf61c6a1cb935cd2ce57434e7fdf7/research/desi-placement-mesh-20261206/meshes.json"
   }
 ]
