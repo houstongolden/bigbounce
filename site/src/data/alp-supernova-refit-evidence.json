@@ -1,0 +1,47 @@
+{
+  "id": "alp-supernova-refit",
+  "title": "How supernova data change the BigBounce ALP fit",
+  "result": "The joint χ² gain shrank from 1.28 with original DES-SN5YR to 0.62 with the updated DES-Dovekie release. Supernova distances drive the gain. The CMB fit is worse in each comparison.",
+  "scope": "Each row refits the same six cosmological parameters with a different supernova release. The ALP mass and initial angle are fixed to one previously selected history. The two DES reductions share observations. Model-family significance requires a test that accounts for how the history was selected.",
+  "figure": {
+    "width": 1602,
+    "height": 738,
+    "alt": "Compared with flat ΛCDM, the fixed ALP history scores worse in the CMB and better in BAO and supernova data. The joint gain is smaller with DES-Dovekie than with original DES-SN5YR.",
+    "src": "/images/alp-supernova-refit.png"
+  },
+  "table": {
+    "caption": "Δχ² relative to flat ΛCDM. Negative values favor this ALP fit.",
+    "columns": [
+      "Supernova release",
+      "CMB",
+      "BAO",
+      "SNe",
+      "Joint"
+    ],
+    "rows": [
+      [
+        "Pantheon+",
+        "+0.73",
+        "−0.20",
+        "−0.89",
+        "−0.35"
+      ],
+      [
+        "DES-SN5YR v1.2",
+        "+0.63",
+        "−0.19",
+        "−1.72",
+        "−1.28"
+      ],
+      [
+        "DES-Dovekie",
+        "+0.72",
+        "−0.23",
+        "−1.10",
+        "−0.62"
+      ]
+    ]
+  },
+  "report": "https://github.com/Hubify-Projects/bigbounce/tree/54b68f96cc8acd7213f007f994810c3655d50899/research/alp-supernova-refit-20261206",
+  "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/54b68f96cc8acd7213f007f994810c3655d50899/research/alp-supernova-refit-20261206/summary.json"
+}

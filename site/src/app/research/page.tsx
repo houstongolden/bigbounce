@@ -1,3 +1,4 @@
+import alpSupernovaRefitEvidence from "@/data/alp-supernova-refit-evidence.json";
 import alpJointEvidence from "@/data/alp-joint-evidence.json";
 import alpRadiationEvidence from "@/data/alp-radiation-evidence.json";
 import cmbWeightEvidence from "@/data/cmb-weight-evidence.json";
@@ -412,6 +413,7 @@ export default async function ResearchPage() {
                 <ResearchEvidence evidence={cmbWeightEvidence} heading="h4" />
                 <ResearchEvidence evidence={alpRadiationEvidence} heading="h4" />
                 <ResearchEvidence evidence={alpJointEvidence} heading="h4" />
+                <ResearchEvidence evidence={alpSupernovaRefitEvidence} heading="h4" />
               </>
             )}
             {track.slug === "track-b" && (
