@@ -627,7 +627,61 @@
         ]
       ]
     },
-    "report": "https://github.com/Hubify-Projects/bigbounce/blob/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/README.md",
-    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/0806951573bbf366e2bd17fdd72453626e966855/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/kaiser-cutoff.json"
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/kaiser-cutoff.json"
+  },
+  {
+    "id": "desi-kaiser-mesh-transfer",
+    "title": "Finer grids test transfer of the wide-input DESI result",
+    "result": "6 of six broadband 256³ quadrupoles have intervals above zero. 6 of six paired 256³ minus 128³ intervals lie within the prespecified amplitude tolerance.",
+    "scope": "One development mask and a fixed linear spectrum through 0.080 h/Mpc. The grids share volume, output modes and catalogue draws. Intervals capture pair Monte Carlo uncertainty.",
+    "figure": {
+      "width": 2040,
+      "height": 952,
+      "alt": "Two plots compare the broadband output quadrupole and the increment from higher input power across 96, 128 and 256 cells per dimension.",
+      "src": "/images/desi-kaiser-mesh.png"
+    },
+    "table": {
+      "caption": "Input cutoff 0.080 h/Mpc. Values use the original fixed reference peak and input mass.",
+      "columns": [
+        "Output k and sight line",
+        "256³ response",
+        "256³ − 128³ paired interval"
+      ],
+      "rows": [
+        [
+          "0.009081 · Endpoints",
+          "+0.6185",
+          "[+0.0005, +0.0007]"
+        ],
+        [
+          "0.011056 · Endpoints",
+          "+0.7632",
+          "[+0.0006, +0.0009]"
+        ],
+        [
+          "0.013053 · Endpoints",
+          "+0.8773",
+          "[+0.0006, +0.0011]"
+        ],
+        [
+          "0.009081 · Midpoint",
+          "+0.6210",
+          "[-0.0000, +0.0001]"
+        ],
+        [
+          "0.011056 · Midpoint",
+          "+0.7658",
+          "[-0.0001, +0.0001]"
+        ],
+        [
+          "0.013053 · Midpoint",
+          "+0.8797",
+          "[-0.0001, +0.0002]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/83ab1116fd23056cedd3c803903c22a24dc5d64a/research/desi_tagged_mesh_20261205/directional-shell-average/direct-spatial-pair-check/radial/band-window/input-quadrupole/kaiser-template/cutoff-sensitivity/mesh-transfer/kaiser-mesh.json"
   }
 ]
