@@ -276,5 +276,34 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/18ede139ef23dba0696f3e2431cc052dedb2f3e2/research/desi_tagged_mesh_20261205/mesh-resolution.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/18ede139ef23dba0696f3e2431cc052dedb2f3e2/research/desi_tagged_mesh_20261205/mesh-resolution.json"
+  },
+  {
+    "id": "desi-fixed-grid-precision",
+    "title": "A fixed 647-draw follow-up for the DESI grid test",
+    "result": "The 96³-to-128³ change in tracer-order quadrupole was +0.0059 percentage points. The paired 95% interval was [+0.0029, +0.0089]. The full interval lies inside the prespecified ±0.01-point tolerance.",
+    "scope": "A new weighted draw from the same released southern low-latitude development mock. The interval measures Monte Carlo error for one Fourier bin and these two grids. The held-out mocks remained sealed.",
+    "figure": {
+      "width": 1620,
+      "height": 684,
+      "alt": "Pilot and fixed follow-up means and paired 95 percent intervals against the ±0.01-point tolerance.",
+      "src": "/images/desi-fixed-grid-precision.png"
+    },
+    "table": {
+      "caption": "Prespecified 0.018–0.020 h/Mpc quadrupole bin relative to the fixed 96³ native peak.",
+      "columns": [
+        "Draws",
+        "Change (percentage points)",
+        "95% interval (percentage points)"
+      ],
+      "rows": [
+        [
+          "647",
+          "+0.0059",
+          "[+0.0029, +0.0089]"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/5f4b896aea6b40d0810d15b91ad4f4fd2957174b/research/desi_tagged_mesh_20261205/precision/results.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/5f4b896aea6b40d0810d15b91ad4f4fd2957174b/research/desi_tagged_mesh_20261205/precision/results.json"
   }
 ]
