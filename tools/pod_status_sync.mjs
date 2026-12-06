@@ -75,6 +75,8 @@ export function summarizeRegisteredPods(pods, registry, observedAt) {
   if (!registry || Array.isArray(registry) || typeof registry !== "object" || !Object.keys(registry).length) {
     throw new Error("BigBounce compute registry is missing or empty");
   }
+  const observationTime = Date.parse(observedAt);
+  if (!Number.isFinite(observationTime)) throw new Error("Invalid compute observation time");
 
   let running = 0;
   let cost = 0;
@@ -93,6 +95,16 @@ export function summarizeRegisteredPods(pods, registry, observedAt) {
     }
     running++;
     cost += pod.costPerHr;
+  }
+  // A missing entry can represent an already stopped pod. A registered
+  // unresolved pod cannot be counted as stopped by omission alone.
+  for (const [id, registration] of Object.entries(registry)) {
+    if (seen.has(id)) continue;
+    const start = registration?.startedAt;
+    const stop = typeof registration?.stoppedAt === "string" ? Date.parse(registration.stoppedAt) : NaN;
+    if (!Number.isFinite(start) || !(start <= stop && stop <= observationTime)) {
+      throw new Error("RunPod inventory omits an unresolved registered pod");
+    }
   }
   if (cost > 1_000_000) throw new Error("Aggregate compute rate is outside the supported range");
   return { p_observed_at: observedAt, p_running_pods: running, p_hourly_cost_usd: cost };

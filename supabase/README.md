@@ -206,6 +206,10 @@ verified owning account ID. A key for a different account is rejected.
 An ambiguous or incomplete provider response aborts. Only the observation time,
 running count and aggregate hourly rate reach the public role. Storage charges,
 balance, pod IDs, job details and total spend are outside the projection.
+Every registered pod must appear in the account inventory or have a recorded
+stop time between its registered start and the observation. A missing pod with
+unresolved lifecycle state makes the observation unavailable. A pod that
+reappears is evaluated using its current provider state.
 `--apply` explicitly publishes through the service-only
 `record_compute_observation` RPC. Older and exact-time writes cannot replace the
 current observation. The preview has no database write. Review the roster and
