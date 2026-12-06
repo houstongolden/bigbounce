@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 SITE = Path(__file__).resolve().parents[1]
 MIGRATIONS = SITE.parent / "supabase/migrations"
@@ -65,6 +66,15 @@ def run():
                      ('internal-stage3',null),('internal-stage3','   '),
                      ('colleague-private','v1.2.3'),('houston-paste','v1.2.3')) v(source,version);
             """)
+            acl, = MIGRATIONS.glob("*limit_public_review_columns.sql")
+            subprocess.run(psql + ["-f", acl], env=env, check=True)
+            for role in ("anon", "authenticated"):
+                assert query(f"select has_table_privilege('{role}', 'papers_external_reviews', 'select')") == "f"
+                assert query(f"select has_table_privilege('{role}', 'papers_external_reviews', 'truncate')") == "f"
+                for field in ("notes", "pdf_url", "convex_id", "r_round_id"):
+                    assert query(f"select has_column_privilege('{role}', 'papers_external_reviews', '{field}', 'select')") == "f"
+                assert query(f"set role {role}; select count(id) from papers_external_reviews where source <> 'internal-stage3'") == "0"
+            assert query("set role service_role; select count(notes) from papers_external_reviews") == "6"
             connection = dict(env, PGRST_DB_URI=f"postgres://postgres@127.0.0.1:{db_port}/postgres",
                               PGRST_DB_ANON_ROLE="anon", PGRST_DB_SCHEMAS="public",
                               PGRST_SERVER_HOST="127.0.0.1", PGRST_SERVER_PORT=str(rest_port),
@@ -92,6 +102,20 @@ def run():
                         time.sleep(.05)
                 else:
                     raise RuntimeError((root / "rest.log").read_text())
+            fields = "reviewer_label,received_at,recommendation,major_count,minor_count,paper_version_reviewed"
+            relative = "/papers_external_reviews?paper_slug=eq.paper-a3m&order=received_at.desc&limit=12"
+            with urlopen(endpoint + relative + "&source=eq.internal-stage3&select=" + fields, timeout=4) as response:
+                rows = json.load(response)
+            assert rows and set(rows[0]) == set(fields.split(","))
+            with urlopen(endpoint + relative + "&source=eq.colleague-private&select=" + fields, timeout=4) as response:
+                assert json.load(response) == []
+            for suffix in ("", "&select=notes", "&select=pdf_url", "&select=source&notes=not.is.null"):
+                try:
+                    urlopen(endpoint + relative + suffix, timeout=4).close()
+                except HTTPError as error:
+                    assert error.code in (401, 403) and json.load(error)["code"] == "42501"
+                else:
+                    raise AssertionError("Unexpected permission for a raw review read")
             assert len(result) == len(TARGET)
             assert next(r for r in result if r["slug"] == "paper-a3m") == {
                 "slug": "paper-a3m", "version": "v1.2.3", "reviewRecords": 4,
@@ -103,7 +127,7 @@ def run():
             assert fetch({"paper-missing": "v1.2.3"}) == []
             assert fetch({f"paper-test{i}": None for i in range(41)} | TARGET) == []
             assert fetch([]) == []
-            print("Anonymous gateway: exact version counts, redaction, role grants and input limits passed.")
+            print("Anonymous gateway: public counts, explicit columns, private row and column denial, service access, and input limits passed.")
             if os.environ.get("VERIFY_PUBLICATION_EXPORT") == "1":
                 app_env = dict(os.environ, DATA_SOURCE="supabase", SUPABASE_REST_URL=endpoint,
                                NEXT_PUBLIC_SUPABASE_ANON_KEY="sb_publishable_local_fixture")
