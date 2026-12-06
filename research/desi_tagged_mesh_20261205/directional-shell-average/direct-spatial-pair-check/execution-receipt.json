@@ -1,0 +1,9 @@
+{
+  "host": "Pro Mac",
+  "MPI_ranks_per_run": 1,
+  "runs": [
+    {"seed": 20261205674, "pilot_pairs": 4096, "validation_pairs": 65536, "wall_seconds": 18.69},
+    {"seed": 20261205675, "pilot_pairs": 4096, "validation_pairs": 65536, "wall_seconds": 18.08}
+  ],
+  "timing_source": "Completed local process wall time"
+}

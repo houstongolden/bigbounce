@@ -49,3 +49,7 @@ verified exports.
 [Fixed-wavelength spherical-rule check](spherical-angle-check/README.md)
 compares the discrete lattice result with two angular quadrature orders
 and a rotated grid.
+
+[Direct spatial-pair estimate](direct-spatial-pair-check/README.md)
+checks the exact spherical kernel at one input radius across all nine
+output bins and includes the common-draw Monte Carlo covariance.

@@ -1,0 +1,12 @@
+{
+  "machine": "MacBook Pro, Pro steward",
+  "backend": "local CPU, one MPI rank",
+  "exit_status": 0,
+  "wall_seconds": 107.04,
+  "user_seconds": 69.54,
+  "system_seconds": 35.4,
+  "frozen_manifest_sha256": "92ba87f620b0a647206ee6ca4128ed2f0917bf005c0d6546ca162ccb836252a9",
+  "result_sha256": "399d23a9fcea72d026b9e07869a7b524876b9c0da90a46bd40430139e4b152cd",
+  "rendered_figure_sha256": "fc2f240361c52df69943bd91b62ceb5678f895886124cf3767993f41327b2e82",
+  "independent_batch_summary_check": "Python statistics, SciPy Student t critical value, 18 intervals and 729 covariance entries"
+}
