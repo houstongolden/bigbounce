@@ -1590,9 +1590,8 @@ bias-injection Monte Carlo validation of the pseudo-$C_\ell$ deconvolution
 pipeline on synthetic $\Lambda$CDM polarization skies.
 \textbf{Not a competitive sky detection.} The diagonal-covariance template
 score (e.g., $30.41$) is a heuristic recovery diagnostic for injected MC
-signals and omits inter-bin covariance; it is not the significance of the CMB
-sky measurement, which remains the published
-$2.7$--$2.9\sigma$ from Planck/ACT.
+signals and omits inter-bin covariance. Real-sky measurements and their
+calibration assumptions are discussed in Sec.~\ref{sec:birefringence_check}.
 
 \item \textit{Spectator-ALP consistency check} (Sec.~\ref{sec:birefringence_check}):
 a standard GR+ALP computation showing that the observed signal is consistent
@@ -2098,11 +2097,9 @@ foregrounds, instrumental beams, and anisotropic noise are all absent by
 construction and explicitly out of scope).
 The high diagonal-covariance template scores
 (e.g., $30.41$, $38.44$; fn.~\ref{fn:snr_definition}) are heuristic recovery
-diagnostics that omit inter-bin covariance and
-\emph{must not} be conflated with the published Planck/ACT~DR6 $2.7$--$2.9\sigma$
-sky detection. The $\beta$--$\alpha$ degeneracy that dominates real-sky
-birefringence measurements is broken only by unrotated galactic foregrounds,
-which are absent from these synthetic skies by construction (cf.\ abstract).}
+diagnostics that omit inter-bin covariance and are confined to synthetic injections. A common instrumental angle
+is degenerate with uniform rotation. Real-sky analyses need calibration
+or foreground information to lift that degeneracy (Sec.~\ref{sec:birefringence_check}).}
 
 \noindent\textbf{Pipeline configuration.}---The pseudo-$C_\ell$ analysis follows the NaMaster framework~\cite{Alonso2019}.
 \emph{Simulated skies.}---Each Monte Carlo realization is a synthetic
@@ -2435,6 +2432,30 @@ not a description of the $\Omega_a<0.01$ subset. Read this way, the result is
 that the model \emph{can} accommodate the signal but only off the minimal,
 natural region of its own parameter space, and that the same birefringence
 arises identically in standard GR --- it is not a distinctive ECH prediction.
+
+\paragraph{Comparison with joint data.}
+The WMAP$+$Planck summary defines the likelihood and acceptance band in
+this exercise. A subsequent joint ACT--Planck polarization analysis reports
+$\beta=0.277^\circ\pm0.057^\circ$ using cross-spectra and reported
+instrumental angle priors~\cite{Eskilt2026ACTPlanck}. The reported nominal
+significance is $4.8\sigma$ and changes to $3.5\sigma$ in its dust-mitigation
+test. It shares Planck data with the WMAP$+$Planck summary and shares ACT
+and Planck data with the component measurements.
+Relative detector-angle measurements provide a consistency check
+on calibration. Separating an absolute rotation from a common calibration
+offset additionally requires an absolute reference or foreground
+information~\cite{Lonappan2026Differential}.
+
+A separate reproducible sensitivity calculation combines seven alternative
+Planck PR4 summaries with the same ACT DR6 summary~\cite{DiegoPalazuelos2022,DiegoPalazuelos2025,BigBounce2026CMBWeights}.
+Across those alternatives, the largest worst-case one-sided Gaussian
+null margin over fixed affine weights is $2.930\sigma$ for independent
+summary errors and zero added offset. It is $2.230\sigma$ for
+cross-experiment correlation in $[0,0.50]$ and an added common angle
+offset bounded by $0.05^\circ$. The weight bound uses marginal summaries.
+The joint map likelihood uses cross-spectra and calibration information,
+and neither analysis enters the prior frequencies or posterior reported
+in this section.
 
 \textit{Prior-predictive method.}---The reported $11.6\%$ and $6.1\%$
 fractions come from $N=100{,}000$ independent draws per configuration with
@@ -2882,16 +2903,17 @@ predicting the observed rotation
 (fn.~\ref{fn:theta_backreaction}).\label{fig:alp_triangle}}
 \end{figure*}
 
-\textit{LiteBIRD forecast.}---LiteBIRD is projected to achieve $\sigma(\beta)
-\approx 0.03^\circ$~\cite{LiteBIRD2023} (a forecast under foreground- and
-calibration-control assumptions, not a guaranteed instrument performance).
-For $\beta=0.27^\circ$ this corresponds to a \emph{null-rejection} significance of
-${\sim}9\sigma$ against $\beta=0$, paired with only ${\approx}0.7\sigma$
-model-discrimination separation from the current WMAP+Planck central value
-($|0.342-0.27|/\sqrt{0.03^2+0.094^2}\approx 0.7\sigma$): these two figures address
-\emph{distinct} null hypotheses, and the $9\sigma$ is a detection-of-nonzero-$\beta$
-forecast, \emph{not} a forecast of model discrimination between the spectator-ALP
-value and the published central value.
+\textit{LiteBIRD forecast.}---The projected rotation uncertainty
+$\sigma(\beta)\approx0.03^\circ$ assumes foreground and calibration
+control~\cite{LiteBIRD2023}. A fixed $0.27^\circ$ angle would give
+$0.27/0.03=9$ as an ideal Gaussian signal-to-error ratio relative to zero.
+The earlier $0.7\sigma$ comparison comes from subtracting the WMAP$+$Planck
+central value from the benchmark and adding the quoted errors in
+quadrature under an independence assumption. It compares two angles. A comparison of physical sources
+requires their predictive distributions, including calibration and
+foreground uncertainties. A candidate additional observable is the
+angular rotation spectrum $C_L^{\beta\beta}$ when the competing models
+predict distinct spectra. This study models uniform rotation only.
 
 \textit{Caveats.}---This birefringence fit is independent of bounce
 cosmology: the ALP is a spectator field that does not participate in bounce
@@ -2956,9 +2978,9 @@ injected birefringence angles: the canonical mean-bandpower fit has zero
 grid-resolved bias, while the mean of the per-realization fits has
 $\hat\beta-\beta_{\rm inj}=-0.000086^\circ\pm0.000573^\circ$ (standard error;
 Sec.~\ref{sec:data_cmb}). The diagonal-covariance template score is a heuristic
-that omits inter-bin covariance. This is a methods validation, not a competitive sky
-detection; the primary observational evidence for cosmic birefringence remains
-the published Planck/ACT~DR6 $2.7$--$2.9\sigma$ measurements.
+that omits inter-bin covariance. The real-sky comparison is the separate
+joint ACT--Planck map analysis and its calibration and dust tests
+(Sec.~\ref{sec:birefringence_check}).
 
 \textit{Spectator-ALP consistency.}---To state the verdict first: the
 spectator ALP \emph{accommodates}, it does not \emph{predict}, the
@@ -2995,9 +3017,10 @@ explicit numerical derivation). The same result arises in standard GR; no ECH
 interpretation is required. Under forecast foreground-cleaning
 and calibration assumptions~\cite{LiteBIRD2023}, a $\beta\simeq 0.27^\circ$
 signal would be detected relative to $\beta=0$ (null-rejection) at ${\sim}9\sigma$
-by LiteBIRD in the early 2030s, while the model-discrimination separation from the
-published central value is only ${\approx}0.7\sigma$ (distinct null hypotheses;
-see Sec.~\ref{sec:birefringence_check}).
+by LiteBIRD in the early 2030s. This forecast concerns sensitivity to
+uniform rotation. A comparison of its physical sources needs model
+predictions that differ after calibration and foreground uncertainty
+are included (Sec.~\ref{sec:birefringence_check}).
 
 \subsection*{Data and Code Availability}
 
