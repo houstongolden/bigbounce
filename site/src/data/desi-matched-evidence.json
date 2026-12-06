@@ -653,5 +653,42 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/b81fc0929d598bdf65ab22663f2986b02b76471c/research/desi-tracer-attribution-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/b81fc0929d598bdf65ab22663f2986b02b76471c/research/desi-tracer-attribution-20261206/result.json"
+  },
+  {
+    "id": "desi-qso-tile-attribution",
+    "figure": {
+      "width": 1925,
+      "height": 770,
+      "src": "/images/desi-qso-tile-attribution.png",
+      "alt": "In the southern low-latitude shell all tile groups have negative responses. In the high-latitude shell the one-tile group gives the largest positive response."
+    },
+    "title": "Where the southern DESI quasar response comes from",
+    "result": "At southern low latitude, rows with two or more tiles account for 76.8% of the response and 41.9% of the random weight.",
+    "scope": "Eight paired draws in one public development mock. The high-latitude shell shows a different pattern.",
+    "table": {
+      "caption": "Quasar placement response in percentage points of each region’s native peak.",
+      "columns": [
+        "Region",
+        "1 tile",
+        "2 tiles",
+        "3+ tiles"
+      ],
+      "rows": [
+        [
+          "South low",
+          "-4.21",
+          "-8.86",
+          "-5.06"
+        ],
+        [
+          "South high",
+          "+8.70",
+          "+3.22",
+          "-3.60"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/7d06750d2312fbe4b6bb79132fc906a118ba46da/research/desi-qso-tile-attribution-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/7d06750d2312fbe4b6bb79132fc906a118ba46da/research/desi-qso-tile-attribution-20261206/result.json"
   }
 ]
