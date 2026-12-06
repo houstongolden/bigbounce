@@ -13,3 +13,6 @@ For each selected mode we evaluated the exact TSC assignment mean over 336,651 Q
 All intervals come from one simultaneous 96-cell family over 32 paired integration batches. The calculation took 91 seconds on the Pro CPU. It isolates subtraction of each weighted constant and does not estimate the radial redshift-shuffle or imaging-systematic constraint. Survey covariance, the observed likelihood and blinded transfer remain open.
 
 [DESI global integral constraint](https://arxiv.org/html/2411.17623v2#A1.SS6) · [DESI cross-tracer RIC and AIC](https://arxiv.org/html/2604.05213v1#S3.SS3)
+
+[Radial mode removal](radial-projection/README.md) compares three and six
+redshift bins with the global projection on the same mask.
