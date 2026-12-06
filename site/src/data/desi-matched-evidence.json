@@ -727,5 +727,44 @@
     },
     "report": "https://github.com/Hubify-Projects/bigbounce/blob/e1b303a9f28a55484ad3dc4ad0e6c2562cfa7398/research/desi-qso-mode-leverage-20261206/README.md",
     "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/e1b303a9f28a55484ad3dc4ad0e6c2562cfa7398/research/desi-qso-mode-leverage-20261206/summary.json"
+  },
+  {
+    "id": "desi-crossed-radial-seeds",
+    "figure": {
+      "src": "/images/desi-crossed-radial-seeds.png",
+      "width": 1800,
+      "height": 846,
+      "alt": "The counts-minus-FKP contrast decreases in magnitude across nine shells. At the marked shell, the LRG-only term is −197.50 points and QSO draws account for 99.97% of estimated numerical variance."
+    },
+    "title": "LRG drives the DESI shift and QSO drives its numerical error",
+    "result": "The total shift is −229.96 ± 6.29 points of the native peak. QSO draws account for 99.97% of estimated numerical variance at that shell.",
+    "scope": "One released DESI mock and 16 radial draws per tracer. The uncertainty is conditional on this fixed catalogue.",
+    "table": {
+      "caption": "Counts minus FKP at k = 0.00316 h/Mpc. Values are relative to the native peak.",
+      "columns": [
+        "Contribution",
+        "Shift (points)"
+      ],
+      "rows": [
+        [
+          "QSO-only",
+          "−1.42"
+        ],
+        [
+          "LRG-only",
+          "−197.50"
+        ],
+        [
+          "Interaction",
+          "−31.05"
+        ],
+        [
+          "Total",
+          "−229.96"
+        ]
+      ]
+    },
+    "report": "https://github.com/Hubify-Projects/bigbounce/blob/c379c411194e6544b091c0e01150f85eb35a3690/research/desi-crossed-radial-seeds-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/Hubify-Projects/bigbounce/c379c411194e6544b091c0e01150f85eb35a3690/research/desi-crossed-radial-seeds-20261206/summary.json"
   }
 ]
