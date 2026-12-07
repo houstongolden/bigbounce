@@ -1,0 +1,52 @@
+{
+  "source_commit": "13ee4a99ed254544d4a3de51124e141c61f0a7c6",
+  "cutoff_over_unreduced_planck_mass": 1,
+  "analytic_vs_quadrature_cases": 27,
+  "max_absolute_kernel_difference": 4.3069714461552167e-14,
+  "profiles": [
+    {
+      "profile": "power_0",
+      "k0": 1.0,
+      "critical_G_multiplier_vs_hard": 1.0,
+      "absolute_scalar_ratios_at_planck_ceiling": {
+        "1": 0.238732414637843,
+        "3": 0.716197243913529,
+        "9": 2.148591731740587
+      },
+      "artificial_attractive_control_M_over_Lambda_n9": 0.6834204585220576
+    },
+    {
+      "profile": "power_1",
+      "k0": 0.5,
+      "critical_G_multiplier_vs_hard": 2.0,
+      "absolute_scalar_ratios_at_planck_ceiling": {
+        "1": 0.1193662073189215,
+        "3": 0.3580986219567645,
+        "9": 1.0742958658702935
+      },
+      "artificial_attractive_control_M_over_Lambda_n9": 0.09622039075894032
+    },
+    {
+      "profile": "power_2",
+      "k0": 0.33333333333333337,
+      "critical_G_multiplier_vs_hard": 2.9999999999999996,
+      "absolute_scalar_ratios_at_planck_ceiling": {
+        "1": 0.07957747154594767,
+        "3": 0.23873241463784306,
+        "9": 0.7161972439135292
+      },
+      "artificial_attractive_control_M_over_Lambda_n9": null
+    },
+    {
+      "profile": "smooth_compact",
+      "k0": 0.40365263767680704,
+      "critical_G_multiplier_vs_hard": 2.477377593158876,
+      "absolute_scalar_ratios_at_planck_ceiling": {
+        "1": 0.09636496886751851,
+        "3": 0.28909490660255555,
+        "9": 0.8672847198076666
+      },
+      "artificial_attractive_control_M_over_Lambda_n9": null
+    }
+  ]
+}
