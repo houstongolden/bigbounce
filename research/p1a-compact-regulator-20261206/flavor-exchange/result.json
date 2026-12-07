@@ -1,0 +1,65 @@
+{
+  "clifford_and_grassmann_checks": [
+    {
+      "metric_time_sign": 1,
+      "internal_dirac_labels": 1,
+      "nonzero_axial_grassmann_coefficients": 10,
+      "axial_wick_contraction": 1.0,
+      "squared_singlet_condensate": 1.0
+    },
+    {
+      "metric_time_sign": 1,
+      "internal_dirac_labels": 2,
+      "nonzero_axial_grassmann_coefficients": 60,
+      "axial_wick_contraction": 6.0,
+      "squared_singlet_condensate": 0.0
+    },
+    {
+      "metric_time_sign": 1,
+      "internal_dirac_labels": 3,
+      "nonzero_axial_grassmann_coefficients": 150,
+      "axial_wick_contraction": 18.0,
+      "squared_singlet_condensate": 4.0
+    },
+    {
+      "metric_time_sign": -1,
+      "internal_dirac_labels": 1,
+      "nonzero_axial_grassmann_coefficients": 10,
+      "axial_wick_contraction": 1.0,
+      "squared_singlet_condensate": 1.0
+    },
+    {
+      "metric_time_sign": -1,
+      "internal_dirac_labels": 2,
+      "nonzero_axial_grassmann_coefficients": 60,
+      "axial_wick_contraction": 6.0,
+      "squared_singlet_condensate": 0.0
+    },
+    {
+      "metric_time_sign": -1,
+      "internal_dirac_labels": 3,
+      "nonzero_axial_grassmann_coefficients": 150,
+      "axial_wick_contraction": 18.0,
+      "squared_singlet_condensate": 4.0
+    }
+  ],
+  "scalar_exchange_weight_relative_to_axial_contact": "1",
+  "contact_over_kappa_in_einstein_cartan_limit": "-3/16",
+  "ceiling_magnitude_comparison": [
+    {
+      "internal_dirac_labels": 1,
+      "flavor_summed_axial_exchange_ratio": 0.238732414637843,
+      "separate_scalar_singlet_ratio": 0.238732414637843
+    },
+    {
+      "internal_dirac_labels": 3,
+      "flavor_summed_axial_exchange_ratio": 0.238732414637843,
+      "separate_scalar_singlet_ratio": 0.716197243913529
+    },
+    {
+      "internal_dirac_labels": 9,
+      "flavor_summed_axial_exchange_ratio": 0.238732414637843,
+      "separate_scalar_singlet_ratio": 2.148591731740587
+    }
+  ]
+}
