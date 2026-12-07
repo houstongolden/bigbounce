@@ -1,0 +1,100 @@
+{
+  "scope": "Per-Dirac log determinant at zero shift in a fixed Euclidean four-ball",
+  "cutoff": 1,
+  "matrix_cases": 128,
+  "max_relative_matrix_error": 2.435367721072985e-15,
+  "local_hessian_difference": {
+    "finite_difference": -0.5520617580856424,
+    "analytic": -0.5520619563214134
+  },
+  "checks": [
+    {
+      "mass_over_cutoff": 0.0,
+      "axial": 0.012665147955292222,
+      "vector": 0.012665147955292222,
+      "difference": 0.0,
+      "axial_quadrature": 0.012665147955292222,
+      "vector_quadrature": 0.012665147955292222
+    },
+    {
+      "mass_over_cutoff": 0.001,
+      "axial": 0.012664486048706257,
+      "vector": 0.012665135290156934,
+      "difference": -6.49241450678016e-07,
+      "axial_quadrature": 0.012664486048706255,
+      "vector_quadrature": 0.012665135290156929
+    },
+    {
+      "mass_over_cutoff": 0.01,
+      "axial": 0.0126222864837699,
+      "vector": 0.012663881567135509,
+      "difference": -4.1595083365607234e-05,
+      "axial_quadrature": 0.012622286483769903,
+      "vector_quadrature": 0.012663881567135507
+    },
+    {
+      "mass_over_cutoff": 0.05,
+      "axial": 0.012000755602479544,
+      "vector": 0.012633564045179273,
+      "difference": -0.0006328084426997299,
+      "axial_quadrature": 0.012000755602479544,
+      "vector_quadrature": 0.012633564045179275
+    },
+    {
+      "mass_over_cutoff": 0.1,
+      "axial": 0.010703293101723783,
+      "vector": 0.012539750450784379,
+      "difference": -0.0018364573490605959,
+      "axial_quadrature": 0.010703293101723781,
+      "vector_quadrature": 0.012539750450784377
+    },
+    {
+      "mass_over_cutoff": 0.3,
+      "axial": 0.004430547796554594,
+      "vector": 0.011619401793846075,
+      "difference": -0.007188853997291481,
+      "axial_quadrature": 0.004430547796554595,
+      "vector_quadrature": 0.011619401793846074
+    },
+    {
+      "mass_over_cutoff": 0.5,
+      "axial": -0.00011953255736697234,
+      "vector": 0.010132118364233778,
+      "difference": -0.01025165092160075,
+      "axial_quadrature": -0.00011953255736697346,
+      "vector_quadrature": 0.010132118364233778
+    },
+    {
+      "mass_over_cutoff": 0.7,
+      "axial": -0.002446777326339633,
+      "vector": 0.00850009929885384,
+      "difference": -0.010946876625193473,
+      "axial_quadrature": -0.002446777326339629,
+      "vector_quadrature": 0.00850009929885384
+    },
+    {
+      "mass_over_cutoff": 1.0,
+      "axial": -0.003452376498110884,
+      "vector": 0.006332573977646111,
+      "difference": -0.009784950475756995,
+      "axial_quadrature": -0.003452376498110885,
+      "vector_quadrature": 0.006332573977646113
+    },
+    {
+      "mass_over_cutoff": 2.0,
+      "axial": -0.0021568344346273843,
+      "vector": 0.0025330295910584444,
+      "difference": -0.004689864025685829,
+      "axial_quadrature": -0.0021568344346273843,
+      "vector_quadrature": 0.0025330295910584444
+    },
+    {
+      "mass_over_cutoff": 5.0,
+      "axial": -0.00047438490428008495,
+      "vector": 0.00048712107520354703,
+      "difference": -0.000961505979483632,
+      "axial_quadrature": -0.00047438490428008967,
+      "vector_quadrature": 0.0004871210752035469
+    }
+  ]
+}
