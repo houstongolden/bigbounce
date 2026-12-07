@@ -1,0 +1,219 @@
+{
+  "label": "Conditional Gaussian planning sensitivity on fixed public mock",
+  "preserved_north": "Earlier crossed-moment planning inputs",
+  "new_south": "Forty-bank empirical point estimates",
+  "earlier_joint_bound_pairs": 615,
+  "new_joint_bound_pairs": 424,
+  "bottleneck": {
+    "footprint": "NGC",
+    "shell": 9,
+    "planning_sd_ratio": 0.9417644192756707,
+    "ceiling": 1.05,
+    "prefix_correlation": 0.8248012711621384,
+    "marginal_80_pairs": 171,
+    "joint_80_bound_pairs": 424,
+    "unreachable_reason": null
+  },
+  "assumed_seconds_per_north_south_pair": 255.76215536799282,
+  "new_serial_paint_hours": 30.12309829889693,
+  "south_shell_9_point_scenario": {
+    "footprint": "SGC",
+    "shell": 9,
+    "planning_sd_ratio": 0.8939436767805986,
+    "ceiling": 1.05,
+    "prefix_correlation": 0.8400805598428938,
+    "marginal_80_pairs": 74,
+    "joint_80_bound_pairs": 182,
+    "unreachable_reason": null
+  },
+  "south_shell_9_upper_ratio_stress": {
+    "planning_sd_ratio": 1.0598082382498166,
+    "ceiling": 1.05,
+    "prefix_correlation": 0.8400805598428938,
+    "marginal_80_pairs": null,
+    "joint_80_bound_pairs": null,
+    "unreachable_reason": "at_or_above_ceiling"
+  },
+  "all_gates": [
+    {
+      "footprint": "NGC",
+      "shell": 1,
+      "planning_sd_ratio": 0.8166214067741036,
+      "ceiling": 0.95,
+      "prefix_correlation": 0.8164965886531217,
+      "marginal_80_pairs": 94,
+      "joint_80_bound_pairs": 231,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 2,
+      "planning_sd_ratio": 0.8166257136889675,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8164965859777126,
+      "marginal_80_pairs": 36,
+      "joint_80_bound_pairs": 88,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 3,
+      "planning_sd_ratio": 0.8166952003165956,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.816496591701371,
+      "marginal_80_pairs": 36,
+      "joint_80_bound_pairs": 88,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 4,
+      "planning_sd_ratio": 0.8169189960299613,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8164966431227073,
+      "marginal_80_pairs": 36,
+      "joint_80_bound_pairs": 88,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 5,
+      "planning_sd_ratio": 0.8176712319885848,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8164972411713795,
+      "marginal_80_pairs": 37,
+      "joint_80_bound_pairs": 88,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 6,
+      "planning_sd_ratio": 0.8204402913723512,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8165052280608854,
+      "marginal_80_pairs": 38,
+      "joint_80_bound_pairs": 91,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 7,
+      "planning_sd_ratio": 0.8336656010804646,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8166694447044173,
+      "marginal_80_pairs": 42,
+      "joint_80_bound_pairs": 103,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 8,
+      "planning_sd_ratio": 0.8780082080122097,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8186363028350488,
+      "marginal_80_pairs": 67,
+      "joint_80_bound_pairs": 165,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "NGC",
+      "shell": 9,
+      "planning_sd_ratio": 0.9417644192756707,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8248012711621384,
+      "marginal_80_pairs": 171,
+      "joint_80_bound_pairs": 424,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 1,
+      "planning_sd_ratio": 0.8053942111036546,
+      "ceiling": 0.95,
+      "prefix_correlation": 0.7816300755579533,
+      "marginal_80_pairs": 92,
+      "joint_80_bound_pairs": 226,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 2,
+      "planning_sd_ratio": 0.8213246886217426,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.78552761223871,
+      "marginal_80_pairs": 43,
+      "joint_80_bound_pairs": 104,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 3,
+      "planning_sd_ratio": 0.8146115412922107,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.7819581563857266,
+      "marginal_80_pairs": 41,
+      "joint_80_bound_pairs": 99,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 4,
+      "planning_sd_ratio": 0.7872218574998265,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.78251058922858,
+      "marginal_80_pairs": 32,
+      "joint_80_bound_pairs": 78,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 5,
+      "planning_sd_ratio": 0.7558324609283936,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.7977758976245862,
+      "marginal_80_pairs": 24,
+      "joint_80_bound_pairs": 58,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 6,
+      "planning_sd_ratio": 0.7044830278888581,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8378779290798677,
+      "marginal_80_pairs": 15,
+      "joint_80_bound_pairs": 35,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 7,
+      "planning_sd_ratio": 0.6759282869362658,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8411848782657672,
+      "marginal_80_pairs": 13,
+      "joint_80_bound_pairs": 29,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 8,
+      "planning_sd_ratio": 0.6908078252951029,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.7679714193562899,
+      "marginal_80_pairs": 18,
+      "joint_80_bound_pairs": 42,
+      "unreachable_reason": null
+    },
+    {
+      "footprint": "SGC",
+      "shell": 9,
+      "planning_sd_ratio": 0.8939436767805986,
+      "ceiling": 1.05,
+      "prefix_correlation": 0.8400805598428938,
+      "marginal_80_pairs": 74,
+      "joint_80_bound_pairs": 182,
+      "unreachable_reason": null
+    }
+  ]
+}
