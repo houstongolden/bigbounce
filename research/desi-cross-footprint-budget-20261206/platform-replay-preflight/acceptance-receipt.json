@@ -1,0 +1,25 @@
+{
+  "workerCommit": "f5ba803c6c5d8f9afea53b5409298fbfdc384b04",
+  "scienceCommit": "d5d0f4ebf6726fd1db9c0ac0aaa833e349bed4a6",
+  "receiptSha256": "5311b042ef7e26e56c1002e4fde0a14177e8b3c55ae3470292b3058994b0833d",
+  "recipeSha256": "a902bdd94f14c1faff77a4880ccb06447e4cb42ce617153c2d06fe1696410d91",
+  "pinnedInputs": 31,
+  "measuredBanks": 14,
+  "verifiedDrawFingerprints": 1120,
+  "verifiedExactReceipt": true,
+  "coldWorkerRestoredWithoutExecution": true,
+  "authorizedNeighborDenied": true,
+  "sameDenialForUnknownRun": true,
+  "directLedgerAndArtifactsDenied": true,
+  "sameDigestAndRunIdAcrossLabs": true,
+  "neighborExecutedItsOwnStage": true,
+  "originalLedgerUnchanged": true,
+  "finalRevision": 3,
+  "provider": "Pro loopback PostgreSQL 15.19 (Homebrew)",
+  "transport": "TCP with TLS and SCRAM",
+  "verifiedAccountSessions": 3,
+  "tlsVersions": [
+    "TLSv1.3"
+  ],
+  "untrustedCertificateDenied": true
+}
