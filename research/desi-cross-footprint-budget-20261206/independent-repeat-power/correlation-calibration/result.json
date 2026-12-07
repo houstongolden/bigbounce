@@ -1,0 +1,439 @@
+{
+  "gaussian_null_correlation": 0.8272,
+  "size": 0.05,
+  "simulation_replicates": 32768,
+  "south_median_elapsed_seconds": 120.76920341647929,
+  "gaussian_design_counts": [
+    {
+      "alternative": 0.75,
+      "banks_80": 148,
+      "banks_90": 204,
+      "local_south_hours_80": 4.96495614045526,
+      "local_south_hours_90": 6.8435881936004925
+    },
+    {
+      "alternative": 0.65,
+      "banks_80": 40,
+      "banks_90": 55,
+      "local_south_hours_80": 1.3418800379608808,
+      "local_south_hours_90": 1.8450850521962112
+    },
+    {
+      "alternative": 0.5,
+      "banks_80": 18,
+      "banks_90": 24,
+      "local_south_hours_80": 0.6038460170823964,
+      "local_south_hours_90": 0.8051280227765286
+    },
+    {
+      "alternative": 0.0,
+      "banks_80": 7,
+      "banks_90": 9,
+      "local_south_hours_80": 0.23482900664315418,
+      "local_south_hours_90": 0.3019230085411982
+    }
+  ],
+  "asymptotic_gaussian_cutoff_rejections": {
+    "gaussian": 0.049999999999999975,
+    "student_t5": 0.17114336299544408,
+    "scale_contamination": 0.13937232397299404
+  },
+  "simulation": [
+    {
+      "banks": 16,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1602,
+          "known_law_fisher_calibration_rejections": 1197,
+          "gaussian_exact_calibration_rate": 0.04888916015625,
+          "known_law_fisher_calibration_rate": 0.036529541015625,
+          "exact_gaussian_model_power": 0.0499999999999965
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 14563,
+          "known_law_fisher_calibration_rejections": 12788,
+          "gaussian_exact_calibration_rate": 0.444427490234375,
+          "known_law_fisher_calibration_rate": 0.3902587890625,
+          "exact_gaussian_model_power": 0.444257556128483
+        }
+      ]
+    },
+    {
+      "banks": 16,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 2758,
+          "known_law_fisher_calibration_rejections": 267,
+          "gaussian_exact_calibration_rate": 0.08416748046875,
+          "known_law_fisher_calibration_rate": 0.008148193359375,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 14418,
+          "known_law_fisher_calibration_rejections": 3510,
+          "gaussian_exact_calibration_rate": 0.44000244140625,
+          "known_law_fisher_calibration_rate": 0.10711669921875,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 16,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 2282,
+          "known_law_fisher_calibration_rejections": 415,
+          "gaussian_exact_calibration_rate": 0.06964111328125,
+          "known_law_fisher_calibration_rate": 0.012664794921875,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 14588,
+          "known_law_fisher_calibration_rejections": 4888,
+          "gaussian_exact_calibration_rate": 0.4451904296875,
+          "known_law_fisher_calibration_rate": 0.149169921875,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 32,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1651,
+          "known_law_fisher_calibration_rejections": 1349,
+          "gaussian_exact_calibration_rate": 0.050384521484375,
+          "known_law_fisher_calibration_rate": 0.041168212890625,
+          "exact_gaussian_model_power": 0.049999999999999975
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 23519,
+          "known_law_fisher_calibration_rejections": 22542,
+          "gaussian_exact_calibration_rate": 0.717742919921875,
+          "known_law_fisher_calibration_rate": 0.68792724609375,
+          "exact_gaussian_model_power": 0.713953423762744
+        }
+      ]
+    },
+    {
+      "banks": 32,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3038,
+          "known_law_fisher_calibration_rejections": 402,
+          "gaussian_exact_calibration_rate": 0.09271240234375,
+          "known_law_fisher_calibration_rate": 0.01226806640625,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 21526,
+          "known_law_fisher_calibration_rejections": 8942,
+          "gaussian_exact_calibration_rate": 0.65692138671875,
+          "known_law_fisher_calibration_rate": 0.27288818359375,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 32,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 2629,
+          "known_law_fisher_calibration_rejections": 630,
+          "gaussian_exact_calibration_rate": 0.080230712890625,
+          "known_law_fisher_calibration_rate": 0.01922607421875,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 22061,
+          "known_law_fisher_calibration_rejections": 11759,
+          "gaussian_exact_calibration_rate": 0.673248291015625,
+          "known_law_fisher_calibration_rate": 0.358856201171875,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 64,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1658,
+          "known_law_fisher_calibration_rejections": 1456,
+          "gaussian_exact_calibration_rate": 0.05059814453125,
+          "known_law_fisher_calibration_rate": 0.04443359375,
+          "exact_gaussian_model_power": 0.05000000000000003
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 30684,
+          "known_law_fisher_calibration_rejections": 30442,
+          "gaussian_exact_calibration_rate": 0.9364013671875,
+          "known_law_fisher_calibration_rate": 0.92901611328125,
+          "exact_gaussian_model_power": 0.9370547710562632
+        }
+      ]
+    },
+    {
+      "banks": 64,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3403,
+          "known_law_fisher_calibration_rejections": 576,
+          "gaussian_exact_calibration_rate": 0.103851318359375,
+          "known_law_fisher_calibration_rate": 0.017578125,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 28265,
+          "known_law_fisher_calibration_rejections": 18641,
+          "gaussian_exact_calibration_rate": 0.862579345703125,
+          "known_law_fisher_calibration_rate": 0.568878173828125,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 64,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3218,
+          "known_law_fisher_calibration_rejections": 950,
+          "gaussian_exact_calibration_rate": 0.09820556640625,
+          "known_law_fisher_calibration_rate": 0.02899169921875,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 28708,
+          "known_law_fisher_calibration_rejections": 22244,
+          "gaussian_exact_calibration_rate": 0.8760986328125,
+          "known_law_fisher_calibration_rate": 0.6788330078125,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 128,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1642,
+          "known_law_fisher_calibration_rejections": 1518,
+          "gaussian_exact_calibration_rate": 0.05010986328125,
+          "known_law_fisher_calibration_rate": 0.04632568359375,
+          "exact_gaussian_model_power": 0.049999999999999906
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32706,
+          "known_law_fisher_calibration_rejections": 32693,
+          "gaussian_exact_calibration_rate": 0.99810791015625,
+          "known_law_fisher_calibration_rate": 0.997711181640625,
+          "exact_gaussian_model_power": 0.997972322144175
+        }
+      ]
+    },
+    {
+      "banks": 128,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3799,
+          "known_law_fisher_calibration_rejections": 715,
+          "gaussian_exact_calibration_rate": 0.115936279296875,
+          "known_law_fisher_calibration_rate": 0.021820068359375,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 31862,
+          "known_law_fisher_calibration_rejections": 28527,
+          "gaussian_exact_calibration_rate": 0.97235107421875,
+          "known_law_fisher_calibration_rate": 0.870574951171875,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 128,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3657,
+          "known_law_fisher_calibration_rejections": 1137,
+          "gaussian_exact_calibration_rate": 0.111602783203125,
+          "known_law_fisher_calibration_rate": 0.034698486328125,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 31995,
+          "known_law_fisher_calibration_rejections": 30180,
+          "gaussian_exact_calibration_rate": 0.976409912109375,
+          "known_law_fisher_calibration_rate": 0.9210205078125,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 256,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1642,
+          "known_law_fisher_calibration_rejections": 1546,
+          "gaussian_exact_calibration_rate": 0.05010986328125,
+          "known_law_fisher_calibration_rate": 0.04718017578125,
+          "exact_gaussian_model_power": 0.04999999999999996
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32768,
+          "known_law_fisher_calibration_rejections": 32768,
+          "gaussian_exact_calibration_rate": 1.0,
+          "known_law_fisher_calibration_rate": 1.0,
+          "exact_gaussian_model_power": 0.9999990465965812
+        }
+      ]
+    },
+    {
+      "banks": 256,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 4046,
+          "known_law_fisher_calibration_rejections": 870,
+          "gaussian_exact_calibration_rate": 0.12347412109375,
+          "known_law_fisher_calibration_rate": 0.02655029296875,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32671,
+          "known_law_fisher_calibration_rejections": 32376,
+          "gaussian_exact_calibration_rate": 0.997039794921875,
+          "known_law_fisher_calibration_rate": 0.988037109375,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 256,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 3976,
+          "known_law_fisher_calibration_rejections": 1306,
+          "gaussian_exact_calibration_rate": 0.121337890625,
+          "known_law_fisher_calibration_rate": 0.03985595703125,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32740,
+          "known_law_fisher_calibration_rejections": 32599,
+          "gaussian_exact_calibration_rate": 0.9991455078125,
+          "known_law_fisher_calibration_rate": 0.994842529296875,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 512,
+      "law": "gaussian",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 1617,
+          "known_law_fisher_calibration_rejections": 1555,
+          "gaussian_exact_calibration_rate": 0.049346923828125,
+          "known_law_fisher_calibration_rate": 0.047454833984375,
+          "exact_gaussian_model_power": 0.05000000000006148
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32768,
+          "known_law_fisher_calibration_rejections": 32768,
+          "gaussian_exact_calibration_rate": 1.0,
+          "known_law_fisher_calibration_rate": 1.0,
+          "exact_gaussian_model_power": 0.9999999999999772
+        }
+      ]
+    },
+    {
+      "banks": 512,
+      "law": "student_t5",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 4370,
+          "known_law_fisher_calibration_rejections": 1017,
+          "gaussian_exact_calibration_rate": 0.13336181640625,
+          "known_law_fisher_calibration_rate": 0.031036376953125,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32747,
+          "known_law_fisher_calibration_rejections": 32725,
+          "gaussian_exact_calibration_rate": 0.999359130859375,
+          "known_law_fisher_calibration_rate": 0.998687744140625,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    },
+    {
+      "banks": 512,
+      "law": "scale_contamination",
+      "rows": [
+        {
+          "rho": 0.8272,
+          "gaussian_exact_calibration_rejections": 4162,
+          "known_law_fisher_calibration_rejections": 1370,
+          "gaussian_exact_calibration_rate": 0.12701416015625,
+          "known_law_fisher_calibration_rate": 0.04180908203125,
+          "exact_gaussian_model_power": null
+        },
+        {
+          "rho": 0.65,
+          "gaussian_exact_calibration_rejections": 32768,
+          "known_law_fisher_calibration_rejections": 32768,
+          "gaussian_exact_calibration_rate": 1.0,
+          "known_law_fisher_calibration_rate": 1.0,
+          "exact_gaussian_model_power": null
+        }
+      ]
+    }
+  ]
+}
