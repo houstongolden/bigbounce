@@ -1,0 +1,120 @@
+{
+  "scope": "One Weyl determinant, real spatial shift, infinite Euclidean time",
+  "cutoff": 1,
+  "spatial_hessian": 0.01688686394038963,
+  "spatial_hessian_numerical": 0.016886857186372815,
+  "four_ball_hessian": 0.006332573977646111,
+  "spatial_to_four_ball_hessian": 2.6666666666666665,
+  "temporal_checks": [
+    {
+      "a": 0.0,
+      "b": 1.0,
+      "expected": -1.0,
+      "quadrature": -1.0000000000000155
+    },
+    {
+      "a": 1.0,
+      "b": 0.0,
+      "expected": 1.0,
+      "quadrature": 1.0000000000000273
+    },
+    {
+      "a": 1.0,
+      "b": 1.0,
+      "expected": 0.0,
+      "quadrature": 0.0
+    },
+    {
+      "a": 0.03,
+      "b": 0.7,
+      "expected": -0.6699999999999999,
+      "quadrature": -0.6699999999999764
+    },
+    {
+      "a": 0.1,
+      "b": 2.0,
+      "expected": -1.9,
+      "quadrature": -1.900000000000033
+    },
+    {
+      "a": 1.2,
+      "b": 0.8,
+      "expected": 0.3999999999999999,
+      "quadrature": 0.39999999999997443
+    },
+    {
+      "a": 5.0,
+      "b": 1.0,
+      "expected": 4.0,
+      "quadrature": 4.000000000000103
+    }
+  ],
+  "spatial_checks": [
+    {
+      "radius_over_cutoff": 0.0,
+      "formula": 0.0,
+      "canonical": 0.0,
+      "displaced": 0.0
+    },
+    {
+      "radius_over_cutoff": 0.01,
+      "formula": 8.443347535875112e-07,
+      "canonical": 8.443347535875147e-07,
+      "displaced": 8.443347535839074e-07
+    },
+    {
+      "radius_over_cutoff": 0.1,
+      "formula": 8.434988538224621e-05,
+      "canonical": 8.43498853822467e-05,
+      "displaced": 8.434988538224479e-05
+    },
+    {
+      "radius_over_cutoff": 0.5,
+      "formula": 0.0020580865427349856,
+      "canonical": 0.002058086542734986,
+      "displaced": 0.0020580865427349843
+    },
+    {
+      "radius_over_cutoff": 0.9,
+      "formula": 0.0062852063242933185,
+      "canonical": 0.006285206324293369,
+      "displaced": 0.00628520632429332
+    },
+    {
+      "radius_over_cutoff": 0.999999,
+      "formula": 0.0075990752636875564,
+      "canonical": 0.00759907526368756,
+      "displaced": 0.007599075263687556
+    },
+    {
+      "radius_over_cutoff": 1.0,
+      "formula": 0.007599088773175333,
+      "canonical": 0.007599088773175333,
+      "displaced": 0.007599088773175331
+    },
+    {
+      "radius_over_cutoff": 1.000001,
+      "formula": 0.007599102282669862,
+      "canonical": 0.007599102282669862,
+      "displaced": 0.007599102282669866
+    },
+    {
+      "radius_over_cutoff": 1.2,
+      "formula": 0.010413566096573602,
+      "canonical": 0.0104135660965736,
+      "displaced": 0.010413566096573585
+    },
+    {
+      "radius_over_cutoff": 2.0,
+      "formula": 0.022797266319525996,
+      "canonical": 0.022797266319526,
+      "displaced": 0.022797266319525986
+    },
+    {
+      "radius_over_cutoff": 5.0,
+      "formula": 0.07244464630427151,
+      "canonical": 0.07244464630427151,
+      "displaced": 0.07244464630427154
+    }
+  ]
+}
