@@ -1,0 +1,74 @@
+{
+  "label": "Exploratory single-public-mock exchangeability sensitivity",
+  "primary_shell": 9,
+  "banks": 40,
+  "differences": 20,
+  "subsets": 1048576,
+  "pairing": "Adjacent banks in frozen seed order",
+  "reduction_sha256": "0919bd5ff66205b8183303a5aaf1688d323c153b0d928f0363d0a853d5f45370",
+  "shells": [
+    {
+      "shell": 1,
+      "ceiling": 0.95,
+      "numerator": 7975,
+      "denominator": 262144,
+      "conditional_p": 0.030422210693359375
+    },
+    {
+      "shell": 2,
+      "ceiling": 1.05,
+      "numerator": 19117,
+      "denominator": 1048576,
+      "conditional_p": 0.01823139190673828
+    },
+    {
+      "shell": 3,
+      "ceiling": 1.05,
+      "numerator": 2869,
+      "denominator": 262144,
+      "conditional_p": 0.010944366455078125
+    },
+    {
+      "shell": 4,
+      "ceiling": 1.05,
+      "numerator": 407,
+      "denominator": 131072,
+      "conditional_p": 0.00310516357421875
+    },
+    {
+      "shell": 5,
+      "ceiling": 1.05,
+      "numerator": 1283,
+      "denominator": 1048576,
+      "conditional_p": 0.0012235641479492188
+    },
+    {
+      "shell": 6,
+      "ceiling": 1.05,
+      "numerator": 247,
+      "denominator": 524288,
+      "conditional_p": 0.0004711151123046875
+    },
+    {
+      "shell": 7,
+      "ceiling": 1.05,
+      "numerator": 3917,
+      "denominator": 524288,
+      "conditional_p": 0.0074710845947265625
+    },
+    {
+      "shell": 8,
+      "ceiling": 1.05,
+      "numerator": 413,
+      "denominator": 16384,
+      "conditional_p": 0.02520751953125
+    },
+    {
+      "shell": 9,
+      "ceiling": 1.05,
+      "numerator": 12063,
+      "denominator": 524288,
+      "conditional_p": 0.023008346557617188
+    }
+  ]
+}

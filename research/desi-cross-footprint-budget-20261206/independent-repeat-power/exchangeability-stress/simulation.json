@@ -1,0 +1,677 @@
+{
+  "scope": "Synthetic iid paired banks only",
+  "seed": 2026120701,
+  "rng": "NumPy PCG64, separate data and mask streams per cell",
+  "replicates_per_cell": 4096,
+  "masks_per_replicate": 511,
+  "alpha": 0.05,
+  "latent_correlation": 0.84,
+  "null": "s>=1, evaluated at s=1",
+  "alternative_s": 0.8513749302857142,
+  "model": {
+    "observations": "X=s*Z_X+mu_x, cY=Z_Y+mu_cy. Latent margins have unit variances.",
+    "mu_x": 1.25,
+    "mu_cy": -0.75,
+    "laws": {
+      "gaussian": "Z_Y=G, Z_X=rho*G+sqrt(1-rho^2)*H, for independent standard normals G,H.",
+      "shared_t5": "Gaussian pair multiplied by shared sqrt(3/chi2(5)), independently per bank.",
+      "shared_rare_variance": "Gaussian pair multiplied by the same sqrt(V) per bank. V=9 with probability .02 and V=(1-.02*9)/.98 otherwise, matching the prior coverage stress.",
+      "heavy_x_innovation": "Z_Y=G, Z_X=rho*G+sqrt(1-rho^2)*sqrt(3/5)*T, where G is standard normal and T is independent standard Student t5."
+    }
+  },
+  "decisions": {
+    "pitman_morgan": "Upper-tail t(n-2) probability of r*sqrt((n-2)/(1-r^2)), where r=Pearson corr(cY+X,cY-X). Reject p<=alpha.",
+    "difference_sign_flip": "Take disjoint successive paired-bank differences, then W=(delta cY)^2-(delta X)^2. Reject p<=alpha for p=(1+count(mask dot W <= 0))/(1+B). Each replicate independently draws B masks with iid Bernoulli(1/2) entries."
+  },
+  "interpretation": "The Gaussian reference is exact at the bivariate Gaussian boundary. The first three laws are exchangeable at s=1, yielding symmetric independent difference weights. The heavy-X law has equal boundary variances but different marginal laws. The sign-flip decision is monotone in s for fixed latent data and masks.",
+  "cells": [
+    {
+      "law": "gaussian",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 213,
+        "rate": 0.052001953125,
+        "binomial_mc_standard_error": 0.0034692338484400885,
+        "pointwise_95_percent_wilson_interval": [
+          0.0456123794790384,
+          0.059231054867892804
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 208,
+        "rate": 0.05078125,
+        "binomial_mc_standard_error": 0.0034304798575186513,
+        "pointwise_95_percent_wilson_interval": [
+          0.04446852354122356,
+          0.057935792098206096
+        ]
+      },
+      "pitman_morgan_only": 138,
+      "difference_sign_flip_only": 133
+    },
+    {
+      "law": "gaussian",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 2372,
+        "rate": 0.5791015625,
+        "binomial_mc_standard_error": 0.007714113973554381,
+        "pointwise_95_percent_wilson_interval": [
+          0.5639149637374505,
+          0.5941399285086499
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 1369,
+        "rate": 0.334228515625,
+        "binomial_mc_standard_error": 0.007370625936865777,
+        "pointwise_95_percent_wilson_interval": [
+          0.31994361244583724,
+          0.3488240670754523
+        ]
+      },
+      "pitman_morgan_only": 1191,
+      "difference_sign_flip_only": 188
+    },
+    {
+      "law": "gaussian",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 195,
+        "rate": 0.047607421875,
+        "binomial_mc_standard_error": 0.0033270962045968138,
+        "pointwise_95_percent_wilson_interval": [
+          0.04149960185823609,
+          0.05456300514168953
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 188,
+        "rate": 0.0458984375,
+        "binomial_mc_standard_error": 0.003269763038194364,
+        "pointwise_95_percent_wilson_interval": [
+          0.0399041902159216,
+          0.052743650593501855
+        ]
+      },
+      "pitman_morgan_only": 126,
+      "difference_sign_flip_only": 119
+    },
+    {
+      "law": "gaussian",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3836,
+        "rate": 0.9365234375,
+        "binomial_mc_standard_error": 0.0038096585374760247,
+        "pointwise_95_percent_wilson_interval": [
+          0.9286399311008992,
+          0.943588918701655
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 2848,
+        "rate": 0.6953125,
+        "binomial_mc_standard_error": 0.007191796055495818,
+        "pointwise_95_percent_wilson_interval": [
+          0.6810392520831762,
+          0.7092197411170719
+        ]
+      },
+      "pitman_morgan_only": 1017,
+      "difference_sign_flip_only": 29
+    },
+    {
+      "law": "gaussian",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 208,
+        "rate": 0.05078125,
+        "binomial_mc_standard_error": 0.0034304798575186513,
+        "pointwise_95_percent_wilson_interval": [
+          0.04446852354122356,
+          0.057935792098206096
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 188,
+        "rate": 0.0458984375,
+        "binomial_mc_standard_error": 0.003269763038194364,
+        "pointwise_95_percent_wilson_interval": [
+          0.0399041902159216,
+          0.052743650593501855
+        ]
+      },
+      "pitman_morgan_only": 136,
+      "difference_sign_flip_only": 116
+    },
+    {
+      "law": "gaussian",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 4088,
+        "rate": 0.998046875,
+        "binomial_mc_standard_error": 0.0006898592868321115,
+        "pointwise_95_percent_wilson_interval": [
+          0.9961504506055915,
+          0.9990099820550408
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 3837,
+        "rate": 0.936767578125,
+        "binomial_mc_standard_error": 0.0038028207913852704,
+        "pointwise_95_percent_wilson_interval": [
+          0.9288972057773469,
+          0.9438194677667077
+        ]
+      },
+      "pitman_morgan_only": 252,
+      "difference_sign_flip_only": 1
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 428,
+        "rate": 0.1044921875,
+        "binomial_mc_standard_error": 0.004779655837471359,
+        "pointwise_95_percent_wilson_interval": [
+          0.09549187550073626,
+          0.11423366326876158
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 210,
+        "rate": 0.05126953125,
+        "binomial_mc_standard_error": 0.0034460464218087736,
+        "pointwise_95_percent_wilson_interval": [
+          0.04492593949542012,
+          0.05845402362701016
+        ]
+      },
+      "pitman_morgan_only": 306,
+      "difference_sign_flip_only": 88
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 2258,
+        "rate": 0.55126953125,
+        "binomial_mc_standard_error": 0.007771320144507561,
+        "pointwise_95_percent_wilson_interval": [
+          0.5359970469344574,
+          0.5664459387806077
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 1204,
+        "rate": 0.2939453125,
+        "binomial_mc_standard_error": 0.0071182373635532885,
+        "pointwise_95_percent_wilson_interval": [
+          0.28019209340924206,
+          0.3080846687644963
+        ]
+      },
+      "pitman_morgan_only": 1191,
+      "difference_sign_flip_only": 137
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 495,
+        "rate": 0.120849609375,
+        "binomial_mc_standard_error": 0.005093006590903626,
+        "pointwise_95_percent_wilson_interval": [
+          0.11122111024699073,
+          0.13118861920302788
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 206,
+        "rate": 0.05029296875,
+        "binomial_mc_standard_error": 0.003414825288224786,
+        "pointwise_95_percent_wilson_interval": [
+          0.044011278822729566,
+          0.05741738933369947
+        ]
+      },
+      "pitman_morgan_only": 354,
+      "difference_sign_flip_only": 65
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3574,
+        "rate": 0.87255859375,
+        "binomial_mc_standard_error": 0.005210418457635394,
+        "pointwise_95_percent_wilson_interval": [
+          0.8619961004422974,
+          0.8824229290871757
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 2463,
+        "rate": 0.601318359375,
+        "binomial_mc_standard_error": 0.007650421730192037,
+        "pointwise_95_percent_wilson_interval": [
+          0.5862356010713923,
+          0.6162112516512364
+        ]
+      },
+      "pitman_morgan_only": 1157,
+      "difference_sign_flip_only": 46
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 515,
+        "rate": 0.125732421875,
+        "binomial_mc_standard_error": 0.0051804305171368305,
+        "pointwise_95_percent_wilson_interval": [
+          0.11592834586488998,
+          0.1362378584151348
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 175,
+        "rate": 0.042724609375,
+        "binomial_mc_standard_error": 0.0031599304473080773,
+        "pointwise_95_percent_wilson_interval": [
+          0.036947808831559584,
+          0.04935832333835985
+        ]
+      },
+      "pitman_morgan_only": 386,
+      "difference_sign_flip_only": 46
+    },
+    {
+      "law": "shared_t5",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3971,
+        "rate": 0.969482421875,
+        "binomial_mc_standard_error": 0.002687602448555328,
+        "pointwise_95_percent_wilson_interval": [
+          0.963759047527144,
+          0.974326007377952
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 3390,
+        "rate": 0.82763671875,
+        "binomial_mc_standard_error": 0.0059014981820432275,
+        "pointwise_95_percent_wilson_interval": [
+          0.8157643517817602,
+          0.8388951093116558
+        ]
+      },
+      "pitman_morgan_only": 588,
+      "difference_sign_flip_only": 7
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 348,
+        "rate": 0.0849609375,
+        "binomial_mc_standard_error": 0.004356618096645585,
+        "pointwise_95_percent_wilson_interval": [
+          0.07680615146991471,
+          0.09389348797955835
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 187,
+        "rate": 0.045654296875,
+        "binomial_mc_standard_error": 0.003261472466444763,
+        "pointwise_95_percent_wilson_interval": [
+          0.039676468947259125,
+          0.052483548120664025
+        ]
+      },
+      "pitman_morgan_only": 262,
+      "difference_sign_flip_only": 101
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 2246,
+        "rate": 0.54833984375,
+        "binomial_mc_standard_error": 0.007775902710643125,
+        "pointwise_95_percent_wilson_interval": [
+          0.5330611354834872,
+          0.5635279653335742
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 1209,
+        "rate": 0.295166015625,
+        "binomial_mc_standard_error": 0.007126833625849054,
+        "pointwise_95_percent_wilson_interval": [
+          0.2813948296735927,
+          0.30932105120764725
+        ]
+      },
+      "pitman_morgan_only": 1221,
+      "difference_sign_flip_only": 184
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 510,
+        "rate": 0.12451171875,
+        "binomial_mc_standard_error": 0.005158819214175953,
+        "pointwise_95_percent_wilson_interval": [
+          0.11475105895114629,
+          0.13497602662137698
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 209,
+        "rate": 0.051025390625,
+        "binomial_mc_standard_error": 0.0034382740654238645,
+        "pointwise_95_percent_wilson_interval": [
+          0.04469721025882503,
+          0.058194929122104944
+        ]
+      },
+      "pitman_morgan_only": 372,
+      "difference_sign_flip_only": 71
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3618,
+        "rate": 0.88330078125,
+        "binomial_mc_standard_error": 0.005016586529065212,
+        "pointwise_95_percent_wilson_interval": [
+          0.8731073554786435,
+          0.8927759186768431
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 2601,
+        "rate": 0.635009765625,
+        "binomial_mc_standard_error": 0.0075223034773883165,
+        "pointwise_95_percent_wilson_interval": [
+          0.6201461864397757,
+          0.6496203426098957
+        ]
+      },
+      "pitman_morgan_only": 1056,
+      "difference_sign_flip_only": 39
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 530,
+        "rate": 0.12939453125,
+        "binomial_mc_standard_error": 0.005244313944007241,
+        "pointwise_95_percent_wilson_interval": [
+          0.11946206360405066,
+          0.1400214967984788
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 203,
+        "rate": 0.049560546875,
+        "binomial_mc_standard_error": 0.0033911757569843716,
+        "pointwise_95_percent_wilson_interval": [
+          0.04332573797753958,
+          0.05663945895438853
+        ]
+      },
+      "pitman_morgan_only": 390,
+      "difference_sign_flip_only": 63
+    },
+    {
+      "law": "shared_rare_variance",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3997,
+        "rate": 0.975830078125,
+        "binomial_mc_standard_error": 0.0023996325784608045,
+        "pointwise_95_percent_wilson_interval": [
+          0.9706621520616038,
+          0.9801063201225003
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 3462,
+        "rate": 0.84521484375,
+        "binomial_mc_standard_error": 0.0056515586478478866,
+        "pointwise_95_percent_wilson_interval": [
+          0.8338150005188198,
+          0.8559677699626185
+        ]
+      },
+      "pitman_morgan_only": 544,
+      "difference_sign_flip_only": 9
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 287,
+        "rate": 0.070068359375,
+        "binomial_mc_standard_error": 0.003988471680367276,
+        "pointwise_95_percent_wilson_interval": [
+          0.06264722053899238,
+          0.07829517067896177
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 226,
+        "rate": 0.05517578125,
+        "binomial_mc_standard_error": 0.003567547630660902,
+        "pointwise_95_percent_wilson_interval": [
+          0.04859116651805456,
+          0.06259397646838068
+        ]
+      },
+      "pitman_morgan_only": 201,
+      "difference_sign_flip_only": 140
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 40,
+      "n_disjoint_differences": 20,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 2474,
+        "rate": 0.60400390625,
+        "binomial_mc_standard_error": 0.00764161847268083,
+        "pointwise_95_percent_wilson_interval": [
+          0.588935861117659,
+          0.618877052761473
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 1484,
+        "rate": 0.3623046875,
+        "binomial_mc_standard_error": 0.007510409457780409,
+        "pointwise_95_percent_wilson_interval": [
+          0.3477199050292989,
+          0.37714750476452624
+        ]
+      },
+      "pitman_morgan_only": 1157,
+      "difference_sign_flip_only": 167
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 335,
+        "rate": 0.081787109375,
+        "binomial_mc_standard_error": 0.004281876611166229,
+        "pointwise_95_percent_wilson_interval": [
+          0.07378142648093824,
+          0.09057650432903078
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 259,
+        "rate": 0.063232421875,
+        "binomial_mc_standard_error": 0.0038028207913852704,
+        "pointwise_95_percent_wilson_interval": [
+          0.05618053223329235,
+          0.07110279422265313
+        ]
+      },
+      "pitman_morgan_only": 215,
+      "difference_sign_flip_only": 139
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 120,
+      "n_disjoint_differences": 60,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 3742,
+        "rate": 0.91357421875,
+        "binomial_mc_standard_error": 0.004390496149836629,
+        "pointwise_95_percent_wilson_interval": [
+          0.9045768022865681,
+          0.9217966158149569
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 2812,
+        "rate": 0.6865234375,
+        "binomial_mc_standard_error": 0.007248535130553151,
+        "pointwise_95_percent_wilson_interval": [
+          0.6721473833392579,
+          0.7005499551669789
+        ]
+      },
+      "pitman_morgan_only": 964,
+      "difference_sign_flip_only": 34
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 1.0,
+      "estimand": "boundary null rejection",
+      "pitman_morgan": {
+        "rejections": 344,
+        "rate": 0.083984375,
+        "binomial_mc_standard_error": 0.004333818450543395,
+        "pointwise_95_percent_wilson_interval": [
+          0.07587508107932789,
+          0.09287326340414392
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 269,
+        "rate": 0.065673828125,
+        "binomial_mc_standard_error": 0.0038704855388878826,
+        "pointwise_95_percent_wilson_interval": [
+          0.05848741162895583,
+          0.07367415224199275
+        ]
+      },
+      "pitman_morgan_only": 197,
+      "difference_sign_flip_only": 122
+    },
+    {
+      "law": "heavy_x_innovation",
+      "n_banks": 240,
+      "n_disjoint_differences": 120,
+      "s": 0.8513749302857142,
+      "estimand": "power",
+      "pitman_morgan": {
+        "rejections": 4041,
+        "rate": 0.986572265625,
+        "binomial_mc_standard_error": 0.0017983981536580475,
+        "pointwise_95_percent_wilson_interval": [
+          0.9825638389733109,
+          0.9896688778368068
+        ]
+      },
+      "difference_sign_flip": {
+        "rejections": 3670,
+        "rate": 0.89599609375,
+        "binomial_mc_standard_error": 0.0047697751840451875,
+        "pointwise_95_percent_wilson_interval": [
+          0.8862734838085056,
+          0.9049766249049971
+        ]
+      },
+      "pitman_morgan_only": 373,
+      "difference_sign_flip_only": 2
+    }
+  ]
+}
