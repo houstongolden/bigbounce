@@ -1,0 +1,1051 @@
+{
+  "seed": 2026121002,
+  "replicates_per_case": 16384,
+  "numpy": "2.5.5",
+  "cases": [
+    {
+      "case": "qso-only",
+      "family": "gaussian",
+      "true_ratio": 0.816496580927726,
+      "mse_log_ratio": {
+        "nested": 0.005796913249451042,
+        "reference-only": 0.0,
+        "challenger-only": 0.0,
+        "complete-bank": 0.0
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 0,
+              "wrong": 737,
+              "operational_failure_rate": 0.04498291015625
+            },
+            "reference-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "challenger-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16384,
+              "only_nested_wrong": 737,
+              "only_shared_wrong": 0
+            },
+            "complete-bank": {
+              "both_valid": 16384,
+              "only_nested_wrong": 737,
+              "only_shared_wrong": 0
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 0,
+              "wrong": 79,
+              "operational_failure_rate": 0.00482177734375
+            },
+            "reference-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "challenger-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16384,
+              "only_nested_wrong": 79,
+              "only_shared_wrong": 0
+            },
+            "complete-bank": {
+              "both_valid": 16384,
+              "only_nested_wrong": 79,
+              "only_shared_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "lrg-only",
+      "family": "gaussian",
+      "true_ratio": 1.1547005383792515,
+      "mse_log_ratio": {
+        "nested": 0.005985173965288847,
+        "reference-only": 1.6231978312538667e-32,
+        "challenger-only": 1.638846012052013e-32,
+        "complete-bank": 1.637642305836771e-32
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 0,
+              "wrong": 376,
+              "operational_failure_rate": 0.02294921875
+            },
+            "reference-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "challenger-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16384,
+              "only_nested_wrong": 376,
+              "only_shared_wrong": 0
+            },
+            "complete-bank": {
+              "both_valid": 16384,
+              "only_nested_wrong": 376,
+              "only_shared_wrong": 0
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 0,
+              "wrong": 2031,
+              "operational_failure_rate": 0.12396240234375
+            },
+            "reference-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "challenger-only": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 0,
+              "operational_failure_rate": 0.0
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16384,
+              "only_nested_wrong": 2031,
+              "only_shared_wrong": 0
+            },
+            "complete-bank": {
+              "both_valid": 16384,
+              "only_nested_wrong": 2031,
+              "only_shared_wrong": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.92-interaction-0.25",
+      "family": "gaussian",
+      "true_ratio": 0.92,
+      "mse_log_ratio": {
+        "nested": 0.045030866169202245,
+        "reference-only": 0.010945262711882285,
+        "challenger-only": 0.004445598554435771,
+        "complete-bank": 0.0037163014442744527
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 7,
+              "wrong": 6832,
+              "operational_failure_rate": 0.41741943359375
+            },
+            "reference-only": {
+              "invalid": 31,
+              "wrong": 4218,
+              "operational_failure_rate": 0.25933837890625
+            },
+            "challenger-only": {
+              "invalid": 4,
+              "wrong": 4498,
+              "operational_failure_rate": 0.2747802734375
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 3885,
+              "operational_failure_rate": 0.23712158203125
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16349,
+              "only_nested_wrong": 5322,
+              "only_shared_wrong": 2736
+            },
+            "complete-bank": {
+              "both_valid": 16377,
+              "only_nested_wrong": 4278,
+              "only_shared_wrong": 1330
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 7,
+              "wrong": 3892,
+              "operational_failure_rate": 0.23797607421875
+            },
+            "reference-only": {
+              "invalid": 31,
+              "wrong": 733,
+              "operational_failure_rate": 0.046630859375
+            },
+            "challenger-only": {
+              "invalid": 4,
+              "wrong": 590,
+              "operational_failure_rate": 0.0362548828125
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 348,
+              "operational_failure_rate": 0.021240234375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16349,
+              "only_nested_wrong": 3755,
+              "only_shared_wrong": 622
+            },
+            "complete-bank": {
+              "both_valid": 16377,
+              "only_nested_wrong": 3677,
+              "only_shared_wrong": 133
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.25",
+      "family": "gaussian",
+      "true_ratio": 0.98,
+      "mse_log_ratio": {
+        "nested": 0.040096095923632426,
+        "reference-only": 0.0062236210641972165,
+        "challenger-only": 0.004768467607528627,
+        "complete-bank": 0.0033055368407191453
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 3,
+              "wrong": 6996,
+              "operational_failure_rate": 0.42718505859375
+            },
+            "reference-only": {
+              "invalid": 7,
+              "wrong": 6323,
+              "operational_failure_rate": 0.3863525390625
+            },
+            "challenger-only": {
+              "invalid": 1,
+              "wrong": 4855,
+              "operational_failure_rate": 0.29638671875
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 4793,
+              "operational_failure_rate": 0.29254150390625
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16376,
+              "only_nested_wrong": 4115,
+              "only_shared_wrong": 3442
+            },
+            "complete-bank": {
+              "both_valid": 16381,
+              "only_nested_wrong": 4092,
+              "only_shared_wrong": 1889
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 3,
+              "wrong": 5777,
+              "operational_failure_rate": 0.352783203125
+            },
+            "reference-only": {
+              "invalid": 7,
+              "wrong": 2331,
+              "operational_failure_rate": 0.1427001953125
+            },
+            "challenger-only": {
+              "invalid": 1,
+              "wrong": 3177,
+              "operational_failure_rate": 0.1939697265625
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 1844,
+              "operational_failure_rate": 0.112548828125
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16376,
+              "only_nested_wrong": 5109,
+              "only_shared_wrong": 1667
+            },
+            "complete-bank": {
+              "both_valid": 16381,
+              "only_nested_wrong": 4667,
+              "only_shared_wrong": 732
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.02-interaction-0.25",
+      "family": "gaussian",
+      "true_ratio": 1.02,
+      "mse_log_ratio": {
+        "nested": 0.0400129929710776,
+        "reference-only": 0.004578030811833513,
+        "challenger-only": 0.005535696448316052,
+        "complete-bank": 0.0033318414222723745
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 6,
+              "wrong": 5246,
+              "operational_failure_rate": 0.320556640625
+            },
+            "reference-only": {
+              "invalid": 8,
+              "wrong": 2774,
+              "operational_failure_rate": 0.1697998046875
+            },
+            "challenger-only": {
+              "invalid": 7,
+              "wrong": 2460,
+              "operational_failure_rate": 0.15057373046875
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 1975,
+              "operational_failure_rate": 0.12054443359375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16374,
+              "only_nested_wrong": 3946,
+              "only_shared_wrong": 1473
+            },
+            "complete-bank": {
+              "both_valid": 16378,
+              "only_nested_wrong": 4031,
+              "only_shared_wrong": 760
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 6,
+              "wrong": 7635,
+              "operational_failure_rate": 0.46636962890625
+            },
+            "reference-only": {
+              "invalid": 8,
+              "wrong": 5947,
+              "operational_failure_rate": 0.36346435546875
+            },
+            "challenger-only": {
+              "invalid": 7,
+              "wrong": 7781,
+              "operational_failure_rate": 0.475341796875
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 6361,
+              "operational_failure_rate": 0.38824462890625
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16374,
+              "only_nested_wrong": 4671,
+              "only_shared_wrong": 2986
+            },
+            "complete-bank": {
+              "both_valid": 16378,
+              "only_nested_wrong": 3692,
+              "only_shared_wrong": 2415
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.08-interaction-0.25",
+      "family": "gaussian",
+      "true_ratio": 1.08,
+      "mse_log_ratio": {
+        "nested": 0.04109783653311201,
+        "reference-only": 0.0045773975956162035,
+        "challenger-only": 0.008870065318378535,
+        "complete-bank": 0.003738523527996444
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 5,
+              "wrong": 3414,
+              "operational_failure_rate": 0.20867919921875
+            },
+            "reference-only": {
+              "invalid": 4,
+              "wrong": 763,
+              "operational_failure_rate": 0.04681396484375
+            },
+            "challenger-only": {
+              "invalid": 12,
+              "wrong": 923,
+              "operational_failure_rate": 0.05706787109375
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 587,
+              "operational_failure_rate": 0.03582763671875
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16379,
+              "only_nested_wrong": 3001,
+              "only_shared_wrong": 350
+            },
+            "complete-bank": {
+              "both_valid": 16379,
+              "only_nested_wrong": 3059,
+              "only_shared_wrong": 232
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 5,
+              "wrong": 6336,
+              "operational_failure_rate": 0.38702392578125
+            },
+            "reference-only": {
+              "invalid": 4,
+              "wrong": 3966,
+              "operational_failure_rate": 0.2423095703125
+            },
+            "challenger-only": {
+              "invalid": 12,
+              "wrong": 4030,
+              "operational_failure_rate": 0.2467041015625
+            },
+            "complete-bank": {
+              "invalid": 0,
+              "wrong": 3767,
+              "operational_failure_rate": 0.22991943359375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16379,
+              "only_nested_wrong": 4055,
+              "only_shared_wrong": 1685
+            },
+            "complete-bank": {
+              "both_valid": 16379,
+              "only_nested_wrong": 3888,
+              "only_shared_wrong": 1318
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.60",
+      "family": "gaussian",
+      "true_ratio": 0.98,
+      "mse_log_ratio": {
+        "nested": 0.3322270168558807,
+        "reference-only": 0.0678899515652845,
+        "challenger-only": 0.06905112177517117,
+        "complete-bank": 0.030871672974384836
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 3405,
+              "wrong": 6051,
+              "operational_failure_rate": 0.5771484375
+            },
+            "reference-only": {
+              "invalid": 2931,
+              "wrong": 6037,
+              "operational_failure_rate": 0.54736328125
+            },
+            "challenger-only": {
+              "invalid": 2638,
+              "wrong": 5393,
+              "operational_failure_rate": 0.49017333984375
+            },
+            "complete-bank": {
+              "invalid": 885,
+              "wrong": 5996,
+              "operational_failure_rate": 0.41998291015625
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 12545,
+              "only_nested_wrong": 3358,
+              "only_shared_wrong": 3025
+            },
+            "complete-bank": {
+              "both_valid": 12894,
+              "only_nested_wrong": 2850,
+              "only_shared_wrong": 2035
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 3405,
+              "wrong": 5730,
+              "operational_failure_rate": 0.55755615234375
+            },
+            "reference-only": {
+              "invalid": 2931,
+              "wrong": 5180,
+              "operational_failure_rate": 0.49505615234375
+            },
+            "challenger-only": {
+              "invalid": 2638,
+              "wrong": 6008,
+              "operational_failure_rate": 0.5277099609375
+            },
+            "complete-bank": {
+              "invalid": 885,
+              "wrong": 6279,
+              "operational_failure_rate": 0.437255859375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 12545,
+              "only_nested_wrong": 3354,
+              "only_shared_wrong": 2753
+            },
+            "complete-bank": {
+              "both_valid": 12894,
+              "only_nested_wrong": 2930,
+              "only_shared_wrong": 2021
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.92-interaction-0.25",
+      "family": "student-t5",
+      "true_ratio": 0.92,
+      "mse_log_ratio": {
+        "nested": 0.05984107626296049,
+        "reference-only": 0.01553169275396728,
+        "challenger-only": 0.006973446104205919,
+        "complete-bank": 0.005161080009178051
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 113,
+              "wrong": 6898,
+              "operational_failure_rate": 0.42791748046875
+            },
+            "reference-only": {
+              "invalid": 146,
+              "wrong": 4548,
+              "operational_failure_rate": 0.2864990234375
+            },
+            "challenger-only": {
+              "invalid": 68,
+              "wrong": 4790,
+              "operational_failure_rate": 0.2965087890625
+            },
+            "complete-bank": {
+              "invalid": 14,
+              "wrong": 4357,
+              "operational_failure_rate": 0.26678466796875
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16194,
+              "only_nested_wrong": 4960,
+              "only_shared_wrong": 2660
+            },
+            "complete-bank": {
+              "both_valid": 16267,
+              "only_nested_wrong": 4163,
+              "only_shared_wrong": 1607
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 113,
+              "wrong": 4058,
+              "operational_failure_rate": 0.25457763671875
+            },
+            "reference-only": {
+              "invalid": 146,
+              "wrong": 927,
+              "operational_failure_rate": 0.06549072265625
+            },
+            "challenger-only": {
+              "invalid": 68,
+              "wrong": 824,
+              "operational_failure_rate": 0.054443359375
+            },
+            "complete-bank": {
+              "invalid": 14,
+              "wrong": 498,
+              "operational_failure_rate": 0.03125
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16194,
+              "only_nested_wrong": 3816,
+              "only_shared_wrong": 740
+            },
+            "complete-bank": {
+              "both_valid": 16267,
+              "only_nested_wrong": 3783,
+              "only_shared_wrong": 219
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.25",
+      "family": "student-t5",
+      "true_ratio": 0.98,
+      "mse_log_ratio": {
+        "nested": 0.05402778466224065,
+        "reference-only": 0.010662446822142572,
+        "challenger-only": 0.007522577615678246,
+        "complete-bank": 0.004196909687048741
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 79,
+              "wrong": 6810,
+              "operational_failure_rate": 0.42047119140625
+            },
+            "reference-only": {
+              "invalid": 100,
+              "wrong": 6330,
+              "operational_failure_rate": 0.3924560546875
+            },
+            "challenger-only": {
+              "invalid": 45,
+              "wrong": 5198,
+              "operational_failure_rate": 0.32000732421875
+            },
+            "complete-bank": {
+              "invalid": 9,
+              "wrong": 5287,
+              "operational_failure_rate": 0.3232421875
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16263,
+              "only_nested_wrong": 3757,
+              "only_shared_wrong": 3269
+            },
+            "complete-bank": {
+              "both_valid": 16304,
+              "only_nested_wrong": 3627,
+              "only_shared_wrong": 2076
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 79,
+              "wrong": 5991,
+              "operational_failure_rate": 0.3704833984375
+            },
+            "reference-only": {
+              "invalid": 100,
+              "wrong": 2759,
+              "operational_failure_rate": 0.17449951171875
+            },
+            "challenger-only": {
+              "invalid": 45,
+              "wrong": 3468,
+              "operational_failure_rate": 0.21441650390625
+            },
+            "complete-bank": {
+              "invalid": 9,
+              "wrong": 2341,
+              "operational_failure_rate": 0.1434326171875
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16263,
+              "only_nested_wrong": 4896,
+              "only_shared_wrong": 1695
+            },
+            "complete-bank": {
+              "both_valid": 16304,
+              "only_nested_wrong": 4563,
+              "only_shared_wrong": 895
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.02-interaction-0.25",
+      "family": "student-t5",
+      "true_ratio": 1.02,
+      "mse_log_ratio": {
+        "nested": 0.055065820464186364,
+        "reference-only": 0.007905012770980956,
+        "challenger-only": 0.007963023491129569,
+        "complete-bank": 0.004126673130736599
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 70,
+              "wrong": 5461,
+              "operational_failure_rate": 0.33758544921875
+            },
+            "reference-only": {
+              "invalid": 75,
+              "wrong": 2998,
+              "operational_failure_rate": 0.18756103515625
+            },
+            "challenger-only": {
+              "invalid": 57,
+              "wrong": 2629,
+              "operational_failure_rate": 0.1639404296875
+            },
+            "complete-bank": {
+              "invalid": 12,
+              "wrong": 2282,
+              "operational_failure_rate": 0.1400146484375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16294,
+              "only_nested_wrong": 4039,
+              "only_shared_wrong": 1572
+            },
+            "complete-bank": {
+              "both_valid": 16313,
+              "only_nested_wrong": 4123,
+              "only_shared_wrong": 931
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 70,
+              "wrong": 7586,
+              "operational_failure_rate": 0.46728515625
+            },
+            "reference-only": {
+              "invalid": 75,
+              "wrong": 6313,
+              "operational_failure_rate": 0.389892578125
+            },
+            "challenger-only": {
+              "invalid": 57,
+              "wrong": 7443,
+              "operational_failure_rate": 0.457763671875
+            },
+            "complete-bank": {
+              "invalid": 12,
+              "wrong": 6453,
+              "operational_failure_rate": 0.39459228515625
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16294,
+              "only_nested_wrong": 4239,
+              "only_shared_wrong": 2977
+            },
+            "complete-bank": {
+              "both_valid": 16313,
+              "only_nested_wrong": 3611,
+              "only_shared_wrong": 2443
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.08-interaction-0.25",
+      "family": "student-t5",
+      "true_ratio": 1.08,
+      "mse_log_ratio": {
+        "nested": 0.05353134072982174,
+        "reference-only": 0.00636450213759887,
+        "challenger-only": 0.01065799533353429,
+        "complete-bank": 0.004768842033096735
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 91,
+              "wrong": 3712,
+              "operational_failure_rate": 0.23211669921875
+            },
+            "reference-only": {
+              "invalid": 75,
+              "wrong": 996,
+              "operational_failure_rate": 0.06536865234375
+            },
+            "challenger-only": {
+              "invalid": 95,
+              "wrong": 1067,
+              "operational_failure_rate": 0.0709228515625
+            },
+            "complete-bank": {
+              "invalid": 11,
+              "wrong": 754,
+              "operational_failure_rate": 0.04669189453125
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16287,
+              "only_nested_wrong": 3225,
+              "only_shared_wrong": 505
+            },
+            "complete-bank": {
+              "both_valid": 16292,
+              "only_nested_wrong": 3276,
+              "only_shared_wrong": 314
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 91,
+              "wrong": 6348,
+              "operational_failure_rate": 0.39300537109375
+            },
+            "reference-only": {
+              "invalid": 75,
+              "wrong": 3982,
+              "operational_failure_rate": 0.24761962890625
+            },
+            "challenger-only": {
+              "invalid": 95,
+              "wrong": 4101,
+              "operational_failure_rate": 0.256103515625
+            },
+            "complete-bank": {
+              "invalid": 11,
+              "wrong": 3784,
+              "operational_failure_rate": 0.23162841796875
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 16287,
+              "only_nested_wrong": 4089,
+              "only_shared_wrong": 1717
+            },
+            "complete-bank": {
+              "both_valid": 16292,
+              "only_nested_wrong": 3959,
+              "only_shared_wrong": 1388
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.60",
+      "family": "student-t5",
+      "true_ratio": 0.98,
+      "mse_log_ratio": {
+        "nested": 0.2862318455373591,
+        "reference-only": 0.04985841523076717,
+        "challenger-only": 0.06068084286014581,
+        "complete-bank": 0.029911134783828282
+      },
+      "gates": [
+        {
+          "cutoff": 0.95,
+          "counts": {
+            "nested": {
+              "invalid": 3068,
+              "wrong": 6076,
+              "operational_failure_rate": 0.55810546875
+            },
+            "reference-only": {
+              "invalid": 2689,
+              "wrong": 5822,
+              "operational_failure_rate": 0.51947021484375
+            },
+            "challenger-only": {
+              "invalid": 2271,
+              "wrong": 5434,
+              "operational_failure_rate": 0.47027587890625
+            },
+            "complete-bank": {
+              "invalid": 953,
+              "wrong": 5799,
+              "operational_failure_rate": 0.412109375
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 12930,
+              "only_nested_wrong": 3467,
+              "only_shared_wrong": 2946
+            },
+            "complete-bank": {
+              "both_valid": 13225,
+              "only_nested_wrong": 2915,
+              "only_shared_wrong": 1943
+            }
+          }
+        },
+        {
+          "cutoff": 1.05,
+          "counts": {
+            "nested": {
+              "invalid": 3068,
+              "wrong": 5915,
+              "operational_failure_rate": 0.54827880859375
+            },
+            "reference-only": {
+              "invalid": 2689,
+              "wrong": 5209,
+              "operational_failure_rate": 0.4820556640625
+            },
+            "challenger-only": {
+              "invalid": 2271,
+              "wrong": 6104,
+              "operational_failure_rate": 0.51116943359375
+            },
+            "complete-bank": {
+              "invalid": 953,
+              "wrong": 6121,
+              "operational_failure_rate": 0.4317626953125
+            }
+          },
+          "paired_contrasts": {
+            "reference-only": {
+              "both_valid": 12930,
+              "only_nested_wrong": 3564,
+              "only_shared_wrong": 2835
+            },
+            "complete-bank": {
+              "both_valid": 13225,
+              "only_nested_wrong": 3045,
+              "only_shared_wrong": 2087
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "simulation_cases": 12,
+  "estimator_gate_decision_tables": 48,
+  "paired_decision_tables": 24,
+  "exact_decision_count_agreement": true,
+  "maximum_log_ratio_rmse_difference": 1.9484414082171497e-14
+}
