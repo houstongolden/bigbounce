@@ -1,0 +1,409 @@
+{
+  "scope": "Public EZmock 1, high latitude South, one 96-cell mesh",
+  "primary_shell": 9,
+  "ceiling": 1.05,
+  "new_distinct_draw_identifiers": 320,
+  "fresh_banks": [
+    {
+      "seed": 2026121121,
+      "means": [
+        [
+          -222.8967198207642,
+          -166.097021300778,
+          -99.702899991808,
+          -73.14084438167525,
+          -37.7920018067909,
+          -26.311725452287966,
+          -21.238243692676942,
+          -8.645206199480956,
+          -3.3645815088197746
+        ],
+        [
+          -226.17101499167242,
+          -168.66711574136312,
+          -101.4995406125404,
+          -74.33262431891525,
+          -38.36401240465361,
+          -26.50283126878988,
+          -21.32935455612957,
+          -8.736642067716808,
+          -3.4402988337341993
+        ]
+      ],
+      "estimated_sd_ratios": {
+        "separate_prefix": [
+          0.7513907263764027,
+          0.7427493486659157,
+          0.7464955730720285,
+          0.7538864948913775,
+          0.7650268510886027,
+          0.7877059507588734,
+          0.8145054330247508,
+          0.9200132086465755,
+          1.0058645387382308
+        ],
+        "shared_reference_only": [
+          0.8165708006482304,
+          0.8166241428729035,
+          0.8167774888501048,
+          0.817190876476809,
+          0.8186780109453844,
+          0.8237219833750864,
+          0.8399717641618454,
+          0.8994984891169348,
+          0.9611940340147197
+        ],
+        "shared_full_bank": [
+          0.81658461438352,
+          0.8166512472029925,
+          0.8168335968000134,
+          0.8173134708830123,
+          0.818996318827322,
+          0.8243445710687188,
+          0.8409398529664546,
+          0.8923208831000858,
+          0.9430084222182005
+        ]
+      },
+      "paint_seconds": 100.83660132897785,
+      "native_error": 0.0,
+      "closure_error": 4.568011602758565e-15,
+      "sha256": "f53f4cabbe2b6b2487f5708db36fdf662dc9bf9665885d6a34169072e7577efc",
+      "wall_seconds": 120.65699975000462
+    },
+    {
+      "seed": 2026121122,
+      "means": [
+        [
+          -226.63413328459754,
+          -169.27978817577815,
+          -101.93922983030963,
+          -74.14916474451755,
+          -38.089449786893304,
+          -26.455818363951565,
+          -21.53355160146052,
+          -8.871290888208854,
+          -3.4982859234712262
+        ],
+        [
+          -224.93097082045236,
+          -167.49528846738878,
+          -100.79834144474106,
+          -73.39788825924055,
+          -37.614619534480624,
+          -26.27054114192397,
+          -21.359963306638456,
+          -8.76232478130359,
+          -3.3215873811346266
+        ]
+      ],
+      "estimated_sd_ratios": {
+        "separate_prefix": [
+          0.8046638288889231,
+          0.7917647149137442,
+          0.7878009219269695,
+          0.7901385515641077,
+          0.7973785026322174,
+          0.8046487164994315,
+          0.8158954285621145,
+          0.8796641118943052,
+          0.9426172725769302
+        ],
+        "shared_reference_only": [
+          0.8165499590680794,
+          0.8166049029651292,
+          0.816695973669343,
+          0.816882219707652,
+          0.8172768092547106,
+          0.8188108027105457,
+          0.827044173240397,
+          0.8710249997544256,
+          0.935064218965661
+        ],
+        "shared_full_bank": [
+          0.8165516614023162,
+          0.8166124894416452,
+          0.8167120009779535,
+          0.8169084342498776,
+          0.8173109700974445,
+          0.8188713873720128,
+          0.8272696806322528,
+          0.8703936317512286,
+          0.9310676849743013
+        ]
+      },
+      "paint_seconds": 101.0751057950547,
+      "native_error": 0.0,
+      "closure_error": 4.6842090362150626e-15,
+      "sha256": "97e9926eb48d5b2179d05cdd93818e0402730a8d2e2c430a2a38a2a27f49dfa1",
+      "wall_seconds": 120.88140708295396
+    },
+    {
+      "seed": 2026121123,
+      "means": [
+        [
+          -228.4268739527402,
+          -171.85943772136017,
+          -103.88981108570594,
+          -74.86398548375968,
+          -37.65110082209682,
+          -25.533715331388443,
+          -20.525362462801116,
+          -8.4121337789103,
+          -3.309291116457536
+        ],
+        [
+          -228.73975185133085,
+          -171.94366733422942,
+          -104.07124694883795,
+          -75.24297226393239,
+          -37.99579660463537,
+          -25.74737331290658,
+          -20.72193301300338,
+          -8.70912800318715,
+          -3.6047062585202796
+        ]
+      ],
+      "estimated_sd_ratios": {
+        "separate_prefix": [
+          0.7801616404222104,
+          0.7816755062669374,
+          0.7869009723126428,
+          0.7957837089606687,
+          0.8133161809043303,
+          0.8172638460960657,
+          0.8077579497428169,
+          0.8413721764501806,
+          0.880663715102966
+        ],
+        "shared_reference_only": [
+          0.8166000203683798,
+          0.8166201978370967,
+          0.8166945458188303,
+          0.8168097687464105,
+          0.817294668132309,
+          0.8192843814603656,
+          0.8286186667941298,
+          0.866240810639989,
+          0.924210363990321
+        ],
+        "shared_full_bank": [
+          0.8166100614311615,
+          0.816631866785202,
+          0.8167116704021199,
+          0.8168313842761182,
+          0.817310294494194,
+          0.8193023815546487,
+          0.8291778029272469,
+          0.8667654611188635,
+          0.9231376358567097
+        ]
+      },
+      "paint_seconds": 100.9507778788684,
+      "native_error": 0.0,
+      "closure_error": 4.442736244813278e-15,
+      "sha256": "e765bf9d9f3a2b0341f4e269cf304b3a0db6007fc3f0f97a86d1cecf4beaeccd",
+      "wall_seconds": 121.06306195800425
+    },
+    {
+      "seed": 2026121124,
+      "means": [
+        [
+          -226.13928740372916,
+          -169.2703319460251,
+          -102.00859492283247,
+          -73.9712186507598,
+          -37.59740656132972,
+          -25.796860380639128,
+          -20.742993079420714,
+          -8.460844806428238,
+          -3.216113913446229
+        ],
+        [
+          -228.26123521338923,
+          -171.67099348554385,
+          -104.10524588240214,
+          -75.65837997673073,
+          -38.859898113111626,
+          -26.681939742377644,
+          -21.28910934087002,
+          -8.700482494426936,
+          -3.2827644117293704
+        ]
+      ],
+      "estimated_sd_ratios": {
+        "separate_prefix": [
+          0.7807533478949932,
+          0.7915153064214507,
+          0.7991473745272383,
+          0.8095272309368505,
+          0.8190747694715685,
+          0.8351626665916089,
+          0.8345104293220464,
+          0.8782587477434636,
+          0.9163982689003543
+        ],
+        "shared_reference_only": [
+          0.8166063766154856,
+          0.816673534132201,
+          0.8168670072918232,
+          0.8172370672493726,
+          0.8180913935259786,
+          0.8207730906585967,
+          0.8338901675493209,
+          0.8956502839242693,
+          0.9612799901997685
+        ],
+        "shared_full_bank": [
+          0.8166169897726681,
+          0.816685373218605,
+          0.816884419150232,
+          0.8172512113442819,
+          0.8180857543234722,
+          0.8206349331686734,
+          0.8341028740118739,
+          0.9050791616356932,
+          0.9784369385767466
+        ]
+      },
+      "paint_seconds": 100.376904753095,
+      "native_error": 0.0,
+      "closure_error": 1.0820885990636345e-14,
+      "sha256": "a6c474db054509d41cec23a91a9455a074f1c0a3e16b8fa6c726c6efef03171c",
+      "wall_seconds": 119.98843208298786
+    }
+  ],
+  "fresh_shell_9": {
+    "banks": 4,
+    "challenger_to_reference_sd_ratio": 0.8152746000726527,
+    "prefix_correlation": -0.06897789271862051,
+    "gaussian_correlation_statistic": 0.3625186019395242,
+    "studentized_covariance_statistic": 0.6043099739205244,
+    "largest_share_absolute_centered_product": 0.5,
+    "highest_leverage_seed": 2026121123
+  },
+  "exploratory_pooled_shell_9": {
+    "banks": 11,
+    "challenger_to_reference_sd_ratio": 0.638983692032894,
+    "prefix_correlation": 0.6334736809633705,
+    "gaussian_correlation_statistic": 2.005801918336717,
+    "studentized_covariance_statistic": 1.6669187442303828,
+    "largest_share_absolute_centered_product": 0.24345706942364648,
+    "highest_leverage_seed": 2026121123
+  },
+  "exploratory_leave_one_out": [
+    {
+      "omitted_seed": 2026120902,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6180253580439511,
+      "prefix_correlation": 0.5693094986056507,
+      "gaussian_correlation_statistic": 1.9100439361402097,
+      "studentized_covariance_statistic": 1.4477833588501465,
+      "largest_share_absolute_centered_product": 0.2871220237917749,
+      "highest_leverage_seed": 2026121123
+    },
+    {
+      "omitted_seed": 2026120904,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6678325081503335,
+      "prefix_correlation": 0.6412854681310771,
+      "gaussian_correlation_statistic": 1.725544464960481,
+      "studentized_covariance_statistic": 1.4167921430891601,
+      "largest_share_absolute_centered_product": 0.27558891977927563,
+      "highest_leverage_seed": 2026120912
+    },
+    {
+      "omitted_seed": 2026120906,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6067021673410805,
+      "prefix_correlation": 0.6258105601428696,
+      "gaussian_correlation_statistic": 2.090304075112316,
+      "studentized_covariance_statistic": 1.807550032526817,
+      "largest_share_absolute_centered_product": 0.241422203387402,
+      "highest_leverage_seed": 2026120912
+    },
+    {
+      "omitted_seed": 2026120908,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6395613687782802,
+      "prefix_correlation": 0.6335409381305974,
+      "gaussian_correlation_statistic": 1.8875042270215718,
+      "studentized_covariance_statistic": 1.6750359223286806,
+      "largest_share_absolute_centered_product": 0.2533379227399097,
+      "highest_leverage_seed": 2026121123
+    },
+    {
+      "omitted_seed": 2026120910,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6458628449515266,
+      "prefix_correlation": 0.6462037778533885,
+      "gaussian_correlation_statistic": 1.8727789101636538,
+      "studentized_covariance_statistic": 1.6154210187649245,
+      "largest_share_absolute_centered_product": 0.26798856703136037,
+      "highest_leverage_seed": 2026121123
+    },
+    {
+      "omitted_seed": 2026120912,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6671799802996286,
+      "prefix_correlation": 0.39627597073914617,
+      "gaussian_correlation_statistic": 1.4454007891526475,
+      "studentized_covariance_statistic": 1.327108052188778,
+      "largest_share_absolute_centered_product": 0.29169330416702016,
+      "highest_leverage_seed": 2026121123
+    },
+    {
+      "omitted_seed": 2026120914,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6553698793453606,
+      "prefix_correlation": 0.6669579281500111,
+      "gaussian_correlation_statistic": 1.8562487338276221,
+      "studentized_covariance_statistic": 1.4912981505473277,
+      "largest_share_absolute_centered_product": 0.2532306192616839,
+      "highest_leverage_seed": 2026120912
+    },
+    {
+      "omitted_seed": 2026121121,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6472769183976486,
+      "prefix_correlation": 0.6165213758842671,
+      "gaussian_correlation_statistic": 1.8064814180474384,
+      "studentized_covariance_statistic": 1.5109728280898094,
+      "largest_share_absolute_centered_product": 0.2732798111996981,
+      "highest_leverage_seed": 2026121123
+    },
+    {
+      "omitted_seed": 2026121122,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.5251158218949975,
+      "prefix_correlation": 0.7501981178619902,
+      "gaussian_correlation_statistic": 3.2070454239909294,
+      "studentized_covariance_statistic": 2.1898716548032326,
+      "largest_share_absolute_centered_product": 0.25084118335989625,
+      "highest_leverage_seed": 2026120912
+    },
+    {
+      "omitted_seed": 2026121123,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.7617490148743163,
+      "prefix_correlation": 0.7345208666480204,
+      "gaussian_correlation_statistic": 1.3607478961445927,
+      "studentized_covariance_statistic": 1.3062999664295256,
+      "largest_share_absolute_centered_product": 0.29130326690322317,
+      "highest_leverage_seed": 2026120912
+    },
+    {
+      "omitted_seed": 2026121124,
+      "banks": 10,
+      "challenger_to_reference_sd_ratio": 0.6220602353356866,
+      "prefix_correlation": 0.6422519834065452,
+      "gaussian_correlation_statistic": 2.0212466158094786,
+      "studentized_covariance_statistic": 1.787590592389212,
+      "largest_share_absolute_centered_product": 0.24798420995069467,
+      "highest_leverage_seed": 2026121123
+    }
+  ],
+  "median_new_paint_loop_seconds": 100.89368960392312,
+  "median_new_elapsed_seconds": 120.76920341647929,
+  "median_historical_paint_loop_seconds": 100.52960041211918
+}
