@@ -1,0 +1,36 @@
+{
+  "schema": "hubify/lean-export-check/v1",
+  "scope": "sandboxed-export-replay",
+  "theorem": "hubify_scalar_gap_no_unit",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "pinned_challenge_export_sha256": "876fb583216807b4eab69ed0efef1c82d87648b5ce31b0efe8fbab9a831f0364",
+  "pinned_solution_export_sha256": "62b028d326ae02cdbfe1ad8dee86c1882ca0c6f88b8490d8267adb7671dc952d",
+  "kernels": [
+    "Lean paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron",
+    "Lean default"
+  ],
+  "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+  "sandbox_requested": true,
+  "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "runtime_sha256": {
+    "lake": "8b03b3e2a1efe10044dfe1f73faace7bb514c721936997bcf6ad55dd87e4a9fa",
+    "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+    "leanchecker-paranoid": "6f816aaf66c8d2299530cc63c288bf90dbed9b627478da61c51988f1deccf268",
+    "lean4lean": "4ab53d0ecba43b6b30ac4e7b481addd3eba6b3d4363e2565a7c33d411d3c8285",
+    "nanoda_bin": "836a984eddb61a853b5a41ec5e71434ad7753fcfa2fa21d3e8237c56fa16974c",
+    "con-leche": "693af3d33db20de2ed6ea945d45ded97c7a7a9ffcd8c88d90b40c837d5a85a98",
+    "con-ron": "79cea62c1a96e4b11320e8e8c08319e4f332fb82c073c53347f75e75d57c03ff",
+    "leanchecker": "a9c9e6e08e0070bdee5235a5426a5911ef2572cc0dd6c8d77911e3152a6c7a06"
+  },
+  "comparator_config_sha256": "67ec0ea3688a3a04b7a847435a5a48ce98cacaf62fea8c2888a6efad2a49d428",
+  "status": "passed",
+  "reason": null
+}

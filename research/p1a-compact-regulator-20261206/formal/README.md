@@ -33,8 +33,9 @@ propext. The challenge source's intentionally unproved target is distinct
 from the checked solution.
 
 The archived receipt pins the module producer, inputs, exports, verifier
-configuration, toolchain and negative outcomes. It records export digests
-rather than storing the NDJSON exports. Reconstruct the fixture on a prepared
+configuration, toolchain and negative outcomes. The [exact evidence archive](exact-evidence.tar.gz) contains both NDJSON exports,
+producer receipts, the accepted verifier receipt, and both rejection receipts.
+The [standalone verifier receipt](verified.json) keeps its original guest bytes. Reconstruct the fixture on a prepared
 offline Debian guest with the [Hubify Linux proof runbook](https://github.com/houstongolden/hubify/blob/1e0d0435a7f0482b8dd78191ee6eae4c10042991/docs/research-proof-linux-acceptance.md).
 Install the pinned Reproduce & Verify module, place the five tools referenced
 by the scripts in tools, stage the trusted Lean archive as lean.zst, and stage
