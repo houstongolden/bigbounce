@@ -37,6 +37,8 @@ It describes a spectrum under an imposed background. The calculation still
 leaves the analytic auxiliary-field potential and the existence of a
 self-consistent minimum to be determined.
 
+![Longitudinal dispersion through the axial threshold and exact convergence to the seven-halves power](threshold.png)
+
 Codex/Astra independently checked the sign, coefficient and normalization.
 The replay integrates the exact supported correction for three masses and
 seven offsets. At $\delta/m=10^{-6}$, the exact-to-leading ratio differs
