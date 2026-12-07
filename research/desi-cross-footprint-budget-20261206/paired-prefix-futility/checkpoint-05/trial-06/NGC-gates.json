@@ -1,0 +1,30 @@
+{
+  "trial": 6,
+  "footprint": "NGC",
+  "seed": 2026120911,
+  "first_shell_se_ratio": 0.7939987738813505,
+  "greatest_se_ratio": 0.9390223626492444,
+  "all_se_ratios": [
+    0.7939987738813505,
+    0.7808965064008897,
+    0.8146110902643394,
+    0.8283806627035926,
+    0.8332930574937221,
+    0.8232595282516335,
+    0.8648160190594628,
+    0.9185854391470664,
+    0.9390223626492444
+  ],
+  "paint_seconds_balanced": 134.46757870499277,
+  "paint_seconds_challenger": 132.27254324802198,
+  "gates": {
+    "first_shell": true,
+    "all_shells": true,
+    "paint_budget": true
+  },
+  "all_pass": true,
+  "raw_sha256": "3d1b2f160db8f24c52e40dce8a9945a69981f244c22fcd0aaf5788dbbe0a9644",
+  "disjoint_draws": 80,
+  "native_error": 0.0,
+  "closure_error": 7.74750199473245e-15
+}

@@ -1,0 +1,118 @@
+{
+  "runtime": "v26.8.1",
+  "distinctDraws": 1120,
+  "receipts": [
+    {
+      "trial": 1,
+      "cap": "NGC",
+      "seed": 2026120901,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 3.3306690738754696e-16,
+      "allPass": true
+    },
+    {
+      "trial": 1,
+      "cap": "SGC",
+      "seed": 2026120902,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 2.220446049250313e-16,
+      "allPass": true
+    },
+    {
+      "trial": 2,
+      "cap": "NGC",
+      "seed": 2026120903,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 6.661338147750939e-16,
+      "allPass": true
+    },
+    {
+      "trial": 2,
+      "cap": "SGC",
+      "seed": 2026120904,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 2.220446049250313e-16,
+      "allPass": true
+    },
+    {
+      "trial": 3,
+      "cap": "NGC",
+      "seed": 2026120905,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 6.661338147750939e-16,
+      "allPass": true
+    },
+    {
+      "trial": 3,
+      "cap": "SGC",
+      "seed": 2026120906,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 3.3306690738754696e-16,
+      "allPass": true
+    },
+    {
+      "trial": 4,
+      "cap": "NGC",
+      "seed": 2026120907,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 4.440892098500626e-16,
+      "allPass": true
+    },
+    {
+      "trial": 4,
+      "cap": "SGC",
+      "seed": 2026120908,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 3.3306690738754696e-16,
+      "allPass": true
+    },
+    {
+      "trial": 5,
+      "cap": "NGC",
+      "seed": 2026120909,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 6.661338147750939e-16,
+      "allPass": true
+    },
+    {
+      "trial": 5,
+      "cap": "SGC",
+      "seed": 2026120910,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 4.440892098500626e-16,
+      "allPass": true
+    },
+    {
+      "trial": 6,
+      "cap": "NGC",
+      "seed": 2026120911,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 2.220446049250313e-16,
+      "allPass": true
+    },
+    {
+      "trial": 6,
+      "cap": "SGC",
+      "seed": 2026120912,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 3.3306690738754696e-16,
+      "allPass": true
+    },
+    {
+      "trial": 7,
+      "cap": "NGC",
+      "seed": 2026120913,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 6.661338147750939e-16,
+      "allPass": true
+    },
+    {
+      "trial": 7,
+      "cap": "SGC",
+      "seed": 2026120914,
+      "verifiedShells": 9,
+      "maximumAbsoluteRatioDifference": 4.440892098500626e-16,
+      "allPass": false
+    }
+  ]
+}

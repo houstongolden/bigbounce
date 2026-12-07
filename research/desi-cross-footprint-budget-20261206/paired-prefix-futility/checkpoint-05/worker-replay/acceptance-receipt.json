@@ -1,0 +1,14 @@
+{
+  "workerCommit": "93d8e40346d42b52c6ce5bea4db0b16c2e365c1a",
+  "scienceCommit": "57fa456a4f47bf758cd5a696b979ef5bd4b429a8",
+  "receiptSha256": "21dfba00763aabbb7636ce6d3a7783208e04f3b63cbd3da0ac98d544ad996785",
+  "recipeSha256": "7eb311455ccab59b764846b351c807e9b5fb347cb79c00e6e4c31a5989604763",
+  "pinnedInputs": 23,
+  "measuredBanks": 10,
+  "verifiedDrawFingerprints": 800,
+  "verifiedExactReceipt": true,
+  "coldWorkerRestoredWithoutExecution": true,
+  "ungrantedWorkerDenied": true,
+  "finalRevision": 3,
+  "provider": "Pro local PostgreSQL 17.12"
+}

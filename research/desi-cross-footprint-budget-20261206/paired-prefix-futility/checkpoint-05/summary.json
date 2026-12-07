@@ -1,0 +1,464 @@
+{
+  "mock": "public DESI EZmock 1",
+  "completed_pairs": 7,
+  "passing_pairs": 6,
+  "required_passing_pairs": 59,
+  "new_distinct_draws": 1120,
+  "certified": false,
+  "reference_qso_lrg": [
+    32,
+    32
+  ],
+  "challenger_qso_lrg": [
+    48,
+    24
+  ],
+  "first_shell_limit": 0.95,
+  "all_shell_limit": 1.05,
+  "first_shell_improvement_pct": {
+    "NGC": [
+      9.826887841156362,
+      25.813084613883497
+    ],
+    "SGC": [
+      16.76473101233634,
+      26.662675102642265
+    ]
+  },
+  "stop": {
+    "trial": 7,
+    "footprint": "SGC",
+    "shell": 8,
+    "shell_center_h_mpc": 0.017040994632410208,
+    "first_shell_se_ratio": 0.8271282269243189,
+    "greatest_se_ratio": 1.079780736894612,
+    "paint_seconds_balanced": 89.14194958715234,
+    "paint_seconds_challenger": 88.44010191818234
+  },
+  "footprints": {
+    "NGC": [
+      {
+        "trial": 1,
+        "footprint": "NGC",
+        "seed": 2026120901,
+        "first_shell_se_ratio": 0.9017311215884364,
+        "greatest_se_ratio": 0.9368728955977447,
+        "all_se_ratios": [
+          0.9017311215884364,
+          0.9150055529667448,
+          0.9157843278579373,
+          0.9368728955977447,
+          0.9271735462430447,
+          0.9096062010187442,
+          0.8986748389417597,
+          0.8871092929101901,
+          0.8788962993863659
+        ],
+        "paint_seconds_balanced": 132.7272402549861,
+        "paint_seconds_challenger": 130.79580975609133,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "f4bbc13a38aff855c17a652b79ab88889c5d2752f365dea3683053a42183d316",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.731028872815784e-15
+      },
+      {
+        "trial": 2,
+        "footprint": "NGC",
+        "seed": 2026120903,
+        "first_shell_se_ratio": 0.7723812301638772,
+        "greatest_se_ratio": 0.9770112310538126,
+        "all_se_ratios": [
+          0.7723812301638772,
+          0.7617029399880808,
+          0.7601669318088145,
+          0.7656508156563806,
+          0.772800086449651,
+          0.7994447626275255,
+          0.830882654359487,
+          0.92576310421722,
+          0.9770112310538126
+        ],
+        "paint_seconds_balanced": 134.1524168776814,
+        "paint_seconds_challenger": 132.20036712370347,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "87c78504fef45686804219e830e3e21ddb5c4a3d39a7e547c9082345e43a3e29",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.731028872815784e-15
+      },
+      {
+        "trial": 3,
+        "footprint": "NGC",
+        "seed": 2026120905,
+        "first_shell_se_ratio": 0.8403139657284513,
+        "greatest_se_ratio": 0.8403139657284513,
+        "all_se_ratios": [
+          0.8403139657284513,
+          0.8299833900107692,
+          0.8153704228661359,
+          0.8033981816076545,
+          0.7730132746216718,
+          0.7658229421917518,
+          0.7881787878862667,
+          0.807348225390583,
+          0.8384342864176556
+        ],
+        "paint_seconds_balanced": 134.04664858727483,
+        "paint_seconds_challenger": 131.9237882543821,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "d08cd85427cca3a36b77d519fd9f7caa6c24be78460243f19b702760d756c99f",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.976454877785904e-15
+      },
+      {
+        "trial": 4,
+        "footprint": "NGC",
+        "seed": 2026120907,
+        "first_shell_se_ratio": 0.7957397838910885,
+        "greatest_se_ratio": 0.9580573910958714,
+        "all_se_ratios": [
+          0.7957397838910885,
+          0.801699281486109,
+          0.7949510668475894,
+          0.8004103047840008,
+          0.8106127207775184,
+          0.8369833266147384,
+          0.8544622321317454,
+          0.8379336962601049,
+          0.9580573910958714
+        ],
+        "paint_seconds_balanced": 134.1295775489416,
+        "paint_seconds_challenger": 132.231082007871,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "e9299cd4a12f6a6cd2b72af4d75d3019aed1f662a7b7509abaf78ff8302bcd6f",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 4.032946243833329e-15
+      },
+      {
+        "trial": 5,
+        "footprint": "NGC",
+        "seed": 2026120909,
+        "first_shell_se_ratio": 0.7857203918632303,
+        "greatest_se_ratio": 1.0466234394293985,
+        "all_se_ratios": [
+          0.7857203918632303,
+          0.7765834397093778,
+          0.7681682515330519,
+          0.7637368491892261,
+          0.7580391236007178,
+          0.7630408137533489,
+          0.786322869316389,
+          0.8544387827177793,
+          1.0466234394293985
+        ],
+        "paint_seconds_balanced": 134.5186215331778,
+        "paint_seconds_challenger": 132.35834044916555,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "bf53e8f3b7f9497a26b9fc221dd647cffcfbe65e0db089d70a0549151c7497ad",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 6.248413423833875e-15
+      },
+      {
+        "trial": 6,
+        "footprint": "NGC",
+        "seed": 2026120911,
+        "first_shell_se_ratio": 0.7939987738813505,
+        "greatest_se_ratio": 0.9390223626492444,
+        "all_se_ratios": [
+          0.7939987738813505,
+          0.7808965064008897,
+          0.8146110902643394,
+          0.8283806627035926,
+          0.8332930574937221,
+          0.8232595282516335,
+          0.8648160190594628,
+          0.9185854391470664,
+          0.9390223626492444
+        ],
+        "paint_seconds_balanced": 134.46757870499277,
+        "paint_seconds_challenger": 132.27254324802198,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "3d1b2f160db8f24c52e40dce8a9945a69981f244c22fcd0aaf5788dbbe0a9644",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 7.74750199473245e-15
+      },
+      {
+        "trial": 7,
+        "footprint": "NGC",
+        "seed": 2026120913,
+        "first_shell_se_ratio": 0.741869153861165,
+        "greatest_se_ratio": 0.8211749140056063,
+        "all_se_ratios": [
+          0.741869153861165,
+          0.7363966950745122,
+          0.7461939733678811,
+          0.7442494242496513,
+          0.7448483286185575,
+          0.7475218804189834,
+          0.752962574476292,
+          0.7703967821982816,
+          0.8211749140056063
+        ],
+        "paint_seconds_balanced": 136.34513812488876,
+        "paint_seconds_challenger": 133.65912437491352,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "9ed6d181ed3703f332ca3953e71e195643027a95fa0b95aaf04b3e67f90d599f",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.253443133414468e-15
+      }
+    ],
+    "SGC": [
+      {
+        "trial": 1,
+        "footprint": "SGC",
+        "seed": 2026120902,
+        "first_shell_se_ratio": 0.7670550140395169,
+        "greatest_se_ratio": 0.9716190279462351,
+        "all_se_ratios": [
+          0.7670550140395169,
+          0.7570405642398867,
+          0.7530637959380964,
+          0.7501132396033852,
+          0.7422473245101852,
+          0.7477027264349825,
+          0.7708787918351572,
+          0.8348214024497249,
+          0.9716190279462351
+        ],
+        "paint_seconds_balanced": 86.56274158414453,
+        "paint_seconds_challenger": 85.44628137518885,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "1b79cda53e551311d0c2301e1dfccb89eec64fba7e10aa1975e5908602169379",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 7.39669287346518e-15
+      },
+      {
+        "trial": 2,
+        "footprint": "SGC",
+        "seed": 2026120904,
+        "first_shell_se_ratio": 0.7333732489735774,
+        "greatest_se_ratio": 0.9201385149715202,
+        "all_se_ratios": [
+          0.7333732489735774,
+          0.7243674214056222,
+          0.7210419446567662,
+          0.7148704876828286,
+          0.7114085207672018,
+          0.7254931889643168,
+          0.7635592117996196,
+          0.8033743233814922,
+          0.9201385149715202
+        ],
+        "paint_seconds_balanced": 87.19526249996852,
+        "paint_seconds_challenger": 86.11922650196357,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "a7f2988484426cebffdb1314a6de0fc10ebe1dc1b04c01194fe32034ab6974bf",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.875232729144163e-15
+      },
+      {
+        "trial": 3,
+        "footprint": "SGC",
+        "seed": 2026120906,
+        "first_shell_se_ratio": 0.7666130950473247,
+        "greatest_se_ratio": 0.9739963649472625,
+        "all_se_ratios": [
+          0.7666130950473247,
+          0.7662680352529582,
+          0.778601431658867,
+          0.8008789342739582,
+          0.8250896158877756,
+          0.8566016107723412,
+          0.8630134074959416,
+          0.9245349229549581,
+          0.9739963649472625
+        ],
+        "paint_seconds_balanced": 86.94475412205793,
+        "paint_seconds_challenger": 85.81024487211835,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "f630b670604b27c2e94408bf663999121ff75d2e215807c1a69029881679650b",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 4.742307752943311e-15
+      },
+      {
+        "trial": 4,
+        "footprint": "SGC",
+        "seed": 2026120908,
+        "first_shell_se_ratio": 0.8323526898766366,
+        "greatest_se_ratio": 0.9351992463533906,
+        "all_se_ratios": [
+          0.8323526898766366,
+          0.8441631800009174,
+          0.8239963955571927,
+          0.8068346565494369,
+          0.808050698145404,
+          0.8177092245875519,
+          0.7969367339545219,
+          0.8265420165212,
+          0.9351992463533906
+        ],
+        "paint_seconds_balanced": 86.68446824612329,
+        "paint_seconds_challenger": 85.55579199711792,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "562e5611b5c9505f31cc04d03289b2da93c0c3c3353573c493996333d8f6c663",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 8.460625623551236e-15
+      },
+      {
+        "trial": 5,
+        "footprint": "SGC",
+        "seed": 2026120910,
+        "first_shell_se_ratio": 0.7999366422855713,
+        "greatest_se_ratio": 0.8742463344080145,
+        "all_se_ratios": [
+          0.7999366422855713,
+          0.7988526876751457,
+          0.803338222813435,
+          0.7850119641602529,
+          0.75398526979421,
+          0.7556068004903168,
+          0.7785869663132102,
+          0.8086839937148902,
+          0.8742463344080145
+        ],
+        "paint_seconds_balanced": 87.59804166690446,
+        "paint_seconds_challenger": 86.5567242919933,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "59a8f3f20f4a779a79b5fa8357e21e59c9c249a24bb20e87aa90b347a70bc6af",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 6.187513331558501e-15
+      },
+      {
+        "trial": 6,
+        "footprint": "SGC",
+        "seed": 2026120912,
+        "first_shell_se_ratio": 0.7423762003189313,
+        "greatest_se_ratio": 1.0056984933342399,
+        "all_se_ratios": [
+          0.7423762003189313,
+          0.760050259023652,
+          0.7793627738776595,
+          0.7865205908915539,
+          0.7960963476355535,
+          0.8230322308159308,
+          0.8329923942272511,
+          0.9071883467906874,
+          1.0056984933342399
+        ],
+        "paint_seconds_balanced": 87.02872753614793,
+        "paint_seconds_challenger": 85.85483220405877,
+        "gates": {
+          "first_shell": true,
+          "all_shells": true,
+          "paint_budget": true
+        },
+        "all_pass": true,
+        "raw_sha256": "8d81a5d4ebe5f919ad3cfe06591bdaabd6df27f20762d6cd77542ed8a98c67a5",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 6.238349708695719e-15
+      },
+      {
+        "trial": 7,
+        "footprint": "SGC",
+        "seed": 2026120914,
+        "first_shell_se_ratio": 0.8271282269243189,
+        "greatest_se_ratio": 1.079780736894612,
+        "all_se_ratios": [
+          0.8271282269243189,
+          0.8435738608732142,
+          0.8542293409464254,
+          0.8666683812155367,
+          0.8771276302054802,
+          0.9154808108414859,
+          1.0407553882107043,
+          1.079780736894612,
+          0.971662309179124
+        ],
+        "paint_seconds_balanced": 89.14194958715234,
+        "paint_seconds_challenger": 88.44010191818234,
+        "gates": {
+          "first_shell": true,
+          "all_shells": false,
+          "paint_budget": true
+        },
+        "all_pass": false,
+        "raw_sha256": "da69241b9c397f4e4f8cb62608f07583b6a46bf149ffc2ab5649164e6cf126ae",
+        "disjoint_draws": 80,
+        "native_error": 0.0,
+        "closure_error": 5.508484579797093e-15
+      }
+    ]
+  }
+}
