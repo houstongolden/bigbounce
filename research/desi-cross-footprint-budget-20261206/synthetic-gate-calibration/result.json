@@ -1,0 +1,1116 @@
+{
+  "replicates_per_case": 16384,
+  "numpy": "2.5.5",
+  "generator": "PCG64",
+  "seed": 2026121001,
+  "cases": [
+    {
+      "case": "qso-only",
+      "family": "gaussian",
+      "baseline_proportions": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "true_ratio": 0.816496580927726,
+      "measured_prefix_mean_variances": [
+        0.9980852023697241,
+        0.657917576176326
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.005734895878320262,
+          "rmse_log_ratio": 0.0780300618551906
+        },
+        "common": {
+          "bias_log_ratio": 0.0,
+          "rmse_log_ratio": 0.0
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 803,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.04901123046875,
+            "wrong_rate_wilson95": [
+              0.045809866196328874,
+              0.052424026465245716
+            ],
+            "operational_failures": 803
+          },
+          "common": {
+            "wrong": 0,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.0,
+            "wrong_rate_wilson95": [
+              0.0,
+              0.00023440907884951954
+            ],
+            "operational_failures": 0
+          },
+          "both_valid": 16384,
+          "only_nested_wrong": 803,
+          "only_common_wrong": 0,
+          "paired_difference": 0.04901123046875,
+          "paired_difference_normal95": [
+            0.045705352086798164,
+            0.052317108850701836
+          ],
+          "exact_pure_gaussian_wrong_rate": 0.043491688231733064
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 96,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.005859375,
+            "wrong_rate_wilson95": [
+              0.0048009574672158006,
+              0.007149454630240951
+            ],
+            "operational_failures": 96
+          },
+          "common": {
+            "wrong": 0,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.0,
+            "wrong_rate_wilson95": [
+              0.0,
+              0.00023440907884951954
+            ],
+            "operational_failures": 0
+          },
+          "both_valid": 16384,
+          "only_nested_wrong": 96,
+          "only_common_wrong": 0,
+          "paired_difference": 0.005859375,
+          "paired_difference_normal95": [
+            0.004690680681009109,
+            0.007028069318990891
+          ],
+          "exact_pure_gaussian_wrong_rate": 0.005129207247841997
+        }
+      ]
+    },
+    {
+      "case": "lrg-only",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "true_ratio": 1.1547005383792515,
+      "measured_prefix_mean_variances": [
+        0.9934928325559913,
+        1.3248038975959295
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": -0.005193629672480913,
+          "rmse_log_ratio": 0.07801227526087555
+        },
+        "common": {
+          "bias_log_ratio": 7.433561145103737e-17,
+          "rmse_log_ratio": 1.2847498385485878e-16
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 381,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.02325439453125,
+            "wrong_rate_wilson95": [
+              0.021056003145935163,
+              0.02567629291301181
+            ],
+            "operational_failures": 381
+          },
+          "common": {
+            "wrong": 0,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.0,
+            "wrong_rate_wilson95": [
+              0.0,
+              0.00023440907884951954
+            ],
+            "operational_failures": 0
+          },
+          "both_valid": 16384,
+          "only_nested_wrong": 381,
+          "only_common_wrong": 0,
+          "paired_difference": 0.02325439453125,
+          "paired_difference_normal95": [
+            0.020946613355483302,
+            0.025562175707016698
+          ],
+          "exact_pure_gaussian_wrong_rate": 0.023397996825964523
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 2084,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.127197265625,
+            "wrong_rate_wilson95": [
+              0.12218256692122131,
+              0.13238674101989356
+            ],
+            "operational_failures": 2084
+          },
+          "common": {
+            "wrong": 0,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.0,
+            "wrong_rate_wilson95": [
+              0.0,
+              0.00023440907884951954
+            ],
+            "operational_failures": 0
+          },
+          "both_valid": 16384,
+          "only_nested_wrong": 2084,
+          "only_common_wrong": 0,
+          "paired_difference": 0.127197265625,
+          "paired_difference_normal95": [
+            0.12209517331157321,
+            0.1322993579384268
+          ],
+          "exact_pure_gaussian_wrong_rate": 0.12649529143643237
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.92-interaction-0.25",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.5637333333333332,
+        0.1862666666666668,
+        0.25
+      ],
+      "true_ratio": 0.92,
+      "measured_prefix_mean_variances": [
+        1.0043731837008663,
+        0.8413254360734159
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": -0.0009548277670200339,
+          "rmse_log_ratio": 0.21249255740802225
+        },
+        "common": {
+          "bias_log_ratio": -0.006742878908533012,
+          "rmse_log_ratio": 0.06109235323124828
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 6873,
+            "valid": 16379,
+            "invalid": 5,
+            "wrong_rate": 0.41962268758776483,
+            "wrong_rate_wilson95": [
+              0.4120847067867269,
+              0.4271983622328806
+            ],
+            "operational_failures": 6878
+          },
+          "common": {
+            "wrong": 4035,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.24627685546875,
+            "wrong_rate_wilson95": [
+              0.2397396933956206,
+              0.25293296755906414
+            ],
+            "operational_failures": 4035
+          },
+          "both_valid": 16379,
+          "only_nested_wrong": 4316,
+          "only_common_wrong": 1478,
+          "paired_difference": 0.1732706514439221,
+          "paired_difference_normal95": [
+            0.16455691560932553,
+            0.18198438727851865
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 3962,
+            "valid": 16379,
+            "invalid": 5,
+            "wrong_rate": 0.24189510959155017,
+            "wrong_rate_wilson95": [
+              0.23539795100447677,
+              0.24851330936801871
+            ],
+            "operational_failures": 3967
+          },
+          "common": {
+            "wrong": 363,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.02215576171875,
+            "wrong_rate_wilson95": [
+              0.02001145008373309,
+              0.024524095409225025
+            ],
+            "operational_failures": 363
+          },
+          "both_valid": 16379,
+          "only_nested_wrong": 3743,
+          "only_common_wrong": 144,
+          "paired_difference": 0.21973258440686244,
+          "paired_difference_normal95": [
+            0.2130739183172037,
+            0.22639125049652117
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.25",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.3927333333333334,
+        0.3572666666666666,
+        0.25
+      ],
+      "true_ratio": 0.98,
+      "measured_prefix_mean_variances": [
+        0.9998790730895785,
+        0.9597686855568275
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.004969932343826379,
+          "rmse_log_ratio": 0.1999645160377692
+        },
+        "common": {
+          "bias_log_ratio": 0.00014257023265377245,
+          "rmse_log_ratio": 0.05710511222777757
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 6816,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.4161934420223484,
+            "wrong_rate_wilson95": [
+              0.408664545011712,
+              0.42376164585885023
+            ],
+            "operational_failures": 6823
+          },
+          "common": {
+            "wrong": 4719,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.28802490234375,
+            "wrong_rate_wilson95": [
+              0.28114119870344495,
+              0.2950079837588164
+            ],
+            "operational_failures": 4719
+          },
+          "both_valid": 16377,
+          "only_nested_wrong": 3927,
+          "only_common_wrong": 1828,
+          "paired_difference": 0.12816755205471086,
+          "paired_difference_normal95": [
+            0.11930305774553734,
+            0.13703204636388439
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 5958,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.3638028943029859,
+            "wrong_rate_wilson95": [
+              0.3564674551860331,
+              0.37120221238175494
+            ],
+            "operational_failures": 5965
+          },
+          "common": {
+            "wrong": 1881,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.11480712890625,
+            "wrong_rate_wilson95": [
+              0.11001579116887754,
+              0.11977905205580745
+            ],
+            "operational_failures": 1881
+          },
+          "both_valid": 16377,
+          "only_nested_wrong": 4806,
+          "only_common_wrong": 727,
+          "paired_difference": 0.24906881602247055,
+          "paired_difference_normal95": [
+            0.24102514372657527,
+            0.2571124883183658
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.02-interaction-0.25",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.27273333333333327,
+        0.4772666666666667,
+        0.25
+      ],
+      "true_ratio": 1.02,
+      "measured_prefix_mean_variances": [
+        0.9991474322621926,
+        1.0381319150853088
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.006738618921515756,
+          "rmse_log_ratio": 0.19737195815758826
+        },
+        "common": {
+          "bias_log_ratio": 0.004636907647511654,
+          "rmse_log_ratio": 0.057330256534621614
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 5307,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.3240520241802528,
+            "wrong_rate_wilson95": [
+              0.31692605811231306,
+              0.33126051310337007
+            ],
+            "operational_failures": 5314
+          },
+          "common": {
+            "wrong": 1927,
+            "valid": 16383,
+            "invalid": 1,
+            "wrong_rate": 0.11762192516633095,
+            "wrong_rate_wilson95": [
+              0.1127781938286611,
+              0.12264493322820678
+            ],
+            "operational_failures": 1928
+          },
+          "both_valid": 16377,
+          "only_nested_wrong": 4074,
+          "only_common_wrong": 693,
+          "paired_difference": 0.20644806741161384,
+          "paired_difference_normal95": [
+            0.19881373971471086,
+            0.21408239510851682
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 7549,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.46095133418819073,
+            "wrong_rate_wilson95": [
+              0.45332702457657664,
+              0.4685939583463556
+            ],
+            "operational_failures": 7556
+          },
+          "common": {
+            "wrong": 6438,
+            "valid": 16383,
+            "invalid": 1,
+            "wrong_rate": 0.3929683208203626,
+            "wrong_rate_wilson95": [
+              0.38551537887664633,
+              0.40047144422084247
+            ],
+            "operational_failures": 6439
+          },
+          "both_valid": 16377,
+          "only_nested_wrong": 3627,
+          "only_common_wrong": 2513,
+          "paired_difference": 0.06802222629297185,
+          "paired_difference_normal95": [
+            0.05870225463006255,
+            0.07734219795588114
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.08-interaction-0.25",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.0837333333333331,
+        0.6662666666666669,
+        0.25
+      ],
+      "true_ratio": 1.08,
+      "measured_prefix_mean_variances": [
+        1.0336179005016835,
+        1.1994000095778867
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.01566864807277473,
+          "rmse_log_ratio": 0.2021751723952803
+        },
+        "common": {
+          "bias_log_ratio": 0.010455117425863563,
+          "rmse_log_ratio": 0.06090783319380761
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 3560,
+            "valid": 16381,
+            "invalid": 3,
+            "wrong_rate": 0.21732494963677432,
+            "wrong_rate_wilson95": [
+              0.21107588793000326,
+              0.2237065588043599
+            ],
+            "operational_failures": 3563
+          },
+          "common": {
+            "wrong": 587,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.03582763671875,
+            "wrong_rate_wilson95": [
+              0.03308876492702333,
+              0.038784120942684984
+            ],
+            "operational_failures": 587
+          },
+          "both_valid": 16381,
+          "only_nested_wrong": 3204,
+          "only_common_wrong": 231,
+          "paired_difference": 0.1814907514803736,
+          "paired_difference_normal95": [
+            0.1750523608633837,
+            0.18792914209736353
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 6429,
+            "valid": 16381,
+            "invalid": 3,
+            "wrong_rate": 0.3924668823637141,
+            "wrong_rate_wilson95": [
+              0.3850152909493598,
+              0.39996889648667955
+            ],
+            "operational_failures": 6432
+          },
+          "common": {
+            "wrong": 3756,
+            "valid": 16384,
+            "invalid": 0,
+            "wrong_rate": 0.229248046875,
+            "wrong_rate_wilson95": [
+              0.2228754775095915,
+              0.235747549672266
+            ],
+            "operational_failures": 3756
+          },
+          "both_valid": 16381,
+          "only_nested_wrong": 3947,
+          "only_common_wrong": 1274,
+          "paired_difference": 0.16317685123008363,
+          "paired_difference_normal95": [
+            0.15490021028591347,
+            0.1714534921742538
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.60",
+      "family": "gaussian",
+      "baseline_proportions": [
+        0.1594000000000001,
+        0.24059999999999995,
+        0.6
+      ],
+      "true_ratio": 0.98,
+      "measured_prefix_mean_variances": [
+        0.9776766763145952,
+        0.935183130769918
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.0026147492806989935,
+          "rmse_log_ratio": 0.5670220799208235
+        },
+        "common": {
+          "bias_log_ratio": 0.022172252556453765,
+          "rmse_log_ratio": 0.17053449060865264
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 6186,
+            "valid": 13027,
+            "invalid": 3357,
+            "wrong_rate": 0.4748599063483534,
+            "wrong_rate_wilson95": [
+              0.4662933396255889,
+              0.4834412955420713
+            ],
+            "operational_failures": 9543
+          },
+          "common": {
+            "wrong": 5940,
+            "valid": 15487,
+            "invalid": 897,
+            "wrong_rate": 0.3835474914444373,
+            "wrong_rate_wilson95": [
+              0.3759191155145055,
+              0.39123362376124726
+            ],
+            "operational_failures": 6837
+          },
+          "both_valid": 12949,
+          "only_nested_wrong": 2976,
+          "only_common_wrong": 2004,
+          "paired_difference": 0.07506371148351224,
+          "paired_difference_normal95": [
+            0.06446047752838184,
+            0.08566694543864263
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 5591,
+            "valid": 13027,
+            "invalid": 3357,
+            "wrong_rate": 0.4291855377293314,
+            "wrong_rate_wilson95": [
+              0.4207080914171331,
+              0.43770473588719244
+            ],
+            "operational_failures": 8948
+          },
+          "common": {
+            "wrong": 6274,
+            "valid": 15487,
+            "invalid": 897,
+            "wrong_rate": 0.4051139665525925,
+            "wrong_rate_wilson95": [
+              0.3974068095887736,
+              0.4128681836830417
+            ],
+            "operational_failures": 7171
+          },
+          "both_valid": 12949,
+          "only_nested_wrong": 2852,
+          "only_common_wrong": 2109,
+          "paired_difference": 0.057378948181326744,
+          "paired_difference_normal95": [
+            0.046763480910390856,
+            0.06799441545226263
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.92-interaction-0.25",
+      "family": "student-t5",
+      "baseline_proportions": [
+        0.5637333333333332,
+        0.1862666666666668,
+        0.25
+      ],
+      "true_ratio": 0.92,
+      "measured_prefix_mean_variances": [
+        1.002459013858045,
+        0.8425634238398959
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.0009119482686258979,
+          "rmse_log_ratio": 0.24460503408946507
+        },
+        "common": {
+          "bias_log_ratio": -0.00835685570038132,
+          "rmse_log_ratio": 0.07114072574012703
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 7020,
+            "valid": 16279,
+            "invalid": 105,
+            "wrong_rate": 0.431230419558941,
+            "wrong_rate_wilson95": [
+              0.4236397586205962,
+              0.43885352882788553
+            ],
+            "operational_failures": 7125
+          },
+          "common": {
+            "wrong": 4285,
+            "valid": 16370,
+            "invalid": 14,
+            "wrong_rate": 0.2617593158216249,
+            "wrong_rate_wilson95": [
+              0.2550817564822566,
+              0.2685486622184149
+            ],
+            "operational_failures": 4299
+          },
+          "both_valid": 16278,
+          "only_nested_wrong": 4265,
+          "only_common_wrong": 1517,
+          "paired_difference": 0.16881680796166607,
+          "paired_difference_normal95": [
+            0.1600359230254694,
+            0.17759769289786273
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 4149,
+            "valid": 16279,
+            "invalid": 105,
+            "wrong_rate": 0.25486823514957924,
+            "wrong_rate_wilson95": [
+              0.2482322534623138,
+              0.2616198801358699
+            ],
+            "operational_failures": 4254
+          },
+          "common": {
+            "wrong": 483,
+            "valid": 16370,
+            "invalid": 14,
+            "wrong_rate": 0.02950519242516799,
+            "wrong_rate_wilson95": [
+              0.02702132324375235,
+              0.03220982671331739
+            ],
+            "operational_failures": 497
+          },
+          "both_valid": 16278,
+          "only_nested_wrong": 3873,
+          "only_common_wrong": 200,
+          "paired_difference": 0.22564197075807838,
+          "paired_difference_normal95": [
+            0.21878368876926094,
+            0.2325002527468958
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.25",
+      "family": "student-t5",
+      "baseline_proportions": [
+        0.3927333333333334,
+        0.3572666666666666,
+        0.25
+      ],
+      "true_ratio": 0.98,
+      "measured_prefix_mean_variances": [
+        1.0005462675854184,
+        0.9731543178189209
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.00432267627149397,
+          "rmse_log_ratio": 0.22815181933491357
+        },
+        "common": {
+          "bias_log_ratio": -0.0004100042602858268,
+          "rmse_log_ratio": 0.06457880952650283
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 6893,
+            "valid": 16308,
+            "invalid": 76,
+            "wrong_rate": 0.4226759872455237,
+            "wrong_rate_wilson95": [
+              0.4151134598500224,
+              0.43027493444213644
+            ],
+            "operational_failures": 6969
+          },
+          "common": {
+            "wrong": 5174,
+            "valid": 16375,
+            "invalid": 9,
+            "wrong_rate": 0.315969465648855,
+            "wrong_rate_wilson95": [
+              0.30889271319119493,
+              0.3231325423708089
+            ],
+            "operational_failures": 5183
+          },
+          "both_valid": 16307,
+          "only_nested_wrong": 3720,
+          "only_common_wrong": 1969,
+          "paired_difference": 0.10737719997547066,
+          "paired_difference_normal95": [
+            0.0984624848626216,
+            0.11629191508831971
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 6127,
+            "valid": 16308,
+            "invalid": 76,
+            "wrong_rate": 0.37570517537404957,
+            "wrong_rate_wilson95": [
+              0.36830222930452144,
+              0.3831666646131678
+            ],
+            "operational_failures": 6203
+          },
+          "common": {
+            "wrong": 2371,
+            "valid": 16375,
+            "invalid": 9,
+            "wrong_rate": 0.14479389312977098,
+            "wrong_rate_wilson95": [
+              0.1394874488661166,
+              0.15026695597091524
+            ],
+            "operational_failures": 2380
+          },
+          "both_valid": 16307,
+          "only_nested_wrong": 4745,
+          "only_common_wrong": 970,
+          "paired_difference": 0.23149567670325627,
+          "paired_difference_normal95": [
+            0.22313272604086692,
+            0.23985862736564562
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.02-interaction-0.25",
+      "family": "student-t5",
+      "baseline_proportions": [
+        0.27273333333333327,
+        0.4772666666666667,
+        0.25
+      ],
+      "true_ratio": 1.02,
+      "measured_prefix_mean_variances": [
+        1.0063847837816522,
+        1.0337228295113645
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.007589419995399507,
+          "rmse_log_ratio": 0.23014728383002234
+        },
+        "common": {
+          "bias_log_ratio": 0.001967133305648808,
+          "rmse_log_ratio": 0.06403617482869348
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 5412,
+            "valid": 16312,
+            "invalid": 72,
+            "wrong_rate": 0.3317802844531633,
+            "wrong_rate_wilson95": [
+              0.324594941315276,
+              0.3390448400682903
+            ],
+            "operational_failures": 5484
+          },
+          "common": {
+            "wrong": 2287,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.13964706600720522,
+            "wrong_rate_wilson95": [
+              0.13442285908887278,
+              0.14504028511704556
+            ],
+            "operational_failures": 2294
+          },
+          "both_valid": 16311,
+          "only_nested_wrong": 4085,
+          "only_common_wrong": 942,
+          "paired_difference": 0.1926920483109558,
+          "paired_difference_normal95": [
+            0.18470181993795837,
+            0.20068227668395322
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 7588,
+            "valid": 16312,
+            "invalid": 72,
+            "wrong_rate": 0.46517900931829326,
+            "wrong_rate_wilson95": [
+              0.45753374660297425,
+              0.47284066878546066
+            ],
+            "operational_failures": 7660
+          },
+          "common": {
+            "wrong": 6270,
+            "valid": 16377,
+            "invalid": 7,
+            "wrong_rate": 0.38285400256457225,
+            "wrong_rate_wilson95": [
+              0.37543769489431994,
+              0.39032525387447686
+            ],
+            "operational_failures": 6277
+          },
+          "both_valid": 16311,
+          "only_nested_wrong": 3711,
+          "only_common_wrong": 2360,
+          "paired_difference": 0.0828275396971369,
+          "paired_difference_normal95": [
+            0.07355131728222769,
+            0.0921037621120461
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-1.08-interaction-0.25",
+      "family": "student-t5",
+      "baseline_proportions": [
+        0.0837333333333331,
+        0.6662666666666669,
+        0.25
+      ],
+      "true_ratio": 1.08,
+      "measured_prefix_mean_variances": [
+        1.0001971774200349,
+        1.1589647137117864
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.010214939149920176,
+          "rmse_log_ratio": 0.22728161672585323
+        },
+        "common": {
+          "bias_log_ratio": 0.009021013395985213,
+          "rmse_log_ratio": 0.06697430387170812
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 3738,
+            "valid": 16316,
+            "invalid": 68,
+            "wrong_rate": 0.2291002696739397,
+            "wrong_rate_wilson95": [
+              0.2227160641390907,
+              0.2356120071043908
+            ],
+            "operational_failures": 3806
+          },
+          "common": {
+            "wrong": 753,
+            "valid": 16379,
+            "invalid": 5,
+            "wrong_rate": 0.04597350265583979,
+            "wrong_rate_wilson95": [
+              0.04287128114926136,
+              0.049288644991498536
+            ],
+            "operational_failures": 758
+          },
+          "both_valid": 16315,
+          "only_nested_wrong": 3309,
+          "only_common_wrong": 322,
+          "paired_difference": 0.18308305240576156,
+          "paired_difference_normal95": [
+            0.17641128763436967,
+            0.18975481717715345
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 6449,
+            "valid": 16316,
+            "invalid": 68,
+            "wrong_rate": 0.39525619024270653,
+            "wrong_rate_wilson95": [
+              0.38777987377593165,
+              0.40278181711888955
+            ],
+            "operational_failures": 6517
+          },
+          "common": {
+            "wrong": 3829,
+            "valid": 16379,
+            "invalid": 5,
+            "wrong_rate": 0.23377495573600343,
+            "wrong_rate_wilson95": [
+              0.22735624955799802,
+              0.24031851114082317
+            ],
+            "operational_failures": 3834
+          },
+          "both_valid": 16315,
+          "only_nested_wrong": 4037,
+          "only_common_wrong": 1414,
+          "paired_difference": 0.16077229543365001,
+          "paired_difference_normal95": [
+            0.15225252590520777,
+            0.16929206496209226
+          ]
+        }
+      ]
+    },
+    {
+      "case": "ratio-0.98-interaction-0.60",
+      "family": "student-t5",
+      "baseline_proportions": [
+        0.1594000000000001,
+        0.24059999999999995,
+        0.6
+      ],
+      "true_ratio": 0.98,
+      "measured_prefix_mean_variances": [
+        1.0066717743687603,
+        0.9661102117672566
+      ],
+      "ratio_errors": {
+        "nested": {
+          "bias_log_ratio": 0.013691447095654232,
+          "rmse_log_ratio": 0.5449200123766655
+        },
+        "common": {
+          "bias_log_ratio": 0.013387618347546926,
+          "rmse_log_ratio": 0.18037620020459752
+        }
+      },
+      "gates": [
+        {
+          "threshold": 0.95,
+          "nested": {
+            "wrong": 6165,
+            "valid": 13372,
+            "invalid": 3012,
+            "wrong_rate": 0.46103798982949445,
+            "wrong_rate_wilson95": [
+              0.45260154042283435,
+              0.4694968185321566
+            ],
+            "operational_failures": 9177
+          },
+          "common": {
+            "wrong": 5947,
+            "valid": 15376,
+            "invalid": 1008,
+            "wrong_rate": 0.3867715920915713,
+            "wrong_rate_wilson95": [
+              0.37910301477712116,
+              0.39449673205232394
+            ],
+            "operational_failures": 6955
+          },
+          "both_valid": 13294,
+          "only_nested_wrong": 3006,
+          "only_common_wrong": 2053,
+          "paired_difference": 0.07168647510154957,
+          "paired_difference_normal95": [
+            0.061270768572724114,
+            0.08210218163037503
+          ]
+        },
+        {
+          "threshold": 1.05,
+          "nested": {
+            "wrong": 5829,
+            "valid": 13372,
+            "invalid": 3012,
+            "wrong_rate": 0.4359108585103201,
+            "wrong_rate_wilson95": [
+              0.4275257435072685,
+              0.4443327855223423
+            ],
+            "operational_failures": 8841
+          },
+          "common": {
+            "wrong": 5898,
+            "valid": 15376,
+            "invalid": 1008,
+            "wrong_rate": 0.38358480749219565,
+            "wrong_rate_wilson95": [
+              0.37592890664767004,
+              0.3912988629242466
+            ],
+            "operational_failures": 6906
+          },
+          "both_valid": 13294,
+          "only_nested_wrong": 3034,
+          "only_common_wrong": 2090,
+          "paired_difference": 0.07100947795998194,
+          "paired_difference_normal95": [
+            0.060524830950657776,
+            0.08149412496930611
+          ]
+        }
+      ]
+    }
+  ]
+}
