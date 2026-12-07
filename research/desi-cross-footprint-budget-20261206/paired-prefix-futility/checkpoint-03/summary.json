@@ -1,0 +1,15 @@
+{
+  "completed_pairs": 4,
+  "new_distinct_draws": 640,
+  "certified": false,
+  "first_shell_improvement_pct": {
+    "NGC": [
+      9.826887841156362,
+      22.761876983612282
+    ],
+    "SGC": [
+      16.76473101233634,
+      26.662675102642265
+    ]
+  }
+}
