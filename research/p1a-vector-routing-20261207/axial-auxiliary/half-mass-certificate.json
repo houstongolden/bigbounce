@@ -1,0 +1,13 @@
+{
+  "field_subintervals": 64,
+  "radial_time_subdivisions": 128,
+  "weakest_field_interval": [
+    "0/64",
+    "1/64"
+  ],
+  "certified_lower_integral_fraction": "7102836515083271/26843545600000000",
+  "certified_lower_integral": 0.2646012796120074,
+  "strict_upper_for_target_fraction": "44/189",
+  "strict_upper_for_target": 0.2328042328042328,
+  "conclusion": "For 0<b<=\u039b, U'(b)/b<0 at m=\u039b/2 with nine copies and maximal bare contact."
+}
