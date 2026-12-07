@@ -1,0 +1,5 @@
+Binding shell:  Shell 8 of 9 (0-based 7) on Trial 7 South fails at 1.079781 > 1.05; shell 1 (0.827128) and timing (88.4401 ≤ 89.1419 s) passed.
+Decision:  Fail (all 59 pairs must pass).
+Nominal size at 95%:  0.05 test size (exact 0.95⁵⁹ ≈ 0.0485 at 95% pass rate; 59 trials).
+Strongest curtailed inference (dependent timing):  Unconditional protocol failure on this mock, plus observed partial pass (six pairs, 7 North, curtailed timing); curtailment and dependent timing bar pass-rate bounds or runtime extrapolation.
+Paired noise vs independent mock audit:  Paired draws on one mock isolate paint-draw noise and paired timing; independent mocks establish bias, total variance, and generalization across mocks.

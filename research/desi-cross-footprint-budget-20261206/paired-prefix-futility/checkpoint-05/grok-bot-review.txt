@@ -1,0 +1,10 @@
+Binding shell:
+shell 8, at 1.079781, is over the 1.05 cap. Shell 7, at 1.040755, is close to it. The first-shell gate passes at 0.827, and timing passes at 88.44 s against 89.14 s, a 0.8% margin.
+Decision:
+the protocol fails. All 59 trials had to pass, so the run stops at trial 7 South and the challenger isn't certified.
+Nominal size:
+0.95⁵⁹ ≈ 0.0485, which assumes independent trials. Dependent timing breaks that independence, but the SE gate failed first, so it doesn't change this decision.
+Strongest inference:
+the challenger isn't uniformly better on this mock. One failure doesn't show it's worse, since a 95% pass rate would give a failure by trial 7 about 30% of the time.
+Paired noise study versus audit:
+the paired study measures Monte Carlo precision conditional on one sky. Only an audit on independent mocks can show realization-to-realization variability and whether the result transfers.

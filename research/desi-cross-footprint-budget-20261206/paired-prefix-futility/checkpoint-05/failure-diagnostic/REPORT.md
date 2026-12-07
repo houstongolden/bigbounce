@@ -1,0 +1,9 @@
+# Why the southern decision changed between variance estimators
+
+The frozen analysis estimated the error of each allocation from its own nested prefix. At southern shell 8 in trial seven, that produced a challenger/reference SE ratio of **1.079781**. As a post hoc check, estimate the QSO, LRG and interaction variances once from the entire 48×32 bank and apply both allocation weights to those same estimates. The common-bank SE ratio is **0.915742**. Using a common estimate changes the statistic and cannot overturn the preregistered stop.
+
+Write the variance as `wᵀc`, where `w = (1/n, 1/m, 1/(nm))` and `c` contains the crossed components. The difference has the exact decomposition `(w₁−w₀)ᵀ(c₀+c₁)/2 + (w₀+w₁)ᵀ(c₁−c₀)/2`. Expressed in units of the reference variance, the allocation shift was **−16.08%** and the component-estimate shift was **+32.67%**, totaling **+16.59%**. The QSO component accounted for **+34.72 percentage points** of the estimate shift. Reducing the LRG draw count still pushed the allocation term up by 11.95 points. The interaction terms were small.
+
+This identifies the source of the disagreement in one recorded bank. It leaves open how the competing error estimators behave across independent realizations. A prospective comparison would freeze both estimators and their operating criteria before opening any held-out mock. It would track empirical error against independent paint replicates for each estimator as well as the original decision statistic. The paired-prefix failure and balanced reference stand.
+
+To reproduce this calculation, run `python3 decompose.py ../trial-07/raw-SGC.json ../trial-07/SGC-gates.json` using NumPy. The script binds the raw bytes to the terminal guard receipt and reproduces all nine nested ratios before computing the diagnostic. [Per-shell values](result.json)

@@ -1,0 +1,253 @@
+{
+  "bank_sha256": "da69241b9c397f4e4f8cb62608f07583b6a46bf149ffc2ab5649164e6cf126ae",
+  "components": [
+    "QSO",
+    "LRG",
+    "interaction"
+  ],
+  "shells": [
+    {
+      "shell": 1,
+      "k_h_mpc": 0.0031595919060049544,
+      "observed_nested_ratio": 0.8271282269243189,
+      "common_bank_ratio": 0.8165716486469551,
+      "common_bank_signed_variances": [
+        1088.5176576956853,
+        0.2001960001147596,
+        0.0003878189449914032
+      ],
+      "relative_observed_variance_change": -0.3158588962250325,
+      "relative_allocation_shift": [
+        -0.33760523501222356,
+        6.41002464780434e-05,
+        -1.136912367333618e-09
+      ],
+      "relative_prefix_moment_shift": [
+        0.02167449513155886,
+        7.746150490386552e-06,
+        -1.6044239818515332e-09
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.33327203550593987,
+        6.12941168080215e-05,
+        -1.2368618181807003e-09
+      ]
+    },
+    {
+      "shell": 2,
+      "k_h_mpc": 0.005082925882647117,
+      "observed_nested_ratio": 0.8435738608732142,
+      "common_bank_ratio": 0.8166258072945721,
+      "common_bank_signed_variances": [
+        1137.17108746275,
+        0.3600883652968121,
+        0.0012225816272884076
+      ],
+      "relative_observed_variance_change": -0.28838314125145914,
+      "relative_allocation_shift": [
+        -0.34438112919895086,
+        0.00012311614404792278,
+        -3.857312148972856e-09
+      ],
+      "relative_prefix_moment_shift": [
+        0.05580397268649962,
+        7.090154686229372e-05,
+        1.4273940849246904e-09
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.33322780463324736,
+        0.00010551750459076107,
+        -3.731831744377583e-09
+      ]
+    },
+    {
+      "shell": 3,
+      "k_h_mpc": 0.007090285099937927,
+      "observed_nested_ratio": 0.8542293409464254,
+      "common_bank_ratio": 0.8167078150436472,
+      "common_bank_signed_variances": [
+        721.3378927505818,
+        0.3734468922107002,
+        0.002525085269834677
+      ],
+      "relative_observed_variance_change": -0.2702922330662356,
+      "relative_allocation_shift": [
+        -0.348770817700183,
+        0.000208626245437206,
+        -1.3136572499028198e-08
+      ],
+      "relative_prefix_moment_shift": [
+        0.07813269179809351,
+        0.00013727161072038833,
+        8.116268661606132e-09
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.3331608147931321,
+        0.0001724820949256578,
+        -1.214842520369214e-08
+      ]
+    },
+    {
+      "shell": 4,
+      "k_h_mpc": 0.009080941777185977,
+      "observed_nested_ratio": 0.8666683812155367,
+      "common_bank_ratio": 0.8168483291172295,
+      "common_bank_signed_variances": [
+        329.7381411311295,
+        0.284364768541542,
+        0.004336365910859533
+      ],
+      "relative_observed_variance_change": -0.24888591700124107,
+      "relative_allocation_shift": [
+        -0.3538843906986383,
+        0.00036140869098960713,
+        -5.070581428029914e-08
+      ],
+      "relative_prefix_moment_shift": [
+        0.10437801525000016,
+        0.0002590774954772978,
+        2.2966744405438257e-08
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.3330459790286309,
+        0.000287217433856113,
+        -4.5623615443454536e-08
+      ]
+    },
+    {
+      "shell": 5,
+      "k_h_mpc": 0.011055702375346097,
+      "observed_nested_ratio": 0.8771276302054802,
+      "common_bank_ratio": 0.8173974033048719,
+      "common_bank_signed_variances": [
+        111.38854493187964,
+        0.24640021441850907,
+        0.0062174087051895515
+      ],
+      "relative_observed_variance_change": -0.23064712033011836,
+      "relative_allocation_shift": [
+        -0.3576148205593697,
+        0.0009085491492486763,
+        -2.1839509708942185e-07
+      ],
+      "relative_prefix_moment_shift": [
+        0.12568866385862604,
+        0.0003706805181684298,
+        2.509830531451066e-08
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.33259702243792644,
+        0.0007357307494570555,
+        -1.9338198329870913e-07
+      ]
+    },
+    {
+      "shell": 6,
+      "k_h_mpc": 0.01305295257223894,
+      "observed_nested_ratio": 0.9154808108414859,
+      "common_bank_ratio": 0.8215052272318397,
+      "common_bank_signed_variances": [
+        28.379517160804028,
+        0.3535168944239376,
+        0.007896950193159913
+      ],
+      "relative_observed_variance_change": -0.16189488498101567,
+      "relative_allocation_shift": [
+        -0.3687222915432076,
+        0.0050201577469364,
+        -1.1699855042080376e-06
+      ],
+      "relative_prefix_moment_shift": [
+        0.20270000340009142,
+        -0.0008914198373129661,
+        -1.6476201870273786e-07
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.3292293388962447,
+        0.00410113155838304,
+        -9.542929018793632e-07
+      ]
+    },
+    {
+      "shell": 7,
+      "k_h_mpc": 0.015054090139709602,
+      "observed_nested_ratio": 1.0407553882107043,
+      "common_bank_ratio": 0.8430639641856579,
+      "common_bank_signed_variances": [
+        6.460914280115985,
+        0.45747433535187737,
+        0.009003000404117436
+      ],
+      "relative_observed_variance_change": 0.08317177808961396,
+      "relative_allocation_shift": [
+        -0.39014779331830557,
+        0.03222393387487387,
+        -6.9997841117462995e-06
+      ],
+      "relative_prefix_moment_shift": [
+        0.45578309838694125,
+        -0.014679933276458307,
+        -5.277933256858087e-07
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.3112792062726934,
+        0.022040572251007164,
+        -4.518269877600734e-06
+      ]
+    },
+    {
+      "shell": 8,
+      "k_h_mpc": 0.017040994632410208,
+      "observed_nested_ratio": 1.079780736894612,
+      "common_bank_ratio": 0.9157418567605139,
+      "common_bank_signed_variances": [
+        1.5970356359796896,
+        0.5549071293583405,
+        0.010395625677264273
+      ],
+      "relative_observed_variance_change": 0.16592643976867127,
+      "relative_allocation_shift": [
+        -0.28026533138011517,
+        0.11950891588262402,
+        -2.379118595086441e-05
+      ],
+      "relative_prefix_moment_shift": [
+        0.34719982334467053,
+        -0.02049078253107336,
+        -2.3943614840385437e-06
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.24734155033010669,
+        0.08594146966578176,
+        -1.6771112481630465e-05
+      ]
+    },
+    {
+      "shell": 9,
+      "k_h_mpc": 0.019028303164540624,
+      "observed_nested_ratio": 0.971662309179124,
+      "common_bank_ratio": 0.9776519146258383,
+      "common_bank_signed_variances": [
+        0.7800450765313562,
+        0.5974688186726356,
+        0.010933304394167922
+      ],
+      "relative_observed_variance_change": -0.05587235692069237,
+      "relative_allocation_shift": [
+        -0.18813032893749904,
+        0.14385256812512137,
+        -2.7819119245554253e-05
+      ],
+      "relative_prefix_moment_shift": [
+        0.006745375737632317,
+        -0.018311193515226573,
+        -9.592114747968005e-07
+      ],
+      "common_bank_relative_variance_changes": [
+        -0.18870992931080519,
+        0.14454074761741162,
+        -2.7552135038832262e-05
+      ]
+    }
+  ]
+}
