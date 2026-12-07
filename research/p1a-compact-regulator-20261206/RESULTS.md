@@ -14,11 +14,11 @@ four-dimensional radial measure gives
 
 $$
 I_4(R,M)=\frac{\Lambda^2}{16\pi^2}K_R(y),\qquad
-K_R(y)=\int_0^1 \frac{xR(x)}{x+y}\,dx.
+K_R(y)=\int_0^1 \frac{xR(x)}{x+y}\mathrm{d}x.
 $$
 
 The prefactor follows from $d^4p_E/(2\pi)^4$, the sphere area $2\pi^2$,
-and $p^3\,dp=\tfrac12\Lambda^4x\,dx$. The condensate in the paper is
+and $p^3\mathrm{d}p=\tfrac12\Lambda^4x\mathrm{d}x$. The condensate in the paper is
 $-4NM I_4$ and $M=-2G_s\langle\bar\psi\psi\rangle$. For $M\ne0$ the
 equation is
 
@@ -27,11 +27,11 @@ $$
 $$
 
 For an integrable nonnegative $R$ with positive integral, $K_R(y)>0$ at
-finite $y>0$ and is continuous and strictly decreasing. It tends to zero
-as $y\to\infty$ and reaches $\int_0^1 R(x)\,dx$ as $y\downarrow0$. The
+finite $y\gt0$ and is continuous and strictly decreasing. It tends to zero
+as $y\to\infty$ and reaches $\int_0^1 R(x)\mathrm{d}x$ as $y\downarrow0$. The
 $M=0$ solution remains when $G_s=-3\kappa/16$. An attractive comparison
 admits a nonzero mass magnitude precisely when
-$G_s>2\pi^2/(N\Lambda^2\int_0^1R(x)\,dx)$. Equality is the zero-mass
+$G_s\gt2\pi^2/(N\Lambda^2\int_0^1R(x)\mathrm{d}x)$. Equality is the zero-mass
 bifurcation. For $0\le R\le1$, the sharp profile maximizes the kernel at
 every $y$ and gives the lowest critical coupling at fixed support. Zero
 weight admits no nonzero solution.
@@ -54,7 +54,7 @@ $27K_R(0)/(4\pi)$. The physical scalar coefficient remains negative.
 All profiles vanish outside the same support. The actual repulsive
 scalar case gives no nonzero solution in any row. The smooth profile
 extends by zero at $x=1$. Its integral is $1-eE_1(1)$. For the power
-profiles $R=(1-x)^p$, the integral is $1/(p+1)$. For $y>0$, substituting
+profiles $R=(1-x)^p$, the integral is $1/(p+1)$. For $y\gt0$, substituting
 $u=1-x$ and doing polynomial division gives
 
 $$
