@@ -1,0 +1,1185 @@
+{
+  "replicates_per_case": 32768,
+  "ceiling": 1.05,
+  "paired_correlation": 0.8272,
+  "asymptotic_gaussian_test_null_rejection": {
+    "gaussian": {
+      "standardized_product_variance": 1.0,
+      "rate": 0.049999999999999975
+    },
+    "student_t5": {
+      "standardized_product_variance": 3.0,
+      "rate": 0.17114336299544408
+    },
+    "scale_contamination": {
+      "standardized_product_variance": 2.306122448979592,
+      "rate": 0.13937232397299404
+    },
+    "exponential_dependence": {
+      "standardized_product_variance": 29.0,
+      "rate": 0.38001490194285714
+    }
+  },
+  "primary": {
+    "seed": 2026121017,
+    "cases": [
+      {
+        "repeat_banks": 59,
+        "law": "gaussian",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 10813,
+          "rate": 0.329986572265625,
+          "wilson_95": [
+            0.32491564411997786,
+            0.3350973577737232
+          ]
+        },
+        "studentized_product": {
+          "rejections": 10957,
+          "rate": 0.334381103515625,
+          "wilson_95": [
+            0.3292927099469676,
+            0.3395083242079625
+          ]
+        },
+        "gaussian_only": 929,
+        "studentized_only": 1073,
+        "exact_gaussian_power": 0.3276617752205171
+      },
+      {
+        "repeat_banks": 59,
+        "law": "gaussian",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 1612,
+          "rate": 0.0491943359375,
+          "wilson_95": [
+            0.046905045008683324,
+            0.051589312193569825
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1769,
+          "rate": 0.053985595703125,
+          "wilson_95": [
+            0.051590591370207606,
+            0.056485162116857765
+          ]
+        },
+        "gaussian_only": 202,
+        "studentized_only": 359,
+        "exact_gaussian_power": 0.04999999999999999
+      },
+      {
+        "repeat_banks": 59,
+        "law": "gaussian",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 929,
+          "rate": 0.028350830078125,
+          "wilson_95": [
+            0.02660831857183105,
+            0.030203913391398187
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1043,
+          "rate": 0.031829833984375,
+          "wilson_95": [
+            0.029983320068064215,
+            0.03378610410197136
+          ]
+        },
+        "gaussian_only": 134,
+        "studentized_only": 248,
+        "exact_gaussian_power": 0.028170722433961747
+      },
+      {
+        "repeat_banks": 59,
+        "law": "student_t5",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 12319,
+          "rate": 0.375946044921875,
+          "wilson_95": [
+            0.37071645970562794,
+            0.3812047129200936
+          ]
+        },
+        "studentized_product": {
+          "rejections": 8259,
+          "rate": 0.252044677734375,
+          "wilson_95": [
+            0.24737282584435805,
+            0.2567746594161555
+          ]
+        },
+        "gaussian_only": 4432,
+        "studentized_only": 372,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "student_t5",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 3736,
+          "rate": 0.114013671875,
+          "wilson_95": [
+            0.11061757969385225,
+            0.11750025336152942
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1707,
+          "rate": 0.052093505859375,
+          "wilson_95": [
+            0.04973956557656354,
+            0.05455245179802822
+          ]
+        },
+        "gaussian_only": 2160,
+        "studentized_only": 131,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "student_t5",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 2674,
+          "rate": 0.08160400390625,
+          "wilson_95": [
+            0.07868870875823701,
+            0.08461738637058037
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1056,
+          "rate": 0.0322265625,
+          "wilson_95": [
+            0.030368592103493512,
+            0.034194196090125244
+          ]
+        },
+        "gaussian_only": 1703,
+        "studentized_only": 85,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "scale_contamination",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 11736,
+          "rate": 0.358154296875,
+          "wilson_95": [
+            0.35297993251711846,
+            0.36336191505098825
+          ]
+        },
+        "studentized_product": {
+          "rejections": 8902,
+          "rate": 0.27166748046875,
+          "wilson_95": [
+            0.26687822774716424,
+            0.27651026267980966
+          ]
+        },
+        "gaussian_only": 3657,
+        "studentized_only": 823,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "scale_contamination",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 3233,
+          "rate": 0.098663330078125,
+          "wilson_95": [
+            0.09548139543999457,
+            0.1019393527028995
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1519,
+          "rate": 0.046356201171875,
+          "wilson_95": [
+            0.044132375937218166,
+            0.04868637709632455
+          ]
+        },
+        "gaussian_only": 1949,
+        "studentized_only": 235,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "scale_contamination",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 2317,
+          "rate": 0.070709228515625,
+          "wilson_95": [
+            0.06798378289294607,
+            0.07353531558824097
+          ]
+        },
+        "studentized_product": {
+          "rejections": 919,
+          "rate": 0.028045654296875,
+          "wilson_95": [
+            0.02631258990434839,
+            0.02988936204073994
+          ]
+        },
+        "gaussian_only": 1572,
+        "studentized_only": 174,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "exponential_dependence",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 9361,
+          "rate": 0.285675048828125,
+          "wilson_95": [
+            0.2808092864959022,
+            0.2905910567637393
+          ]
+        },
+        "studentized_product": {
+          "rejections": 120,
+          "rate": 0.003662109375,
+          "wilson_95": [
+            0.0030637231562798553,
+            0.004376855339350058
+          ]
+        },
+        "gaussian_only": 9241,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 5961,
+          "rate": 0.181915283203125,
+          "wilson_95": [
+            0.17777572021310561,
+            0.18612941687862772
+          ]
+        },
+        "studentized_product": {
+          "rejections": 34,
+          "rate": 0.00103759765625,
+          "wilson_95": [
+            0.0007426449323421082,
+            0.0014495254072760112
+          ]
+        },
+        "gaussian_only": 5927,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 59,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 5376,
+          "rate": 0.1640625,
+          "wilson_95": [
+            0.16009219372387906,
+            0.16811156230661123
+          ]
+        },
+        "studentized_product": {
+          "rejections": 22,
+          "rate": 0.00067138671875,
+          "wilson_95": [
+            0.0004434354490296397,
+            0.0010163988688193923
+          ]
+        },
+        "gaussian_only": 5354,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "gaussian",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 26299,
+          "rate": 0.802581787109375,
+          "wilson_95": [
+            0.7982365833238411,
+            0.8068560546628675
+          ]
+        },
+        "studentized_product": {
+          "rejections": 26271,
+          "rate": 0.801727294921875,
+          "wilson_95": [
+            0.7973751754909387,
+            0.8060086784449755
+          ]
+        },
+        "gaussian_only": 399,
+        "studentized_only": 371,
+        "exact_gaussian_power": 0.8004669680907963
+      },
+      {
+        "repeat_banks": 247,
+        "law": "gaussian",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 1634,
+          "rate": 0.04986572265625,
+          "wilson_95": [
+            0.04756126700010955,
+            0.052275706242053584
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1697,
+          "rate": 0.051788330078125,
+          "wilson_95": [
+            0.04944109450074706,
+            0.05424064285570379
+          ]
+        },
+        "gaussian_only": 121,
+        "studentized_only": 184,
+        "exact_gaussian_power": 0.0500000000000225
+      },
+      {
+        "repeat_banks": 247,
+        "law": "gaussian",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 468,
+          "rate": 0.0142822265625,
+          "wilson_95": [
+            0.01305328863861227,
+            0.015625034488321185
+          ]
+        },
+        "studentized_product": {
+          "rejections": 499,
+          "rate": 0.015228271484375,
+          "wilson_95": [
+            0.013958039530106698,
+            0.016612151653063564
+          ]
+        },
+        "gaussian_only": 35,
+        "studentized_only": 66,
+        "exact_gaussian_power": 0.014086252498307363
+      },
+      {
+        "repeat_banks": 247,
+        "law": "student_t5",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 23727,
+          "rate": 0.724090576171875,
+          "wilson_95": [
+            0.719224994897776,
+            0.7289036224230916
+          ]
+        },
+        "studentized_product": {
+          "rejections": 18566,
+          "rate": 0.56658935546875,
+          "wilson_95": [
+            0.5612163968694873,
+            0.5719467030888584
+          ]
+        },
+        "gaussian_only": 5185,
+        "studentized_only": 24,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "student_t5",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4253,
+          "rate": 0.129791259765625,
+          "wilson_95": [
+            0.1261958146831421,
+            0.1334734953101244
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1566,
+          "rate": 0.04779052734375,
+          "wilson_95": [
+            0.04553333668638731,
+            0.05015373243241767
+          ]
+        },
+        "gaussian_only": 2692,
+        "studentized_only": 5,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "student_t5",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 2204,
+          "rate": 0.0672607421875,
+          "wilson_95": [
+            0.06459918672647352,
+            0.07002374754972127
+          ]
+        },
+        "studentized_product": {
+          "rejections": 600,
+          "rate": 0.018310546875,
+          "wilson_95": [
+            0.016914350627776544,
+            0.01981966873861687
+          ]
+        },
+        "gaussian_only": 1605,
+        "studentized_only": 1,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "scale_contamination",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 23820,
+          "rate": 0.7269287109375,
+          "wilson_95": [
+            0.7220783228543017,
+            0.7317258986352762
+          ]
+        },
+        "studentized_product": {
+          "rejections": 19662,
+          "rate": 0.60003662109375,
+          "wilson_95": [
+            0.594720965720584,
+            0.6053288242260052
+          ]
+        },
+        "gaussian_only": 4270,
+        "studentized_only": 112,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "scale_contamination",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4110,
+          "rate": 0.12542724609375,
+          "wilson_95": [
+            0.12188503848700097,
+            0.1290572672468506
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1578,
+          "rate": 0.04815673828125,
+          "wilson_95": [
+            0.04589112162764853,
+            0.050528283512925536
+          ]
+        },
+        "gaussian_only": 2572,
+        "studentized_only": 40,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "scale_contamination",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 2121,
+          "rate": 0.064727783203125,
+          "wilson_95": [
+            0.06211445246910653,
+            0.06744315765651875
+          ]
+        },
+        "studentized_product": {
+          "rejections": 561,
+          "rate": 0.017120361328125,
+          "wilson_95": [
+            0.015771379917087547,
+            0.018582547378556337
+          ]
+        },
+        "gaussian_only": 1579,
+        "studentized_only": 19,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "exponential_dependence",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 15537,
+          "rate": 0.474151611328125,
+          "wilson_95": [
+            0.4687485094779749,
+            0.4795607729854903
+          ]
+        },
+        "studentized_product": {
+          "rejections": 636,
+          "rate": 0.0194091796875,
+          "wilson_95": [
+            0.017970814377818868,
+            0.020960213053881807
+          ]
+        },
+        "gaussian_only": 14901,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 8277,
+          "rate": 0.252593994140625,
+          "wilson_95": [
+            0.247918686922063,
+            0.25732730237110424
+          ]
+        },
+        "studentized_product": {
+          "rejections": 80,
+          "rate": 0.00244140625,
+          "wilson_95": [
+            0.001962253324785816,
+            0.0030372050982804726
+          ]
+        },
+        "gaussian_only": 8197,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 247,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 7072,
+          "rate": 0.2158203125,
+          "wilson_95": [
+            0.21139948454471572,
+            0.22030776256247228
+          ]
+        },
+        "studentized_product": {
+          "rejections": 47,
+          "rate": 0.001434326171875,
+          "wilson_95": [
+            0.001078878980134247,
+            0.0019066553830670509
+          ]
+        },
+        "gaussian_only": 7025,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 32413,
+          "rate": 0.989166259765625,
+          "wilson_95": [
+            0.9879866717876202,
+            0.9902311692904386
+          ]
+        },
+        "studentized_product": {
+          "rejections": 32413,
+          "rate": 0.989166259765625,
+          "wilson_95": [
+            0.9879866717876202,
+            0.9902311692904386
+          ]
+        },
+        "gaussian_only": 28,
+        "studentized_only": 28,
+        "exact_gaussian_power": 0.9889590091491316
+      },
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 1720,
+          "rate": 0.052490234375,
+          "wilson_95": [
+            0.0501276122629356,
+            0.05495776913523933
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1727,
+          "rate": 0.052703857421875,
+          "wilson_95": [
+            0.050336576400915774,
+            0.055176001009957794
+          ]
+        },
+        "gaussian_only": 89,
+        "studentized_only": 96,
+        "exact_gaussian_power": 0.05000000000000021
+      },
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 208,
+          "rate": 0.00634765625,
+          "wilson_95": [
+            0.005543728628546077,
+            0.007267314026723814
+          ]
+        },
+        "studentized_product": {
+          "rejections": 215,
+          "rate": 0.006561279296875,
+          "wilson_95": [
+            0.005743105042984019,
+            0.007495133624984504
+          ]
+        },
+        "gaussian_only": 21,
+        "studentized_only": 28,
+        "exact_gaussian_power": 0.005933561986665466
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 30555,
+          "rate": 0.932464599609375,
+          "wilson_95": [
+            0.9296964968789473,
+            0.935131316828531
+          ]
+        },
+        "studentized_product": {
+          "rejections": 27576,
+          "rate": 0.841552734375,
+          "wilson_95": [
+            0.8375590048371532,
+            0.8454663914661492
+          ]
+        },
+        "gaussian_only": 2979,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4672,
+          "rate": 0.142578125,
+          "wilson_95": [
+            0.1388343056873349,
+            0.1464057370660356
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1641,
+          "rate": 0.050079345703125,
+          "wilson_95": [
+            0.04777008980349936,
+            0.05249407945136241
+          ]
+        },
+        "gaussian_only": 3032,
+        "studentized_only": 1,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 1699,
+          "rate": 0.051849365234375,
+          "wilson_95": [
+            0.04950078687042324,
+            0.05430300648965579
+          ]
+        },
+        "studentized_product": {
+          "rejections": 364,
+          "rate": 0.0111083984375,
+          "wilson_95": [
+            0.010029515738372477,
+            0.012301895199895552
+          ]
+        },
+        "gaussian_only": 1335,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 30666,
+          "rate": 0.93585205078125,
+          "wilson_95": [
+            0.9331477414275475,
+            0.9384541804812949
+          ]
+        },
+        "studentized_product": {
+          "rejections": 27858,
+          "rate": 0.85015869140625,
+          "wilson_95": [
+            0.8462531941689058,
+            0.8539820986459701
+          ]
+        },
+        "gaussian_only": 2809,
+        "studentized_only": 1,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4422,
+          "rate": 0.13494873046875,
+          "wilson_95": [
+            0.1312921147055722,
+            0.13869092759427562
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1627,
+          "rate": 0.049652099609375,
+          "wilson_95": [
+            0.047352456163523744,
+            0.05205732106594076
+          ]
+        },
+        "gaussian_only": 2799,
+        "studentized_only": 4,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 1542,
+          "rate": 0.04705810546875,
+          "wilson_95": [
+            0.0448178792942226,
+            0.049404517781044203
+          ]
+        },
+        "studentized_product": {
+          "rejections": 345,
+          "rate": 0.010528564453125,
+          "wilson_95": [
+            0.009479396022897315,
+            0.011692482880902992
+          ]
+        },
+        "gaussian_only": 1200,
+        "studentized_only": 3,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 20675,
+          "rate": 0.630950927734375,
+          "wilson_95": [
+            0.6257111421312049,
+            0.6361600136530581
+          ]
+        },
+        "studentized_product": {
+          "rejections": 2199,
+          "rate": 0.067108154296875,
+          "wilson_95": [
+            0.0644494720856023,
+            0.06986832218152204
+          ]
+        },
+        "gaussian_only": 18476,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 9400,
+          "rate": 0.286865234375,
+          "wilson_95": [
+            0.28199324043947877,
+            0.29178719489091226
+          ]
+        },
+        "studentized_product": {
+          "rejections": 140,
+          "rate": 0.0042724609375,
+          "wilson_95": [
+            0.003622016234676758,
+            0.005039122297234969
+          ]
+        },
+        "gaussian_only": 9260,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 7631,
+          "rate": 0.232879638671875,
+          "wilson_95": [
+            0.2283347463491177,
+            0.23748715377214696
+          ]
+        },
+        "studentized_product": {
+          "rejections": 65,
+          "rate": 0.001983642578125,
+          "wilson_95": [
+            0.001556771053290179,
+            0.0025272673425647506
+          ]
+        },
+        "gaussian_only": 7566,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      }
+    ]
+  },
+  "replication": {
+    "seed": 2026121018,
+    "cases": [
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 32400,
+          "rate": 0.98876953125,
+          "wilson_95": [
+            0.9875699099001228,
+            0.9898545671543527
+          ]
+        },
+        "studentized_product": {
+          "rejections": 32384,
+          "rate": 0.98828125,
+          "wilson_95": [
+            0.9870574682792626,
+            0.9893905607461877
+          ]
+        },
+        "gaussian_only": 35,
+        "studentized_only": 19,
+        "exact_gaussian_power": 0.9889590091491316
+      },
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 1694,
+          "rate": 0.05169677734375,
+          "wilson_95": [
+            0.049351557682638596,
+            0.054147095668369984
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1680,
+          "rate": 0.05126953125,
+          "wilson_95": [
+            0.04893374689575064,
+            0.05371051442986066
+          ]
+        },
+        "gaussian_only": 100,
+        "studentized_only": 86,
+        "exact_gaussian_power": 0.05000000000000021
+      },
+      {
+        "repeat_banks": 615,
+        "law": "gaussian",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 197,
+          "rate": 0.006011962890625,
+          "wilson_95": [
+            0.005230922648607003,
+            0.006908811986707891
+          ]
+        },
+        "studentized_product": {
+          "rejections": 212,
+          "rate": 0.0064697265625,
+          "wilson_95": [
+            0.005657628786824618,
+            0.007397525875701634
+          ]
+        },
+        "gaussian_only": 7,
+        "studentized_only": 22,
+        "exact_gaussian_power": 0.005933561986665466
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 30527,
+          "rate": 0.931610107421875,
+          "wilson_95": [
+            0.9288262284610327,
+            0.9342928011956511
+          ]
+        },
+        "studentized_product": {
+          "rejections": 27617,
+          "rate": 0.842803955078125,
+          "wilson_95": [
+            0.8388227912480076,
+            0.8467047531296724
+          ]
+        },
+        "gaussian_only": 2910,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4588,
+          "rate": 0.1400146484375,
+          "wilson_95": [
+            0.13629970576349465,
+            0.14381398483749225
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1561,
+          "rate": 0.047637939453125,
+          "wilson_95": [
+            0.04538427063036447,
+            0.049997658479370044
+          ]
+        },
+        "gaussian_only": 3027,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "student_t5",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 1684,
+          "rate": 0.0513916015625,
+          "wilson_95": [
+            0.04905311673427194,
+            0.05383525659859573
+          ]
+        },
+        "studentized_product": {
+          "rejections": 364,
+          "rate": 0.0111083984375,
+          "wilson_95": [
+            0.010029515738372477,
+            0.012301895199895552
+          ]
+        },
+        "gaussian_only": 1320,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 30818,
+          "rate": 0.94049072265625,
+          "wilson_95": [
+            0.9378772285167418,
+            0.9430009496678424
+          ]
+        },
+        "studentized_product": {
+          "rejections": 27993,
+          "rate": 0.854278564453125,
+          "wilson_95": [
+            0.8504168479187824,
+            0.8580572251409959
+          ]
+        },
+        "gaussian_only": 2826,
+        "studentized_only": 1,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 4421,
+          "rate": 0.134918212890625,
+          "wilson_95": [
+            0.13126195368879393,
+            0.13866006060923983
+          ]
+        },
+        "studentized_product": {
+          "rejections": 1600,
+          "rate": 0.048828125,
+          "wilson_95": [
+            0.0465471563830479,
+            0.051214864797436165
+          ]
+        },
+        "gaussian_only": 2824,
+        "studentized_only": 3,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "scale_contamination",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 1569,
+          "rate": 0.047882080078125,
+          "wilson_95": [
+            0.04562277943514237,
+            0.05024737368910488
+          ]
+        },
+        "studentized_product": {
+          "rejections": 353,
+          "rate": 0.010772705078125,
+          "wilson_95": [
+            0.009710925359662278,
+            0.011949177558650752
+          ]
+        },
+        "gaussian_only": 1218,
+        "studentized_only": 2,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 0.96006,
+        "gaussian_t": {
+          "rejections": 20669,
+          "rate": 0.630767822265625,
+          "wilson_95": [
+            0.6255275206129144,
+            0.635977467160464
+          ]
+        },
+        "studentized_product": {
+          "rejections": 2207,
+          "rate": 0.067352294921875,
+          "wilson_95": [
+            0.06468901743559674,
+            0.07011700084604033
+          ]
+        },
+        "gaussian_only": 18462,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.05,
+        "gaussian_t": {
+          "rejections": 9454,
+          "rate": 0.28851318359375,
+          "wilson_95": [
+            0.2836326296500334,
+            0.2934433177783185
+          ]
+        },
+        "studentized_product": {
+          "rejections": 142,
+          "rate": 0.00433349609375,
+          "wilson_95": [
+            0.003678057197512707,
+            0.005105137338027202
+          ]
+        },
+        "gaussian_only": 9312,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      },
+      {
+        "repeat_banks": 615,
+        "law": "exponential_dependence",
+        "sd_ratio": 1.071,
+        "gaussian_t": {
+          "rejections": 7681,
+          "rate": 0.234405517578125,
+          "wilson_95": [
+            0.22985004884844165,
+            0.23902325136352756
+          ]
+        },
+        "studentized_product": {
+          "rejections": 69,
+          "rate": 0.002105712890625,
+          "wilson_95": [
+            0.0016643608339144517,
+            0.0026637895691968404
+          ]
+        },
+        "gaussian_only": 7612,
+        "studentized_only": 0,
+        "exact_gaussian_power": null
+      }
+    ]
+  }
+}
