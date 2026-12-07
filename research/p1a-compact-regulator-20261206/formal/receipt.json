@@ -1,0 +1,167 @@
+{
+  "host": "pro-macOS-ARM64",
+  "guest": "Debian 13 ARM64",
+  "host_toolchain": "Lean 4.36.0",
+  "network": "guest loopback only",
+  "package_sha256": "d3269d84aee23d133e5f0ca3347330c42c5f269f6eb32e69f1de5dc508f13c2f",
+  "tested_hubify_source": "cbfc6362ee0e579bff7dd06b21585662d19eec78",
+  "solution_export_replayed_byte_for_byte": true,
+  "guest_service_wall_seconds": 15.23,
+  "guest_service_peak_memory_mib": 373.8,
+  "proof": {
+    "challenge": {
+      "schema": "hubify/lean-export-production/v1",
+      "status": "exported",
+      "module": "Challenge",
+      "theorem": "hubify_scalar_gap_no_unit",
+      "requested_axiom_roots": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "source_sha256": "e1c1dbbfcc27a123c564c67a8534cbc5e326006f76bc8b22c22c1dffa7eff5d7",
+      "export_sha256": "876fb583216807b4eab69ed0efef1c82d87648b5ce31b0efe8fbab9a831f0364",
+      "export_bytes": 5895747,
+      "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "executable_sha256": {
+        "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+        "leanexport": "0d918179573ee9cfe9c353d96c1c487790f739c3d5a83f790f278c7d23a25053"
+      },
+      "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+      "producer_sha256": "14e238579223a19c5485cf82702ffa90fc246678311b0b2f9b3c75566a0e709f",
+      "export_policy_sha256": "bce27764c7a5164cfa5b66c20436a6459f6f5fbf980e0a456edf76796f0acc61",
+      "worker_limits": {
+        "memory_bytes": 1610612736,
+        "pids": 64,
+        "cpu_quota": 175000,
+        "cpu_period": 100000
+      },
+      "wall_timeout_seconds": 90
+    },
+    "solution": {
+      "schema": "hubify/lean-export-production/v1",
+      "status": "exported",
+      "module": "Solution",
+      "theorem": "hubify_scalar_gap_no_unit",
+      "requested_axiom_roots": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "source_sha256": "69c6b982d2575e45526e2ce172595bebdc71e3bd8fb6c9d19a3fb00af186f5cb",
+      "export_sha256": "62b028d326ae02cdbfe1ad8dee86c1882ca0c6f88b8490d8267adb7671dc952d",
+      "export_bytes": 7423422,
+      "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "executable_sha256": {
+        "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+        "leanexport": "0d918179573ee9cfe9c353d96c1c487790f739c3d5a83f790f278c7d23a25053"
+      },
+      "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+      "producer_sha256": "14e238579223a19c5485cf82702ffa90fc246678311b0b2f9b3c75566a0e709f",
+      "export_policy_sha256": "bce27764c7a5164cfa5b66c20436a6459f6f5fbf980e0a456edf76796f0acc61",
+      "worker_limits": {
+        "memory_bytes": 1610612736,
+        "pids": 64,
+        "cpu_quota": 175000,
+        "cpu_period": 100000
+      },
+      "wall_timeout_seconds": 90
+    },
+    "accepted": {
+      "schema": "hubify/lean-export-check/v1",
+      "scope": "sandboxed-export-replay",
+      "theorem": "hubify_scalar_gap_no_unit",
+      "permitted_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "pinned_challenge_export_sha256": "876fb583216807b4eab69ed0efef1c82d87648b5ce31b0efe8fbab9a831f0364",
+      "pinned_solution_export_sha256": "62b028d326ae02cdbfe1ad8dee86c1882ca0c6f88b8490d8267adb7671dc952d",
+      "kernels": [
+        "Lean paranoid",
+        "lean4lean",
+        "nanoda",
+        "con-leche",
+        "con-ron",
+        "Lean default"
+      ],
+      "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+      "sandbox_requested": true,
+      "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "runtime_sha256": {
+        "lake": "8b03b3e2a1efe10044dfe1f73faace7bb514c721936997bcf6ad55dd87e4a9fa",
+        "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+        "leanchecker-paranoid": "6f816aaf66c8d2299530cc63c288bf90dbed9b627478da61c51988f1deccf268",
+        "lean4lean": "4ab53d0ecba43b6b30ac4e7b481addd3eba6b3d4363e2565a7c33d411d3c8285",
+        "nanoda_bin": "836a984eddb61a853b5a41ec5e71434ad7753fcfa2fa21d3e8237c56fa16974c",
+        "con-leche": "693af3d33db20de2ed6ea945d45ded97c7a7a9ffcd8c88d90b40c837d5a85a98",
+        "con-ron": "79cea62c1a96e4b11320e8e8c08319e4f332fb82c073c53347f75e75d57c03ff",
+        "leanchecker": "a9c9e6e08e0070bdee5235a5426a5911ef2572cc0dd6c8d77911e3152a6c7a06"
+      },
+      "comparator_config_sha256": "67ec0ea3688a3a04b7a847435a5a48ce98cacaf62fea8c2888a6efad2a49d428",
+      "status": "passed",
+      "reason": null
+    },
+    "wrong_statement": {
+      "schema": "hubify/lean-export-check/v1",
+      "scope": "sandboxed-export-replay",
+      "theorem": "hubify_scalar_gap_no_unit",
+      "permitted_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "pinned_challenge_export_sha256": "876fb583216807b4eab69ed0efef1c82d87648b5ce31b0efe8fbab9a831f0364",
+      "pinned_solution_export_sha256": "928f57fcb11a1877ad680dd9c1e558fed885edebdbbfb63cd7c4d7372ae7bdb6",
+      "kernels": [],
+      "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+      "sandbox_requested": true,
+      "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "runtime_sha256": {
+        "lake": "8b03b3e2a1efe10044dfe1f73faace7bb514c721936997bcf6ad55dd87e4a9fa",
+        "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+        "leanchecker-paranoid": "6f816aaf66c8d2299530cc63c288bf90dbed9b627478da61c51988f1deccf268",
+        "lean4lean": "4ab53d0ecba43b6b30ac4e7b481addd3eba6b3d4363e2565a7c33d411d3c8285",
+        "nanoda_bin": "836a984eddb61a853b5a41ec5e71434ad7753fcfa2fa21d3e8237c56fa16974c",
+        "con-leche": "693af3d33db20de2ed6ea945d45ded97c7a7a9ffcd8c88d90b40c837d5a85a98",
+        "con-ron": "79cea62c1a96e4b11320e8e8c08319e4f332fb82c073c53347f75e75d57c03ff",
+        "leanchecker": "a9c9e6e08e0070bdee5235a5426a5911ef2572cc0dd6c8d77911e3152a6c7a06"
+      },
+      "comparator_config_sha256": "67ec0ea3688a3a04b7a847435a5a48ce98cacaf62fea8c2888a6efad2a49d428",
+      "status": "rejected",
+      "reason": "comparator_rejected",
+      "diagnostics": "error: Challenge and solution theorem statement do not match: 'hubify_scalar_gap_no_unit'\n"
+    },
+    "omitted_axiom": {
+      "schema": "hubify/lean-export-check/v1",
+      "scope": "sandboxed-export-replay",
+      "theorem": "hubify_scalar_gap_no_unit",
+      "permitted_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "pinned_challenge_export_sha256": "876fb583216807b4eab69ed0efef1c82d87648b5ce31b0efe8fbab9a831f0364",
+      "pinned_solution_export_sha256": "62b028d326ae02cdbfe1ad8dee86c1882ca0c6f88b8490d8267adb7671dc952d",
+      "kernels": [],
+      "bubblewrap_sha256": "b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976",
+      "sandbox_requested": true,
+      "lean_version": "Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "runtime_sha256": {
+        "lake": "8b03b3e2a1efe10044dfe1f73faace7bb514c721936997bcf6ad55dd87e4a9fa",
+        "lean": "7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219",
+        "leanchecker-paranoid": "6f816aaf66c8d2299530cc63c288bf90dbed9b627478da61c51988f1deccf268",
+        "lean4lean": "4ab53d0ecba43b6b30ac4e7b481addd3eba6b3d4363e2565a7c33d411d3c8285",
+        "nanoda_bin": "836a984eddb61a853b5a41ec5e71434ad7753fcfa2fa21d3e8237c56fa16974c",
+        "con-leche": "693af3d33db20de2ed6ea945d45ded97c7a7a9ffcd8c88d90b40c837d5a85a98",
+        "con-ron": "79cea62c1a96e4b11320e8e8c08319e4f332fb82c073c53347f75e75d57c03ff",
+        "leanchecker": "a9c9e6e08e0070bdee5235a5426a5911ef2572cc0dd6c8d77911e3152a6c7a06"
+      },
+      "comparator_config_sha256": "b6447f5f74b3df27b848687feeecde780eda5d1a6341a3261b40772cc597d399",
+      "status": "rejected",
+      "reason": "comparator_rejected",
+      "diagnostics": "error: Illegal axiom detected: 'Classical.choice'\n"
+    }
+  },
+  "hubify_release_merge": "99107fb38331f93a4fae64d23fb9bd2aba7e8b6e"
+}
