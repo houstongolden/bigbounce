@@ -1,0 +1,44 @@
+{
+  "id": "p1a-compact-cutoff",
+  "title": "Does the momentum cutoff change Paper 1A’s scalar gap?",
+  "result": "The quadratic taper tripled the critical attractive coupling. The repulsive interaction in Paper 1A still yielded only the zero-mass solution across the nonnegative profiles.",
+  "scope": "Homogeneous scalar mean field with fixed bare coupling and the same Euclidean momentum ceiling. Matching to physical observables and testing other ordering channels remain open.",
+  "figure": {
+    "src": "/images/scalar-cutoff-profiles.png",
+    "width": 1496,
+    "height": 663,
+    "alt": "For all four cutoff profiles, the physical scalar coupling is negative. The unsigned comparison crosses the attractive threshold only for the sharp and linear profiles."
+  },
+  "table": {
+    "caption": "Flavor × color multiplicity of 9 at the unreduced Planck momentum ceiling. The last column uses the absolute coupling. The Paper 1A coefficient is negative.",
+    "columns": [
+      "Cutoff profile",
+      "Critical coupling vs. sharp",
+      "Scalar magnitude vs. critical"
+    ],
+    "rows": [
+      [
+        "Sharp",
+        "1.00×",
+        "2.149"
+      ],
+      [
+        "Linear taper",
+        "2.00×",
+        "1.074"
+      ],
+      [
+        "Quadratic taper",
+        "3.00×",
+        "0.716"
+      ],
+      [
+        "Smooth taper",
+        "2.48×",
+        "0.867"
+      ]
+    ]
+  },
+  "report": "https://github.com/houstongolden/bigbounce/blob/13302cb51a7f75defbf0f3daf602ba77812378a4/research/p1a-compact-regulator-20261206/RESULTS.md",
+  "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/13302cb51a7f75defbf0f3daf602ba77812378a4/research/p1a-compact-regulator-20261206/result.json"
+}
