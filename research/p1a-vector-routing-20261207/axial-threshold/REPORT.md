@@ -43,10 +43,12 @@ In a slice at fixed $p_z$ of the canonical four-ball, the lower factor is
 $q^2+a^2$, where $q=(p_4,\mathbf p_\perp)$ lies in a three-ball of radius
 $R=\sqrt{\Lambda^2-p_z^2}$. The derivative of this slice's minus-log
 contribution with respect to $a^2$ is
-\[
+
+$$
 -\frac{R}{2\pi^2}
 +\frac{|a|}{2\pi^2}\arctan\frac{R}{|a|}.
-\]
+$$
+
 For nonzero $R$, the second term is $|a|/(4\pi)$ plus an analytic function
 of $a^2$ near zero. Integrating in $a^2$ gives the same
 $+|a|^3/(6\pi)$ term. The nodes are interior to either fixed canonical
