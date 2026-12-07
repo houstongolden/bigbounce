@@ -22,10 +22,10 @@ def draw(receipt, output):
     chart.axhline(1.0, color="#8c97a1", linewidth=1)
     chart.axhline(1.05, color="#676f79", linestyle="--", linewidth=1, label="Every-shell ceiling")
     chart.scatter([x[0]], [.95], color="#172a3b", marker="+", s=90, label="First-shell target", zorder=4)
-    chart.set_xlabel(r"$k$ ($10^{-3},h,mathrm{Mpc}^{-1}$)")
+    chart.set_xlabel("Wavenumber (10⁻³ h/Mpc)")
     chart.set_ylabel("Standard error relative to 32/32")
     chart.set_title("Monte Carlo error by shell", fontweight="bold")
-    chart.legend(fontsize=9, frameon=False)
+    chart.legend(fontsize=9, facecolor="white", edgecolor="none", framealpha=.96)
     chart.grid(axis="y", alpha=.16)
     for i, (row, color, symbol) in enumerate(zip(values, colors, symbols, strict=True)):
         cost = row["relative_paint_time"]
