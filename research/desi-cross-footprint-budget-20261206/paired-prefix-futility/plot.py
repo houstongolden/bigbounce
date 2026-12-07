@@ -1,4 +1,4 @@
-"""Display observed ratios against their frozen thresholds."""
+"""Display the observed gate ratios by footprint and repeated paint trial."""
 import argparse
 import json
 from pathlib import Path
@@ -12,28 +12,33 @@ parser.add_argument("gates", type=Path, nargs="+")
 parser.add_argument("--output", type=Path, required=True)
 args = parser.parse_args()
 results = [json.loads(path.read_text()) for path in args.gates]
-
-figure, axes = plt.subplots(len(results), 1, figsize=(8.4, 2.7 * len(results)), squeeze=False,
-                           layout="constrained", sharex=True)
+trials = sorted({result["trial"] for result in results})
+palette = ("#305f83", "#ad5130", "#238372", "#725aa0", "#82552b")
+names = ("First-shell SE", "Greatest shell SE", "Summed painting time")
 limits = (.95, 1.05, 1)
-labels = ("First-shell SE", "Greatest shell SE", "Summed painting time")
-all_relative = []
-for result, (axis,) in zip(results, axes):
-    actual = (result["first_shell_se_ratio"], result["greatest_se_ratio"],
-              result["paint_seconds_challenger"] / result["paint_seconds_balanced"])
-    values = [value / limit for value, limit in zip(actual, limits)]
-    all_relative.extend(values)
-    axis.axvline(1, color="#5b6572", linewidth=1.1, linestyle="--", label="Pass limit")
-    for i, (relative, observed, cutoff) in enumerate(zip(values, actual, limits)):
-        color = "#26717b" if relative <= 1 else "#b84b30"
-        axis.plot(relative, i, marker="o", markersize=7, color=color)
-        axis.annotate(f"{observed:.4f} / {cutoff:.2f}", (relative, i), xytext=(10, 0),
-                      textcoords="offset points", va="center", color=color)
-    name = {"NGC": "North Galactic Cap", "SGC": "South Galactic Cap"}[result["footprint"]]
-    axis.set(title=f"Trial {result['trial']} · {name}", yticks=range(len(labels)), yticklabels=labels)
+
+figure, axes = plt.subplots(1, 2, figsize=(9.8, 3.8), layout="constrained", sharex=True)
+for column, (cap, name) in enumerate((("NGC", "North Galactic Cap"), ("SGC", "South Galactic Cap"))):
+    axis = axes[column]
+    axis.axvline(1, color="#61666b", linestyle="--", linewidth=1.1)
+    for result in (result for result in results if result["footprint"] == cap):
+        trial = result["trial"]
+        index = trials.index(trial)
+        offset = (index - (len(trials) - 1) / 2) * .16
+        relative = (
+            result["first_shell_se_ratio"] / limits[0],
+            result["greatest_se_ratio"] / limits[1],
+            result["paint_seconds_challenger"] / result["paint_seconds_balanced"],
+        )
+        axis.plot(relative, [row + offset for row in range(len(names))], linestyle="none",
+                  marker="o", color=palette[index % len(palette)], label=f"Trial {trial}", markersize=7)
+    axis.set(title=name, yticks=range(len(names)), yticklabels=names)
     axis.set_ylim(2.5, -.5)
+    axis.set_xlim(.65, 1.04)
     axis.spines[["top", "right", "left"]].set_visible(False)
-    axis.legend(frameon=False, loc="upper right")
-axes[-1, 0].set_xlim(min(.72, min(all_relative) - .02), max(1.25, max(all_relative) + .16))
-axes[-1, 0].set_xlabel("Observed ratio divided by the frozen pass limit")
+    axis.tick_params(axis="y", length=0, labelleft=column == 0)
+    axis.annotate("Pass limit", xy=(1, 1), xycoords=("data", "axes fraction"),
+                  xytext=(0, 4), textcoords="offset points", ha="center", color="#50575d", fontsize=9)
+axes[0].legend(frameon=False, loc="lower left", ncols=len(trials), bbox_to_anchor=(0, 1.20))
+figure.supxlabel("Observed ratio divided by its frozen pass limit")
 figure.savefig(args.output, dpi=175)
