@@ -1,0 +1,164 @@
+{
+  "input_sha256": {
+    "archived_NGC_high": "5905e713cafd756c78a88d873851e527c915fb299882ae25fdd1a6be206f3db9",
+    "archived_SGC_high": "053600fb653b0d1285d7d815a1d5d405bff43f342a9795402bc1588a0b60f4ba",
+    "fresh_NGC_high": "0e382de9d4bf87e66185dc8d1e2bb44cef78c9a2bb99317bade07d22e9fba3cf",
+    "fresh_SGC_high": "20d6a70790f2478dcc7d08d30cb7d5d3bc6233bea941d50eb633e4ed854426c9"
+  },
+  "draws_per_scenario": 4096,
+  "distinct_seed_fingerprints": 302,
+  "scenarios": {
+    "archived_trials_only": {
+      "best_under_baseline_budget": {
+        "allocation": [
+          38,
+          26
+        ],
+        "paint_time_ratio": [
+          0.9308166378333717,
+          0.9332200700033757
+        ],
+        "pass_fraction": 1.0,
+        "bootstrap_mc_se": 0.0
+      },
+      "frozen_48_24": {
+        "allocation": [
+          48,
+          24
+        ],
+        "paint_time_ratio": [
+          0.9866332756667433,
+          0.9914401400067513
+        ],
+        "pass_fraction": 0.999755859375,
+        "bootstrap_mc_se": 0.00024411082085840083
+      },
+      "minimum_paint_budget_by_scenario_fraction": {
+        "0.5": {
+          "allocation": [
+            39,
+            20
+          ],
+          "paint_time_ratio": [
+            0.8123346765695051,
+            0.8161401108386781
+          ],
+          "pass_fraction": 0.552734375,
+          "bootstrap_mc_se": 0.007768926701488779
+        },
+        "0.8": {
+          "allocation": [
+            40,
+            21
+          ],
+          "paint_time_ratio": [
+            0.8435846765695051,
+            0.8473901108386781
+          ],
+          "pass_fraction": 0.818603515625,
+          "bootstrap_mc_se": 0.006021036523573872
+        },
+        "0.9": {
+          "allocation": [
+            37,
+            23
+          ],
+          "paint_time_ratio": [
+            0.8567860774722669,
+            0.8595900816706049
+          ],
+          "pass_fraction": 0.906005859375,
+          "bootstrap_mc_se": 0.004559696328024566
+        },
+        "0.95": {
+          "allocation": [
+            36,
+            24
+          ],
+          "paint_time_ratio": [
+            0.8683166378333717,
+            0.8707200700033757
+          ],
+          "pass_fraction": 0.953125,
+          "bootstrap_mc_se": 0.003302673158805831
+        }
+      }
+    },
+    "equal_weight_pooled_banks": {
+      "best_under_baseline_budget": {
+        "allocation": [
+          38,
+          24
+        ],
+        "paint_time_ratio": [
+          0.8877786489803023,
+          0.8913873518192118
+        ],
+        "pass_fraction": 1.0,
+        "bootstrap_mc_se": 0.0
+      },
+      "frozen_48_24": {
+        "allocation": [
+          48,
+          24
+        ],
+        "paint_time_ratio": [
+          0.9861919696805183,
+          0.9923783174043631
+        ],
+        "pass_fraction": 1.0,
+        "bootstrap_mc_se": 0.0
+      },
+      "minimum_paint_budget_by_scenario_fraction": {
+        "0.5": {
+          "allocation": [
+            38,
+            20
+          ],
+          "paint_time_ratio": [
+            0.8021439772603887,
+            0.8067837380532724
+          ],
+          "pass_fraction": 0.640380859375,
+          "bootstrap_mc_se": 0.007498261750407304
+        },
+        "0.8": {
+          "allocation": [
+            40,
+            20
+          ],
+          "paint_time_ratio": [
+            0.8218266414004319,
+            0.8269819311703026
+          ],
+          "pass_fraction": 0.8408203125,
+          "bootstrap_mc_se": 0.005716305714560325
+        },
+        "0.9": {
+          "allocation": [
+            39,
+            21
+          ],
+          "paint_time_ratio": [
+            0.8333939772603887,
+            0.8380337380532724
+          ],
+          "pass_fraction": 0.918701171875,
+          "bootstrap_mc_se": 0.004270210695322504
+        },
+        "0.95": {
+          "allocation": [
+            40,
+            21
+          ],
+          "paint_time_ratio": [
+            0.8432353093304102,
+            0.8481328346117875
+          ],
+          "pass_fraction": 0.95703125,
+          "bootstrap_mc_se": 0.003168541834086282
+        }
+      }
+    }
+  }
+}
