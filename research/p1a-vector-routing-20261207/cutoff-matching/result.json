@@ -1,0 +1,75 @@
+{
+  "cutoff": 1,
+  "checks": [
+    {
+      "mass": 0.01,
+      "vector": 0.03377203932102615,
+      "axial_minus_vector": -4.355182018629304e-05,
+      "frequency_quadrature": -4.3551820186293404e-05,
+      "finite_shift_vector": 0.03377203932102614,
+      "finite_shift_difference": -4.3551820186293065e-05,
+      "max_finite_shift_error": 6.938893903907228e-18
+    },
+    {
+      "mass": 0.05,
+      "vector": 0.033731589713552154,
+      "axial_minus_vector": -0.0006815753247957106,
+      "frequency_quadrature": -0.000681575324795711,
+      "finite_shift_vector": 0.03373158971354903,
+      "finite_shift_difference": -0.000681575324795844,
+      "max_finite_shift_error": 3.1225022567582528e-15
+    },
+    {
+      "mass": 0.1,
+      "vector": 0.03360611529340737,
+      "axial_minus_vector": -0.002029651522675903,
+      "frequency_quadrature": -0.0020296515226759025,
+      "finite_shift_vector": 0.033606115293394835,
+      "finite_shift_difference": -0.002029651522676418,
+      "max_finite_shift_error": 1.2531642390456454e-14
+    },
+    {
+      "mass": 0.3,
+      "vector": 0.03234936431411683,
+      "axial_minus_vector": -0.008763909200800099,
+      "frequency_quadrature": -0.008763909200800097,
+      "finite_shift_vector": 0.03234936431411673,
+      "finite_shift_difference": -0.008763909200803305,
+      "max_finite_shift_error": 3.2057689836051395e-15
+    },
+    {
+      "mass": 1.0,
+      "vector": 0.023881632010448177,
+      "axial_minus_vector": -0.017656919036568564,
+      "frequency_quadrature": -0.01765691903656856,
+      "finite_shift_vector": 0.02388163201044743,
+      "finite_shift_difference": -0.017656919036570202,
+      "max_finite_shift_error": 1.6375789613221059e-15
+    },
+    {
+      "mass": 2.0,
+      "vector": 0.015104070279000466,
+      "axial_minus_vector": -0.01377896344290881,
+      "frequency_quadrature": -0.013778963442908796,
+      "finite_shift_vector": 0.015104070279000273,
+      "finite_shift_difference": -0.013778963442908757,
+      "max_finite_shift_error": 1.9255430583342559e-16
+    },
+    {
+      "mass": 5.0,
+      "vector": 0.00662357298118716,
+      "axial_minus_vector": -0.006519955376259229,
+      "frequency_quadrature": -0.006519955376259235,
+      "finite_shift_vector": 0.006623572981187154,
+      "finite_shift_difference": -0.0065199553762592295,
+      "max_finite_shift_error": 5.204170427930421e-18
+    }
+  ],
+  "asymptotic_control": {
+    "spatial_cutoff": 10000.0,
+    "equal_cutoffs_offset": -0.019569900698211073,
+    "predicted_equal_cutoffs_offset": -0.01956990095151399,
+    "matched_four_ball_cutoff": 12130.613194252668,
+    "matched_offset": -7.136002899699179e-11
+  }
+}
