@@ -1,0 +1,12 @@
+{
+  "scope": "Nine copies, maximal Einstein\u2013Cartan coupling, cutoff equal to unreduced Planck mass",
+  "negative_curvature_mass_ratio_open_interval": [
+    0.40535096893183964,
+    2.504992125936917
+  ],
+  "maximum_shape_mass_ratio": 0.9736001916160423,
+  "maximum_shape": 0.17433404668831906,
+  "curvature_over_cutoff_squared_at_half_mass": -0.01910117979856485,
+  "analytic_mass_uniform_shape_bound": 0.19245008972987526,
+  "max_quadrature_error": 3.0531133177191805e-16
+}
