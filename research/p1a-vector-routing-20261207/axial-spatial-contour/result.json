@@ -1,0 +1,94 @@
+{
+  "cutoff": 1,
+  "determinant_samples": 128,
+  "max_quadrature_error": 3.170744916625168e-13,
+  "any_mass_species_ceiling": 4.1887902047863905,
+  "massless_species_ceiling": 15.084426589328272,
+  "dimensionless_massless_bound": 0.003516981396881915,
+  "checks": [
+    {
+      "field": 0.0,
+      "exact": 0.0,
+      "quadrature": 0.0,
+      "absolute_error": 0.0
+    },
+    {
+      "field": 0.005,
+      "exact": -1.5830973193929408e-07,
+      "quadrature": -1.5830973193973009e-07,
+      "absolute_error": 4.360102095991511e-19
+    },
+    {
+      "field": 0.025,
+      "exact": -3.954972797367133e-06,
+      "quadrature": -3.95497279736717e-06,
+      "absolute_error": 3.7269449679189215e-20
+    },
+    {
+      "field": 0.08,
+      "exact": -4.022586085512333e-05,
+      "quadrature": -4.0225860855136906e-05,
+      "absolute_error": 1.3572855946802909e-17
+    },
+    {
+      "field": 0.2,
+      "exact": -0.00024148215434757173,
+      "quadrature": -0.00024148215434807973,
+      "absolute_error": 5.080029279180831e-16
+    },
+    {
+      "field": 0.5,
+      "exact": -0.0011213933085414986,
+      "quadrature": -0.0011213933085613428,
+      "absolute_error": 1.9844152363002188e-14
+    },
+    {
+      "field": 0.8,
+      "exact": -0.0010267213275756899,
+      "quadrature": -0.001026721327706113,
+      "absolute_error": 1.3042323297740577e-13
+    },
+    {
+      "field": 0.98,
+      "exact": 0.0007326546609982198,
+      "quadrature": 0.0007326546609803355,
+      "absolute_error": 1.788434851601739e-14
+    },
+    {
+      "field": 1.0,
+      "exact": 0.0010554289962743523,
+      "quadrature": 0.0010554289962550793,
+      "absolute_error": 1.9272994658536824e-14
+    },
+    {
+      "field": 1.02,
+      "exact": 0.001388199389368182,
+      "quadrature": 0.0013881993893483378,
+      "absolute_error": 1.9844152363002188e-14
+    },
+    {
+      "field": 1.5,
+      "exact": 0.007363403465922089,
+      "quadrature": 0.007363403465902274,
+      "absolute_error": 1.981487890434508e-14
+    },
+    {
+      "field": 2.0,
+      "exact": 0.01141738408727124,
+      "quadrature": 0.011417384086954165,
+      "absolute_error": 3.170744916625168e-13
+    },
+    {
+      "field": 4.0,
+      "exact": 0.02059198155745948,
+      "quadrature": 0.02059198155714241,
+      "absolute_error": 3.1706928749208885e-13
+    },
+    {
+      "field": 8.0,
+      "exact": 0.029469739622445562,
+      "quadrature": 0.02946973962212849,
+      "absolute_error": 3.170727569390408e-13
+    }
+  ]
+}
