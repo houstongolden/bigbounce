@@ -1,0 +1,9 @@
+# Calibrating the DESI prefix statistic in single-axis Gaussian limits
+
+Even when the true allocation effect is fixed, the nested-prefix estimate can cross the gate in either direction. With only Gaussian QSO painting variation, the true 48/24-to-32/32 standard-error ratio is **0.816497**, yet the measured nested ratio exceeds 1.05 with probability **0.5129%** for one shell. With only Gaussian LRG painting variation, the true ratio is **1.154701**, yet the measured ratio passes the 1.05 gate with probability **12.6495%** for one shell. The corresponding probabilities at the 0.95 first-shell gate are 4.3492% and 2.3398%.
+
+For a nested sample of sizes a and b with a < b, independent Gaussian residual contrasts within the size-a prefix span a subspace of dimension a−1 inside the size-b centered subspace. The remaining subspace has dimension b−a. Thus the ratio of their centered sums of squares is distributed as Beta((a−1)/2, (b−a)/2). For the QSO-only case, the squared measured standard-error ratio is `(32/48)(31/47) / Beta(31/2, 16/2)`. For the LRG-only case it is `(32/24)(31/23) × Beta(23/2, 8/2)`. A common-bank estimate cancels the sole component and gives the true ratio in each of these limiting cases.
+
+These are benchmarks for validating both estimators. The real shells can have two nonzero tracer components, interactions, non-Gaussian draws and correlated errors across shells. The benchmarks provide neither DESI p-values nor a reliability estimate for the real allocation. They explain why the next prospective test should calibrate the decision statistic against empirical paint variability.
+
+Direct incomplete-beta evaluation and numerical integration of the beta density agree within the tested tolerance. Reproduce with `python3 calibrate.py` using SciPy. [Numerical values](result.json) · [Empirical estimator comparison](../common-bank-followup/REPORT.md)

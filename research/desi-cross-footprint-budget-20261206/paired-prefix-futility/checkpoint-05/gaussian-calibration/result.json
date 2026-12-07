@@ -1,0 +1,16 @@
+{
+  "qso_only_true_se_ratio": 0.816496580927726,
+  "lrg_only_true_se_ratio": 1.1547005383792515,
+  "thresholds": [
+    {
+      "threshold": 0.95,
+      "qso_only_probability_measured_exceeds_threshold": 0.043491688231733064,
+      "lrg_only_probability_measured_passes_threshold": 0.023397996825964523
+    },
+    {
+      "threshold": 1.05,
+      "qso_only_probability_measured_exceeds_threshold": 0.005129207247841997,
+      "lrg_only_probability_measured_passes_threshold": 0.12649529143643237
+    }
+  ]
+}
