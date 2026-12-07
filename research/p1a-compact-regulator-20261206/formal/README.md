@@ -41,4 +41,6 @@ Install the pinned Reproduce & Verify module, place the five tools referenced
 by the scripts in tools, stage the trusted Lean archive as lean.zst, and stage
 the sources in lean as challenge.lean, solution.lean and wrong_statement.lean.
 A bounded systemd unit runs worker.sh through accept.sh from the read-only
-fixture mount. Compare its JSON receipts with receipt.json.
+fixture mount. Compare its JSON receipts with receipt.json. To reproduce the exact
+export bundle, use accept-bundle.sh as the fixture's accept.sh. It prints the
+compressed evidence bytes and their SHA-256 on the guest console.
