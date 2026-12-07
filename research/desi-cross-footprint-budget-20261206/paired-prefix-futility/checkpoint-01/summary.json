@@ -1,0 +1,9 @@
+{
+  "completed_pairs": 2,
+  "completed_footprints": 5,
+  "all_completed_footprints_passed": true,
+  "third_pair": "north complete; south not in this checkpoint",
+  "new_distinct_draws": 400,
+  "distinct_with_previous_fresh_banks": 560,
+  "certified": false
+}
