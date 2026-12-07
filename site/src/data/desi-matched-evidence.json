@@ -382,45 +382,41 @@
   },
   {
     "id": "desi-radial-minimax",
-    "title": "A 39/25 radial draw split lowered estimated error in nine DESI shells",
-    "result": "On fresh draws, estimated Monte Carlo error fell 6.2–8.0% across nine shells and selected-draw paint time fell 7.8%. Both error criteria held in 52.9% of fixed-prefix resamples and 64.8% of exchangeable-prefix resamples.",
-    "scope": "One released DESI mock with fixed sky, weights and radial curves. These estimates describe Monte Carlo precision on that mock. Survey covariance and transfer to other mocks remain open.",
+    "title": "The 39/25 DESI radial split missed its northern target",
+    "result": "The frozen split lowered first-shell Monte Carlo error by 4.0% in the north, short of the 5% target. The southern check lowered it by 6.2% and passed both criteria. The largest northern increase across the nine shells was 2.4%, within the 5% limit.",
+    "scope": "Two high-latitude footprints of the same released DESI development mock. The result measures Monte Carlo precision with fixed catalogs, weights and radial curves. Keep 32/32 as the reference for independent-mock validation.",
     "figure": {
-      "src": "/images/desi-radial-minimax.png",
-      "width": 1800,
-      "height": 1260,
-      "alt": "The pilot chose 39 QSO and 25 LRG draws. Fresh error ratios stayed below one across nine shells, while paired resampling bands often crossed one."
+      "src": "/images/desi-radial-ngc-transfer.png",
+      "width": 1638,
+      "height": 972,
+      "alt": "The northern first-shell ratio misses 0.95. Both footprints stay below the 1.05 ceiling across all nine shells."
     },
     "table": {
-      "caption": "39 QSO / 25 LRG compared with 32 QSO / 32 LRG. Points are percentage points of the fixed native peak.",
+      "caption": "Standard-error ratios for 39 QSO / 25 LRG compared with 32 QSO / 32 LRG.",
       "columns": [
         "Measure",
-        "Result"
+        "North",
+        "South"
       ],
       "rows": [
         [
-          "Lowest-shell error",
-          "5.924 to 5.554 points"
-        ],
-        [
-          "Highest error ratio across shells",
+          "First-shell ratio (≤0.95)",
+          "0.960",
           "0.938"
         ],
         [
-          "Summed paint time",
-          "87.01 to 80.20 s"
+          "Highest shell ratio (≤1.05)",
+          "1.024",
+          "0.938"
         ],
         [
-          "Fixed-prefix resamples passing",
-          "52.9%"
-        ],
-        [
-          "Exchangeable-prefix resamples passing",
-          "64.8%"
+          "Paint time saved",
+          "8.1%",
+          "7.8%"
         ]
       ]
     },
-    "report": "https://github.com/houstongolden/bigbounce/blob/41a56e7d3ec52c41fd1917a7968db55c65143ef2/research/desi-radial-minimax-20261206/README.md",
-    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/41a56e7d3ec52c41fd1917a7968db55c65143ef2/research/desi-radial-minimax-20261206/summary.json"
+    "report": "https://github.com/houstongolden/bigbounce/blob/32aa3838ddaf7bcce1ec929285ff57698a054096/research/desi-radial-ngc-transfer-20261206/README.md",
+    "data": "https://raw.githubusercontent.com/houstongolden/bigbounce/32aa3838ddaf7bcce1ec929285ff57698a054096/research/desi-radial-ngc-transfer-20261206/summary.json"
   }
 ]
