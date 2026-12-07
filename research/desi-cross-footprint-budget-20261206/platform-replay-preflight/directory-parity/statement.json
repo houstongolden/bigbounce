@@ -1,0 +1,20 @@
+{
+  "observedAt": "2026-12-07T05:56:08.602Z",
+  "sourceObservedAt": "2026-12-05T22:17:34.064+00:00",
+  "elapsedHours": 31.642927222222223,
+  "releaseRevision": 1,
+  "publicLabs": 6,
+  "stableBeforeAndAfter": true,
+  "publicSourceSha256": "f253f5076299bac07bd0a5f961db407725c3e56d60e2f18aa587e3785b0991b8",
+  "anonymousReleaseSha256": "b0d53b818bd7fd4b21446b79fbd8bcc6fa2d12bff093013db7d99149e87c8624",
+  "listedSlugs": [
+    "local-llm",
+    "qc-lab",
+    "eti",
+    "bigbounce2",
+    "pta-gw",
+    "chirality"
+  ],
+  "sevenDayGatePassed": false,
+  "scope": "anonymous public card and score payloads"
+}

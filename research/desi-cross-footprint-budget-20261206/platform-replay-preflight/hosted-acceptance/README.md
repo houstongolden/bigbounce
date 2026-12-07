@@ -1,0 +1,11 @@
+# Hosted worker acceptance on a Hubify development branch
+
+The branch must belong to the existing Hubify project and carry its own project reference and credentials. Verify the branch exists in the parent project's branch inventory. Use the development branch's session pooler on port 5432, with TLS subject verification. Supabase's development credentials and project-suffixed pooler logins are distinct from the dedicated roles that PostgreSQL reports in session_user. The connection check in target.mjs rejects the production reference and turns off connection-string control over TLS.
+
+Keep branch credentials in memory when reading the Supabase CLI response. Avoid printing the CLI response or passing URLs containing passwords as command arguments. Use a clean scratch copy of this revision and the public DESI acceptance bundle. Inspect pg_namespace, pg_roles and the routine catalogue before applying any private worker SQL. The shared table and private read and write routines belong in the isolated branch only for this acceptance step.
+
+Use three fresh low-privilege database logins with separate random passwords. Grant two logins one synthetic lab and the third a second synthetic lab. Prove all three server-side session identities independently. Run the exact current worker on the 14-bank public receipt. Verify byte equality between first execution and a cold cache restored by another login. Run the second lab with the same run identifier and receipt hash. The second lab must execute its own stage and must receive SQLSTATE 42501 when attempting to read the first lab. Check direct artifact and ledger table access, unknown-run denial, and unchanged first-lab history after the second lab completes. Record the actual provider and grants separately from the Pro's earlier loopback fixture.
+
+A positive run exercises the real pooler and shared artifact database. It does not authorize a production authority switch, branch merge, or production role changes. Tear down only the approved temporary branch and verify its absence. Keep a redacted evidence receipt with the worker and science revisions, role-test outcomes, final ledger revision, TLS results and usage.
+
+[Database connection modes](https://supabase.com/docs/guides/database/connecting-to-postgres) · [Supabase branches](https://supabase.com/docs/guides/deployment/branching)

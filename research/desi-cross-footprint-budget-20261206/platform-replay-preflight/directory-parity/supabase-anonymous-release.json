@@ -1,0 +1,380 @@
+{
+  "revision": 1,
+  "source_observed_at": "2026-12-05T22:17:34.064+00:00",
+  "cards": [
+    {
+      "name": "Local-LLM",
+      "slug": "local-llm",
+      "status": "active",
+      "mission": "Developing powerful local LLM models for research and other niche applications. Field: Computer Science",
+      "createdAt": 1776542686462,
+      "paperCount": 0,
+      "ownerHandle": "houstongolden",
+      "experimentCount": 0,
+      "contributionCount": 0
+    },
+    {
+      "name": "Quantum Computing Lab",
+      "slug": "qc-lab",
+      "status": "active",
+      "mission": "Demonstrate practical quantum advantage on a 127-qubit IBM Eagle processor before decoherence limits scale.",
+      "createdAt": 1776535591934,
+      "paperCount": 0,
+      "ownerHandle": "houston",
+      "experimentCount": 8,
+      "contributionCount": 0
+    },
+    {
+      "name": "ETI Lab",
+      "slug": "eti",
+      "status": "active",
+      "mission": "Detect and classify technosignatures in public astronomical survey data. Dyson sphere partial occultation in WISE, anomalous radio bursts in CHIME/FRB, and narrowband SETI in Breakthrough Listen data.",
+      "createdAt": 1776293837083,
+      "paperCount": 2,
+      "ownerHandle": "houston",
+      "experimentCount": 5,
+      "contributionCount": 0
+    },
+    {
+      "name": "BigBounce",
+      "slug": "bigbounce2",
+      "status": "active",
+      "mission": "Find meaningful evidence that bounce cosmology fits observational and mathematical constraints better than LCDM + inflation.",
+      "createdAt": 1776144483790,
+      "paperCount": 8,
+      "ownerHandle": "houston",
+      "experimentCount": 66,
+      "contributionCount": 22
+    },
+    {
+      "name": "PTA-GW Lab",
+      "slug": "pta-gw",
+      "status": "active",
+      "mission": "NANOGrav 15-year pulsar timing array analysis. Hellings-Downs correlation fit, spectral index posterior, source discrimination for the gravitational-wave background.",
+      "createdAt": 1776144473267,
+      "paperCount": 4,
+      "ownerHandle": "houston",
+      "experimentCount": 12,
+      "contributionCount": 6
+    },
+    {
+      "name": "Chirality Lab",
+      "slug": "chirality",
+      "status": "active",
+      "mission": "Galaxy chirality catalog from CNN morphology classification on 8.47M SDSS galaxies. Parity-violation and redshift-independence tests with systematic error budgeting.",
+      "createdAt": 1776144455496,
+      "paperCount": 4,
+      "ownerHandle": "houston",
+      "experimentCount": 13,
+      "contributionCount": 6
+    }
+  ],
+  "scores": [
+    {
+      "name": "BigBounce",
+      "slug": "bigbounce2",
+      "labSlug": "bigbounce",
+      "labScore": 323,
+      "paperCount": 8,
+      "figureCount": 122,
+      "datasetCount": 31,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 66,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 22,
+          "label": "Registered contributions",
+          "points": 132,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 8,
+          "label": "Papers",
+          "points": 32,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 31,
+          "label": "Datasets",
+          "points": 93,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 66,
+          "label": "Experiments",
+          "points": 66,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 22,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    },
+    {
+      "name": "Chirality Lab",
+      "slug": "chirality",
+      "labSlug": "chirality",
+      "labScore": 152,
+      "paperCount": 4,
+      "figureCount": 78,
+      "datasetCount": 29,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 13,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 6,
+          "label": "Registered contributions",
+          "points": 36,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 4,
+          "label": "Papers",
+          "points": 16,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 29,
+          "label": "Datasets",
+          "points": 87,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 13,
+          "label": "Experiments",
+          "points": 13,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 6,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    },
+    {
+      "name": "PTA-GW Lab",
+      "slug": "pta-gw",
+      "labSlug": "pta-gw",
+      "labScore": 151,
+      "paperCount": 4,
+      "figureCount": 78,
+      "datasetCount": 29,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 12,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 6,
+          "label": "Registered contributions",
+          "points": 36,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 4,
+          "label": "Papers",
+          "points": 16,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 29,
+          "label": "Datasets",
+          "points": 87,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 12,
+          "label": "Experiments",
+          "points": 12,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 6,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    },
+    {
+      "name": "ETI Lab",
+      "slug": "eti",
+      "labSlug": "eti",
+      "labScore": 13,
+      "paperCount": 2,
+      "figureCount": 0,
+      "datasetCount": 0,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 5,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 0,
+          "label": "Registered contributions",
+          "points": 0,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 2,
+          "label": "Papers",
+          "points": 8,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 0,
+          "label": "Datasets",
+          "points": 0,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 5,
+          "label": "Experiments",
+          "points": 5,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 0,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    },
+    {
+      "name": "Quantum Computing Lab",
+      "slug": "qc-lab",
+      "labSlug": "qc-lab",
+      "labScore": 8,
+      "paperCount": 0,
+      "figureCount": 0,
+      "datasetCount": 0,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 8,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 0,
+          "label": "Registered contributions",
+          "points": 0,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 0,
+          "label": "Papers",
+          "points": 0,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 0,
+          "label": "Datasets",
+          "points": 0,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 8,
+          "label": "Experiments",
+          "points": 8,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 0,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    },
+    {
+      "name": "Local-LLM",
+      "slug": "local-llm",
+      "labSlug": "local-llm",
+      "labScore": 0,
+      "paperCount": 0,
+      "figureCount": 0,
+      "datasetCount": 0,
+      "scoreFormula": "10×reproductions + 6×contributions + 4×papers + 3×datasets + 1×experiments",
+      "experimentCount": 0,
+      "scoreComponents": [
+        {
+          "key": "reproductions",
+          "count": 0,
+          "label": "Reproductions",
+          "points": 0,
+          "weight": 10
+        },
+        {
+          "key": "contributions",
+          "count": 0,
+          "label": "Registered contributions",
+          "points": 0,
+          "weight": 6
+        },
+        {
+          "key": "papers",
+          "count": 0,
+          "label": "Papers",
+          "points": 0,
+          "weight": 4
+        },
+        {
+          "key": "datasets",
+          "count": 0,
+          "label": "Datasets",
+          "points": 0,
+          "weight": 3
+        },
+        {
+          "key": "experiments",
+          "count": 0,
+          "label": "Experiments",
+          "points": 0,
+          "weight": 1
+        }
+      ],
+      "contributionCount": 0,
+      "reproductionCount": 0,
+      "reproducedFromLevel": null
+    }
+  ]
+}
