@@ -1,0 +1,206 @@
+{
+  "witness": {
+    "alternate_sd_ratio_relative_to_ceiling": 0.8513749302857142,
+    "known_correlation": 0.84,
+    "level": 0.05,
+    "alternate_covariance": [
+      [
+        0.7248392719190048,
+        0.7151549414399999
+      ],
+      [
+        0.7151549414399999,
+        1.0
+      ]
+    ],
+    "cases": [
+      {
+        "contamination_probability": 0.01,
+        "rare_covariance": [
+          [
+            48.40350641706898,
+            30.136240040562388
+          ],
+          [
+            30.136240040562388,
+            21.162594337050454
+          ]
+        ],
+        "null_covariance": [
+          [
+            1.2016259433705045,
+            1.0093657924312238
+          ],
+          [
+            1.0093657924312238,
+            1.2016259433705045
+          ]
+        ],
+        "null_correlation": 0.84,
+        "null_marginal_kurtoses": [
+          49.75909200674063,
+          11.36200997990129
+        ],
+        "power_upper_bounds": {
+          "40": 0.07474157071578676,
+          "240": 0.5578575317116106,
+          "424": 1.0
+        }
+      },
+      {
+        "contamination_probability": 0.001,
+        "rare_covariance": [
+          [
+            477.5115107234188,
+            294.92600593266394
+          ],
+          [
+            294.92600593266394,
+            202.62594337050453
+          ]
+        ],
+        "null_covariance": [
+          [
+            1.2016259433705045,
+            1.0093657924312238
+          ],
+          [
+            1.0093657924312238,
+            1.2016259433705045
+          ]
+        ],
+        "null_correlation": 0.84,
+        "null_marginal_kurtoses": [
+          474.84174661347373,
+          87.38028252445847
+        ],
+        "power_upper_bounds": {
+          "40": 0.05204158022521035,
+          "240": 0.06357009055806447,
+          "424": 0.07641928966784742
+        }
+      },
+      {
+        "contamination_probability": 0.0001,
+        "rare_covariance": [
+          [
+            4768.591553786917,
+            2942.8236648536786
+          ],
+          [
+            2942.8236648536786,
+            2017.2594337050452
+          ]
+        ],
+        "null_covariance": [
+          [
+            1.2016259433705045,
+            1.0093657924312238
+          ],
+          [
+            1.0093657924312238,
+            1.2016259433705045
+          ]
+        ],
+        "null_correlation": 0.84,
+        "null_marginal_kurtoses": [
+          4725.668292680804,
+          847.5630079700302
+        ],
+        "power_upper_bounds": {
+          "40": 0.0502004105746176,
+          "240": 0.0512145773560845,
+          "424": 0.05216569659778021
+        }
+      }
+    ]
+  },
+  "south_data_weight_totals": [
+    29902.71210062674,
+    69171.9199693632
+  ],
+  "exact_arithmetic_south_painter_bounds": [
+    {
+      "shell": 1,
+      "sd_ceiling": 0.95,
+      "average_compensation": 1.0228516638095584,
+      "absolute_bank_bound_points": 27030210.50639802,
+      "ideal_lower_weight_bound": -2922529120080759.5,
+      "observed_max_abs_prefix_points": 234.32543469582174,
+      "retrospective_upper_log_capital_for_linear_bets": 1.8806818594968866e-13
+    },
+    {
+      "shell": 2,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.0593206865919709,
+      "absolute_bank_bound_points": 27993952.755298313,
+      "ideal_lower_weight_bound": -3134645563463496.0,
+      "observed_max_abs_prefix_points": 177.31216805238248,
+      "retrospective_upper_log_capital_for_linear_bets": 2.5791499413970593e-13
+    },
+    {
+      "shell": 3,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.1181233247172817,
+      "absolute_bank_bound_points": 29547890.381932154,
+      "ideal_lower_weight_bound": -3492311304090715.0,
+      "observed_max_abs_prefix_points": 108.8432290028223,
+      "retrospective_upper_log_capital_for_linear_bets": 1.447136857151281e-13
+    },
+    {
+      "shell": 4,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.2006231059300645,
+      "absolute_bank_bound_points": 31728056.41363985,
+      "ideal_lower_weight_bound": -4026678255148451.5,
+      "observed_max_abs_prefix_points": 79.48388235480999,
+      "retrospective_upper_log_capital_for_linear_bets": 6.013210658596316e-14
+    },
+    {
+      "shell": 5,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.3115102392604816,
+      "absolute_bank_bound_points": 34658395.8386244,
+      "ideal_lower_weight_bound": -4804817608427109.0,
+      "observed_max_abs_prefix_points": 41.39161725774566,
+      "retrospective_upper_log_capital_for_linear_bets": 2.0108264615330507e-14
+    },
+    {
+      "shell": 6,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.4601790757945443,
+      "absolute_bank_bound_points": 38587166.83195702,
+      "ideal_lower_weight_bound": -5955877776469136.0,
+      "observed_max_abs_prefix_points": 28.294933857205727,
+      "retrospective_upper_log_capital_for_linear_bets": 4.977235515946124e-15
+    },
+    {
+      "shell": 7,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.6562546341511646,
+      "absolute_bank_bound_points": 43768723.26390291,
+      "ideal_lower_weight_bound": -7662804544608463.0,
+      "observed_max_abs_prefix_points": 21.97052763106041,
+      "retrospective_upper_log_capital_for_linear_bets": 9.99566522220447e-16
+    },
+    {
+      "shell": 8,
+      "sd_ceiling": 1.05,
+      "average_compensation": 1.9120914121160304,
+      "absolute_bank_bound_points": 50529549.108300686,
+      "ideal_lower_weight_bound": -1.0212941332352682e+16,
+      "observed_max_abs_prefix_points": 8.988324695169018,
+      "retrospective_upper_log_capital_for_linear_bets": 1.6489756993371776e-16
+    },
+    {
+      "shell": 9,
+      "sd_ceiling": 1.05,
+      "average_compensation": 2.2496748386533856,
+      "absolute_bank_bound_points": 59450638.45647699,
+      "ideal_lower_weight_bound": -1.4137513651530962e+16,
+      "observed_max_abs_prefix_points": 3.600542324219708,
+      "retrospective_upper_log_capital_for_linear_bets": 5.791138026380076e-17
+    }
+  ],
+  "alpha_05_log_e_threshold": 2.995732273553991
+}
