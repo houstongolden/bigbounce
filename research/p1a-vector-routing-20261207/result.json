@@ -1,0 +1,78 @@
+{
+  "scope": "Massless Weyl determinant, real commuting shifts, flat Euclidean four-ball",
+  "cutoff": 1,
+  "determinant_matrix_checks": 128,
+  "max_relative_determinant_error": 3.3153338556333704e-15,
+  "absolute_quadrature_tolerance": 2e-10,
+  "comparisons": [
+    {
+      "r_over_cutoff": 0.0,
+      "formula": 0.0,
+      "angular": 0.0,
+      "displaced": 0.0
+    },
+    {
+      "r_over_cutoff": 0.02,
+      "formula": 1.2664303612095204e-06,
+      "angular": 1.2664303612093768e-06,
+      "displaced": 1.266430361209601e-06
+    },
+    {
+      "r_over_cutoff": 0.1,
+      "formula": 3.1610098438416846e-05,
+      "angular": 3.161009843840103e-05,
+      "displaced": 3.161009843841687e-05
+    },
+    {
+      "r_over_cutoff": 0.5,
+      "formula": 0.0007585895910721904,
+      "angular": 0.0007585895910715717,
+      "displaced": 0.0007585895910721905
+    },
+    {
+      "r_over_cutoff": 0.9,
+      "formula": 0.0022184589787188737,
+      "angular": 0.002218458978718443,
+      "displaced": 0.0022184589787188737
+    },
+    {
+      "r_over_cutoff": 0.999999,
+      "formula": 0.0026385682689698945,
+      "angular": 0.002638568268969283,
+      "displaced": 0.002638568268969837
+    },
+    {
+      "r_over_cutoff": 1.0,
+      "formula": 0.0026385724906858796,
+      "angular": 0.0026385724906852676,
+      "displaced": 0.0026385724906857963
+    },
+    {
+      "r_over_cutoff": 1.000001,
+      "formula": 0.002638576712401864,
+      "angular": 0.0026385767124012527,
+      "displaced": 0.0026385767124018134
+    },
+    {
+      "r_over_cutoff": 1.2,
+      "formula": 0.003470645043497152,
+      "angular": 0.003470645043496533,
+      "displaced": 0.003470645043497152
+    },
+    {
+      "r_over_cutoff": 2.0,
+      "formula": 0.006236406541772795,
+      "angular": 0.0062364065417721765,
+      "displaced": 0.0062364065417727915
+    },
+    {
+      "r_over_cutoff": 5.0,
+      "formula": 0.011817245297179766,
+      "angular": 0.01181724529717915,
+      "displaced": 0.011817245297179773
+    }
+  ],
+  "hessian_surface_coefficient": 0.006332573977646112,
+  "hessian_small_shift_numerical": 0.006332569755795499,
+  "kinetic_centered_difference": 0.0
+}
