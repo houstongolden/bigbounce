@@ -1,0 +1,96 @@
+{
+  "pv_mass_squared_shift_over_reference_squared": 0.7213475204444817,
+  "massless_kernels": {
+    "proper_time": 1.0,
+    "sharp": 1.0,
+    "pauli_villars": 1.0
+  },
+  "pv_momentum_vs_laplace_cases": 10,
+  "max_absolute_pv_kernel_difference": 2.194425197110661e-14,
+  "cases": [
+    {
+      "coupling_over_common_critical": -2.148591731740587,
+      "nonzero_roots": {
+        "proper_time": null,
+        "sharp": null,
+        "pauli_villars": null
+      }
+    },
+    {
+      "coupling_over_common_critical": 1,
+      "nonzero_roots": {
+        "proper_time": null,
+        "sharp": null,
+        "pauli_villars": null
+      }
+    },
+    {
+      "coupling_over_common_critical": 1.0001,
+      "nonzero_roots": {
+        "proper_time": {
+          "mass_over_reference": 0.002871237664307509,
+          "gap_residual": 1.3766765505351941e-14
+        },
+        "sharp": {
+          "mass_over_reference": 0.002927482756656201,
+          "gap_residual": 1.9095836023552692e-14
+        },
+        "pauli_villars": {
+          "mass_over_reference": 0.0029302011048212024,
+          "gap_residual": 7.771561172376096e-15
+        }
+      }
+    },
+    {
+      "coupling_over_common_critical": 1.05,
+      "nonzero_roots": {
+        "proper_time": {
+          "mass_over_reference": 0.09661428372138192,
+          "gap_residual": 3.9968028886505635e-15
+        },
+        "sharp": {
+          "mass_over_reference": 0.10201534427981876,
+          "gap_residual": 1.1102230246251565e-15
+        },
+        "pauli_villars": {
+          "mass_over_reference": 0.10229223268060847,
+          "gap_residual": 5.329070518200751e-15
+        }
+      }
+    },
+    {
+      "coupling_over_common_critical": 2.148591731740587,
+      "nonzero_roots": {
+        "proper_time": {
+          "mass_over_reference": 0.5514540953039829,
+          "gap_residual": 7.105427357601002e-15
+        },
+        "sharp": {
+          "mass_over_reference": 0.6834204585220576,
+          "gap_residual": 2.220446049250313e-16
+        },
+        "pauli_villars": {
+          "mass_over_reference": 0.6902963292687163,
+          "gap_residual": 1.887379141862766e-15
+        }
+      }
+    },
+    {
+      "coupling_over_common_critical": 4.0,
+      "nonzero_roots": {
+        "proper_time": {
+          "mass_over_reference": 0.8131430510347335,
+          "gap_residual": 1.0103029524088925e-14
+        },
+        "sharp": {
+          "mass_over_reference": 1.1675353693283619,
+          "gap_residual": 8.881784197001252e-16
+        },
+        "pauli_villars": {
+          "mass_over_reference": 1.1840722855607217,
+          "gap_residual": 0.0
+        }
+      }
+    }
+  ]
+}
