@@ -1,0 +1,9 @@
+# Fresh paired-prefix reliability on public DESI EZmock 1
+
+Keep 32 QSO and 32 LRG draws as the reference for the future independent-mock audit. Evaluate one fixed challenger of 48 QSO and 24 LRG draws on the same two public development footprints and with the existing crossed painter and versioned inputs. This is conditional on one mock. The Air-held reserve and other realizations are outside the experiment.
+
+Each trial uses an independent crossed random draw bank per footprint and the existing nested prefixes. For trial k from 1 to 59, the north seed is 2026120900+2k−1 and the south seed is 2026120900+2k. Run north before south. Use one MPI rank and one BLAS thread on the same Pro toolchain. Hash-check source files and verify that all trial draw fingerprints are disjoint from the historical development banks and from earlier branches of this experiment.
+
+For each footprint, require first-shell SE ratio at most 0.95, every shell SE ratio at most 1.05, and summed painting time at most the balanced prefix's cost. Use nine fixed shells. Check the native and bilinear closure first, positive finite variances, disjoint fingerprints, and direct two-by-two interaction moments. Timing excludes intake, setup and cross-products. An infrastructure or validation error leaves the outcome undetermined. Never count it as a scientific pass or failure, and retain the artifacts.
+
+All 59 pairs must pass to certify a reliability above 95% under independent, equivalent trials. The one-sided test size at 95% reliability is 0.95^59, about 4.85%. Stop on the first valid failure because accepting thereafter is impossible under this fixed design. Stop within a pair if the north branch already fails. A curtailed run establishes the certification decision only. It does not estimate the pass probability or the unpainted footprint. Timing dependence can invalidate the nominal probability model. The observed branch gate remains checkable independently.
