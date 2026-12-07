@@ -37,6 +37,22 @@ It describes a spectrum under an imposed background. The calculation still
 leaves the analytic auxiliary-field potential and the existence of a
 self-consistent minimum to be determined.
 
+## Direct Euclidean four-ball check
+
+In a slice at fixed $p_z$ of the canonical four-ball, the lower factor is
+$q^2+a^2$, where $q=(p_4,\mathbf p_\perp)$ lies in a three-ball of radius
+$R=\sqrt{\Lambda^2-p_z^2}$. The derivative of this slice's minus-log
+contribution with respect to $a^2$ is
+\[
+-\frac{R}{2\pi^2}
++\frac{|a|}{2\pi^2}\arctan\frac{R}{|a|}.
+\]
+For nonzero $R$, the second term is $|a|/(4\pi)$ plus an analytic function
+of $a^2$ near zero. Integrating in $a^2$ gives the same
+$+|a|^3/(6\pi)$ term. The nodes are interior to either fixed canonical
+cutoff near $b=m$. Thus the four-ball and spatial cutoff have the same
+one-sided threshold term despite their different analytic curvatures.
+
 ![Longitudinal dispersion through the axial threshold and exact convergence to the seven-halves power](threshold.png)
 
 Codex/Astra independently checked the sign, coefficient and normalization.
