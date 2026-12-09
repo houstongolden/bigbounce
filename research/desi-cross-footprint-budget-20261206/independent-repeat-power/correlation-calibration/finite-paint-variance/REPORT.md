@@ -2,6 +2,8 @@
 
 **Planning result.** At ten banks per cap, the exact Gaussian variance of the log sample-SD ratio is 0.041558 in North and 0.039973 in South. These are 22.03% and 22.26% above the corresponding delta-method variances. The input correlations are measured from publicly released shell 9 development banks on EZmock 1. They are held fixed here. The comparison is 48/24 versus 32/32. No additional realization or reserved identity was read.
 
+A [paired resampling sensitivity check](../blind-intake/EMPIRICAL-PAINT-NOISE.md) compares these values with the observed paint distribution in the released mock.
+
 ## Consequence for the 320-bank design
 
 ![Finite batch variance rises as batches shrink. Every 320-bank allocation shown stays below 36% modeled power.](finite-paint-variance.png)

@@ -94,15 +94,21 @@ class IntakeTests(unittest.TestCase):
                     intake.allocate(inventory, reserve, history, seed, key, {})
 
     def test_cli_pins_privacy_and_no_overwrite(self):
+        from test_eligibility import stage_fixture
+
         root = Path(__file__).resolve().parent
         with tempfile.TemporaryDirectory(dir=root) as scratch:
             folder = Path(scratch)
             out = folder / "private.json"
             key = folder / "key"
             key.write_bytes(bytes(range(32)))
+            inventory, reserve, history = fixtures()
+            stage_fixture(folder, inventory, reserve, key.read_bytes())
             command = [sys.executable, "-B", str(root / "intake.py"), "--seed-start", "2000",
-                       "--custody-key", str(key), "--private-out", str(out)]
-            for name, payload in zip(("inventory", "reserve", "history"), fixtures(), strict=True):
+                       "--custody-key", str(key), "--private-out", str(out),
+                       "--eligibility", str(folder / "eligibility.json"), "--requests-dir", str(folder),
+                       "--cap-manifests-dir", str(folder)]
+            for name, payload in zip(("inventory", "reserve", "history"), (inventory, reserve, history), strict=True):
                 path = folder / (name + ".json")
                 raw = intake.encode(payload)
                 path.write_bytes(raw)

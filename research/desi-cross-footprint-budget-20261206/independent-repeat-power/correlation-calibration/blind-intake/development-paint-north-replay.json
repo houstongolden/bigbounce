@@ -1,0 +1,26 @@
+{
+  "scope": "Released EZmock 1 North development replay",
+  "seed": 2026121301,
+  "cell_count": 13824,
+  "matching_draw_fingerprints": 80,
+  "max_shell_cell_absolute_difference": 3.8750158637412824e-10,
+  "shell9_prefix_means": {
+    "published": [
+      8.328337245792067,
+      8.219693140580123
+    ],
+    "replayed": [
+      8.328337245781011,
+      8.219693140569213
+    ]
+  },
+  "closure": {
+    "native_error": 0.0,
+    "bilinear_error": 4.755957988198452e-15
+  },
+  "runtime_wall_seconds": 186.56528491599602,
+  "published_raw_sha256": "2122f14872a2a64ee972bd2d898685efbd29b8862f87c4b229ea5623599091df",
+  "replayed_raw_sha256": "93676b9b008d1deb26e398a0bce19e95c6b531061b4acafb1040b6c189483bb5",
+  "input_manifest_sha256": "d7628c2eaf53ecc3fb7c553253a2709f373a840d23325bcdac37c0c15ab7bea0",
+  "painter_bundle_sha256": "dfb4e852ddb4bc047ceadb37944ffd3f6ad9512bd2fff7e03f514f59390b2c70"
+}

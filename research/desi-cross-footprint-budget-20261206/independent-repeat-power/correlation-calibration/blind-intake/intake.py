@@ -109,19 +109,28 @@ def allocate(inventory, reserve, history, seed_start, key, input_pins):
 
 
 def main():
+    from eligibility import check_inventory, load_permit
+
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("inventory", "reserve", "history"):
         parser.add_argument(f"--{name}", type=Path, required=True)
         parser.add_argument(f"--{name}-sha256", required=True)
     parser.add_argument("--seed-start", type=int, required=True)
     parser.add_argument("--custody-key", type=Path, required=True)
+    parser.add_argument("--eligibility", type=Path, required=True)
+    parser.add_argument("--requests-dir", type=Path, required=True)
+    parser.add_argument("--cap-manifests-dir", type=Path, required=True)
     parser.add_argument("--private-out", type=Path, required=True)
     args = parser.parse_args()
     try:
         names = ("inventory", "reserve", "history")
         pins = {name: getattr(args, f"{name}_sha256") for name in names}
         inventory, reserve, history = [read_pinned(getattr(args, name), pins[name]) for name in names]
-        private, public = allocate(inventory, reserve, history, args.seed_start, args.custody_key.read_bytes(), pins)
+        key = args.custody_key.read_bytes()
+        permit = load_permit(args.eligibility, key)
+        check_inventory(inventory, permit, pins["reserve"], args.requests_dir, args.cap_manifests_dir)
+        pins["eligibility"] = permit["commitment"]
+        private, public = allocate(inventory, reserve, history, args.seed_start, key, pins)
         payload = encode(private) + b"\n"
         fd = os.open(args.private_out, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
         with os.fdopen(fd, "wb") as file:
