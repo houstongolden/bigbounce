@@ -21,6 +21,8 @@ class ReplayTests(unittest.TestCase):
         cls.worklist, cls.receipt = allocate(*fixtures(), 2000, cls.key, {"inventory": sha("inventory")})
         cls.archive = {}
         cls.painter = sha("painter bundle")
+        cls.history = {"fingerprints": [sha("prior")]}
+        cls.history_pin = hashlib.sha256(encode(cls.history)).hexdigest()
         density = {"fixture-density": sha("fixture density")}
         seen = []
         for job in cls.worklist["work_items"]:
@@ -41,15 +43,17 @@ class ReplayTests(unittest.TestCase):
             raw = encode(data)
             cls.archive[seed] = raw
             seen.append({**job, "painter_bundle_sha256": cls.painter, "input_density_sha256": density,
-                         "raw_sha256": hashlib.sha256(raw).hexdigest()})
+                         "raw_sha256": hashlib.sha256(raw).hexdigest(),
+                         "historical_fingerprints_sha256": cls.history_pin})
         cls.completions = {"schema": SCHEMA, "commitment": cls.receipt["commitment"], "banks": seen}
 
     def run_verifier(self, *, worklist=None, completions=None, history=None, archive=None):
         return verify(
             self.worklist if worklist is None else worklist, self.receipt, self.key,
             self.completions if completions is None else completions,
-            {"fingerprints": [sha("prior")]} if history is None else history,
+            self.history if history is None else history,
             (self.archive if archive is None else archive).__getitem__, self.painter,
+            historical_pin=self.history_pin,
         )
 
     def test_pipeline_consumes_exact_design(self):
@@ -62,8 +66,20 @@ class ReplayTests(unittest.TestCase):
         expected = ratio([(n + n**2 / 3, n) for n in range(1, 11)])
         self.assertAlmostEqual(result["mocks"][0]["batches"][0]["north"]["log_sd_ratio"], expected)
         encoded = json.dumps(result)
-        for private_field in ("realization", "seed", "input_density", "painter_bundle"):
+        for private_field in ("realization", "seed", "input_density", "painter_bundle", "historical_fingerprints"):
             self.assertNotIn(private_field, encoded)
+
+    def test_all_completion_ledgers_must_match_before_opening_a_bank(self):
+        for ledger in (None, sha("another ledger")):
+            with self.subTest(ledger=ledger):
+                completions = copy.deepcopy(self.completions)
+                last_bank = completions["banks"][-1]
+                if ledger is None:
+                    del last_bank["historical_fingerprints_sha256"]
+                else:
+                    last_bank["historical_fingerprints_sha256"] = ledger
+                with self.assertRaisesRegex(ValueError, "historical fingerprint ledger"):
+                    self.run_verifier(completions=completions, archive={})
 
     def test_untrusted_result_failures(self):
         for case in ("changed worklist", "missing completion", "duplicate completion", "wrong painter",
@@ -123,7 +139,7 @@ class ReplayTests(unittest.TestCase):
             for name, raw in {
                 "worklist": encode(self.worklist), "receipt": encode(self.receipt),
                 "custody-key": self.key, "completions": encode(self.completions),
-                "historical": encode({"fingerprints": [sha("prior")]}),
+                "historical": encode(self.history),
             }.items():
                 path = folder / name
                 path.write_bytes(raw)

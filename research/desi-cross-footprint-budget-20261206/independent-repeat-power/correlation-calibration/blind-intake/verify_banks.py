@@ -70,7 +70,7 @@ def ratio(pairs):
     return math.log(challenger_sd) - math.log(reference_sd)
 
 
-def verify(worklist, public_receipt, key, completions, historical, archive, painter):
+def verify(worklist, public_receipt, key, completions, historical, archive, painter, *, historical_pin):
     require(len(key) == 32 and digest(painter), "Invalid custody key or painter bundle pin")
     expected = hmac.digest(key, encode([SCHEMA, "private-worklist", worklist]), "sha256").hex()
     require(public_receipt["schema"] == worklist["schema"] == SCHEMA
@@ -89,6 +89,9 @@ def verify(worklist, public_receipt, key, completions, historical, archive, pain
     by_seed = {row["seed"]: row for row in observed}
     require(len(observed) == len(rows) and set(by_seed) == seeds
             and all(type(row["seed"]) is int for row in observed), "Missing, extra or duplicate completion")
+    require(digest(historical_pin) and all(
+        row.get("historical_fingerprints_sha256") == historical_pin for row in observed
+    ), "Completion uses a different historical fingerprint ledger")
     prior = historical["fingerprints"]
     require(isinstance(prior, list) and prior and all(digest(item) for item in prior),
             "Invalid historical fingerprints")
@@ -136,6 +139,7 @@ def main():
             read_json(read_private(args.worklist)), read_json(read_private(args.receipt)),
             read_private(args.custody_key), read_pinned(args.completions, args.completions_sha256),
             read_pinned(args.historical, args.historical_sha256), archive, args.painter_bundle_sha256,
+            historical_pin=args.historical_sha256,
         )
         print(json.dumps(result, allow_nan=False, indent=2))
     except (ValueError, KeyError, TypeError, OSError, ArithmeticError):
