@@ -70,8 +70,8 @@ def ratio(pairs):
     return math.log(challenger_sd) - math.log(reference_sd)
 
 
-def verify(worklist, public_receipt, key, completions, historical, archive, painter, *, historical_pin):
-    require(len(key) == 32 and digest(painter), "Invalid custody key or painter bundle pin")
+def check_worklist(worklist, public_receipt, key):
+    require(len(key) == 32, "Invalid custody key")
     expected = hmac.digest(key, encode([SCHEMA, "private-worklist", worklist]), "sha256").hex()
     require(public_receipt["schema"] == worklist["schema"] == SCHEMA
             and hmac.compare_digest(public_receipt["commitment"], expected), "Worklist commitment mismatch")
@@ -83,15 +83,30 @@ def verify(worklist, public_receipt, key, completions, historical, archive, pain
     seeds = {row["seed"] for row in rows}
     require(len(seeds) == len(rows) and all(type(seed) is int and 0 <= seed <= MAX_SEED for seed in seeds),
             "Invalid or repeated worklist seed")
+    return expected, labels, rows, seeds
+
+
+def check_completion(job, completion, painter, historical_pin):
+    fields = ("label", "cap", "batch", "bank", "seed", "input_manifest_sha256", "catalog_sha256")
+    require(all(completion[field] == job[field] for field in fields)
+            and completion["painter_bundle_sha256"] == painter,
+            "Completion does not match allocated job")
+    require(completion.get("historical_fingerprints_sha256") == historical_pin,
+            "Completion uses a different historical fingerprint ledger")
+    require(digest(completion["raw_sha256"]), "Invalid raw bank digest")
+
+
+def verify(worklist, public_receipt, key, completions, historical, archive, painter, *, historical_pin):
+    require(digest(painter) and digest(historical_pin), "Invalid painter or historical ledger pin")
+    expected, labels, rows, seeds = check_worklist(worklist, public_receipt, key)
     require(completions["schema"] == SCHEMA and completions["commitment"] == expected,
             "Completion index belongs to a different worklist")
     observed = completions["banks"]
     by_seed = {row["seed"]: row for row in observed}
     require(len(observed) == len(rows) and set(by_seed) == seeds
             and all(type(row["seed"]) is int for row in observed), "Missing, extra or duplicate completion")
-    require(digest(historical_pin) and all(
-        row.get("historical_fingerprints_sha256") == historical_pin for row in observed
-    ), "Completion uses a different historical fingerprint ledger")
+    for job in rows:
+        check_completion(job, by_seed[job["seed"]], painter, historical_pin)
     prior = historical["fingerprints"]
     require(isinstance(prior, list) and prior and all(digest(item) for item in prior),
             "Invalid historical fingerprints")
@@ -104,9 +119,6 @@ def verify(worklist, public_receipt, key, completions, historical, archive, pain
         hashes, means = [], []
         for job in group:
             completion = by_seed[job["seed"]]
-            require(all(completion[field] == job[field] for field in (
-                "label", "cap", "batch", "bank", "input_manifest_sha256", "catalog_sha256",
-            )) and completion["painter_bundle_sha256"] == painter, "Completion does not match allocated job")
             raw_hash = completion["raw_sha256"]
             bank_means, density_hashes = verify_raw(
                 archive(job["seed"]), raw_hash, job["seed"], job["cap"], seen,

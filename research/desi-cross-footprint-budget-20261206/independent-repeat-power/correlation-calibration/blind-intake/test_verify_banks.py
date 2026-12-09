@@ -1,5 +1,6 @@
 """Check bank binding and blinded output using fabricated paint data."""
 import copy
+import fcntl
 import hashlib
 import json
 import runpy
@@ -139,18 +140,56 @@ class ReplayTests(unittest.TestCase):
                     "--painter-bundle-sha256", self.painter]
             for name, raw in {
                 "worklist": encode(self.worklist), "receipt": encode(self.receipt),
-                "custody-key": self.key, "completions": encode(self.completions),
-                "historical": encode(self.history),
+                "custody-key": self.key, "historical": encode(self.history),
             }.items():
                 path = folder / name
                 path.write_bytes(raw)
                 args += ["--" + name, str(path)]
-                if name in ("completions", "historical"):
-                    args += [f"--{name}-sha256", hashlib.sha256(raw).hexdigest()]
-            for seed, raw in self.archive.items():
+                if name == "historical":
+                    args += ["--historical-sha256", self.history_pin]
+            for completion in self.completions["banks"]:
+                seed = completion["seed"]
                 bank = folder / str(seed)
                 bank.mkdir()
-                (bank / "raw.json").write_bytes(raw)
+                (bank / "raw.json").write_bytes(self.archive[seed])
+                (bank / "completion.json").write_bytes(encode(completion))
+            assembler = [sys.executable, "-B", str(root / "assemble_bank_index.py"),
+                         "--archive", scratch, "--private-out", str(folder / "completions"),
+                         "--painter-bundle-sha256", self.painter, "--historical-sha256", self.history_pin]
+            for name in ("worklist", "receipt", "custody-key"):
+                assembler.extend(("--" + name, str(folder / name)))
+
+            with (folder / ".writer.lock").open("a") as writer:
+                fcntl.flock(writer, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                busy = subprocess.run(assembler, capture_output=True, text=True)
+                self.assertEqual(busy.returncode, 2)
+                self.assertFalse((folder / "completions").exists())
+
+            first = self.completions["banks"][0]
+            first_raw = folder / str(first["seed"]) / "raw.json"
+            first_raw.unlink()
+            missing = subprocess.run(assembler, capture_output=True, text=True)
+            self.assertEqual(missing.returncode, 2)
+            self.assertFalse((folder / "completions").exists())
+            first_raw.write_bytes(self.archive[first["seed"]])
+            first_path = folder / str(first["seed"]) / "completion.json"
+            first_path.write_bytes(encode({**first, "historical_fingerprints_sha256": sha("other history")}))
+            rejected = subprocess.run(assembler, capture_output=True, text=True)
+            self.assertEqual(rejected.returncode, 2)
+            self.assertEqual(rejected.stdout, "")
+            self.assertFalse((folder / "completions").exists())
+            first_path.write_bytes(encode(first))
+
+            assembled = subprocess.run(assembler, capture_output=True, text=True, check=True)
+            proof = json.loads(assembled.stdout)
+            payload = (folder / "completions").read_bytes()
+            self.assertEqual(proof, {"banks": 320, "index_sha256": hashlib.sha256(payload).hexdigest()})
+            self.assertEqual(json.loads(payload), self.completions)
+            self.assertEqual((folder / "completions").stat().st_mode & 0o777, 0o600)
+            duplicate = subprocess.run(assembler, capture_output=True, text=True)
+            self.assertEqual(duplicate.returncode, 2)
+            self.assertEqual((folder / "completions").read_bytes(), payload)
+            args.extend(("--completions", str(folder / "completions"), "--completions-sha256", proof["index_sha256"]))
             success = subprocess.run(args, capture_output=True, text=True, check=True)
             self.assertEqual(json.loads(success.stdout), self.run_verifier())
             missing_bank = folder / str(next(reversed(self.archive))) / "raw.json"

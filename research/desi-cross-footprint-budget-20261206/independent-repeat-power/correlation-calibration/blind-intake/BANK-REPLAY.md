@@ -8,6 +8,22 @@ The single archive writer freezes a completion index after restoring or finishin
 
 The completion index has the same `schema` and `commitment` as the allocated worklist and a `banks` array. Every bank entry supplies its `seed`, `label`, `batch`, `cap`, `bank`, `catalog_sha256`, `input_manifest_sha256`, `input_density_sha256` map, `painter_bundle_sha256`, `historical_fingerprints_sha256`, and `raw_sha256`. The historical ledger is an object with a nonempty `fingerprints` array. Every completion must match the same pinned ledger bytes before the verifier opens a raw bank. Each raw file is at `ARCHIVE/SEED/raw.json`. If an earlier index omitted the ledger digest, rebuild it from the original worker completion records. A bank with no recorded digest needs a new validated execution before acceptance.
 
+Build the private completion index from the exact assigned bank directories.
+
+```sh
+python3 -B assemble_bank_index.py \
+  --worklist PRIVATE_WORKLIST --receipt ALLOCATION_RECEIPT \
+  --custody-key PRIVATE_KEY --archive ARCHIVE \
+  --historical-sha256 HISTORY_PIN --painter-bundle-sha256 BUNDLE_PIN \
+  --private-out COMPLETION_INDEX
+```
+
+The assembler validates the assigned receipt identities and pin claims under
+the archive's writer lock and publishes a mode-0600 index atomically. Keep
+that file in private custody. Use the emitted index SHA-256 as the completion
+pin below. The verifier checks actual raw bytes, fingerprint disjointness,
+closure, and the reduction. Custody receipts establish execution provenance.
+
 ```sh
 python3 -B verify_banks.py \
   --worklist PRIVATE_WORKLIST --receipt INTAKE_RECEIPT --custody-key PRIVATE_KEY_FILE \
