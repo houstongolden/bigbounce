@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from itertools import product
 from pathlib import Path
 
 from intake import SCHEMA, allocate, encode
@@ -70,14 +71,14 @@ class ReplayTests(unittest.TestCase):
             self.assertNotIn(private_field, encoded)
 
     def test_all_completion_ledgers_must_match_before_opening_a_bank(self):
-        for ledger in (None, sha("another ledger")):
-            with self.subTest(ledger=ledger):
+        for index, ledger in product((0, -1), (None, sha("another ledger"))):
+            with self.subTest(index=index, ledger=ledger):
                 completions = copy.deepcopy(self.completions)
-                last_bank = completions["banks"][-1]
+                bank = completions["banks"][index]
                 if ledger is None:
-                    del last_bank["historical_fingerprints_sha256"]
+                    del bank["historical_fingerprints_sha256"]
                 else:
-                    last_bank["historical_fingerprints_sha256"] = ledger
+                    bank["historical_fingerprints_sha256"] = ledger
                 with self.assertRaisesRegex(ValueError, "historical fingerprint ledger"):
                     self.run_verifier(completions=completions, archive={})
 
