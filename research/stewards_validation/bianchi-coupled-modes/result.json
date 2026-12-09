@@ -1,0 +1,223 @@
+{
+  "w": -0.0029,
+  "initial_shear": 1e-22,
+  "final_shear": 0.01,
+  "rows": [
+    {
+      "K_f_over_isotropic_h_f": 0.05,
+      "result": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": [
+          1.2111807453796364,
+          0.8640046907632398,
+          0.6626357843835511
+        ],
+        "canonical_plus_power_ratio_transverse_oblique_axial": [
+          1.2042698015430546,
+          0.8681290127622378,
+          0.669288399079693
+        ],
+        "canonical_cross_power_ratio_transverse_oblique_axial": [
+          1.2331642696664407,
+          0.8725683223318466,
+          0.669288399079693
+        ],
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": [
+          -0.0038478784961397203,
+          -0.006841193845528672,
+          0.0
+        ],
+        "scalar_output_fraction_from_initial_plus": [
+          3.691372303823849e-06,
+          1.1730195029891592e-05,
+          0.0
+        ],
+        "maximum_scalar_relative_change_with_mixing": 2.1621736603805175e-05,
+        "scalar_angle_average_ratio": 0.987379471156058,
+        "scalar_quadrupole_over_monopole": -0.39117815819806134,
+        "isotropic_hankel_relative_error": 3.933584569182358e-10,
+        "wronskian_max_absolute_error": 6.110212780185975e-09,
+        "minimum_initial_K_over_h": 92.24166543729541
+      },
+      "numerical_difference": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": {
+          "tolerance": 3.0945046525232556e-10,
+          "start": 1.913320119406592e-05
+        },
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": {
+          "tolerance": 3.445525115219894e-13,
+          "start": 6.275793686810749e-11
+        },
+        "maximum_scalar_relative_change_with_mixing": {
+          "tolerance": 3.595879149997927e-11,
+          "start": 1.503641655631327e-11
+        },
+        "scalar_quadrupole_over_monopole": {
+          "tolerance": 1.3074025195791705e-10,
+          "start": 3.4928459741179196e-07
+        }
+      }
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.1,
+      "result": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": [
+          1.204880409645848,
+          0.8674204855752936,
+          0.6714134947328745
+        ],
+        "canonical_plus_power_ratio_transverse_oblique_axial": [
+          1.197938354050942,
+          0.871616715428439,
+          0.6782490853101003
+        ],
+        "canonical_cross_power_ratio_transverse_oblique_axial": [
+          1.2269767674771508,
+          0.8761223367821758,
+          0.6782490853101003
+        ],
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": [
+          -0.003888342179169264,
+          -0.006923255134202112,
+          0.0
+        ],
+        "scalar_output_fraction_from_initial_plus": [
+          3.7693728561023305e-06,
+          1.2014013223299331e-05,
+          0.0
+        ],
+        "maximum_scalar_relative_change_with_mixing": 2.2100834805804936e-05,
+        "scalar_angle_average_ratio": 0.987344844607946,
+        "scalar_quadrupole_over_monopole": -0.38040451617999194,
+        "isotropic_hankel_relative_error": 3.3272096189307376e-10,
+        "wronskian_max_absolute_error": 1.6608415753793793e-09,
+        "minimum_initial_K_over_h": 184.48333087459082
+      },
+      "numerical_difference": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": {
+          "tolerance": 9.94707205492773e-10,
+          "start": 7.349289423475014e-06
+        },
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": {
+          "tolerance": 4.5381146757117463e-13,
+          "start": 1.5577740226230263e-10
+        },
+        "maximum_scalar_relative_change_with_mixing": {
+          "tolerance": 3.0614177859433767e-11,
+          "start": 1.730171561575844e-12
+        },
+        "scalar_quadrupole_over_monopole": {
+          "tolerance": 6.818232645144917e-10,
+          "start": 1.1393415255689376e-06
+        }
+      }
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.25,
+      "result": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": [
+          1.16900405059599,
+          0.8872150605254234,
+          0.7219950077942608
+        ],
+        "canonical_plus_power_ratio_transverse_oblique_axial": [
+          1.1619464464491642,
+          0.8917529932896189,
+          0.7297495654194314
+        ],
+        "canonical_cross_power_ratio_transverse_oblique_axial": [
+          1.191523619818637,
+          0.8965868910498714,
+          0.7297495654194314
+        ],
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": [
+          -0.004086227365873186,
+          -0.0072865439487831635,
+          0.0
+        ],
+        "scalar_output_fraction_from_initial_plus": [
+          4.171729517270299e-06,
+          1.3355222039738148e-05,
+          0.0
+        ],
+        "maximum_scalar_relative_change_with_mixing": 2.432922684558747e-05,
+        "scalar_angle_average_ratio": 0.9872863865107013,
+        "scalar_quadrupole_over_monopole": -0.3185236653068225,
+        "isotropic_hankel_relative_error": 3.237977441727935e-09,
+        "wronskian_max_absolute_error": 8.446687238539141e-09,
+        "minimum_initial_K_over_h": 461.208327186477
+      },
+      "numerical_difference": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": {
+          "tolerance": 6.014580500313116e-09,
+          "start": 1.8665838081854957e-06
+        },
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": {
+          "tolerance": 6.133869454028051e-13,
+          "start": 1.8895603224461377e-10
+        },
+        "maximum_scalar_relative_change_with_mixing": {
+          "tolerance": 8.213429936176908e-12,
+          "start": 3.214095656289828e-12
+        },
+        "scalar_quadrupole_over_monopole": {
+          "tolerance": 3.757791022795942e-09,
+          "start": 1.9590895450338763e-07
+        }
+      }
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.5,
+      "result": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": [
+          1.1021658208538585,
+          0.9253050266613274,
+          0.8187507905984022
+        ],
+        "canonical_plus_power_ratio_transverse_oblique_axial": [
+          1.095298715061368,
+          0.9300600498099791,
+          0.8274631544269117
+        ],
+        "canonical_cross_power_ratio_transverse_oblique_axial": [
+          1.1240507762942462,
+          0.9351820574201465,
+          0.8274631544269117
+        ],
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": [
+          -0.00420869689604926,
+          -0.007367778926843888,
+          0.0
+        ],
+        "scalar_output_fraction_from_initial_plus": [
+          4.606642756836165e-06,
+          1.4343938271499132e-05,
+          0.0
+        ],
+        "maximum_scalar_relative_change_with_mixing": 2.5525151190253226e-05,
+        "scalar_angle_average_ratio": 0.9879860029960301,
+        "scalar_quadrupole_over_monopole": -0.20136337835972218,
+        "isotropic_hankel_relative_error": 8.573110776843862e-09,
+        "wronskian_max_absolute_error": 2.092268103215389e-08,
+        "minimum_initial_K_over_h": 922.416654372954
+      },
+      "numerical_difference": {
+        "canonical_Q_power_ratio_transverse_oblique_axial": {
+          "tolerance": 1.6905460142879747e-08,
+          "start": 4.0242477861163195e-07
+        },
+        "normalized_scalar_plus_correlation_transverse_oblique_axial": {
+          "tolerance": 4.498510938755196e-13,
+          "start": 3.478785003119267e-10
+        },
+        "maximum_scalar_relative_change_with_mixing": {
+          "tolerance": 6.252998119293807e-12,
+          "start": 4.3565151486291143e-13
+        },
+        "scalar_quadrupole_over_monopole": {
+          "tolerance": 9.7334448279085e-09,
+          "start": 6.279015085652873e-10
+        }
+      }
+    }
+  ]
+}
