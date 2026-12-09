@@ -3,7 +3,7 @@ import json
 import math
 
 import numpy as np
-from scipy.integrate import solve_ivp
+from scipy.integrate import quad, solve_ivp
 from scipy.optimize import brentq
 
 from axial_cubic import local_terms
@@ -47,8 +47,62 @@ def exact_fourier_derivative(A,v,K,X,homogeneous,second,r):
     return np.array([dA.imag,dp.imag])/step.imag
 
 
+def retarded_split(terms, incoming, outgoing, target, left, right, bounce, *, validate_forward):
+    """Attribute a terminal projection to incoming data and signed source windows."""
+    adjoint = solve_ivp(
+        lambda phi, weight: -terms(phi)[0].T @ weight,
+        (right, left), target, method="DOP853", rtol=7e-13, atol=1e-15, dense_output=True,
+    )
+    assert adjoint.success
+
+    def integrand(phi):
+        return float(adjoint.sol(phi) @ terms(phi)[1])
+
+    initial = float(adjoint.sol(left) @ incoming)
+    direct = float(target @ outgoing)
+    windows = []
+    for half_width in (.05, .10, .20):
+        bounds = (left, bounce - half_width * (bounce - left),
+                  bounce + half_width * (right - bounce), right)
+        assert all(a < b for a, b in zip(bounds[:-1], bounds[1:], strict=True))
+        intervals = []
+        for label, start, stop in zip(("before", "near", "after"), bounds[:-1], bounds[1:], strict=True):
+            integral, error = quad(integrand, start, stop, epsabs=2e-19, epsrel=2e-10, limit=200)
+            row = {"window": label, "start_phi": start, "end_phi": stop,
+                   "weighted_source": integral, "quadrature_error_estimate": error}
+            if validate_forward and half_width == .10:
+                def forced(phi, state):
+                    matrix, source = terms(phi)
+                    return matrix @ state + source
+
+                segment = solve_ivp(forced, (start, stop), np.zeros_like(incoming),
+                                    method="Radau", rtol=7e-13, atol=1e-23)
+                assert segment.success
+                final = segment.y[:, -1]
+                if stop < right:
+                    tail = solve_ivp(lambda phi, state: terms(phi)[0] @ state, (stop, right), final,
+                                     method="Radau", rtol=7e-13, atol=1e-23)
+                    assert tail.success
+                    final = tail.y[:, -1]
+                forward = float(target @ final)
+                error = abs(forward - integral)
+                assert error < 1e-7 * max(abs(integral), 1e-10)
+                row["forward_masked_source"] = forward
+                row["forward_absolute_error"] = error
+            intervals.append(row)
+        signed = [row["weighted_source"] for row in intervals]
+        residual = abs(initial + math.fsum(signed) - direct)
+        scale = max(abs(initial), abs(direct), *map(abs, signed))
+        assert residual < 1e-8 * scale, (initial, direct, signed, residual)
+        windows.append({"fraction_of_each_clock_leg": half_width, "intervals": intervals,
+                        "closure_absolute_error": residual})
+
+    return {"incoming_propagated": initial, "direct": direct, "windows": windows}
+
+
 def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.),
-                       zero_initial_cubic_velocity=False, *, include_metric_exit=False):
+                       zero_initial_cubic_velocity=False, *, include_metric_exit=False,
+                       include_retarded_budget=False):
     H0=abs(sol(left)[0])
     volume0=math.exp(3*sol(left)[4])
     momentum_unit=volume0*H0
@@ -106,6 +160,43 @@ def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.
     if include_metric_exit:
         record["metric_exit"] = {"axial_log_scale":float(states[-1, 3]),
                                  "scalar_second_harmonic":float(states[-1, 6])}
+    if include_retarded_budget:
+        def coupled_terms(phi):
+            state = result.sol(phi)
+            volume,y,K,F,G,A,v,_,_,*_ = local(phi,state)
+            D,C,B,delta,*_ = local_terms(sol,axis,phi,COEFFICIENTS["x3"])
+            scale = momentum_unit / volume
+            parameters = (D,C,B,delta,F,G,4*K*K)
+            no_source = (0., 0., 0.)
+
+            def second_to_third(Z, Pz, force2):
+                dz, dpz, lapse, shift, _ = regular_scalar(Z, Pz*scale, parameters, force2)
+                da, dp = tensor_sources(A,v,K,F,G,no_source,(Z,lapse,shift))[2]
+                return np.array((dz, dpz/scale, da, dp/scale)) / y
+
+            matrix = np.column_stack((
+                second_to_third(1., 0., no_source), second_to_third(0., 1., no_source),
+                np.array((0., 0., 0., -9*F*K*K/scale)) / y,
+                np.array((0., 0., scale, 0.)) / y,
+            ))
+            source = second_to_third(0., 0., auxiliary_sources(A,v,K,F,G))
+
+            # Reconstruct the same ordered subsystem from its actual solution.
+            current = state[[6, 7, 12, 13]]
+            expected = rhs(phi,state)[[6, 7, 12, 13]]
+            assert np.allclose(matrix @ current + source, expected, rtol=2e-11, atol=2e-17)
+            return matrix, source
+
+        bounce = brentq(lambda phi: sol(phi)[0], left, right, xtol=5e-16)
+        indices = [6, 7, 12, 13]
+        target = np.array((2 * states[-1, 0], 0., 9., 0.))
+        budget = retarded_split(coupled_terms, initial[indices], states[-1,indices],
+                                target, left, right, bounce, validate_forward=method == "DOP853")
+        budget["outgoing_geometry"] = float(2 * states[-1, 0] * states[-1, 6])
+        budget["direct_curvature"] = budget.pop("direct")
+        budget["bounce_phi"] = bounce
+        budget["constraint_crossing_phi"] = pole
+        record["retarded_budget"] = budget
     return record
 
 
