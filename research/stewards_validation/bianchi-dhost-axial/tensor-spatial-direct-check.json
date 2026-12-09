@@ -1,0 +1,14 @@
+[
+  {
+    "method": "DOP853",
+    "predicted_peak": 3.9784552039576495e-07,
+    "direct_projection": 3.978455203956417e-07,
+    "absolute_delta": 1.232432938255007e-19
+  },
+  {
+    "method": "Radau",
+    "predicted_peak": 3.9784552039576495e-07,
+    "direct_projection": 3.978455203955701e-07,
+    "absolute_delta": 1.9487051742769247e-19
+  }
+]
