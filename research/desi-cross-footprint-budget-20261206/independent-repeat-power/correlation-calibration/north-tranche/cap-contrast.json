@@ -1,0 +1,16 @@
+{
+  "scope": "Exploratory shell 9 contrast of independently drawn paint banks on fixed public EZmock 1 North and South catalogues",
+  "generator": "PCG64",
+  "bootstrap_seed": 2026121342,
+  "bootstrap_draws": 65536,
+  "log_ratio_of_sd_ratios": 0.12203383561981562,
+  "log_ratio_percentile_95": [
+    -0.11670529971713317,
+    0.3515983467464245
+  ],
+  "ratio_of_sd_ratios": 1.129792328357298,
+  "ratio_percentile_95": [
+    0.8898473928047274,
+    1.42133752421332
+  ]
+}
