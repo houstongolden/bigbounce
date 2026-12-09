@@ -1,0 +1,26 @@
+{
+  "scope": "Released EZmock 1 South development replay",
+  "seed": 2026121201,
+  "cell_count": 13824,
+  "matching_draw_fingerprints": 80,
+  "max_shell_cell_absolute_difference": 0.0,
+  "shell9_prefix_means": {
+    "published": [
+      -3.4607181473066735,
+      -3.4235591067431015
+    ],
+    "replayed": [
+      -3.4607181473066735,
+      -3.4235591067431015
+    ]
+  },
+  "closure": {
+    "native_error": 0.0,
+    "bilinear_error": 5.203466316973786e-15
+  },
+  "runtime_wall_seconds": 119.91274775000056,
+  "published_raw_sha256": "1f56c9295ebb799c355d0a3b6b7be87968eec9823af5bed4213103384a688a92",
+  "replayed_raw_sha256": "bca16949ac4603873d23baa33b616d7e05d45feba00a44365e9d496520af4a98",
+  "input_manifest_sha256": "c845d35f393291dea1520434ac707e91a034aa1c56b2ab266c22e406bdc05478",
+  "painter_bundle_sha256": "dfb4e852ddb4bc047ceadb37944ffd3f6ad9512bd2fff7e03f514f59390b2c70"
+}
