@@ -17,7 +17,9 @@ ARMS = ("dr1_counts", "dr1_fkp")
 ALLOCATIONS = {"balanced": (32, 32), "qso_heavy": (56, 8)}
 
 
-def draw_fields(data, randoms, tracer, idx, model_path, expected_alpha):
+def draw_fields(data, randoms, tracer, idx, model_path, expected_alpha, *, seed=None, counts=None):
+    seed = SEED if seed is None else seed
+    counts = COUNTS if counts is None else counts
     coords = data.coordinates
     unit = mesh.SkyCoord(coords[:, 0], coords[:, 1], unit="deg").cartesian.xyz.value.T
     xyz = unit * np.interp(coords[:, 2], mesh.GRID, mesh.CHI)[:,None]
@@ -34,9 +36,9 @@ def draw_fields(data, randoms, tracer, idx, model_path, expected_alpha):
     original = paint(randoms.z)
     offsets = {arm: [] for arm in ARMS}
     samples, seconds = [], []
-    for i in range(COUNTS[idx]):
+    for i in range(counts[idx]):
         start = time.perf_counter()
-        rng = np.random.default_rng(np.random.SeedSequence([SEED, idx, i]))
+        rng = np.random.default_rng(np.random.SeedSequence([seed, idx, i]))
         u = rng.random(len(randoms.z))
         samples.append(radial.digest(u.astype("<f8", copy=False).tobytes()))
         for arm in ARMS:
@@ -52,18 +54,25 @@ def run(root, manifest, prior, reference, pilot):
     _, lpaths = mesh.bind_lrg(root, manifest)
     saved = json.loads(prior.read_text())["regions"]["SGC_high"]["96"]
     historical = json.loads((reference/"result.json").read_text())["regions"]["SGC_high"]
+    paths = [p[CAP] for p in (qpaths, lpaths)]
+    models = [reference / "dr1-v1.5" / f"{t}_{CAP}_nz.txt" for t in mesh.TRACERS]
+    return run_bound(paths, models, saved, pilot, cap=CAP, seed=SEED,
+                     counts=COUNTS, allocations=ALLOCATIONS, historical=historical)
+
+
+def run_bound(paths, models, saved, pilot, *, cap, seed, counts, allocations, historical=None):
+    """Paint a verified cap against its own independently frozen baseline."""
+    assert mesh.MPI.COMM_WORLD.size == 1
     peak = saved["baseline_peak"]
     compensation, shell, modes, k = mesh.monopole_geometry(SIZE)
     np.testing.assert_array_equal(modes, saved["mode_counts"])
     np.testing.assert_allclose(k, saved["k"], rtol=0, atol=1e-14)
-    paths = [p[CAP] for p in (qpaths,lpaths)]
-    models = [reference/"dr1-v1.5"/f"{t}_{CAP}_nz.txt" for t in mesh.TRACERS]
     fields = [draw_fields(mesh.read_selection(p["tracer"])[SIDE], mesh.read_randoms(p["random"])[SIDE],
-                          tracer, idx, model, saved["alpha"][idx])
+                          tracer, idx, model, saved["alpha"][idx], seed=seed, counts=counts)
               for idx,(p,tracer,model) in enumerate(zip(paths,mesh.TRACERS,models,strict=True))]
     (qbase, qd, qhash, qt), (lbase, ld, lhash, lt) = fields
-    assert len(set(qhash+lhash)) == sum(COUNTS)
-    previous = {v for draw in historical["draws"] for v in draw["uniform_sha256"]}
+    assert len(set(qhash+lhash)) == sum(counts)
+    previous = {v for draw in (historical or {}).get("draws", []) for v in draw["uniform_sha256"]}
     previous.update(v for column in pilot["fingerprints"] for v in column)
     assert not set(qhash+lhash) & previous
 
@@ -80,12 +89,12 @@ def run(root, manifest, prior, reference, pilot):
         l = np.array([cross(qbase,y) for y in ld[arm]])
         cross_term = np.array([[cross(x,y) for y in ld[arm]] for x in qd[arm]])
         total = q[:,None,:]+l[None,:,:]+cross_term
-        for u,v in ALLOCATIONS.values():
+        for u,v in allocations.values():
             want = cross(qbase+np.mean(qd[arm][:u],axis=0),lbase+np.mean(ld[arm][:v],axis=0))-base
             closure = max(closure,float(np.max(np.abs(want-total[:u,:v].mean(axis=(0,1))))/peak))
         arrays[arm] = total
     assert closure < 1e-9
-    return {"region": f"{CAP}_{SIDE}", "seed": SEED, "allocations": ALLOCATIONS,
+    return {"region": f"{cap}_{SIDE}", "seed": seed, "allocations": allocations,
             "tracers": list(mesh.TRACERS), "k_h_mpc": k.tolist(), "baseline_peak": peak, "native_error":error,
             "closure_error":closure, "fingerprints":[qhash,lhash], "per_draw_seconds":[qt,lt],
             "input_density_sha256": {p.name:radial.digest(p.read_bytes()) for p in models},
