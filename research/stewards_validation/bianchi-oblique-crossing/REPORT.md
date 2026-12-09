@@ -72,6 +72,8 @@ then integrate over azimuth by midpoint quadrature.
 | ((-1,-1,2)) | 34.56% |
 | ((-sqrt3,0,sqrt3)) | 39.14% |
 
+![Solid-angle fractions for the three tested shear shapes: 49.66%, 39.14%, and 34.56%.](oblique-crossing.png)
+
 The fractions repeated to within (8	imes10^{-13}) when increasing the
 azimuth grid from 16,384 to 65,536 cells for these three cases.
 An independent integration by sampling 200,000 uniform directions per
@@ -94,4 +96,5 @@ library.
 ```sh
 python3 -B oblique_crossing.py > replay.json
 cmp result.json replay.json
+python3 -B plot_crossing.py  # Matplotlib required for the figure
 ```
