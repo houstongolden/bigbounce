@@ -7,12 +7,17 @@ from pathlib import Path
 import sys
 
 from intake import SCHEMA, encode, read_pinned, require
+from eligibility import load_permit, permit_request
 from paint_work import DEPENDENCY_DIRS, REQUIRED_INPUTS, bind_painter, bound_file
 from verify_banks import GRID, REGIONS, finite
 
 SIZE = 96
 SIDE = "high"
 CLOSURE_LIMIT = 1e-9
+RELEASED_REPLAY_PINS = {
+    "north": "309522bf2edf0ee30c39cb87e1d097af52e86d4640deaea0dedd8d8bebd8f61d",
+    "south": "7a1eac1e9b8e3d1758b2dc4cbb79c8a9e2fea067a0004663ca51e5d54d71b334",
+}
 
 
 def bind_request(root, path, pinned):
@@ -72,9 +77,20 @@ def main():
         parser.add_argument(f"--{name}", type=Path, required=True)
     for name in ("request", "bundle"):
         parser.add_argument(f"--{name}-sha256", required=True)
+    modes = parser.add_mutually_exclusive_group(required=True)
+    modes.add_argument("--eligibility", type=Path)
+    modes.add_argument("--released-reference-replay", action="store_true")
+    parser.add_argument("--custody-key", type=Path)
     args = parser.parse_args()
     try:
         require(not args.output.exists() and not args.output.is_symlink(), "Baseline output already exists")
+        requested = read_pinned(args.request, args.request_sha256)
+        if args.released_reference_replay:
+            require(RELEASED_REPLAY_PINS.get(requested["cap"]) == args.request_sha256,
+                    "Released replay is limited to the pre-pinned EZmock 1 requests")
+        else:
+            require(args.custody_key is not None, "Missing private custody key")
+            permit_request(load_permit(args.eligibility, args.custody_key.read_bytes()), requested, args.request_sha256)
         request, paths = bind_request(args.inputs.resolve(), args.request, args.request_sha256)
         bundle = args.bundle.resolve()
         bind_painter(bundle, args.bundle_manifest, args.bundle_sha256)

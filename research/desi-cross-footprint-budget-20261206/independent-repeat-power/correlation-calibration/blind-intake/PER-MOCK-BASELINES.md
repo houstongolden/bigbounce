@@ -1,6 +1,6 @@
 # Generate independent FFT baselines for authorized DESI mocks
 
-Generate each cap baseline before allocating any paint banks. Start from the custodian-approved realization and cap, four FITS hashes, and two density-curve hashes. The request has the same `schema`, `family`, `realization`, `cap`, and `files` fields as the [paint input manifest](PAINTER-WORKLIST.md). The generated manifest adds the baseline. The pinned inventory and the worklist use the digest of that final manifest. Custody approval and the sealed reserve comparison remain separate steps.
+Generate each cap baseline after the [metadata eligibility check](README.md#approve-metadata-before-opening-catalogue-files) and before allocating any paint banks. Start from the custodian-approved realization and cap, four FITS hashes, and two density-curve hashes. The request has the same `schema`, `family`, `realization`, `cap`, and `files` fields as the [paint input manifest](PAINTER-WORKLIST.md). The generated manifest adds the baseline. The pinned inventory and the worklist use the digest of that final manifest.
 
 ## Calculation
 
@@ -16,6 +16,7 @@ Prepare the native bundle and one-rank Open MPI environment from the [paint work
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B make_baseline.py \
   --inputs INPUT_DIRECTORY --request CAP_INPUT_REQUEST --request-sha256 REQUEST_PIN \
   --bundle BUNDLE_ROOT --bundle-manifest BUNDLE_MANIFEST --bundle-sha256 BUNDLE_PIN \
+  --eligibility PRIVATE_ELIGIBILITY_PERMIT --custody-key PRIVATE_KEY_FILE \
   --output PRIVATE_NEW_CAP_MANIFEST
 ```
 
@@ -23,7 +24,9 @@ Retain the original catalogue manifest lineage and receipt. The generator refuse
 
 ## Released regression
 
-The replay uses the approved public EZmock 1 files and the pinned [archived baseline](../../../../desi-placement-mesh-20261206/meshes.json) as a comparison target. Neither its spectrum nor its alphas enter the newly generated baselines. The [comparison script](compare_development_baselines.py) checks both generated caps against the published fields and calls the paint worker's input binder on the generated manifests. Tests exercise disagreements in modes, shell coordinates, normalization, alpha, and raw values.
+The replay uses the approved public EZmock 1 files and the pinned [archived baseline](../../../../desi-placement-mesh-20261206/meshes.json) as a comparison target. For these two pre-pinned requests, replace `--eligibility` and `--custody-key` with `--released-reference-replay`. Neither the archived spectrum nor its alphas enter the newly generated baselines. The [comparison script](compare_development_baselines.py) checks both generated caps against the published fields and calls the paint worker's input binder on the generated manifests. Tests exercise disagreements in modes, shell coordinates, normalization, alpha, and raw values.
+
+The exact [North](released-ezmock1/north-request.json) and [South](released-ezmock1/south-request.json) control requests are included. The released replay flag is restricted to those digests. A South CPU replay through that flag reproduced the prior cap manifest byte for byte. Intake checks the continuity of the resulting approved metadata. Custody provenance for the worker and its generated baseline still belongs in the private receipt.
 
 ```sh
 python3 -B test_make_baseline.py -v
