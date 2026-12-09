@@ -1,0 +1,97 @@
+{
+  "perpendicular_mixed_minimum": {
+    "phi": -0.015186091064320957,
+    "speed_squared": -0.008010241562756546,
+    "D": -1.6531047076893136e-05,
+    "C": 5.658490370435865e-05,
+    "negative_phi_range": [
+      -0.016854092904031257,
+      -0.01174609463255209
+    ],
+    "negative_band_wkb_integral_at_entry_ratio_half": 4.7436366830190186e-08
+  },
+  "entry_angle_deg_at_first_resolved_zero": 63.10550460753749,
+  "samples": {
+    "mixed": [
+      {
+        "entry_angle_deg": 0.0,
+        "min_speed_squared": 0.03054189982743926
+      },
+      {
+        "entry_angle_deg": 30.0,
+        "min_speed_squared": 0.021037569066461842
+      },
+      {
+        "entry_angle_deg": 45.0,
+        "min_speed_squared": 0.011447936204569359
+      },
+      {
+        "entry_angle_deg": 60.0,
+        "min_speed_squared": 0.001767440299750263
+      },
+      {
+        "entry_angle_deg": 70.0,
+        "min_speed_squared": -0.0034226196826833946
+      },
+      {
+        "entry_angle_deg": 75.0,
+        "min_speed_squared": -0.005380395312981817
+      },
+      {
+        "entry_angle_deg": 80.0,
+        "min_speed_squared": -0.006825523085416381
+      },
+      {
+        "entry_angle_deg": 85.0,
+        "min_speed_squared": -0.00771165238118415
+      },
+      {
+        "entry_angle_deg": 90.0,
+        "min_speed_squared": -0.008010241562756546
+      }
+    ],
+    "x3": [
+      {
+        "entry_angle_deg": 0.0,
+        "min_speed_squared": 0.4320864158701077
+      },
+      {
+        "entry_angle_deg": 30.0,
+        "min_speed_squared": 0.4144356999405898
+      },
+      {
+        "entry_angle_deg": 45.0,
+        "min_speed_squared": 0.39656496845387884
+      },
+      {
+        "entry_angle_deg": 60.0,
+        "min_speed_squared": 0.37846404245590975
+      },
+      {
+        "entry_angle_deg": 70.0,
+        "min_speed_squared": 0.3687351365061115
+      },
+      {
+        "entry_angle_deg": 75.0,
+        "min_speed_squared": 0.3650609416100269
+      },
+      {
+        "entry_angle_deg": 80.0,
+        "min_speed_squared": 0.3623473593817737
+      },
+      {
+        "entry_angle_deg": 85.0,
+        "min_speed_squared": 0.36068281651602374
+      },
+      {
+        "entry_angle_deg": 90.0,
+        "min_speed_squared": 0.36012182878940846
+      }
+    ]
+  },
+  "reduced_action_symbol_check_max_absolute_errors": {
+    "bare": 3.8994285231352954e-13,
+    "mixed": 3.8994285231352954e-13,
+    "x3": 3.8994285231352954e-13
+  }
+}
