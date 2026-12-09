@@ -47,7 +47,8 @@ def exact_fourier_derivative(A,v,K,X,homogeneous,second,r):
     return np.array([dA.imag,dp.imag])/step.imag
 
 
-def integrate_feedback(sol,axis,left,right,ratio,method,rtol):
+def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.),
+                       zero_initial_cubic_velocity=False):
     H0=abs(sol(left)[0])
     volume0=math.exp(3*sol(left)[4])
     momentum_unit=volume0*H0
@@ -76,7 +77,12 @@ def integrate_feedback(sol,axis,left,right,ratio,method,rtol):
             equations.extend((p*momentum_unit/volume+da,volume/momentum_unit*(-mode**2*F*K*K*a+dp)))
         return np.array(equations)/y
 
-    result=solve_ivp(rhs,(left,right),(1.,)+(0.,)*13,method=method,rtol=rtol,
+    initial=np.array(tuple(initial_pair)+(0.,)*12)
+    if zero_initial_cubic_velocity:
+        _,_,K,F,G,A,v,h0,h2,*_=local(left,initial)
+        initial[9:14:2]=[-rate/H0 for rate,_ in tensor_sources(A,v,K,F,G,h0,h2)]
+        assert max(abs(rhs(left,initial)[8:14:2]))<1e-18
+    result=solve_ivp(rhs,(left,right),initial,method=method,rtol=rtol,
                      atol=(1e-15,1e-18,1e-23,1e-23,1e-19,1e-19,1e-23,1e-19)+(1e-24,1e-22)*3,
                      dense_output=True)
     assert result.success
