@@ -1,0 +1,72 @@
+{
+  "scope": "Model-based planning only, no independent mock data",
+  "caps": [
+    {
+      "correlation": 0.8327701428813348,
+      "seconds_per_bank": 196.9564050219007
+    },
+    {
+      "correlation": 0.8400805598428938,
+      "seconds_per_bank": 123.4057022489491
+    }
+  ],
+  "total_banks": 320,
+  "serial_bank_hours": 14.238315878704435,
+  "designs": [
+    {
+      "mocks": 4,
+      "banks_per_cap_per_mock": 40,
+      "within_mock_contrast_sd": 0.1241131144643354,
+      "power": {
+        "0.1": 0.19197339135348596,
+        "0.15": 0.3652954563999776,
+        "0.2": 0.5373378617720093
+      },
+      "tau_at_80_percent_power": 0.3230400570856133
+    },
+    {
+      "mocks": 5,
+      "banks_per_cap_per_mock": 32,
+      "within_mock_contrast_sd": 0.13920958231982353,
+      "power": {
+        "0.1": 0.18066828586569386,
+        "0.15": 0.35574548909984355,
+        "0.2": 0.5418149016217342
+      },
+      "tau_at_80_percent_power": 0.30354091199776256
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_mock": 20,
+      "within_mock_contrast_sd": 0.1778169582374337,
+      "power": {
+        "0.1": 0.1528595250137723,
+        "0.15": 0.31370439873730777,
+        "0.2": 0.5153998604803697
+      },
+      "tau_at_80_percent_power": 0.2911130552975789
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap_per_mock": 16,
+      "within_mock_contrast_sd": 0.20012638375111055,
+      "power": {
+        "0.1": 0.13971063997981845,
+        "0.15": 0.28732498397614903,
+        "0.2": 0.48806365396798146
+      },
+      "tau_at_80_percent_power": 0.29308509054463977
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_mock": 10,
+      "within_mock_contrast_sd": 0.2583620504682553,
+      "power": {
+        "0.1": 0.11483110828507098,
+        "0.15": 0.22791779380343347,
+        "0.2": 0.40707471751269225
+      },
+      "tau_at_80_percent_power": 0.30843032201662457
+    }
+  ]
+}
