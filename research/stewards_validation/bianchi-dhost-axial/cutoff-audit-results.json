@@ -1,0 +1,351 @@
+{
+  "entry_phi": -0.020392528009241486,
+  "exit_phi": 0.0931431588607898,
+  "entry_H": -1.7813259688432156e-05,
+  "exit_H": 0.00024361045884348326,
+  "sequence_of_modes": [
+    "even_lower",
+    "even_upper",
+    "odd_tensor"
+  ],
+  "incoming_shear_fraction": 0.00999999999877407,
+  "frozen_P_X_gradient_negative_phi_interval": [
+    -0.020285496559526234,
+    0.09272218529236244
+  ],
+  "minimum_frozen_Z_sampled": 0.0010732433227738968,
+  "peak_kretschmann_quarter_power": 0.04552981727814942,
+  "entry_frozen_diagnostics": {
+    "P_X": 0.000357747774548918,
+    "Z": 0.0010732433227738968,
+    "P_X_sector_speed": 0.5773502694244022,
+    "P_X_sector_l2_momentum_tree_threshold": 0.04521201968021855,
+    "P_X_sector_l2_single_particle_energy_tree_threshold": 0.02610317174359555,
+    "operator_masses": {
+      "P3": 0.02883280602500129,
+      "P4": 0.030982866401417293,
+      "braiding3_frozen_P_kinetic": 0.2861883898535535,
+      "explicit_delta_F_tensor_gradient_term": 31.760347619262575
+    }
+  },
+  "volume_bounce_frozen_diagnostics": {
+    "P_X": -0.03333233429084212,
+    "Z": 0.10000299712747382,
+    "P_X_sector_speed": null,
+    "P_X_sector_l2_momentum_tree_threshold": null,
+    "P_X_sector_l2_single_particle_energy_tree_threshold": null,
+    "operator_masses": {
+      "P3": 0.23403911585039688,
+      "P4": 0.2990742379615788,
+      "braiding3_frozen_P_kinetic": 2.762545385567921,
+      "explicit_delta_F_tensor_gradient_term": 0.1433148080778187
+    }
+  },
+  "exit_frozen_diagnostics": {
+    "P_X": 0.0010894087038462149,
+    "Z": 0.0032682261115386446,
+    "P_X_sector_speed": 0.5773502691896257,
+    "P_X_sector_l2_momentum_tree_threshold": 0.078897066887755,
+    "P_X_sector_l2_single_particle_energy_tree_threshold": 0.045551242805917255,
+    "operator_masses": {
+      "P3": 0.05031458099125818,
+      "P4": 0.05406653586550638,
+      "braiding3_frozen_P_kinetic": 0.49941198609050763,
+      "explicit_delta_F_tensor_gradient_term": 10.429688715135255
+    }
+  },
+  "sampled_minimum_operator_mass": {
+    "P3": 0.0276832112218666,
+    "P4": 0.030982866401417293,
+    "braiding3_frozen_P_kinetic": 0.2861883898535535,
+    "explicit_delta_F_tensor_gradient_term": 0.08733677359039424
+  },
+  "direction_dependent_constraint_zero": [
+    {
+      "angle_deg": 0.0,
+      "phi": 0.0020909622856573732,
+      "P_X": -0.03596267487877386,
+      "Z": 0.10789115700230739,
+      "P_X_sector_speed": null,
+      "P_X_sector_l2_momentum_tree_threshold": null,
+      "P_X_sector_l2_single_particle_energy_tree_threshold": null,
+      "operator_masses": {
+        "P3": 0.24309388084668285,
+        "P4": 0.31064575402104677,
+        "braiding3_frozen_P_kinetic": 2.869431349775293,
+        "explicit_delta_F_tensor_gradient_term": 0.13283546408297361
+      }
+    },
+    {
+      "angle_deg": 45.0,
+      "phi": 0.0014369368584085593,
+      "P_X": -0.03515741276182016,
+      "Z": 0.10547615242508268,
+      "P_X_sector_speed": null,
+      "P_X_sector_l2_momentum_tree_threshold": null,
+      "P_X_sector_l2_single_particle_energy_tree_threshold": null,
+      "operator_masses": {
+        "P3": 0.24035793298070315,
+        "P4": 0.307149375273735,
+        "braiding3_frozen_P_kinetic": 2.8371353384557727,
+        "explicit_delta_F_tensor_gradient_term": 0.1358772362674636
+      }
+    },
+    {
+      "angle_deg": 90.0,
+      "phi": 0.0007580568778722793,
+      "P_X": -0.034304676959177535,
+      "Z": 0.10291887448102309,
+      "P_X_sector_speed": null,
+      "P_X_sector_l2_momentum_tree_threshold": null,
+      "P_X_sector_l2_single_particle_energy_tree_threshold": null,
+      "operator_masses": {
+        "P3": 0.23742645338733182,
+        "P4": 0.30340309787959385,
+        "braiding3_frozen_P_kinetic": 2.802531016135067,
+        "explicit_delta_F_tensor_gradient_term": 0.13925388062522073
+      }
+    }
+  ],
+  "sampled_quadratic_screen": [
+    {
+      "angle_deg": 0.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013257e-06,
+        1.0708708362093729e-05,
+        8.906630252013257e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.856037826399844e-06,
+        8.905321295782813e-06,
+        8.905321295782813e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929004,
+        0.6011650056978572,
+        0.5000000228929004
+      ],
+      "entry_drift_at_ratio_half": [
+        2.3065743520847084,
+        722995.2631710789,
+        2.3065743520847084
+      ],
+      "exit_drift_at_ratio_half": [
+        979189.5838142333,
+        36.58247021206177,
+        36.58247021206177
+      ],
+      "peak_drift_envelope_at_ratio_half": 2045039.920613871,
+      "peak_drift_phi": 0.09289519814229362,
+      "max_curvature_over_frequency_at_ratio_half": 4189.690631007695,
+      "peak_curvature_ratio_phi": 0.010652935080921449,
+      "entry_ratio_for_drift_envelope_0p1": 10225199.603069354,
+      "entry_ratio_for_curvature_over_frequency_0p1": 20948.453155038475
+    },
+    {
+      "angle_deg": 15.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013257e-06,
+        1.0707630164706213e-05,
+        8.906630252013257e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.858314086987506e-06,
+        8.905325102347886e-06,
+        8.905325102347886e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929004,
+        0.6011044778996679,
+        0.5000000228929004
+      ],
+      "entry_drift_at_ratio_half": [
+        2.346567390629001,
+        722141.0254939824,
+        2.3465673906346045
+      ],
+      "exit_drift_at_ratio_half": [
+        980660.0523990216,
+        36.542472688303505,
+        36.54247268794586
+      ],
+      "peak_drift_envelope_at_ratio_half": 2044526.6294851438,
+      "peak_drift_phi": 0.0928953801051876,
+      "max_curvature_over_frequency_at_ratio_half": 4207.262688401957,
+      "peak_curvature_ratio_phi": 0.010571608396277823,
+      "entry_ratio_for_drift_envelope_0p1": 10222633.147425719,
+      "entry_ratio_for_curvature_over_frequency_0p1": 21036.313442009785
+    },
+    {
+      "angle_deg": 30.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013257e-06,
+        1.0704683921020955e-05,
+        8.906630252013257e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.864529098525748e-06,
+        8.905335502068774e-06,
+        8.905335502068771e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929004,
+        0.6009390817994151,
+        0.5000000228929004
+      ],
+      "entry_drift_at_ratio_half": [
+        2.4558299217600097,
+        719804.4594636337,
+        2.4558299218382444
+      ],
+      "exit_drift_at_ratio_half": [
+        984660.9106024536,
+        36.43319757505024,
+        36.433197570048115
+      ],
+      "peak_drift_envelope_at_ratio_half": 2043129.3907006,
+      "peak_drift_phi": 0.09289587604912586,
+      "max_curvature_over_frequency_at_ratio_half": 4256.990558929437,
+      "peak_curvature_ratio_phi": 0.010345933295487723,
+      "entry_ratio_for_drift_envelope_0p1": 10215646.953503001,
+      "entry_ratio_for_curvature_over_frequency_0p1": 21284.952794647183
+    },
+    {
+      "angle_deg": 45.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013257e-06,
+        1.070065796638473e-05,
+        8.906630252013257e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.873009880102589e-06,
+        8.90534970833208e-06,
+        8.905349708332066e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929004,
+        0.6007130729326134,
+        0.5000000228929004
+      ],
+      "entry_drift_at_ratio_half": [
+        2.605085568644409,
+        716606.1430820593,
+        2.6050855689583923
+      ],
+      "exit_drift_at_ratio_half": [
+        990087.3074354276,
+        36.283926466684036,
+        36.28392644656078
+      ],
+      "peak_drift_envelope_at_ratio_half": 2057423.9454758642,
+      "peak_drift_phi": -0.01997719113441889,
+      "max_curvature_over_frequency_at_ratio_half": 4329.3283712480725,
+      "peak_curvature_ratio_phi": 0.01002893470074557,
+      "entry_ratio_for_drift_envelope_0p1": 10287119.727379322,
+      "entry_ratio_for_curvature_over_frequency_0p1": 21646.641856240363
+    },
+    {
+      "angle_deg": 60.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013257e-06,
+        1.0696630496476047e-05,
+        8.906630252013257e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.881480209916233e-06,
+        8.905363914572729e-06,
+        8.905363914572698e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929004,
+        0.6004869790015124,
+        0.5000000228929004
+      ],
+      "entry_drift_at_ratio_half": [
+        2.7543411573447587,
+        713400.2925144477,
+        2.7543411580535815
+      ],
+      "exit_drift_at_ratio_half": [
+        995469.2023263432,
+        36.13465705595191,
+        36.13465701041379
+      ],
+      "peak_drift_envelope_at_ratio_half": 2110073.4391821814,
+      "peak_drift_phi": -0.019966817795682813,
+      "max_curvature_over_frequency_at_ratio_half": 4407.364495346504,
+      "peak_curvature_ratio_phi": 0.009701061832565725,
+      "entry_ratio_for_drift_envelope_0p1": 10550367.195910906,
+      "entry_ratio_for_curvature_over_frequency_0p1": 22036.82247673252
+    },
+    {
+      "angle_deg": 75.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013253e-06,
+        1.0693681222244263e-05,
+        8.906630252013255e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.887674317808877e-06,
+        8.905374314248304e-06,
+        8.905374314248258e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929001,
+        0.60032141277257,
+        0.5000000228929002
+      ],
+      "entry_drift_at_ratio_half": [
+        2.863603842890801,
+        711048.6580737621,
+        2.8636038439904463
+      ],
+      "exit_drift_at_ratio_half": [
+        999381.0541572506,
+        36.02538494402769,
+        36.02538487325587
+      ],
+      "peak_drift_envelope_at_ratio_half": 2150688.5453036427,
+      "peak_drift_phi": -0.019958498104922964,
+      "max_curvature_over_frequency_at_ratio_half": 4468.5534437438355,
+      "peak_curvature_ratio_phi": 0.009453573083768341,
+      "entry_ratio_for_drift_envelope_0p1": 10753442.726518214,
+      "entry_ratio_for_curvature_over_frequency_0p1": 22342.76721871918
+    },
+    {
+      "angle_deg": 90.0,
+      "entry_omega_at_ratio_half": [
+        8.906630252013253e-06,
+        1.069260150958268e-05,
+        8.906630252013255e-06
+      ],
+      "exit_omega_at_ratio_half": [
+        6.889940126514132e-06,
+        8.905378120790721e-06,
+        8.905378120790669e-06
+      ],
+      "entry_freq_over_entry_abs_H_at_ratio_half": [
+        0.5000000228929001,
+        0.6002607999099908,
+        0.5000000228929002
+      ],
+      "entry_drift_at_ratio_half": [
+        2.9035966362817236,
+        710186.8861723362,
+        2.903596637546074
+      ],
+      "exit_drift_at_ratio_half": [
+        1000807.0183111934,
+        35.985388408809825,
+        35.985388327384854
+      ],
+      "peak_drift_envelope_at_ratio_half": 2166033.8506421708,
+      "peak_drift_phi": -0.019955279168258736,
+      "max_curvature_over_frequency_at_ratio_half": 4491.888547717797,
+      "peak_curvature_ratio_phi": 0.009361308519879928,
+      "entry_ratio_for_drift_envelope_0p1": 10830169.253210854,
+      "entry_ratio_for_curvature_over_frequency_0p1": 22459.442738588987
+    }
+  ],
+  "threshold_resolution_max_relative_change": 3.725180164337871e-10
+}
