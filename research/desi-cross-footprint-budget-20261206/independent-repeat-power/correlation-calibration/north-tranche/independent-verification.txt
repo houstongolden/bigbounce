@@ -1,0 +1,1 @@
+Verified 40 North bank pairs, 80 file digests, 8,000 total fingerprints, nine shells, covariance and timings.
