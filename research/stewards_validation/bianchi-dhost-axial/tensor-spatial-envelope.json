@@ -1,0 +1,98 @@
+{
+  "phase_input_sha256": "049a739380ebbfb17e674ae53c218a5e72109d598aee3aff823ccf569ae9d6d3",
+  "incoming_shear_fraction": 0.009999999975136375,
+  "cases": [
+    {
+      "entry_ratio": 0.05,
+      "spatial_maximum": {
+        "incoming_phase_over_pi": -0.1959103125584584,
+        "outgoing_position_over_pi": 0.30408775909418967,
+        "fundamental": -2.583427311564079e-08,
+        "third_harmonic": 2.5835223617290084e-08,
+        "antinode": 9.50501649295815e-13,
+        "rms": 2.5834748370836744e-08,
+        "peak": 3.977538005558974e-08
+      },
+      "zero_incoming_velocity": {
+        "incoming_phase_over_pi": 0.0,
+        "outgoing_position_over_pi": 0.3040867239846963,
+        "fundamental": -1.0382394650771298e-12,
+        "third_harmonic": 1.0382394650771292e-12,
+        "antinode": -6.058451752097371e-28,
+        "rms": 1.0382394650771294e-12,
+        "peak": 1.5984742257215299e-12
+      },
+      "phase_envelope_ratio_to_antinode": 26817.270345886718,
+      "peak_relative_grid_difference": 7.231218523991705e-07
+    },
+    {
+      "entry_ratio": 0.1,
+      "spatial_maximum": {
+        "incoming_phase_over_pi": -0.19590741925296207,
+        "outgoing_position_over_pi": 0.30408872391643843,
+        "fundamental": -5.1668442583183863e-08,
+        "third_harmonic": 5.167211562023694e-08,
+        "antinode": 3.673037053075334e-12,
+        "rms": 5.167027913434811e-08,
+        "peak": 7.955230568166675e-08
+      },
+      "zero_incoming_velocity": {
+        "incoming_phase_over_pi": 0.0,
+        "outgoing_position_over_pi": 0.3040867239846964,
+        "fundamental": -4.152958493106679e-12,
+        "third_harmonic": 4.152958493106679e-12,
+        "antinode": 0.0,
+        "rms": 4.152958493106679e-12,
+        "peak": 6.393897877142623e-12
+      },
+      "phase_envelope_ratio_to_antinode": 12579.600063427695,
+      "peak_relative_grid_difference": 6.982636603613859e-07
+    },
+    {
+      "entry_ratio": 0.25,
+      "spatial_maximum": {
+        "incoming_phase_over_pi": -0.19589916080542982,
+        "outgoing_position_over_pi": 0.30409119679362917,
+        "fundamental": -1.2917273789601486e-07,
+        "third_harmonic": 1.2919327659639326e-07,
+        "antinode": 2.0538700378392957e-11,
+        "rms": 1.2918300765438295e-07,
+        "peak": 1.9889420348141004e-07
+      },
+      "zero_incoming_velocity": {
+        "incoming_phase_over_pi": 0.0,
+        "outgoing_position_over_pi": 0.30408672398469655,
+        "fundamental": -2.5956018266408672e-11,
+        "third_harmonic": 2.595601826640883e-11,
+        "antinode": 1.5832753912147795e-25,
+        "rms": 2.5956018266408747e-11,
+        "peak": 3.9961904355205195e-11
+      },
+      "phase_envelope_ratio_to_antinode": 4188.706462887533,
+      "peak_relative_grid_difference": 6.321299216011054e-07
+    },
+    {
+      "entry_ratio": 0.5,
+      "spatial_maximum": {
+        "incoming_phase_over_pi": -0.1958868008421057,
+        "outgoing_position_over_pi": 0.3040939137447447,
+        "fundamental": -2.583669695503695e-07,
+        "third_harmonic": 2.584330105703938e-07,
+        "antinode": 6.60410200242942e-11,
+        "rms": 2.583999921702e-07,
+        "peak": 3.9784552039576495e-07
+      },
+      "zero_incoming_velocity": {
+        "incoming_phase_over_pi": 0.0,
+        "outgoing_position_over_pi": 0.30408672398469916,
+        "fundamental": -1.0382446855944119e-10,
+        "third_harmonic": 1.0382446855945151e-10,
+        "antinode": 1.0326832959841705e-23,
+        "rms": 1.0382446855944634e-10,
+        "peak": 1.5984822632337847e-10
+      },
+      "phase_envelope_ratio_to_antinode": 1589.7360194001283,
+      "peak_relative_grid_difference": 5.474712477911342e-07
+    }
+  ]
+}
