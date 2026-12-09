@@ -1,0 +1,404 @@
+{
+  "phase_scan_sha256": "106b45a35f91224b8d7537337e70fb2568109adb4728855152432e1e0853acd6",
+  "entry_ratio": 0.5,
+  "incoming_clock": -0.020392528009241486,
+  "outgoing_clock": 0.0931431588607898,
+  "cases": [
+    {
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "maximum_two_solver_difference": 1.4744494418757718e-22,
+      "incoming_propagated": 0.0,
+      "windows": [
+        {
+          "fraction_of_each_clock_leg": 0.05,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0010196264004620743,
+              "weighted_source": 8.873240108090727e-11,
+              "quadrature_error_estimate": 1.6153619324390446e-23
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0010196264004620743,
+              "end_phi": 0.0046571579430394906,
+              "weighted_source": 7.816547399173676e-12,
+              "quadrature_error_estimate": 8.6781108956365e-26
+            },
+            {
+              "window": "after",
+              "start_phi": 0.0046571579430394906,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.1553939987072764e-10,
+              "quadrature_error_estimate": 1.822993714031886e-21
+            }
+          ],
+          "closure_absolute_error": 8.522545248710413e-22
+        },
+        {
+          "fraction_of_each_clock_leg": 0.1,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0020392528009241487,
+              "weighted_source": 8.739849125798243e-11,
+              "quadrature_error_estimate": 1.653358096944876e-23,
+              "forward_masked_source": 8.73984912573365e-11,
+              "forward_absolute_error": 6.459246608273455e-22
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0020392528009241487,
+              "end_phi": 0.009314315886078981,
+              "weighted_source": 1.618880650184873e-11,
+              "quadrature_error_estimate": 1.7973185719553896e-25,
+              "forward_masked_source": 1.618880650190669e-11,
+              "forward_absolute_error": 5.796080401553207e-23
+            },
+            {
+              "window": "after",
+              "start_phi": 0.009314315886078981,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.0850105059058017e-10,
+              "quadrature_error_estimate": 7.908536746111117e-22,
+              "forward_masked_source": 3.0850105059232113e-10,
+              "forward_absolute_error": 1.7409566954827004e-21
+            }
+          ],
+          "closure_absolute_error": 1.2495080140496329e-21
+        },
+        {
+          "fraction_of_each_clock_leg": 0.2,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.004078505601848297,
+              "weighted_source": 8.477123196745918e-11,
+              "quadrature_error_estimate": 5.0176934352087076e-23
+            },
+            {
+              "window": "near",
+              "start_phi": -0.004078505601848297,
+              "end_phi": 0.018628631772157962,
+              "weighted_source": 3.466533546282929e-11,
+              "quadrature_error_estimate": 1.7963510461004075e-23
+            },
+            {
+              "window": "after",
+              "start_phi": 0.018628631772157962,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.926517809218399e-10,
+              "quadrature_error_estimate": 1.6382046161359603e-23
+            }
+          ],
+          "closure_absolute_error": 4.675638412455989e-22
+        }
+      ],
+      "outgoing_geometry": -5.223318686829307e-10,
+      "direct_curvature": 4.120883483516608e-10,
+      "bounce_phi": 1.0589163920707521e-24,
+      "constraint_crossing_phi": 0.0020909625017234866
+    },
+    {
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "maximum_two_solver_difference": 5.413069928547013e-21,
+      "incoming_propagated": 1.9900277441933397e-08,
+      "windows": [
+        {
+          "fraction_of_each_clock_leg": 0.05,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0010196264004620743,
+              "weighted_source": 8.873240108090706e-11,
+              "quadrature_error_estimate": 1.6144843120864044e-23
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0010196264004620743,
+              "end_phi": 0.0046571579430394906,
+              "weighted_source": 7.816547399173594e-12,
+              "quadrature_error_estimate": 8.678110895636408e-26
+            },
+            {
+              "window": "after",
+              "start_phi": 0.0046571579430394906,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.155393998706893e-10,
+              "quadrature_error_estimate": 1.823065207436176e-21
+            }
+          ],
+          "closure_absolute_error": 7.489624138300134e-20
+        },
+        {
+          "fraction_of_each_clock_leg": 0.1,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0020392528009241487,
+              "weighted_source": 8.739849125798219e-11,
+              "quadrature_error_estimate": 1.6543581603737348e-23,
+              "forward_masked_source": 8.739849125733611e-11,
+              "forward_absolute_error": 6.460797571921992e-22
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0020392528009241487,
+              "end_phi": 0.009314315886078981,
+              "weighted_source": 1.6188806501847686e-11,
+              "quadrature_error_estimate": 1.7973185719552739e-25,
+              "forward_masked_source": 1.6188806501905647e-11,
+              "forward_absolute_error": 5.796080401553207e-23
+            },
+            {
+              "window": "after",
+              "start_phi": 0.009314315886078981,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.08501050590545e-10,
+              "quadrature_error_estimate": 7.90892369166811e-22,
+              "forward_masked_source": 3.0850105059228266e-10,
+              "forward_absolute_error": 1.7376479730324883e-21
+            }
+          ],
+          "closure_absolute_error": 7.528997935457658e-20
+        },
+        {
+          "fraction_of_each_clock_leg": 0.2,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.004078505601848297,
+              "weighted_source": 8.477123196745896e-11,
+              "quadrature_error_estimate": 5.016812047544503e-23
+            },
+            {
+              "window": "near",
+              "start_phi": -0.004078505601848297,
+              "end_phi": 0.018628631772157962,
+              "weighted_source": 3.466533546282123e-11,
+              "quadrature_error_estimate": 1.8069181873705896e-23
+            },
+            {
+              "window": "after",
+              "start_phi": 0.018628631772157962,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.926517809218113e-10,
+              "quadrature_error_estimate": 1.6291721330407557e-23
+            }
+          ],
+          "closure_absolute_error": 7.357275240291649e-20
+        }
+      ],
+      "outgoing_geometry": -5.223318686831059e-10,
+      "direct_curvature": 2.0312365790359062e-08,
+      "bounce_phi": 1.0589163920707521e-24,
+      "constraint_crossing_phi": 0.0020909625017234866
+    },
+    {
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "maximum_two_solver_difference": 7.343775652694784e-19,
+      "incoming_propagated": 0.0,
+      "windows": [
+        {
+          "fraction_of_each_clock_leg": 0.05,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0010196264004620743,
+              "weighted_source": 1.1283910764972997e-06,
+              "quadrature_error_estimate": 3.9934552399007866e-17
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0010196264004620743,
+              "end_phi": 0.0046571579430394906,
+              "weighted_source": 1.735410404185657e-07,
+              "quadrature_error_estimate": 1.9266925879009653e-21
+            },
+            {
+              "window": "after",
+              "start_phi": 0.0046571579430394906,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.0710602978538494e-06,
+              "quadrature_error_estimate": 2.7937616363639488e-16
+            }
+          ],
+          "closure_absolute_error": 2.9908733367549345e-18
+        },
+        {
+          "fraction_of_each_clock_leg": 0.1,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0020392528009241487,
+              "weighted_source": 1.0951998366863118e-06,
+              "quadrature_error_estimate": 1.670786474023897e-17,
+              "forward_masked_source": 1.0951998366868829e-06,
+              "forward_absolute_error": 5.71111964686212e-19
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0020392528009241487,
+              "end_phi": 0.009314315886078981,
+              "weighted_source": 3.3855385699630915e-07,
+              "quadrature_error_estimate": 3.75870287112955e-21,
+              "forward_masked_source": 3.385538569963089e-07,
+              "forward_absolute_error": 2.6469779601696886e-22
+            },
+            {
+              "window": "after",
+              "start_phi": 0.009314315886078981,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.939238721088773e-06,
+              "quadrature_error_estimate": 3.0216309906257173e-16,
+              "forward_masked_source": 2.9392387210887355e-06,
+              "forward_absolute_error": 3.7692966152816365e-20
+            }
+          ],
+          "closure_absolute_error": 1.3120540352969112e-18
+        },
+        {
+          "fraction_of_each_clock_leg": 0.2,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.004078505601848297,
+              "weighted_source": 1.0264394411413815e-06,
+              "quadrature_error_estimate": 8.516695455148477e-19
+            },
+            {
+              "window": "near",
+              "start_phi": -0.004078505601848297,
+              "end_phi": 0.018628631772157962,
+              "weighted_source": 6.534621777931037e-07,
+              "quadrature_error_estimate": 9.936979518209117e-20
+            },
+            {
+              "window": "after",
+              "start_phi": 0.018628631772157962,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.69309079583875e-06,
+              "quadrature_error_estimate": 1.0567137015786107e-16
+            }
+          ],
+          "closure_absolute_error": 5.293955920339377e-19
+        }
+      ],
+      "outgoing_geometry": 2.047095347013912e-06,
+      "direct_curvature": 4.372992414772706e-06,
+      "bounce_phi": 1.0589163920707521e-24,
+      "constraint_crossing_phi": 0.0020909625017234866
+    },
+    {
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "maximum_two_solver_difference": 2.752857078576476e-19,
+      "incoming_propagated": -2.3148319246659907e-06,
+      "windows": [
+        {
+          "fraction_of_each_clock_leg": 0.05,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0010196264004620743,
+              "weighted_source": 1.1283910764973008e-06,
+              "quadrature_error_estimate": 3.993454055366184e-17
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0010196264004620743,
+              "end_phi": 0.0046571579430394906,
+              "weighted_source": 1.7354104041856585e-07,
+              "quadrature_error_estimate": 1.9266925879009672e-21
+            },
+            {
+              "window": "after",
+              "start_phi": 0.0046571579430394906,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 3.0710602978538532e-06,
+              "quadrature_error_estimate": 2.7937618579472777e-16
+            }
+          ],
+          "closure_absolute_error": 6.282443369785146e-18
+        },
+        {
+          "fraction_of_each_clock_leg": 0.1,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.0020392528009241487,
+              "weighted_source": 1.095199836686313e-06,
+              "quadrature_error_estimate": 1.6707839924744862e-17,
+              "forward_masked_source": 1.0951998366868865e-06,
+              "forward_absolute_error": 5.734413052911613e-19
+            },
+            {
+              "window": "near",
+              "start_phi": -0.0020392528009241487,
+              "end_phi": 0.009314315886078981,
+              "weighted_source": 3.3855385699630946e-07,
+              "quadrature_error_estimate": 3.758702871129554e-21,
+              "forward_masked_source": 3.385538569963092e-07,
+              "forward_absolute_error": 2.6469779601696886e-22
+            },
+            {
+              "window": "after",
+              "start_phi": 0.009314315886078981,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.9392387210887766e-06,
+              "quadrature_error_estimate": 3.0216314628192105e-16,
+              "forward_masked_source": 2.9392387210887376e-06,
+              "forward_absolute_error": 3.8963515573697816e-20
+            }
+          ],
+          "closure_absolute_error": 7.961262671243169e-18
+        },
+        {
+          "fraction_of_each_clock_leg": 0.2,
+          "intervals": [
+            {
+              "window": "before",
+              "start_phi": -0.020392528009241486,
+              "end_phi": -0.004078505601848297,
+              "weighted_source": 1.0264394411413826e-06,
+              "quadrature_error_estimate": 8.516914633713887e-19
+            },
+            {
+              "window": "near",
+              "start_phi": -0.004078505601848297,
+              "end_phi": 0.018628631772157962,
+              "weighted_source": 6.534621777931046e-07,
+              "quadrature_error_estimate": 9.93639299467218e-20
+            },
+            {
+              "window": "after",
+              "start_phi": 0.018628631772157962,
+              "end_phi": 0.0931431588607898,
+              "weighted_source": 2.6930907958387535e-06,
+              "quadrature_error_estimate": 1.0567138512753805e-16
+            }
+          ],
+          "closure_absolute_error": 9.802712298574018e-18
+        }
+      ],
+      "outgoing_geometry": 2.047095347013816e-06,
+      "direct_curvature": 2.058160490097447e-06,
+      "bounce_phi": 1.0589163920707521e-24,
+      "constraint_crossing_phi": 0.0020909625017234866
+    }
+  ]
+}
