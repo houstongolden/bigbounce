@@ -1,0 +1,17 @@
+{
+  "source": "Released EZmock 1",
+  "shell": 9,
+  "results": {
+    "north": {
+      "banks": 40,
+      "recomputed_sd_ratio": 1.009970708010233,
+      "published_sd_ratio": 1.009970708010236
+    },
+    "south": {
+      "banks": 40,
+      "recomputed_sd_ratio": 0.8939436767805989,
+      "published_sd_ratio": 0.8939436767805986
+    }
+  },
+  "distinct_draw_fingerprints": 6400
+}
