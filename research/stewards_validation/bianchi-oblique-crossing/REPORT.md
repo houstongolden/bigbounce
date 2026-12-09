@@ -40,7 +40,8 @@ ight].
 
 The sum is a convex combination of the three positive axis factors. It
 lies between the smallest and largest factors, attaining the endpoints
-on their principal axes. The logarithmic slope is
+on their principal axes. An oblique direction confined to a degenerate
+extremal eigenspace also ties that endpoint. The logarithmic slope is
 ((1+3w)/2+(lambda/2)u^2+u,ar q), where (ar q) is the weighted
 mean of (q_i) with weights proportional to (n_i^2 e^{-2q_iF}).
 Since (|q_i|le 2), this is bounded below by
@@ -89,6 +90,15 @@ rule without the implementation. For \(q=(-1,-1,2)\), its closed-form
 polar cut was \(|\cos\theta|\ge 0.65435236\), independently giving
 34.564764% of solid angle. The reviewer also recovered the
 principal-axis extrema and positive crossing slope.
+
+Claude Code on the Pro used first-party OAuth and reported
+`claude-sonnet-5-5` for a separate tool-free review. It reproduced
+the convex-combination argument, monotonicity, and approximately 34.6%
+for the fast axisymmetric case. Its written antiderivative omitted the
+initial integration constant, which is required to impose the stated
+normalization exactly. Its claim about interior extrema was too broad
+when two axis factors are equal. The normalized formula and the
+degeneracy qualification above address both points.
 
 Reproduce the [numerical receipt](result.json) using the Python standard
 library.
