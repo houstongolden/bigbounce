@@ -48,7 +48,7 @@ def exact_fourier_derivative(A,v,K,X,homogeneous,second,r):
 
 
 def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.),
-                       zero_initial_cubic_velocity=False):
+                       zero_initial_cubic_velocity=False, *, include_metric_exit=False):
     H0=abs(sol(left)[0])
     volume0=math.exp(3*sol(left)[4])
     momentum_unit=volume0*H0
@@ -101,8 +101,12 @@ def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.
         forcing_error.append(np.abs(np.array(expected)-exact)/np.array([H0,H0**2]))
     trace=np.column_stack((grid,states[:,0],states[:,8:14],states[:,8]+states[:,10],
                            states[:,9]+states[:,11]))
-    return {"ratio":ratio,"crossing_phi":pole,"exit":trace[-1].tolist(),
-            "trace":trace.tolist(),"max_scaled_source_replay_error":float(np.max(forcing_error))}
+    record = {"ratio":ratio,"crossing_phi":pole,"exit":trace[-1].tolist(),
+              "trace":trace.tolist(),"max_scaled_source_replay_error":float(np.max(forcing_error))}
+    if include_metric_exit:
+        record["metric_exit"] = {"axial_log_scale":float(states[-1, 3]),
+                                 "scalar_second_harmonic":float(states[-1, 6])}
+    return record
 
 
 def main():
