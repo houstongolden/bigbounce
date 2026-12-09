@@ -31,3 +31,13 @@ python plot.py
 ```
 
 [Directed-rounding verification for the six cutoffs through 2,000 pairs](ROUNDING-AUDIT.md)
+
+## Independent replay of planning probabilities
+
+A separate Python standard-library calculation built the acceptance interval from the exact integer rule and summed the multinomial probabilities directly. It reproduced all 80 archived scenarios at 499, 1,000, 2,000, 4,000 and 8,000 pairs. The largest absolute probability difference was (2.91 \times 10^{-12}) when rounded upward. This checks the alternative-side probabilities independently of the SciPy conditional CDF subtraction. The directed-rounding audit above addresses null size.
+
+```sh
+python3 direct_power_check.py result.json > direct-power-replay.json
+```
+
+The [replay receipt](direct-power-check.json) records the scenario count and maximum differences. No mock data entered the calculation.
