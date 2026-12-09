@@ -1,0 +1,998 @@
+{
+  "curvature_input_sha256": "bfa0a2df695f4bc5ad0c5944c35d27746f02a31aabd28bfe2ff231a0cba7ef33",
+  "incoming_shear_fraction": 0.009999999975136375,
+  "cases": [
+    {
+      "entry_ratio": 0.05,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "coefficients": [
+        [
+          4.185078929950691e-12,
+          4.1208367906897205e-12
+        ],
+        [
+          5.990086416931848e-07,
+          -1.135967003096135e-06
+        ],
+        [
+          -2.3807387193578248e-12,
+          1.3202507911727323e-11
+        ],
+        [
+          1.2559811538382087e-13,
+          3.768078633162151e-13
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19591358620341143,
+        "coefficient": 4.372396672035524e-07
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        -0.4998185130845235,
+        1.1547018460924535e-06,
+        0.4998148136039749
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": -0.4998185130845235,
+          "fitted": [
+            -3.216811862463933e-13,
+            -2.1777294149531252e-26
+          ],
+          "direct": [
+            -3.2168118624998134e-13,
+            3.7432144150333605e-24
+          ]
+        },
+        {
+          "phase_over_pi": 1.1547018460924535e-06,
+          "fitted": [
+            6.358044377659706e-12,
+            -3.3206398044714627e-19
+          ],
+          "direct": [
+            6.358044377672757e-12,
+            -3.3208112505781114e-19
+          ]
+        },
+        {
+          "phase_over_pi": 0.4998148136039749,
+          "fitted": [
+            3.2695832135203626e-13,
+            -4.9682459810819324e-26
+          ],
+          "direct": [
+            3.2695832134856173e-13,
+            3.943244297048442e-24
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": -0.1959123126362298,
+        "coefficient": 2.0668273946438614e-07
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.05,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.19591384220701077,
+          "outgoing_position_over_pi": 0.31760516446192394,
+          "fundamental": -2.305569277526348e-07,
+          "third_harmonic": 4.372396672027039e-07,
+          "antinode": 2.066827394500691e-07,
+          "rms": 3.495246940562747e-07,
+          "peak": 5.574442770163457e-07
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.0,
+          "fundamental": 4.185078929950691e-12,
+          "third_harmonic": 4.1208367906897205e-12,
+          "antinode": 8.305915720640411e-12,
+          "rms": 4.15308207873497e-12,
+          "peak": 8.305915720640411e-12
+        },
+        "phase_envelope_ratio_to_antinode": 2.697101259935641,
+        "peak_relative_grid_difference": 2.1364897174419272e-06
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            1.9566361191819985e-07,
+            -3.710480468764117e-07
+          ],
+          "direct": [
+            1.9566361191820313e-07,
+            -3.71048046876416e-07
+          ],
+          "absolute_error": 4.2881042954748955e-21
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            8.104484115060712e-08,
+            -1.53690387429508e-07
+          ],
+          "direct": [
+            8.104484115060618e-08,
+            -1.536903874295073e-07
+          ],
+          "absolute_error": 9.396771758602394e-22
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -1.2968962641869962e-07,
+            2.459492919367115e-07
+          ],
+          "direct": [
+            -1.2968962641869962e-07,
+            2.459492919367096e-07
+          ],
+          "absolute_error": 1.9058241313221758e-21
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -2.3055692774903745e-07,
+        4.3723966720344474e-07
+      ],
+      "radau_absolute_error": 1.0767906341970293e-19
+    },
+    {
+      "entry_ratio": 0.05,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "coefficients": [
+        [
+          -1.7926340458055917e-11,
+          2.0312361128210673e-10
+        ],
+        [
+          5.318514019634118e-07,
+          -5.315518455298986e-07
+        ],
+        [
+          6.395355588136236e-11,
+          2.1220539175210792e-10
+        ],
+        [
+          -8.155387879358163e-12,
+          -2.446615012082979e-11
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19588940955665657,
+        "coefficient": 2.0476743418214947e-07
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        0.00012163679017992052
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": 0.00012163679017992052,
+          "fitted": [
+            1.8531174103611827e-10,
+            0.0
+          ],
+          "direct": [
+            1.8531174103613486e-10,
+            -1.4087919807543753e-23
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": 0.16930671797941535,
+        "coefficient": 2.88368161230788e-10
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.05,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.19589211285741526,
+          "outgoing_position_over_pi": 0.3040959229715268,
+          "fundamental": -2.0470048402627007e-07,
+          "third_harmonic": 2.0476743413787304e-07,
+          "antinode": 6.69501116029705e-11,
+          "rms": 2.0473396181874348e-07,
+          "peak": 3.152214357136545e-07
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.3306431853430423,
+          "fundamental": -1.7926340458055917e-11,
+          "third_harmonic": 2.0312361128210673e-10,
+          "antinode": 1.8519727082405082e-10,
+          "rms": 1.441883406217412e-10,
+          "peak": 2.121523809804618e-10
+        },
+        "phase_envelope_ratio_to_antinode": 1093.1214956888919,
+        "peak_relative_grid_difference": 5.628789934100775e-07
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            1.737183955969619e-07,
+            -1.7343896946608175e-07
+          ],
+          "direct": [
+            1.7371839559696436e-07,
+            -1.7343896946608455e-07
+          ],
+          "absolute_error": 2.80579663777987e-21
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            7.197243016659397e-08,
+            -7.185704146538782e-08
+          ],
+          "direct": [
+            7.197243016659442e-08,
+            -7.185704146538847e-08
+          ],
+          "absolute_error": 6.485096002415737e-22
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -1.1512216741396172e-07,
+            1.1520520911831892e-07
+          ],
+          "direct": [
+            -1.151221674139587e-07,
+            1.152052091183157e-07
+          ],
+          "absolute_error": 3.2160782216061716e-21
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -2.0470048383431518e-07,
+        2.0476743418208634e-07
+      ],
+      "radau_absolute_error": 6.313042435004707e-20
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "coefficients": [
+        [
+          1.6740315122382192e-11,
+          1.648335282244843e-11
+        ],
+        [
+          1.1980175323373443e-06,
+          -2.2719362462110474e-06
+        ],
+        [
+          -9.522957307940941e-12,
+          5.281002460633738e-11
+        ],
+        [
+          1.0047849231290688e-12,
+          3.0144629070455405e-12
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.1959138217278928,
+        "coefficient": 8.744914342307891e-07
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        -0.49963702646476943,
+        2.3094020275228753e-06,
+        0.4996296275170184
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": -0.49963702646476943,
+          "fitted": [
+            -2.5734445024642536e-12,
+            -3.453569934185172e-25
+          ],
+          "direct": [
+            -2.5734445024477633e-12,
+            -3.302219711998193e-23
+          ]
+        },
+        {
+          "phase_over_pi": 2.3094020275228753e-06,
+          "fitted": [
+            2.543217245238085e-11,
+            -3.697308314417368e-20
+          ],
+          "direct": [
+            2.5432172452341963e-11,
+            -3.699513267737705e-20
+          ]
+        },
+        {
+          "phase_over_pi": 0.4996296275170184,
+          "fitted": [
+            2.615661337414117e-12,
+            4.873393345838158e-25
+          ],
+          "direct": [
+            2.615661337431147e-12,
+            -3.3507681053716665e-23
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": -0.19591113868844331,
+        "coefficient": 4.1338059816814833e-07
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.1,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.195914361057379,
+          "outgoing_position_over_pi": 0.31760547738715245,
+          "fundamental": -4.611108361821955e-07,
+          "third_harmonic": 8.744914342232573e-07,
+          "antinode": 4.1338059804106184e-07,
+          "rms": 6.990559604833125e-07,
+          "peak": 1.1148988841920614e-06
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.0,
+          "fundamental": 1.6740315122382192e-11,
+          "third_harmonic": 1.648335282244843e-11,
+          "antinode": 3.322366794483062e-11,
+          "rms": 1.6612330821801863e-11,
+          "peak": 3.322366794483062e-11
+        },
+        "phase_envelope_ratio_to_antinode": 2.6970276039383947,
+        "peak_relative_grid_difference": 2.1449308500578904e-06
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            3.913333037063466e-07,
+            -7.420866269307141e-07
+          ],
+          "direct": [
+            3.9133330370637435e-07,
+            -7.420866269307662e-07
+          ],
+          "absolute_error": 5.209252625613947e-20
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            1.620892240422164e-07,
+            -3.0737020823383085e-07
+          ],
+          "direct": [
+            1.6208922404222352e-07,
+            -3.0737020823384403e-07
+          ],
+          "absolute_error": 1.3181950241645049e-20
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -2.593805354923732e-07,
+            4.919085324765941e-07
+          ],
+          "direct": [
+            -2.5938053549237514e-07,
+            4.919085324765951e-07
+          ],
+          "absolute_error": 1.9587636905255695e-21
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -4.61110836150655e-07,
+        8.744914342306158e-07
+      ],
+      "radau_absolute_error": 1.7321823771350442e-19
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "coefficients": [
+        [
+          -7.170536242955209e-11,
+          8.124944507794358e-10
+        ],
+        [
+          1.0636864909151007e-06,
+          -1.062956873425798e-06
+        ],
+        [
+          2.558142211183734e-10,
+          8.488215599144789e-10
+        ],
+        [
+          -6.524310303471157e-11,
+          -1.9572920096391774e-10
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19587589841072944,
+        "coefficient": 4.0984326229729787e-07
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        0.0002433072592910547
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": 0.0002433072592910547,
+          "fitted": [
+            7.413467834246284e-10,
+            -1.2407709188295415e-24
+          ],
+          "direct": [
+            7.41346783424627e-10,
+            -4.1359030627651384e-24
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": 0.14957665432843137,
+        "coefficient": 9.654174350941522e-10
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.1,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.1958761261976298,
+          "outgoing_position_over_pi": 0.3041192143658747,
+          "fundamental": -4.093699892324042e-07,
+          "third_harmonic": 4.098432622966691e-07,
+          "antinode": 4.73273064264884e-10,
+          "rms": 4.0960669411895296e-07,
+          "peak": 6.307217562241544e-07
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.3306431853393604,
+          "fundamental": -7.170536242955209e-11,
+          "third_harmonic": 8.124944507794358e-10,
+          "antinode": 7.407890883498837e-10,
+          "rms": 5.767533665044922e-10,
+          "peak": 8.486095298740653e-10
+        },
+        "phase_envelope_ratio_to_antinode": 653.3150669302377,
+        "peak_relative_grid_difference": 3.575559427110114e-07
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            3.474177533817874e-07,
+            -3.464604281950889e-07
+          ],
+          "direct": [
+            3.474177533817952e-07,
+            -3.4646042819509547e-07
+          ],
+          "absolute_error": 7.782115202898884e-21
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            1.4394383651138147e-07,
+            -1.436485827839769e-07
+          ],
+          "direct": [
+            1.4394383651138709e-07,
+            -1.4364858278398276e-07
+          ],
+          "absolute_error": 5.8762910715767086e-21
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -2.3016553689759773e-07,
+            2.306839136150436e-07
+          ],
+          "direct": [
+            -2.3016553689756713e-07,
+            2.3068391361501223e-07
+          ],
+          "absolute_error": 3.136668882801081e-20
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -4.093699892295587e-07,
+        4.0984326229717897e-07
+      ],
+      "radau_absolute_error": 1.189022499708224e-19
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "coefficients": [
+        [
+          1.046269433776079e-10,
+          1.0302120275380463e-10
+        ],
+        [
+          2.995048187486445e-06,
+          -5.67987981585849e-06
+        ],
+        [
+          -5.951858783205117e-11,
+          3.3006234314608435e-10
+        ],
+        [
+          1.5699764430195234e-11,
+          4.710098297871925e-11
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19591408031963425,
+        "coefficient": 2.186323605118654e-06
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        -0.4990925713369434,
+        5.773479085546701e-06,
+        0.49907407420126765
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": -0.4990925713369434,
+          "fitted": [
+            -4.0209524851201685e-11,
+            -9.192690791849077e-25
+          ],
+          "direct": [
+            -4.0209524851001985e-11,
+            -4.064074058792272e-22
+          ]
+        },
+        {
+          "phase_over_pi": 5.773479085546701e-06,
+          "fitted": [
+            1.5895088615131466e-10,
+            9.038584458791034e-20
+          ],
+          "direct": [
+            1.5895088615127723e-10,
+            9.034047890119063e-20
+          ]
+        },
+        {
+          "phase_over_pi": 0.49907407420126765,
+          "fitted": [
+            4.0869136004992057e-11,
+            2.1311613779961184e-24
+          ],
+          "direct": [
+            4.086913600520682e-11,
+            -3.839475135438518e-22
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": -0.19590635361584427,
+        "coefficient": 1.0335667530544243e-06
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.25,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.19591563354743263,
+          "outgoing_position_over_pi": 0.317606414019102,
+          "fundamental": -1.1527568545431956e-06,
+          "third_harmonic": 2.186323604962487e-06,
+          "antinode": 1.0335667504192915e-06,
+          "rms": 1.7476926605259415e-06,
+          "peak": 2.7873302168046863e-06
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.0,
+          "fundamental": 1.046269433776079e-10,
+          "third_harmonic": 1.0302120275380463e-10,
+          "antinode": 2.0764814613141253e-10,
+          "rms": 1.038271773125459e-10,
+          "peak": 2.076481461314125e-10
+        },
+        "phase_envelope_ratio_to_antinode": 2.696807156932528,
+        "peak_relative_grid_difference": 2.1684258379688463e-06
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            9.78380093765725e-07,
+            -1.85515161579597e-06
+          ],
+          "direct": [
+            9.783800937657569e-07,
+            -1.8551516157960265e-06
+          ],
+          "absolute_error": 5.653944922922455e-20
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            4.0522590261242927e-07,
+            -7.683314730995078e-07
+          ],
+          "direct": [
+            4.052259026124464e-07,
+            -7.683314730995394e-07
+          ],
+          "absolute_error": 3.1657856403629475e-20
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -6.484663923790873e-07,
+            1.2298361107871553e-06
+          ],
+          "direct": [
+            -6.484663923790182e-07,
+            1.229836110787021e-06
+          ],
+          "absolute_error": 1.342547221398066e-19
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -1.1527568538908445e-06,
+        2.186323605118214e-06
+      ],
+      "radau_absolute_error": 4.40033616098609e-19
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "coefficients": [
+        [
+          -4.4815854131721155e-10,
+          5.078090564606511e-09
+        ],
+        [
+          2.658930749582907e-06,
+          -2.654822874970103e-06
+        ],
+        [
+          1.5988387775054894e-09,
+          5.305134438285148e-09
+        ],
+        [
+          -1.0194234849022396e-09,
+          -3.0582687647687168e-09
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.1958975070794271,
+        "coefficient": 1.0266384097295196e-06
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        0.0006088581822846767
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": 0.0006088581822846767,
+          "fitted": [
+            4.637789289901878e-09,
+            2.481541837659083e-24
+          ],
+          "direct": [
+            4.6377892899021775e-09,
+            -2.2251158477676444e-22
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": 0.12598217036224751,
+        "coefficient": 5.698540499343941e-09
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.25,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.19585921736524875,
+          "outgoing_position_over_pi": 0.304185461817316,
+          "fundamental": -1.0230358298063002e-06,
+          "third_harmonic": 1.026638365376009e-06,
+          "antinode": 3.6025355697086858e-09,
+          "rms": 1.0248386805564543e-06,
+          "peak": 1.578533695641063e-06
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.3306431853135924,
+          "fundamental": -4.4815854131721155e-10,
+          "third_harmonic": 5.078090564606511e-09,
+          "antinode": 4.629932023289299e-09,
+          "rms": 3.6047087164222604e-09,
+          "peak": 5.303809822125539e-09
+        },
+        "phase_envelope_ratio_to_antinode": 277.00666439464555,
+        "peak_relative_grid_difference": 1.0645459366544094e-07
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            8.68320891896337e-07,
+            -8.626224425458384e-07
+          ],
+          "direct": [
+            8.683208918963343e-07,
+            -8.626224425458293e-07
+          ],
+          "absolute_error": 9.105604182983729e-21
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            3.5944397044187146e-07,
+            -3.5958917485638724e-07
+          ],
+          "direct": [
+            3.594439704418464e-07,
+            -3.5958917485636257e-07
+          ],
+          "absolute_error": 2.5040411503205254e-20
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -5.744697143103447e-07,
+            5.793966036343875e-07
+          ],
+          "direct": [
+            -5.744697143103036e-07,
+            5.793966036343435e-07
+          ],
+          "absolute_error": 4.404571325722362e-20
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -1.0230356374214946e-06,
+        1.026638409729333e-06
+      ],
+      "radau_absolute_error": 1.8655900663275965e-19
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "coefficients": [
+        [
+          4.1850740012354194e-10,
+          4.120883483516608e-10
+        ],
+        [
+          5.99012749385204e-06,
+          -1.1360039634082215e-05
+        ],
+        [
+          -2.380758463030616e-10,
+          1.3202449347276817e-09
+        ],
+        [
+          1.2559811562159903e-10,
+          3.7680786543335327e-10
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19591301811713094,
+        "coefficient": 4.3729924147725975e-06
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        -0.49818517963681963,
+        1.1546772714664365e-05,
+        0.49814818703466907
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": -0.49818517963681963,
+          "fitted": [
+            -3.216606142281145e-10,
+            7.527020456805773e-24
+          ],
+          "direct": [
+            -3.216606142288468e-10,
+            5.626379129009125e-22
+          ]
+        },
+        {
+          "phase_over_pi": 1.1546772714664365e-05,
+          "fitted": [
+            6.35800808957804e-10,
+            2.2816582955265895e-19
+          ],
+          "direct": [
+            6.358008089579789e-10,
+            2.2807478798648983e-19
+          ]
+        },
+        {
+          "phase_over_pi": 0.49814818703466907,
+          "fitted": [
+            3.2693673519327726e-10,
+            4.597960983058431e-24
+          ],
+          "direct": [
+            3.2693673519261546e-10,
+            8.534435970015863e-22
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": -0.1958941693730262,
+        "coefficient": 2.0675301289058722e-06
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.5,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.1959168073573353,
+          "outgoing_position_over_pi": 0.31760796791355517,
+          "fundamental": -2.3054623153755405e-06,
+          "third_harmonic": 4.3729924129135906e-06,
+          "antinode": 2.06753009753805e-06,
+          "rms": 3.4955842952943197e-06,
+          "peak": 5.574973988315679e-06
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.0,
+          "fundamental": 4.1850740012354194e-10,
+          "third_harmonic": 4.120883483516608e-10,
+          "antinode": 8.305957484752028e-10,
+          "rms": 4.1531027606198604e-10,
+          "peak": 8.305957484752029e-10
+        },
+        "phase_envelope_ratio_to_antinode": 2.696441473994834,
+        "peak_relative_grid_difference": 2.2012978105030765e-06
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            1.9569245387931893e-06,
+            -3.7101270563367326e-06
+          ],
+          "direct": [
+            1.956924538793152e-06,
+            -3.7101270563366517e-06
+          ],
+          "absolute_error": 8.089164646278568e-20
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            8.10503142998629e-07,
+            -1.5362508032060365e-06
+          ],
+          "direct": [
+            8.105031429985651e-07,
+            -1.5362508032059126e-06
+          ],
+          "absolute_error": 1.2387856853594142e-19
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -1.2970191887823156e-06,
+            2.4598225867845284e-06
+          ],
+          "direct": [
+            -1.297019188782274e-06,
+            2.459822586784458e-06
+          ],
+          "absolute_error": 7.030373462210693e-20
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -2.305462307612175e-06,
+        4.3729924147719715e-06
+      ],
+      "radau_absolute_error": 6.2595734802092795e-19
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "coefficients": [
+        [
+          -1.7926345385887982e-09,
+          2.0312365790359062e-08
+        ],
+        [
+          5.3158223727040235e-06,
+          -5.291293545704141e-06
+        ],
+        [
+          6.3953536143969484e-09,
+          2.1220533310666686e-08
+        ],
+        [
+          -8.155387878787941e-09,
+          -2.4466150109799363e-08
+        ]
+      ],
+      "third_harmonic_maximum": {
+        "theta_over_pi": -0.19614234368424244,
+        "coefficient": 2.0581636538141403e-06
+      },
+      "third_harmonic_zero_phases_over_pi": [
+        0.001221949628995758
+      ],
+      "third_harmonic_zero_checks": [
+        {
+          "phase_over_pi": 0.001221949628995758,
+          "fitted": [
+            1.8613888301784562e-08,
+            1.3234889800848443e-23
+          ],
+          "direct": [
+            1.8613888301785442e-08,
+            -2.5344813968624768e-21
+          ]
+        }
+      ],
+      "antinode_maximum": {
+        "theta_over_pi": -0.4404877661433105,
+        "coefficient": 3.5187635620586084e-08
+      },
+      "spatial_envelope": {
+        "entry_ratio": 0.5,
+        "spatial_maximum": {
+          "incoming_phase_over_pi": -0.19593494521071475,
+          "outgoing_position_over_pi": 0.30428409618127583,
+          "fundamental": -2.0437257979152105e-06,
+          "third_harmonic": 2.0581610662168464e-06,
+          "antinode": 1.44352683016359e-08,
+          "rms": 2.0509561320948614e-06,
+          "peak": 3.16041570334145e-06
+        },
+        "zero_incoming_velocity": {
+          "incoming_phase_over_pi": 0.0,
+          "outgoing_position_over_pi": 0.3306431852215668,
+          "fundamental": -1.7926345385887982e-09,
+          "third_harmonic": 2.0312365790359062e-08,
+          "antinode": 1.8519731251770263e-08,
+          "rms": 1.441883737668004e-08,
+          "peak": 2.1215243008685658e-08
+        },
+        "phase_envelope_ratio_to_antinode": 89.81608589502639,
+        "peak_relative_grid_difference": 5.698700516863161e-07
+      },
+      "held_out_phases": [
+        {
+          "phase_over_pi": 0.125,
+          "expected": [
+            1.7353587585796541e-06,
+            -1.7108341414800818e-06
+          ],
+          "direct": [
+            1.7353587585797225e-06,
+            -1.7108341414801528e-06
+          ],
+          "absolute_error": 7.093900933254765e-20
+        },
+        {
+          "phase_over_pi": 0.375,
+          "expected": [
+            7.147829233634037e-07,
+            -7.271305366134007e-07
+          ],
+          "direct": [
+            7.147829233634086e-07,
+            -7.271305366134051e-07
+          ],
+          "absolute_error": 4.870439446712227e-21
+        },
+        {
+          "phase_over_pi": -0.3333333333333333,
+          "expected": [
+            -1.1434380460932044e-06,
+            1.1719866337263183e-06
+          ],
+          "direct": [
+            -1.143438046093202e-06,
+            1.171986633726315e-06
+          ],
+          "absolute_error": 3.3881317890172014e-21
+        }
+      ],
+      "radau_at_third_harmonic_peak": [
+        -2.0437145526408303e-06,
+        2.0581636538138646e-06
+      ],
+      "radau_absolute_error": 2.8163845496205486e-19
+    }
+  ]
+}
