@@ -1,0 +1,189 @@
+{
+  "input_sha256": "628b19638f09513a137c25a03054d7fd6d2d89d3ea5c8d215b86ce038de9c0d8",
+  "cases": [
+    {
+      "entry_ratio": 0.05,
+      "phase": "zero_incoming_velocity",
+      "phase_over_pi": 0,
+      "outgoing_linear_tensor": 0.9999999999989542,
+      "outgoing_axial_log_scale": 4.152957649397064e-12,
+      "outgoing_scalar_second_harmonic": -2.6116591975181025e-12,
+      "ricci_cubic_coefficients_actual_length": [
+        4.185078929950691e-12,
+        4.1208367906897205e-12
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -4.12083636883475e-12,
+        4.1208367906897205e-12
+      ],
+      "ricci_cubic_antinode_actual_length": 8.305915720640411e-12,
+      "ricci_cubic_peak_actual_length": 8.305915720640411e-12,
+      "ricci_peak_position_over_pi": 0.0,
+      "ricci_cubic_rms_actual_length": 4.15308207873497e-12,
+      "maximum_solver_coefficient_difference": 1.639497823474243e-23,
+      "fixed_proper_phase_reparameterization_absolute_error": 1.1102230246251565e-16,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 3.552713678800501e-15
+    },
+    {
+      "entry_ratio": 0.05,
+      "phase": "metric_peak_phase",
+      "phase_over_pi": -0.1959103125584584,
+      "outgoing_linear_tensor": 0.8165013389416139,
+      "outgoing_axial_log_scale": 3.878405531273288e-12,
+      "outgoing_scalar_second_harmonic": 1.2536578003328745e-07,
+      "ricci_cubic_coefficients_actual_length": [
+        -2.3055692762491147e-07,
+        4.3723966706482213e-07
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -2.3056326107152994e-07,
+        4.3723966706482213e-07
+      ],
+      "ricci_cubic_antinode_actual_length": 2.0668273943991067e-07,
+      "ricci_cubic_peak_actual_length": 5.574442768107288e-07,
+      "ricci_peak_position_over_pi": 0.3176051644655873,
+      "ricci_cubic_rms_actual_length": 3.4952469392790776e-07,
+      "maximum_solver_coefficient_difference": 1.1673172804348327e-19,
+      "fixed_proper_phase_reparameterization_absolute_error": 5.551115123125783e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 5.329070518200751e-15
+    },
+    {
+      "entry_ratio": 0.1,
+      "phase": "zero_incoming_velocity",
+      "phase_over_pi": 0,
+      "outgoing_linear_tensor": 0.999999999995816,
+      "outgoing_axial_log_scale": 1.6611830597645115e-11,
+      "outgoing_scalar_second_harmonic": -1.0446636807786717e-11,
+      "ricci_cubic_coefficients_actual_length": [
+        1.6740315122382192e-11,
+        1.648335282244843e-11
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -1.6483346072769033e-11,
+        1.648335282244843e-11
+      ],
+      "ricci_cubic_antinode_actual_length": 3.322366794483062e-11,
+      "ricci_cubic_peak_actual_length": 3.322366794483062e-11,
+      "ricci_peak_position_over_pi": 0.0,
+      "ricci_cubic_rms_actual_length": 1.6612330821801863e-11,
+      "maximum_solver_coefficient_difference": 2.25632899119445e-23,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 1.7763568394002505e-15
+    },
+    {
+      "entry_ratio": 0.1,
+      "phase": "metric_peak_phase",
+      "phase_over_pi": -0.19590741925296207,
+      "outgoing_linear_tensor": 0.8165059696617467,
+      "outgoing_axial_log_scale": 1.5513663509342797e-11,
+      "outgoing_scalar_second_harmonic": 2.507283521497345e-07,
+      "ricci_cubic_coefficients_actual_length": [
+        -4.6111083517059015e-07,
+        8.744914331694151e-07
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -4.6113616916832354e-07,
+        8.744914331694151e-07
+      ],
+      "ricci_cubic_antinode_actual_length": 4.133805979988249e-07,
+      "ricci_cubic_peak_actual_length": 1.1148988826013206e-06,
+      "ricci_peak_position_over_pi": 0.31760547740233086,
+      "ricci_cubic_rms_actual_length": 6.990559594905176e-07,
+      "maximum_solver_coefficient_difference": 1.6866543562201256e-19,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 8.881784197001252e-15
+    },
+    {
+      "entry_ratio": 0.25,
+      "phase": "zero_incoming_velocity",
+      "phase_over_pi": 0,
+      "outgoing_linear_tensor": 0.9999999999738494,
+      "outgoing_axial_log_scale": 1.0382394123874483e-10,
+      "outgoing_scalar_second_harmonic": -6.529148082372456e-11,
+      "ricci_cubic_coefficients_actual_length": [
+        1.046269433776079e-10,
+        1.0302120275380463e-10
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -1.0302093909445162e-10,
+        1.0302120275380463e-10
+      ],
+      "ricci_cubic_antinode_actual_length": 2.0764814613141253e-10,
+      "ricci_cubic_peak_actual_length": 2.076481461314125e-10,
+      "ricci_peak_position_over_pi": 0.0,
+      "ricci_cubic_rms_actual_length": 1.038271773125459e-10,
+      "maximum_solver_coefficient_difference": 5.2629366473686386e-23,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 3.552713678800501e-15
+    },
+    {
+      "entry_ratio": 0.25,
+      "phase": "metric_peak_phase",
+      "phase_over_pi": -0.19589916080542982,
+      "outgoing_linear_tensor": 0.8165190970850744,
+      "outgoing_axial_log_scale": 9.696114717205968e-11,
+      "outgoing_scalar_second_harmonic": 6.267974043696826e-07,
+      "ricci_cubic_coefficients_actual_length": [
+        -1.1527568392383909e-06,
+        2.186323590709699e-06
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -1.1529151804950734e-06,
+        2.186323590709699e-06
+      ],
+      "ricci_cubic_antinode_actual_length": 1.033566751471308e-06,
+      "ricci_cubic_peak_actual_length": 2.787330194410515e-06,
+      "ricci_peak_position_over_pi": 0.3176064141228327,
+      "ricci_cubic_rms_actual_length": 1.7476926465635535e-06,
+      "maximum_solver_coefficient_difference": 4.751854834096625e-19,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 4.796163466380676e-14
+    },
+    {
+      "entry_ratio": 0.5,
+      "phase": "zero_incoming_velocity",
+      "phase_over_pi": 0,
+      "outgoing_linear_tensor": 0.9999999998953982,
+      "outgoing_axial_log_scale": 4.1529576500620004e-10,
+      "outgoing_scalar_second_harmonic": -2.611659343687838e-10,
+      "ricci_cubic_coefficients_actual_length": [
+        4.1850740012354194e-10,
+        4.120883483516608e-10
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -4.1208412980197677e-10,
+        4.120883483516608e-10
+      ],
+      "ricci_cubic_antinode_actual_length": 8.305957484752028e-10,
+      "ricci_cubic_peak_actual_length": 8.305957484752029e-10,
+      "ricci_peak_position_over_pi": 0.0,
+      "ricci_cubic_rms_actual_length": 4.1531027606198604e-10,
+      "maximum_solver_coefficient_difference": 1.4744494418757718e-22,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 3.552713678800501e-15
+    },
+    {
+      "entry_ratio": 0.5,
+      "phase": "metric_peak_phase",
+      "phase_over_pi": -0.1958868008421057,
+      "outgoing_linear_tensor": 0.8165384286548028,
+      "outgoing_axial_log_scale": 3.8784924759806466e-10,
+      "outgoing_scalar_second_harmonic": 1.2535204460726928e-06,
+      "ricci_cubic_coefficients_actual_length": [
+        -2.3054622001960177e-06,
+        4.3729923257785515e-06
+      ],
+      "ricci_cubic_coefficients_background_length": [
+        -2.306095587826395e-06,
+        4.3729923257785515e-06
+      ],
+      "ricci_cubic_antinode_actual_length": 2.067530125582534e-06,
+      "ricci_cubic_peak_actual_length": 5.574973839690547e-06,
+      "ricci_peak_position_over_pi": 0.31760796837453215,
+      "ricci_cubic_rms_actual_length": 3.4955842028086493e-06,
+      "maximum_solver_coefficient_difference": 7.801173444212106e-19,
+      "fixed_proper_phase_reparameterization_absolute_error": 8.326672684688674e-17,
+      "exact_metric_error_per_epsilon_cubed_at_epsilon_0_25": 1.794120407794253e-13
+    }
+  ]
+}
