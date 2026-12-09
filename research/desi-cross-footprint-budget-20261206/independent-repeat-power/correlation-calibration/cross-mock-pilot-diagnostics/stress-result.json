@@ -1,0 +1,30 @@
+{
+  "seed": 2026121345,
+  "draws_per_scenario": 200000,
+  "results": [
+    {
+      "tau": 0,
+      "target_tau_squared": 0,
+      "mean": 1.6211322242879934e-05,
+      "observed_sd": 0.028241702770555793,
+      "predicted_sd": 0.0282842712474619,
+      "negative_fraction": 0.49872
+    },
+    {
+      "tau": 0.15,
+      "target_tau_squared": 0.0225,
+      "mean": 0.022459103006602723,
+      "observed_sd": 0.037099414719968284,
+      "predicted_sd": 0.037129118338191505,
+      "negative_fraction": 0.26399
+    },
+    {
+      "tau": 0.3,
+      "target_tau_squared": 0.09,
+      "mean": 0.08996959361551585,
+      "observed_sd": 0.06954306465681755,
+      "predicted_sd": 0.06964194138592059,
+      "negative_fraction": 0.057865
+    }
+  ]
+}
