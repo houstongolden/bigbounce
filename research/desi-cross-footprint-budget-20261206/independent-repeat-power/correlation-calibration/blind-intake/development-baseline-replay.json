@@ -1,0 +1,29 @@
+{
+  "scope": "Released DESI EZmock 1 high latitude, 96 mesh",
+  "shells_per_cap": 9,
+  "archive_sha256": "65c47e7659e0b7bf98736e07ac1abc3bd018264bcbbe9b092f24a5a1af89e033",
+  "caps": {
+    "north": {
+      "baseline_manifest_sha256": "d7628c2eaf53ecc3fb7c553253a2709f373a840d23325bcdac37c0c15ab7bea0",
+      "native_baseline_peak_normalized_error": 1.7768312109015158e-12,
+      "archive_baseline_peak_normalized_error": 0.0,
+      "archive_max_shell_difference": 0.0,
+      "native_normalization": 2.3820349985554206,
+      "alphas": [
+        0.0459852491038126,
+        0.10723786126803717
+      ]
+    },
+    "south": {
+      "baseline_manifest_sha256": "7190aad48678bc66e96f90b7e790b7ad1ac9608f5bfc23250bc61d46bc71790c",
+      "native_baseline_peak_normalized_error": 5.548427447547764e-13,
+      "archive_baseline_peak_normalized_error": 0.0,
+      "archive_max_shell_difference": 0.0,
+      "native_normalization": 1.2087723932435714,
+      "alphas": [
+        0.046015392411450064,
+        0.10587639341017821
+      ]
+    }
+  }
+}
