@@ -1,0 +1,165 @@
+{
+  "w": -0.0029,
+  "r0": 1e-22,
+  "r_final": 0.01,
+  "shear_orientation": [
+    -1.0,
+    -1.0,
+    2.0
+  ],
+  "remapping_check": {
+    "early_time_hankel_index": 1.5175527085645113,
+    "transverse": 1.2231390135478677,
+    "axial": 0.6684183476453146
+  },
+  "rows": [
+    {
+      "K_f_over_isotropic_h_f": 0.05,
+      "reference": {
+        "transverse_to_isotropic": 1.2169413592102607,
+        "axial_to_isotropic": 0.6692883981556038,
+        "monopole_to_isotropic": 0.9969032384285543,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.986967178141187,
+          2.9899680381118756
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.38591134627786117,
+          "4": 0.06541413712040686
+        },
+        "max_wronskian_error": 2.015768663099493e-09,
+        "isotropic_hankel_relative_error": 1.0468648170558481e-09,
+        "minimum_initial_K_over_h": 92.24166543729541
+      },
+      "canonical_crosscheck_max_absolute_ratio_delta": 7.998683937415763e-10,
+      "earlier_initialization": {
+        "transverse_to_isotropic": 1.2169284263234614,
+        "axial_to_isotropic": 0.669288607233066,
+        "monopole_to_isotropic": 0.9969013945665648,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.986967208062539,
+          2.989968062004473
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.3859116781875399,
+          "4": 0.0654086447534074
+        },
+        "max_wronskian_error": 4.62396676503829e-09,
+        "isotropic_hankel_relative_error": 2.2114949871365752e-09,
+        "minimum_initial_K_over_h": 248.56687680200739
+      },
+      "earlier_initialization_max_absolute_ratio_delta": 1.2932886799266186e-05
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.1,
+      "reference": {
+        "transverse_to_isotropic": 1.2106710891645662,
+        "axial_to_isotropic": 0.6782490850817967,
+        "monopole_to_isotropic": 0.9969939705069593,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.953353184146041,
+          2.964326782189779
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.37505207383213784,
+          "4": 0.06317886840556466
+        },
+        "max_wronskian_error": 3.531404391132753e-09,
+        "isotropic_hankel_relative_error": 1.6623858956066329e-09,
+        "minimum_initial_K_over_h": 184.48333087459082
+      },
+      "canonical_crosscheck_max_absolute_ratio_delta": 1.3974117418769083e-09,
+      "earlier_initialization": {
+        "transverse_to_isotropic": 1.2106728152249107,
+        "axial_to_isotropic": 0.6782478286286346,
+        "monopole_to_isotropic": 0.9969898335859261,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.953353166519955,
+          2.9643267850294457
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.3750509283262446,
+          "4": 0.06317725814833572
+        },
+        "max_wronskian_error": 8.55415471789911e-09,
+        "isotropic_hankel_relative_error": 3.886360788740717e-09,
+        "minimum_initial_K_over_h": 497.13375360401477
+      },
+      "earlier_initialization_max_absolute_ratio_delta": 4.136921033182084e-06
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.25,
+      "reference": {
+        "transverse_to_isotropic": 1.1749072366185156,
+        "axial_to_isotropic": 0.7297495684156639,
+        "monopole_to_isotropic": 0.9975244252762495,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.776663012497728,
+          2.812386353935923
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.3128433080715307,
+          "4": 0.05056277647718405
+        },
+        "max_wronskian_error": 7.944963131834015e-09,
+        "isotropic_hankel_relative_error": 3.5373197704302584e-09,
+        "minimum_initial_K_over_h": 461.20832718647705
+      },
+      "canonical_crosscheck_max_absolute_ratio_delta": 3.1431384162061704e-09,
+      "earlier_initialization": {
+        "transverse_to_isotropic": 1.1749053680133101,
+        "axial_to_isotropic": 0.7297492931161497,
+        "monopole_to_isotropic": 0.9975233317826353,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.7766630713206735,
+          2.812386430044182
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.3128431084569064,
+          "4": 0.05056237685950935
+        },
+        "max_wronskian_error": 2.0165503045177502e-08,
+        "isotropic_hankel_relative_error": 8.896256842305661e-09,
+        "minimum_initial_K_over_h": 1242.8343840100367
+      },
+      "earlier_initialization_max_absolute_ratio_delta": 1.8686052054572855e-06
+    },
+    {
+      "K_f_over_isotropic_h_f": 0.5,
+      "reference": {
+        "transverse_to_isotropic": 1.1078987629036214,
+        "axial_to_isotropic": 0.8274631648456952,
+        "monopole_to_isotropic": 0.9985338421103344,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.504973584751406,
+          2.500666421372695
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.19581999056620783,
+          "4": 0.027662655445144235
+        },
+        "max_wronskian_error": 1.5146455978332085e-08,
+        "isotropic_hankel_relative_error": 6.686553311041621e-09,
+        "minimum_initial_K_over_h": 922.4166543729541
+      },
+      "canonical_crosscheck_max_absolute_ratio_delta": 6.849878109171925e-09,
+      "earlier_initialization": {
+        "transverse_to_isotropic": 1.1078991817315256,
+        "axial_to_isotropic": 0.8274633523087677,
+        "monopole_to_isotropic": 0.9985342781290008,
+        "axial_and_transverse_final_power_log_derivative": [
+          2.504973479940294,
+          2.500666521971678
+        ],
+        "multipoles_relative_to_monopole": {
+          "2": -0.1958199807123603,
+          "4": 0.027662584181494115
+        },
+        "max_wronskian_error": 3.9390253614435267e-08,
+        "isotropic_hankel_relative_error": 1.728604637207809e-08,
+        "minimum_initial_K_over_h": 2485.6687680200735
+      },
+      "earlier_initialization_max_absolute_ratio_delta": 4.360186663943111e-07
+    }
+  ]
+}
