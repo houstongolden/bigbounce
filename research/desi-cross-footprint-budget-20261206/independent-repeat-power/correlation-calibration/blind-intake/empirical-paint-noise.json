@@ -1,0 +1,90 @@
+{
+  "scope": "IID resampling of paired shell-9 means from one released EZmock realization",
+  "seed": 2026120907,
+  "replicates_per_batch_size": 200000,
+  "replicates_per_deletion": 10000,
+  "caps": {
+    "north": {
+      "released_banks": 40,
+      "empirical_log_sd_ratio": 0.009921328462536402,
+      "correlation": 0.8327701428813332,
+      "batches": [
+        {
+          "banks_per_batch": 10,
+          "bias_relative_to_empirical_log_sd_ratio": 0.004453503042581717,
+          "mean_mc_se": 0.0004163856771263776,
+          "variance": 0.0346754064231984,
+          "variance_mc_se": 0.00013533999967977402,
+          "exact_gaussian_variance": 0.04155808338195627,
+          "variance_over_gaussian": 0.8343841582996054,
+          "leave_one_bank_out_variance_range": [
+            0.024614098955048385,
+            0.04002943361763504
+          ],
+          "leave_one_bank_out_recalibrated_ratio_range": [
+            0.6050342938196009,
+            0.9387879956051521
+          ]
+        },
+        {
+          "banks_per_batch": 20,
+          "bias_relative_to_empirical_log_sd_ratio": 0.0032266716063903654,
+          "mean_mc_se": 0.0002742527685497469,
+          "variance": 0.015042916211440207,
+          "variance_mc_se": 4.9562483352484845e-05,
+          "exact_gaussian_variance": 0.017681402782402655,
+          "variance_over_gaussian": 0.8507761740720939,
+          "leave_one_bank_out_variance_range": [
+            0.008332702281360448,
+            0.017766436922538483
+          ],
+          "leave_one_bank_out_recalibrated_ratio_range": [
+            0.48170635575424914,
+            1.02983121830309
+          ]
+        }
+      ]
+    },
+    "south": {
+      "released_banks": 40,
+      "empirical_log_sd_ratio": -0.11211250715727548,
+      "correlation": 0.8400805598428943,
+      "batches": [
+        {
+          "banks_per_batch": 10,
+          "bias_relative_to_empirical_log_sd_ratio": 0.003438523064285562,
+          "mean_mc_se": 0.00044835815392500294,
+          "variance": 0.040205006838207324,
+          "variance_mc_se": 0.0001518673448667874,
+          "exact_gaussian_variance": 0.03997321551214639,
+          "variance_over_gaussian": 1.0057986660090055,
+          "leave_one_bank_out_variance_range": [
+            0.037585031175467666,
+            0.048537490315915956
+          ],
+          "leave_one_bank_out_recalibrated_ratio_range": [
+            0.9534387782129731,
+            1.0550303686932774
+          ]
+        },
+        {
+          "banks_per_batch": 20,
+          "bias_relative_to_empirical_log_sd_ratio": 0.001114304869660826,
+          "mean_mc_se": 0.0002839691742878409,
+          "variance": 0.01612769838914363,
+          "variance_mc_se": 5.744547484363054e-05,
+          "exact_gaussian_variance": 0.016988535324861255,
+          "variance_over_gaussian": 0.9493283606116494,
+          "leave_one_bank_out_variance_range": [
+            0.014756070219256222,
+            0.020989339571465974
+          ],
+          "leave_one_bank_out_recalibrated_ratio_range": [
+            0.8811059645264818,
+            1.0690916815630915
+          ]
+        }
+      ]
+    }
+  }
+}
