@@ -92,17 +92,12 @@ def monopole_geometry(size):
     return compensation, shell, counts, k
 
 
-def measure(data_rows, all_randoms, reference, cap_index, side_index, size):
-    compensation, shell, modes, k = monopole_geometry(size)
-    np.testing.assert_array_equal(modes, reference["mode_counts"])
-    np.testing.assert_allclose(k, reference["k"], rtol=1e-13)
-    norm = reference["normalization"]
-    wanted = np.array(reference["raw_real"][0])
-    scale = np.max(np.abs(wanted))
+def baseline_fields(data_rows, all_randoms, size):
+    """Build weighted data and random modes for one unperturbed footprint."""
     data_modes = []
     baseline_random_modes = []
     alphas = []
-    for data, randoms in zip(data_rows, all_randoms):
+    for data, randoms in zip(data_rows, all_randoms, strict=True):
         coords = data.coordinates
         sky = SkyCoord(coords[:, 0], coords[:, 1], unit="deg")
         xyz = sky.cartesian.xyz.value.T * np.interp(coords[:, 2], GRID, CHI)[:, None]
@@ -110,6 +105,17 @@ def measure(data_rows, all_randoms, reference, cap_index, side_index, size):
         alphas.append(alpha)
         data_modes.append(forward(field_values(mesh_at_objects(xyz, data.weights, size))))
         baseline_random_modes.append(forward(randoms.paint(np.arange(len(randoms.z)), alpha, size)))
+    return data_modes, baseline_random_modes, alphas
+
+
+def measure(data_rows, all_randoms, reference, cap_index, side_index, size):
+    compensation, shell, modes, k = monopole_geometry(size)
+    np.testing.assert_array_equal(modes, reference["mode_counts"])
+    np.testing.assert_allclose(k, reference["k"], rtol=1e-13)
+    norm = reference["normalization"]
+    wanted = np.array(reference["raw_real"][0])
+    scale = np.max(np.abs(wanted))
+    data_modes, baseline_random_modes, alphas = baseline_fields(data_rows, all_randoms, size)
 
     def cross(qso, lrg):
         return shell(qso * lrg.conj() * compensation)
