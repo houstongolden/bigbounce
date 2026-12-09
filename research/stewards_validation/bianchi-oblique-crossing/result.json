@@ -1,0 +1,48 @@
+{
+  "w": -0.0029,
+  "initial_shear": 1e-22,
+  "final_shear": 0.01,
+  "band": 2000,
+  "lower_log_crossing_slope": 0.3115371164134477,
+  "initial_shear_threshold": {
+    "all_orientations_and_directions": 4.219534149288635e-23,
+    "mean_background": 9.444256660010179e-23,
+    "any_orientation_and_direction": 2.1138348618269243e-22
+  },
+  "draws_per_orientation": 200000,
+  "uniform_comoving_direction": {
+    "slow_axisymmetric": {
+      "orientation": [
+        -2,
+        1,
+        1
+      ],
+      "solid_angle_fraction": 0.4966114850658038,
+      "midpoint_discretization_difference": 7.719935801731026e-13,
+      "sample_fraction": 0.496075,
+      "sampling_standard_error": 0.0011180083138477566
+    },
+    "fast_axisymmetric": {
+      "orientation": [
+        -1,
+        -1,
+        2
+      ],
+      "solid_angle_fraction": 0.34564763809506005,
+      "midpoint_discretization_difference": 1.571520691356909e-13,
+      "sample_fraction": 0.346915,
+      "sampling_standard_error": 0.0010634268860019631
+    },
+    "maximal_span": {
+      "orientation": [
+        -1.7320508075688772,
+        0,
+        1.7320508075688772
+      ],
+      "solid_angle_fraction": 0.3913654986912867,
+      "midpoint_discretization_difference": 3.885780586188048e-16,
+      "sample_fraction": 0.39224,
+      "sampling_standard_error": 0.0010913261316522372
+    }
+  }
+}
