@@ -1,0 +1,29 @@
+{
+  "scope": "Analytic Gaussian-contrast model and exact Gaussian paint-bank simulations only",
+  "layout": {
+    "mocks": 8,
+    "batches_per_mock": 2,
+    "banks_per_cap_per_batch": 10
+  },
+  "nominal_alpha": 0.05,
+  "degrees_of_freedom": [
+    7,
+    8
+  ],
+  "cutoff": 3.5004638550449405,
+  "delta_variance_per_batch": 0.0667509491221613,
+  "analytic_power_tau_0.15": 0.1614363702936297,
+  "analytic_tau_at_80_percent_power": 0.4388183549624196,
+  "draws_per_scenario": 200000,
+  "seed": 2026121344,
+  "gaussian_paint_bank_simulation": {
+    "equal_variance_null": 0.048445,
+    "equal_variance_power_tau_0.15": 0.138825,
+    "unequal_variance_null": 0.082905,
+    "mixed_within_pair_correlations_for_unequal_variance_null": [
+      0.6,
+      0.95
+    ],
+    "common_variance_scale_1.5_rejection_decisions_identical": true
+  }
+}
