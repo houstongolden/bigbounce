@@ -1,0 +1,325 @@
+{
+  "retarded_source_sha256": "bb44574e98d44486724a09ced8a868fee67f208b8c1afb45bc269ececf734450",
+  "cases": [
+    {
+      "entry_ratio": 0.05,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        1.4020102543568715e-22,
+        1.257033516229397e-22
+      ],
+      "initial_extrinsic_projection_error": 1.4020102543568715e-22,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466816481735,
+        "Radau": 0.00019238466816809166
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.05,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -1.034400383285967e-06,
+        1.0344003832859668e-06
+      ],
+      "initial_extrinsic_projection_error": 2.117582368135751e-22,
+      "propagated_outgoing_curvature_third": 1.9900277448803064e-10,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466816481735,
+        "Radau": 0.00019238466816809166
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.05,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -3.110384989774221e-20,
+        -2.870065013415336e-19
+      ],
+      "initial_extrinsic_projection_error": 2.870065013415336e-19,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466816481735,
+        "Radau": 0.00019238466816809166
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.05,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        0.0012095974652703322,
+        -0.0012083719488031738
+      ],
+      "initial_extrinsic_projection_error": 2.168404344971009e-19,
+      "propagated_outgoing_curvature_third": -2.3247223639017226e-07,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466816481735,
+        "Radau": 0.00019238466816809166
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        5.608041017427486e-22,
+        5.028134064917588e-22
+      ],
+      "initial_extrinsic_projection_error": 5.608041017427486e-22,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846681627274,
+        "Radau": 0.00019238466816600178
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -4.137601533143868e-06,
+        4.137601533143867e-06
+      ],
+      "initial_extrinsic_projection_error": 8.470329472543003e-22,
+      "propagated_outgoing_curvature_third": 7.960110979434752e-10,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846681627274,
+        "Radau": 0.00019238466816600178
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        1.3789710624342823e-19,
+        -6.274595963209814e-19
+      ],
+      "initial_extrinsic_projection_error": 6.274595963209814e-19,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846681627274,
+        "Radau": 0.00019238466816600178
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.1,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        0.0024205035233588476,
+        -0.002415203836361315
+      ],
+      "initial_extrinsic_projection_error": 8.673617379884035e-19,
+      "propagated_outgoing_curvature_third": -4.646481886037178e-07,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846681627274,
+        "Radau": 0.00019238466816600178
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        3.046387689418833e-21,
+        3.473133842969532e-21
+      ],
+      "initial_extrinsic_projection_error": 3.473133842969532e-21,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466814809892,
+        "Radau": 0.00019238466815137267
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -2.5860009582149178e-05,
+        2.586000958214917e-05
+      ],
+      "initial_extrinsic_projection_error": 3.3881317890172014e-21,
+      "propagated_outgoing_curvature_third": 4.975069361768427e-09,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466814809892,
+        "Radau": 0.00019238466815137267
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        4.3160060819288244e-19,
+        -2.3108706785138094e-18
+      ],
+      "initial_extrinsic_projection_error": 2.3108706785138094e-18,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466814809892,
+        "Radau": 0.00019238466815137267
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.25,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        0.006068528659312853,
+        -0.006027950219411418
+      ],
+      "initial_extrinsic_projection_error": 1.734723475976807e-18,
+      "propagated_outgoing_curvature_third": -1.1596852025747254e-06,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.00019238466814809892,
+        "Radau": 0.00019238466815137267
+      },
+      "prior_adjoint_propagation_error": null
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        1.2185550757675332e-20,
+        1.389253537187813e-20
+      ],
+      "initial_extrinsic_projection_error": 1.389253537187813e-20,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846680958534,
+        "Radau": 0.00019238466809912754
+      },
+      "prior_adjoint_propagation_error": 0.0
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_phase_over_pi": 0,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -0.00010344003832859671,
+        0.00010344003832859668
+      ],
+      "initial_extrinsic_projection_error": 1.3552527156068805e-20,
+      "propagated_outgoing_curvature_third": 1.990027744166943e-08,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846680958534,
+        "Radau": 0.00019238466809912754
+      },
+      "prior_adjoint_propagation_error": 2.63966568355472e-19
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_canonical_momentum",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        -1.3423602614256628e-18,
+        -2.3663521140580012e-18
+      ],
+      "initial_extrinsic_projection_error": 2.3663521140580012e-18,
+      "propagated_outgoing_curvature_third": 0.0,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846680958534,
+        "Radau": 0.00019238466809912754
+      },
+      "prior_adjoint_propagation_error": 0.0
+    },
+    {
+      "entry_ratio": 0.5,
+      "incoming_phase_over_pi": -0.19591301811713094,
+      "incoming_cubic_boundary": "zero_coordinate_velocity",
+      "initial_intrinsic_cubic_harmonics": [
+        0,
+        0
+      ],
+      "initial_extrinsic_cubic_harmonics": [
+        0.012244326186873905,
+        -0.012032309786155769
+      ],
+      "initial_extrinsic_projection_error": 0.0,
+      "propagated_outgoing_curvature_third": -2.3148319246360667e-06,
+      "homogeneous_solver_transfer": {
+        "DOP853": 0.0001923846680958534,
+        "Radau": 0.00019238466809912754
+      },
+      "prior_adjoint_propagation_error": 2.992397996059992e-17
+    }
+  ]
+}
