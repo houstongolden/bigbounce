@@ -1,0 +1,21 @@
+{
+  "scope": "Published EZmock 1 archives, one rank, archived bank wall times",
+  "by_cap": {
+    "north": {
+      "archive_sha256": "2f5a40a99b6d015b5caed7e6a567d06ab390399a941ee358f902101b242eefd7",
+      "banks": 40,
+      "min_seconds": 181.41083212499507,
+      "median_seconds": 184.15411662499537,
+      "max_seconds": 321.4555670419941
+    },
+    "south": {
+      "archive_sha256": "e71421b7a3b6197390e1a56d4ec3c7b4a7486a832d0fd9f05c65e0394239478a",
+      "banks": 40,
+      "min_seconds": 119.99340558401309,
+      "median_seconds": 123.03808791647316,
+      "max_seconds": 130.15138429199578
+    }
+  },
+  "banks_per_cap_in_pilot": 160,
+  "median_projection_serial_rank_hours": 13.652986868509712
+}

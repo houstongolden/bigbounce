@@ -1,0 +1,113 @@
+{
+  "seed": 2026120911,
+  "tau": 0.15,
+  "cases": {
+    "eight_mocks_ten_banks": {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "critical_concordant_pairs": null,
+      "minimum_p": 0.0625,
+      "null_size": 0.0,
+      "gaussian_planning_power": 0.0,
+      "gaussian_planning_concordance": 0.5693927519789075,
+      "batch_variance": 0.08153129889410266
+    },
+    "ten_mocks_ten_banks": {
+      "mocks": 10,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 400,
+      "critical_concordant_pairs": 5,
+      "minimum_p": 0.03125,
+      "null_size": 0.03125,
+      "gaussian_planning_power": 0.05984938233644943,
+      "gaussian_planning_concordance": 0.5693927519789075,
+      "batch_variance": 0.08153129889410266
+    },
+    "ten_mocks_eight_banks": {
+      "mocks": 10,
+      "banks_per_cap_per_batch": 8,
+      "total_banks": 320,
+      "critical_concordant_pairs": 5,
+      "minimum_p": 0.03125,
+      "null_size": 0.03125,
+      "gaussian_planning_power": 0.052073248036156546,
+      "gaussian_planning_concordance": 0.553761723302227,
+      "batch_variance": 0.11135242281993249
+    },
+    "sixteen_mocks_ten_banks": {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "critical_concordant_pairs": 7,
+      "minimum_p": 0.00390625,
+      "null_size": 0.03515625,
+      "gaussian_planning_power": 0.07789113593792331,
+      "gaussian_planning_concordance": 0.5693927519789075,
+      "batch_variance": 0.08153129889410266
+    },
+    "least_banks_in_planning_grid": {
+      "mocks": 60,
+      "banks_per_cap_per_batch": 49,
+      "total_banks": 11760,
+      "critical_concordant_pairs": 20,
+      "minimum_p": 9.313225746154785e-10,
+      "null_size": 0.049368573352694525,
+      "gaussian_planning_power": 0.8012119701871672,
+      "gaussian_planning_concordance": 0.7187097698861349,
+      "batch_variance": 0.012972421182077126
+    }
+  },
+  "synthetic_checks": {
+    "heterogeneous_finite_null": {
+      "trials": 30000,
+      "rejections": 1043,
+      "rejection_fraction": 0.03476666666666667,
+      "wilson_95": [
+        0.032752576138983795,
+        0.03689988691941939
+      ],
+      "concordance_fraction": 0.4981541666666667
+    },
+    "symmetric_t5_null": {
+      "trials": 30000,
+      "rejections": 1032,
+      "rejection_fraction": 0.0344,
+      "wilson_95": [
+        0.032396518460372975,
+        0.036522705155001084
+      ],
+      "concordance_fraction": 0.4991375
+    },
+    "asymmetric_mean_zero_null": {
+      "trials": 30000,
+      "rejections": 24850,
+      "rejection_fraction": 0.8283333333333334,
+      "wilson_95": [
+        0.8240242602248987,
+        0.8325583319420947
+      ],
+      "concordance_fraction": 0.9049083333333333
+    },
+    "selected_finite_bank_alternative": {
+      "trials": 30000,
+      "rejections": 24118,
+      "rejection_fraction": 0.8039333333333334,
+      "wilson_95": [
+        0.799401922473763,
+        0.8083869176662013
+      ],
+      "concordance_fraction": 0.7187833333333333
+    },
+    "unequal_finite_null": {
+      "trials": 30000,
+      "rejections": 1044,
+      "rejection_fraction": 0.0348,
+      "wilson_95": [
+        0.03278494809662451,
+        0.03693417309296314
+      ],
+      "concordance_fraction": 0.5005625
+    }
+  }
+}
