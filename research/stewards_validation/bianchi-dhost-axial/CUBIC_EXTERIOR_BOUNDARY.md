@@ -82,3 +82,20 @@ python compare_cubic_resonant_replays.py cubic-exterior-boundary.json \
 ```
 
 The full integrations are in `replay_cubic_particular_form.py` and `replay_cubic_original_form.py`. They require NumPy and SciPy. See the [comparison archive](cubic-resonant-replay-comparison.json) for unrounded values and errors.
+
+## Sensitivity to the missing incoming tensor state
+
+Starting from the scalar-corrected curve \(C_0\), keep both scalar coordinates fixed. Add \(\lambda(T_a+T_p)\), where \(T_a\) and \(T_p\) are the archived amplitude and momentum contributions from the leading frozen tensor seed. The same dimensionless multiplier applies to both tensor coordinates at both starts. Thus \(\lambda=0\) keeps the corrected state and \(\lambda=1\) adds the whole frozen tensor seed to it. The fixed-wave evolution is affine in those coordinates, so the archived columns give this continuation without additional integration.
+
+For each phase curve write \(C_\lambda=a x^3+b x^2y+c xy^2+d y^3\), with \((x,y)=(\cos\theta,\sin\theta)\). Its projective root count changes only at a zero of the binary cubic discriminant, a quartic in \(\lambda\). Solve for the real discriminant zeros, then count the phase roots directly inside each interval. A separate 65-digit bisection calculation using the depressed-cubic discriminant reproduced all eight crossings to within \(2.2\times 10^{-18}\) in the multiplier for the stored coefficients.
+
+| Start | Wavenumber ratio | Roots at zero | Closest negative crossing | Closest positive crossing |
+|---:|---:|---:|---:|---:|
+| −6.5 | 0.80 | 1 | −2.496 × 10⁻³ | None |
+| −8 | 0.80 | 3 | −1.180 × 10⁻⁴ | +4.260 × 10⁻⁵ |
+| −6.5 | 0.82 | 1 | −1.413 × 10⁻⁴ | None |
+| −8 | 0.82 | 1 | −2.678 × 10⁻⁴ | None |
+
+At ratio 0.80, restoring just \(5\times10^{-5}\) of the frozen tensor seed leaves one root at −6.5 and reduces the −8 curve from three roots to one. At the same multiplier the maximum between-start coefficient change is 298.62, down from 331.91 with the tensor increment set to zero. A smaller coefficient excursion can therefore coexist with a change in phase topology. The scale here measures one prescribed direction relative to the archived seed. The calculation places no prior on its amplitude, assigns no uncertainty to the physical incoming solution, and gives no bound on tensor perturbations in other directions.
+
+Reproduce the [numerical archive](cubic-tensor-seed-sensitivity.json) with `python cubic_tensor_seed_sensitivity.py cubic-exterior-boundary.json`.
