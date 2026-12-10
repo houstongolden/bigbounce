@@ -1,0 +1,23 @@
+[
+  {
+    "wavenumber_factor": 0.8,
+    "theta": 0.31,
+    "measured_difference": -2161.4235662178016,
+    "homogeneous_prediction": -2161.423567265337,
+    "normalized_condition_number": 1.0079919134864104
+  },
+  {
+    "wavenumber_factor": 1.0,
+    "theta": 0.31,
+    "measured_difference": 4685.104756109774,
+    "homogeneous_prediction": 4685.104755120162,
+    "normalized_condition_number": 1.0038578347561682
+  },
+  {
+    "wavenumber_factor": 1.2,
+    "theta": 0.31,
+    "measured_difference": 790.8743146935954,
+    "homogeneous_prediction": 790.8743157740421,
+    "normalized_condition_number": 1.0014031693814571
+  }
+]
