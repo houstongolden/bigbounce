@@ -51,4 +51,6 @@ Write the exit coefficient as (C(	heta)) in the first and third real Fourier har
 
 The 0.80 corrected endpoints sit on different sides of the repeated-root set, with both a finite margin and a smaller absolute coefficient excursion than gradual preparation. At 0.82 both corrected endpoints have one root, while the abrupt pair changes from one to three. In coefficient space the straight chord between the 0.80 abrupt endpoints passes through a one-root region even though both endpoints have three. Chord fractions describe interpolation of the endpoint coefficient vectors. Actual intermediate start clocks require separate integrations.
 
+The nearest repeated root is double for all 12 abrupt, leading-seed, and corrected curves. In each case the root count differs just below and above the computed perturbation. All four gradual-onset curves instead reach a triple root first. The straight perturbation reaches that triple root from a one-root curve and continues into another one-root curve. Small signed slope perturbations at the triple root recover both one- and three-root curves.
+
 The [root-margin archive](cubic-boundary-root-margin.json) includes all 16 projections and the chord events. To reproduce it, run `python cubic_boundary_root_margin.py cubic-exterior-boundary.json`.

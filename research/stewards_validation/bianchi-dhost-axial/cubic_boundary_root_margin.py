@@ -33,14 +33,37 @@ def nearest_repeated_root(basis):
 
     theta = min(candidates, key=lambda angle: projection(angle)[0])
     distance, perturbation = projection(theta)
-    np.testing.assert_allclose(np.array(phase_rows(theta)) @ (harmonic + perturbation), 0,
-                               atol=1e-13 * np.linalg.norm(harmonic))
+    phase, slope = phase_rows(theta)
+    repeated = harmonic + perturbation
+    norm = np.linalg.norm(harmonic)
+    np.testing.assert_allclose(np.array([phase, slope]) @ repeated, 0, atol=1e-13 * norm)
+    harmonic_squares = np.array([1, 1, 9, 9])
+    curvature = (-phase * harmonic_squares) @ repeated
+    multiplicity = 3 if abs(curvature) <= 1e-12 * norm else 2
+
+    def root_count(coefficients):
+        basis = fit_basis([phase_rows(angle)[0] @ coefficients for angle in CALIBRATION])
+        return len(projective_roots(basis))
+
+    radial_counts = [root_count(harmonic + scale * perturbation) for scale in (0.99, 1.01)]
+    if multiplicity == 2:
+        assert sorted(radial_counts) == [1, 3]
+        slope_counts = None
+    else:
+        jerk = (-slope * harmonic_squares) @ repeated
+        assert abs(jerk) > 1e-12 * norm
+        offset = 1e-3 * norm * slope / np.linalg.norm(slope)
+        slope_counts = [root_count(repeated + sign * offset) for sign in (-1, 1)]
+        assert sorted(slope_counts) == [1, 3]
     phase, slope = phase_rows(np.linspace(0, math.pi, 32769))
     grid_distance = np.sqrt((harmonic @ phase)**2 / 2 + (harmonic @ slope)**2 / 10)
     assert distance <= grid_distance.min() * (1 + 1e-12)
     assert grid_distance.min() - distance < 2e-4 * np.linalg.norm(harmonic)
     return {
         "nearest_repeated_root_phase": theta,
+        "multiplicity": multiplicity,
+        "root_counts_at_99_and_101_percent_of_perturbation": radial_counts,
+        "root_counts_for_signed_slope_perturbations_at_triple_root": slope_counts,
         "rms_coefficient_distance": float(distance / np.linalg.norm(harmonic)),
         "harmonic_coefficients": harmonic.tolist(),
         "nearest_perturbation": perturbation.tolist(),
