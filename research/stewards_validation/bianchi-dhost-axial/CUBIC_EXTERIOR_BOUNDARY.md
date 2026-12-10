@@ -134,3 +134,23 @@ z\left[\left(\frac{iKD}{2C}+\frac{1-\ell D/C}{4}\right)m
 The \(m=Kz^2\) test changes the source by 3.22 times its leading value in magnitude on the sampled slices, even though this residual is one order smaller in \(D/K\) than the prescribed scalar momentum. The \(Z=z^2\) test changes the source by 9.56 times that value. These are normalized response directions. Their physical coefficients require a coupled scalar solution. An independent Codex/Astra review checked the phase signs and identified the scalar residual as a leading-order dependency. No tensor seed has been propagated through the bounce in this check. [Case 1 action](https://arxiv.org/abs/2002.08269v2)
 
 Reproduce the [12-slice archive](cubic-tensor-resonant-source.json) with `python cubic_tensor_resonant_source.py`.
+
+## The leading tensor drive cancels in the coupled scalar expansion
+
+The instantaneous projection above holds the scalar state at its earlier prescribed value. A co-rotating scalar state that satisfies the equations through the next necessary order has a different momentum. Write the positive temporal part of the linear tensor mode as \(z\), with \(\dot z=(iK-D)z\) to first adiabatic order. In the exact kinetic-shear exterior, \(\dot D=-3HD\), \(\dot K=-\ell K\), and \(C=D(D+2\ell)\). Use the bounded scalar ansatz
+
+\[
+Z=gz^2,\qquad u\widetilde P=\left(\frac{K^2}{2D}+iK\beta\right)z^2,
+\qquad
+\beta=\frac{3+\ell/D}{4}+\frac{2Cg}{D^2},
+\]
+
+where \(g\) is slowly varying at this order. The proper-time scalar momentum equation at order \(K^2 z^2\) gives \(-\ell/(2D)-2\beta=-(D+2\ell)/(2D)-1-4Cg/D^2\). The scalar curvature equation at order \(Kz^2\) gives \(2g=(D^2/C)(\beta-1/2)-(1-D\ell/C)/4\). Both yield the same \(\beta\) and leave \(g\) free at this order.
+
+The leading lapse and shift are then \(N_2=iKz^2(1+8g)/(4D)\) and \(\xi_2=K^2z^2(1+8g)/(2D)\). The two contributions to the positive third-harmonic tensor source, \(iKzN_2/2\) and \(z\xi_2/4\), cancel exactly at order \(K^2 z^3/D\). This holds for the slowly varying bounded co-rotating family, including \(Z=0\) at this order. The previous power-law primitive obtained from imposing the earlier scalar state therefore cannot be used as the leading coupled tensor seed. A separate Pro Codex/Astra calculation independently reproduced the cancellation and the freedom in \(g\).
+
+We substituted the truncated ansatz into the original scalar and tensor source equations on six modeled exterior slices at each of two wavenumbers. For each slice we used \(g=-0.5,0,0.5\). Across all 36 cases the third-frequency tensor source is 0.022%–1.693% of the earlier leading coefficient. With \(g=0\), it is 0.196%–0.201% at −6.5 and 0.0343%–0.0351% at −8. Real-phase Fourier projection agrees with direct evaluation of the complex coefficient to \(1.5\times10^{-12}\), in units of the previous leading source. On an exact kinetic background, doubling \(K/|D|\) from 1,000 to 2,000 reduces the normalized source and both normalized scalar substitution defects by about half in all nine shear and curvature combinations.
+
+The measured finite remainder belongs to the truncated ansatz. The first surviving coupled source requires the next adiabatic order and boundary conditions for the free scalar and tensor modes. These local tests do not determine that source or a remote-past incoming state. [Case 1 action](https://arxiv.org/html/2002.08269v2#S4.SS1)
+
+The [36-case check and exact-scaling controls](cubic-coupled-source-cancellation.json) replay with `python cubic_coupled_source_cancellation.py`.

@@ -1,0 +1,609 @@
+{
+  "modeled_exterior": [
+    {
+      "clock": -5.5,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 282.07357146933197,
+      "scalar_curvature_defect_over_k": 0.0008647578633469283,
+      "scalar_momentum_defect_over_k_squared": 0.0061964545058962005,
+      "prescribed_boundary_source_over_previous_leading": 1.0000027700218324,
+      "coupled_source_over_previous_leading": 0.004135215339896535,
+      "fourier_error_over_previous_leading": 7.304724313929593e-15
+    },
+    {
+      "clock": -5.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 282.07357146933197,
+      "scalar_curvature_defect_over_k": 0.0013393940264522178,
+      "scalar_momentum_defect_over_k_squared": 0.002205711411634909,
+      "prescribed_boundary_source_over_previous_leading": 1.0000027700218324,
+      "coupled_source_over_previous_leading": 0.006402568966697571,
+      "fourier_error_over_previous_leading": 1.653848733850255e-14
+    },
+    {
+      "clock": -5.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 282.07357146933197,
+      "scalar_curvature_defect_over_k": 0.003540935274382866,
+      "scalar_momentum_defect_over_k_squared": 0.0017965858609488561,
+      "prescribed_boundary_source_over_previous_leading": 1.0000027700218324,
+      "coupled_source_over_previous_leading": 0.01692821780008739,
+      "fourier_error_over_previous_leading": 1.67813806545617e-14
+    },
+    {
+      "clock": -5.5,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 289.1254107560652,
+      "scalar_curvature_defect_over_k": 0.0008437291595404092,
+      "scalar_momentum_defect_over_k_squared": 0.006045398140963492,
+      "prescribed_boundary_source_over_previous_leading": 1.0000026365466588,
+      "coupled_source_over_previous_leading": 0.004034658909198378,
+      "fourier_error_over_previous_leading": 9.491371390758053e-15
+    },
+    {
+      "clock": -5.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 289.1254107560652,
+      "scalar_curvature_defect_over_k": 0.001306766523890513,
+      "scalar_momentum_defect_over_k_squared": 0.0021521303160976332,
+      "prescribed_boundary_source_over_previous_leading": 1.0000026365466588,
+      "coupled_source_over_previous_leading": 0.006246602384487338,
+      "fourier_error_over_previous_leading": 8.23071086134922e-15
+    },
+    {
+      "clock": -5.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 289.1254107560652,
+      "scalar_curvature_defect_over_k": 0.003454586373761256,
+      "scalar_momentum_defect_over_k_squared": 0.0017530337082565998,
+      "prescribed_boundary_source_over_previous_leading": 1.0000026365466588,
+      "coupled_source_over_previous_leading": 0.016515408466833612,
+      "fourier_error_over_previous_leading": 7.26239959972211e-15
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 503.9807786197613,
+      "scalar_curvature_defect_over_k": 0.00048353984981123614,
+      "scalar_momentum_defect_over_k_squared": 0.0034659352546771616,
+      "prescribed_boundary_source_over_previous_leading": 1.0000008677110281,
+      "coupled_source_over_previous_leading": 0.0023116750141858274,
+      "fourier_error_over_previous_leading": 8.713700546441223e-14
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 503.9807786197613,
+      "scalar_curvature_defect_over_k": 0.0007494688919749712,
+      "scalar_momentum_defect_over_k_squared": 0.001233479529184182,
+      "prescribed_boundary_source_over_previous_leading": 1.0000008677110281,
+      "coupled_source_over_previous_leading": 0.003582495934302003,
+      "fourier_error_over_previous_leading": 9.222217703751722e-14
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 503.9807786197613,
+      "scalar_curvature_defect_over_k": 0.0019817578827495044,
+      "scalar_momentum_defect_over_k_squared": 0.0010022250328850576,
+      "prescribed_boundary_source_over_previous_leading": 1.0000008677110281,
+      "coupled_source_over_previous_leading": 0.009473301834420413,
+      "fourier_error_over_previous_leading": 7.714482970291288e-14
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 516.5802980852553,
+      "scalar_curvature_defect_over_k": 0.00047176356163163203,
+      "scalar_momentum_defect_over_k_squared": 0.003381421467184804,
+      "prescribed_boundary_source_over_previous_leading": 1.000000825899848,
+      "coupled_source_over_previous_leading": 0.002255375993460454,
+      "fourier_error_over_previous_leading": 1.1102387954608167e-13
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 516.5802980852553,
+      "scalar_curvature_defect_over_k": 0.0007312003675539627,
+      "scalar_momentum_defect_over_k_squared": 0.001203454522011262,
+      "prescribed_boundary_source_over_previous_leading": 1.000000825899848,
+      "coupled_source_over_previous_leading": 0.0034951714305029046,
+      "fourier_error_over_previous_leading": 7.077962171848145e-14
+    },
+    {
+      "clock": -6.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 516.5802980852553,
+      "scalar_curvature_defect_over_k": 0.0019334265620594472,
+      "scalar_momentum_defect_over_k_squared": 0.0009778543520316163,
+      "prescribed_boundary_source_over_previous_leading": 1.000000825899848,
+      "coupled_source_over_previous_leading": 0.009242266042125196,
+      "fourier_error_over_previous_leading": 6.193333427561578e-14
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 900.4620565922636,
+      "scalar_curvature_defect_over_k": 0.00027051217528939556,
+      "scalar_momentum_defect_over_k_squared": 0.0019393532653086132,
+      "prescribed_boundary_source_over_previous_leading": 1.0000002718130447,
+      "coupled_source_over_previous_leading": 0.001293118066788384,
+      "fourier_error_over_previous_leading": 1.2661168975573445e-13
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 900.4620565922636,
+      "scalar_curvature_defect_over_k": 0.0004194190109814352,
+      "scalar_momentum_defect_over_k_squared": 0.0006900700271628223,
+      "prescribed_boundary_source_over_previous_leading": 1.0000002718130447,
+      "coupled_source_over_previous_leading": 0.002004817420468821,
+      "fourier_error_over_previous_leading": 1.3265272399994447e-13
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 900.4620565922636,
+      "scalar_curvature_defect_over_k": 0.0011091518404372236,
+      "scalar_momentum_defect_over_k_squared": 0.0005601224012136869,
+      "prescribed_boundary_source_over_previous_leading": 1.0000002718130447,
+      "coupled_source_over_previous_leading": 0.0053018213195882525,
+      "fourier_error_over_previous_leading": 1.348283453639674e-13
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 922.9736080070702,
+      "scalar_curvature_defect_over_k": 0.00026391910487929903,
+      "scalar_momentum_defect_over_k_squared": 0.0018920578280643664,
+      "prescribed_boundary_source_over_previous_leading": 1.000000258715569,
+      "coupled_source_over_previous_leading": 0.001261601536724912,
+      "fourier_error_over_previous_leading": 2.8920093372873405e-13
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 922.9736080070702,
+      "scalar_curvature_defect_over_k": 0.00040919236682609674,
+      "scalar_momentum_defect_over_k_squared": 0.0006732555663435065,
+      "prescribed_boundary_source_over_previous_leading": 1.000000258715569,
+      "coupled_source_over_previous_leading": 0.001955934174689254,
+      "fourier_error_over_previous_leading": 2.934955813076429e-13
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 922.9736080070702,
+      "scalar_curvature_defect_over_k": 0.001082100524168151,
+      "scalar_momentum_defect_over_k_squared": 0.0005464812541001479,
+      "prescribed_boundary_source_over_previous_leading": 1.000000258715569,
+      "coupled_source_over_previous_leading": 0.005172514202557122,
+      "fourier_error_over_previous_leading": 2.919423065548478e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 1608.8546506160537,
+      "scalar_curvature_defect_over_k": 0.00015137117744342136,
+      "scalar_momentum_defect_over_k_squared": 0.0010853224611687205,
+      "prescribed_boundary_source_over_previous_leading": 1.00000008514649,
+      "coupled_source_over_previous_leading": 0.0007235649587337574,
+      "fourier_error_over_previous_leading": 2.2214165900073957e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 1608.8546506160537,
+      "scalar_curvature_defect_over_k": 0.00023473012735679123,
+      "scalar_momentum_defect_over_k_squared": 0.0003861415799803641,
+      "prescribed_boundary_source_over_previous_leading": 1.00000008514649,
+      "coupled_source_over_previous_leading": 0.001122001538128171,
+      "fourier_error_over_previous_leading": 1.315714862870879e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 1608.8546506160537,
+      "scalar_curvature_defect_over_k": 0.0006207767760229265,
+      "scalar_momentum_defect_over_k_squared": 0.0003132928605880717,
+      "prescribed_boundary_source_over_previous_leading": 1.00000008514649,
+      "coupled_source_over_previous_leading": 0.00296731041848804,
+      "fourier_error_over_previous_leading": 1.8900996366697572e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 1649.076016881455,
+      "scalar_curvature_defect_over_k": 0.0001476805168684289,
+      "scalar_momentum_defect_over_k_squared": 0.001058852799014634,
+      "prescribed_boundary_source_over_previous_leading": 1.000000081043655,
+      "coupled_source_over_previous_leading": 0.0007059233484153938,
+      "fourier_error_over_previous_leading": 3.7449976258462727e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 1649.076016881455,
+      "scalar_curvature_defect_over_k": 0.0002290058531231955,
+      "scalar_momentum_defect_over_k_squared": 0.0003767280464435193,
+      "prescribed_boundary_source_over_previous_leading": 1.000000081043655,
+      "coupled_source_over_previous_leading": 0.0010946397104319753,
+      "fourier_error_over_previous_leading": 3.270151962260831e-13
+    },
+    {
+      "clock": -7.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 1649.076016881455,
+      "scalar_curvature_defect_over_k": 0.0006056362007635557,
+      "scalar_momentum_defect_over_k_squared": 0.0003056571894737581,
+      "prescribed_boundary_source_over_previous_leading": 1.000000081043655,
+      "coupled_source_over_previous_leading": 0.0028949385343920945,
+      "fourier_error_over_previous_leading": 3.4842862155581115e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 2874.5388525663984,
+      "scalar_curvature_defect_over_k": 8.471254134274331e-05,
+      "scalar_momentum_defect_over_k_squared": 0.000607418085143048,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000266724989,
+      "coupled_source_over_previous_leading": 0.0004049256970096573,
+      "fourier_error_over_previous_leading": 6.739893716193822e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 2874.5388525663984,
+      "scalar_curvature_defect_over_k": 0.00013137212859001604,
+      "scalar_momentum_defect_over_k_squared": 0.0002160962136488454,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000266724989,
+      "coupled_source_over_previous_leading": 0.0006279528496392654,
+      "fourier_error_over_previous_leading": 8.797624508743101e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 2874.5388525663984,
+      "scalar_curvature_defect_over_k": 0.00034744173942201996,
+      "scalar_momentum_defect_over_k_squared": 0.00017529618751040328,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000266724989,
+      "coupled_source_over_previous_leading": 0.001660760214133892,
+      "fourier_error_over_previous_leading": 8.49058424041315e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 2946.4023238805576,
+      "scalar_curvature_defect_over_k": 8.264674548352098e-05,
+      "scalar_momentum_defect_over_k_squared": 0.0005926034553652298,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000253872683,
+      "coupled_source_over_previous_leading": 0.00039505120048851717,
+      "fourier_error_over_previous_leading": 3.583371790640029e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 2946.4023238805576,
+      "scalar_curvature_defect_over_k": 0.00012816816460931306,
+      "scalar_momentum_defect_over_k_squared": 0.00021082682859317135,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000253872683,
+      "coupled_source_over_previous_leading": 0.0006126380457140268,
+      "fourier_error_over_previous_leading": 2.638100252019912e-13
+    },
+    {
+      "clock": -7.5,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 2946.4023238805576,
+      "scalar_curvature_defect_over_k": 0.0003389676391491255,
+      "scalar_momentum_defect_over_k_squared": 0.00017102222037868452,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000253872683,
+      "coupled_source_over_previous_leading": 0.0016202542909612779,
+      "fourier_error_over_previous_leading": 2.4731998372380195e-13
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 5135.93534482812,
+      "scalar_curvature_defect_over_k": 4.741056671330661e-05,
+      "scalar_momentum_defect_over_k_squared": 0.00033996010461000956,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000083552767,
+      "coupled_source_over_previous_leading": 0.00022662099012609176,
+      "fourier_error_over_previous_leading": 1.357880004326367e-12
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 5135.93534482812,
+      "scalar_curvature_defect_over_k": 7.352663226908064e-05,
+      "scalar_momentum_defect_over_k_squared": 0.00012094047744507292,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000083552767,
+      "coupled_source_over_previous_leading": 0.00035145372706041903,
+      "fourier_error_over_previous_leading": 1.490336173399147e-12
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 5135.93534482812,
+      "scalar_curvature_defect_over_k": 0.00019445968223462257,
+      "scalar_momentum_defect_over_k_squared": 9.80987280224151e-05,
+      "prescribed_boundary_source_over_previous_leading": 1.0000000083552767,
+      "coupled_source_over_previous_leading": 0.0009295087879518516,
+      "fourier_error_over_previous_leading": 1.4086961648646443e-12
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "curvature_coefficient": -0.5,
+      "k_over_abs_d": 5264.333728448823,
+      "scalar_curvature_defect_over_k": 4.6254311889369455e-05,
+      "scalar_momentum_defect_over_k_squared": 0.0003316685189851743,
+      "prescribed_boundary_source_over_previous_leading": 1.000000007952673,
+      "coupled_source_over_previous_leading": 0.00022109412938589094,
+      "fourier_error_over_previous_leading": 5.970363641400994e-14
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.0,
+      "k_over_abs_d": 5264.333728448823,
+      "scalar_curvature_defect_over_k": 7.17333640643615e-05,
+      "scalar_momentum_defect_over_k_squared": 0.00011799105645734551,
+      "prescribed_boundary_source_over_previous_leading": 1.000000007952673,
+      "coupled_source_over_previous_leading": 0.00034288199213344567,
+      "fourier_error_over_previous_leading": 1.3176430730875463e-13
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "curvature_coefficient": 0.5,
+      "k_over_abs_d": 5264.333728448823,
+      "scalar_curvature_defect_over_k": 0.00018971678727925363,
+      "scalar_momentum_defect_over_k_squared": 9.570650242919887e-05,
+      "prescribed_boundary_source_over_previous_leading": 1.000000007952673,
+      "coupled_source_over_previous_leading": 0.0009068379573045976,
+      "fourier_error_over_previous_leading": 8.842901506691515e-14
+    }
+  ],
+  "exact_kinetic_scaling": [
+    {
+      "ell_over_d": 0.1,
+      "samples": [
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.00011250000000000005,
+          "scalar_momentum_defect_over_k_squared": 0.0016300004666053405,
+          "prescribed_boundary_source_over_previous_leading": 1.0000002307954545,
+          "coupled_source_over_previous_leading": 0.0004909084247047334,
+          "fourier_error_over_previous_leading": 6.361567554722165e-14
+        },
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 5.6250000000000026e-05,
+          "scalar_momentum_defect_over_k_squared": 0.000815000058340575,
+          "prescribed_boundary_source_over_previous_leading": 1.000000057698864,
+          "coupled_source_over_previous_leading": 0.00024545446217898306,
+          "fourier_error_over_previous_leading": 7.315685785429851e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 0.1,
+      "samples": [
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.0004375,
+          "scalar_momentum_defect_over_k_squared": 0.0005500005078407832,
+          "prescribed_boundary_source_over_previous_leading": 1.0000002307954545,
+          "coupled_source_over_previous_leading": 0.001909091214399343,
+          "fourier_error_over_previous_leading": 8.355951408415722e-14
+        },
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.00021875,
+          "scalar_momentum_defect_over_k_squared": 0.00027500006349502105,
+          "prescribed_boundary_source_over_previous_leading": 1.000000057698864,
+          "coupled_source_over_previous_leading": 0.0009545454927090097,
+          "fourier_error_over_previous_leading": 1.7268181412262232e-13
+        }
+      ]
+    },
+    {
+      "ell_over_d": 0.1,
+      "samples": [
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.0009875,
+          "scalar_momentum_defect_over_k_squared": 0.0005300000646307619,
+          "prescribed_boundary_source_over_previous_leading": 1.0000002307954545,
+          "coupled_source_over_previous_leading": 0.0043090906562321665,
+          "fourier_error_over_previous_leading": 5.95277152956777e-14
+        },
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.00049375,
+          "scalar_momentum_defect_over_k_squared": 0.0002650000080639445,
+          "prescribed_boundary_source_over_previous_leading": 1.000000057698864,
+          "coupled_source_over_previous_leading": 0.0021545454229381115,
+          "fourier_error_over_previous_leading": 5.66150020175583e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 1.0,
+      "samples": [
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.00075,
+          "scalar_momentum_defect_over_k_squared": 0.0010000001249999921,
+          "prescribed_boundary_source_over_previous_leading": 1.0000003750000233,
+          "coupled_source_over_previous_leading": 0.004499999624999999,
+          "fourier_error_over_previous_leading": 3.2187486830949296e-14
+        },
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.000375,
+          "scalar_momentum_defect_over_k_squared": 0.0005000000156249998,
+          "prescribed_boundary_source_over_previous_leading": 1.0000000937500013,
+          "coupled_source_over_previous_leading": 0.0022499999531249994,
+          "fourier_error_over_previous_leading": 7.043128782663472e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 1.0,
+      "samples": [
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.00025,
+          "scalar_momentum_defect_over_k_squared": 0.0010000001249999921,
+          "prescribed_boundary_source_over_previous_leading": 1.0000003750000233,
+          "coupled_source_over_previous_leading": 0.0015000003749999998,
+          "fourier_error_over_previous_leading": 3.412804421175511e-14
+        },
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.000125,
+          "scalar_momentum_defect_over_k_squared": 0.0005000000156249998,
+          "prescribed_boundary_source_over_previous_leading": 1.0000000937500013,
+          "coupled_source_over_previous_leading": 0.0007500000468749999,
+          "fourier_error_over_previous_leading": 8.192500619551308e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 1.0,
+      "samples": [
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.00125,
+          "scalar_momentum_defect_over_k_squared": 0.0010000001249999921,
+          "prescribed_boundary_source_over_previous_leading": 1.0000003750000233,
+          "coupled_source_over_previous_leading": 0.0075000003749999995,
+          "fourier_error_over_previous_leading": 4.079373697342987e-14
+        },
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.000625,
+          "scalar_momentum_defect_over_k_squared": 0.0005000000156249998,
+          "prescribed_boundary_source_over_previous_leading": 1.0000000937500013,
+          "coupled_source_over_previous_leading": 0.003750000046875,
+          "fourier_error_over_previous_leading": 3.6183534525248466e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 3.0,
+      "samples": [
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.0018214285714285715,
+          "scalar_momentum_defect_over_k_squared": 0.0120000065104149,
+          "prescribed_boundary_source_over_previous_leading": 1.000001749999508,
+          "coupled_source_over_previous_leading": 0.01275000972671348,
+          "fourier_error_over_previous_leading": 2.7148176741192287e-14
+        },
+        {
+          "curvature_coefficient": -0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.0009107142857142857,
+          "scalar_momentum_defect_over_k_squared": 0.0060000008138020285,
+          "prescribed_boundary_source_over_previous_leading": 1.0000004374999694,
+          "coupled_source_over_previous_leading": 0.006375001215839393,
+          "fourier_error_over_previous_leading": 3.4153359608100244e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 3.0,
+      "samples": [
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.00017857142857142857,
+          "scalar_momentum_defect_over_k_squared": 0.002000000562499921,
+          "prescribed_boundary_source_over_previous_leading": 1.000001749999508,
+          "coupled_source_over_previous_leading": 0.0012500012124996756,
+          "fourier_error_over_previous_leading": 1.4747098598793644e-14
+        },
+        {
+          "curvature_coefficient": 0.0,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 8.928571428571429e-05,
+          "scalar_momentum_defect_over_k_squared": 0.0010000000703124976,
+          "prescribed_boundary_source_over_previous_leading": 1.0000004374999694,
+          "coupled_source_over_previous_leading": 0.0006250001515624899,
+          "fourier_error_over_previous_leading": 2.6649855757366132e-14
+        }
+      ]
+    },
+    {
+      "ell_over_d": 3.0,
+      "samples": [
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 1000.0,
+          "scalar_curvature_defect_over_k": 0.002178571428571429,
+          "scalar_momentum_defect_over_k_squared": 0.016000007507810738,
+          "prescribed_boundary_source_over_previous_leading": 1.000001749999508,
+          "coupled_source_over_previous_leading": 0.015250012148562735,
+          "fourier_error_over_previous_leading": 2.597844760104642e-14
+        },
+        {
+          "curvature_coefficient": 0.5,
+          "k_over_abs_d": 2000.0,
+          "scalar_curvature_defect_over_k": 0.0010892857142857145,
+          "scalar_momentum_defect_over_k_squared": 0.008000000938476507,
+          "prescribed_boundary_source_over_previous_leading": 1.0000004374999694,
+          "coupled_source_over_previous_leading": 0.007625001518570607,
+          "fourier_error_over_previous_leading": 3.8807213193467295e-14
+        }
+      ]
+    }
+  ]
+}
