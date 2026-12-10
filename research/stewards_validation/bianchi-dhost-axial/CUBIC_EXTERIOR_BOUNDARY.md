@@ -254,3 +254,19 @@ python plot_cubic_dressed_phase_maps.py cubic-exterior-boundary.json phase-maps.
 python check_cubic_dressed_root.py 0.8 2.0910240443332633
 python check_cubic_dressed_root.py 0.82 1.1481580698475662
 ```
+
+### A third start for the held-out phases
+
+We extended the background ODE integration to −8.25 before evolving the two held-out cases from this third start. The original and extended material functions agree on the overlapping clocks −8, −7.5, and −6.5 to `rtol=1e-10, atol=1e-16` in the stored background and constraint coordinates. At −8.25 the fractional kinetic constraint discrepancy \(|C/[D(D+2\ell)]-1|\) is \(1.10\times10^{-6}\).
+
+| Wavenumber ratio | Phase | Exterior relative tolerance | Exit at −8 | Exit at −8.25 | Absolute change |
+|---:|---:|---:|---:|---:|---:|
+| 0.80 | 1.88 | \(3\times10^{-10}\) | 34.28629432 | 34.28632973 | \(3.54\times10^{-5}\) |
+| 0.82 | 1.35 | \(3\times10^{-9}\) | 101.86927222 | 101.86916830 | \(1.04\times10^{-4}\) |
+
+Each third-start output uses the same solver tolerance, wavelength, and matched phase as its −8 comparison. The third start extends only the two held-out cases. The full maps still use starts −6.5 and −8, and the new changes include the remaining numerical error at the stated tolerances. [0.80 run](cubic-dressed-seed-third-start-080.jsonl) · [0.82 run](cubic-dressed-seed-third-start-082.jsonl)
+
+```sh
+python replay_cubic_dressed_seed.py --clock=-8.25 --rtol 3e-10
+python replay_cubic_dressed_seed.py --clock=-8.25 --factor 0.82 --theta 1.35
+```
