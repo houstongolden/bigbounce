@@ -1,0 +1,270 @@
+{
+  "scope": "Conditional Gaussian planning with fixed public mock-1 correlations. No new mock inputs.",
+  "seed": 2026120902,
+  "input_sha256": {
+    "north": "b3a23d36cc1a725ee95f0c780caaded8876536b440d704afd8aa205cab90554a",
+    "south": "0919bd5ff66205b8183303a5aaf1688d323c153b0d928f0363d0a853d5f45370"
+  },
+  "caps": [
+    {
+      "cap": "north",
+      "correlation": 0.8327701428813348,
+      "batches": [
+        {
+          "banks": 5,
+          "exact_variance": 0.12202408444721868,
+          "ratio_integral_variance": 0.12202408444721824,
+          "delta_variance": 0.07662347228135033,
+          "exact_over_delta": 1.592515724152566
+        },
+        {
+          "banks": 8,
+          "exact_variance": 0.05673858773223674,
+          "ratio_integral_variance": 0.05673858773223641,
+          "delta_variance": 0.04378484130362876,
+          "exact_over_delta": 1.2958500257835674
+        },
+        {
+          "banks": 10,
+          "exact_variance": 0.04155808338195627,
+          "ratio_integral_variance": 0.04155808338195601,
+          "delta_variance": 0.03405487656948904,
+          "exact_over_delta": 1.2203269419331744,
+          "row_simulation": {
+            "draws": 200000,
+            "mean": -0.0002843376187380741,
+            "variance": 0.04130171365884644,
+            "variance_mc_se": 0.00015169536340571785
+          }
+        },
+        {
+          "banks": 16,
+          "exact_variance": 0.022970320978086316,
+          "ratio_integral_variance": 0.022970320978086083,
+          "delta_variance": 0.020432925941693422,
+          "exact_over_delta": 1.1241816783182939
+        },
+        {
+          "banks": 20,
+          "exact_variance": 0.017681402782402655,
+          "ratio_integral_variance": 0.017681402782402444,
+          "delta_variance": 0.01613125732238954,
+          "exact_over_delta": 1.0960957617272382,
+          "row_simulation": {
+            "draws": 200000,
+            "mean": 5.7993920811532294e-05,
+            "variance": 0.017544028035051475,
+            "variance_mc_se": 5.968157290404845e-05
+          }
+        },
+        {
+          "banks": 40,
+          "exact_variance": 0.00821280085430557,
+          "ratio_integral_variance": 0.008212800854305485,
+          "delta_variance": 0.007858817669882084,
+          "exact_over_delta": 1.0450428040569106
+        }
+      ]
+    },
+    {
+      "cap": "south",
+      "correlation": 0.8400805598428938,
+      "batches": [
+        {
+          "banks": 5,
+          "exact_variance": 0.11779723043156376,
+          "ratio_integral_variance": 0.11779723043156332,
+          "delta_variance": 0.07356616324351256,
+          "exact_over_delta": 1.6012420009133985
+        },
+        {
+          "banks": 8,
+          "exact_variance": 0.05461383508769575,
+          "ratio_integral_variance": 0.05461383508769541,
+          "delta_variance": 0.042037807567721464,
+          "exact_over_delta": 1.2991599288263247
+        },
+        {
+          "banks": 10,
+          "exact_variance": 0.03997321551214639,
+          "ratio_integral_variance": 0.03997321551214613,
+          "delta_variance": 0.03269607255267225,
+          "exact_over_delta": 1.222569329932545,
+          "row_simulation": {
+            "draws": 200000,
+            "mean": -0.0008624290098952653,
+            "variance": 0.04040726324748176,
+            "variance_mc_se": 0.0001497681455548056
+          }
+        },
+        {
+          "banks": 16,
+          "exact_variance": 0.022075394407187893,
+          "ratio_integral_variance": 0.022075394407187632,
+          "delta_variance": 0.01961764353160335,
+          "exact_over_delta": 1.1252826758537635
+        },
+        {
+          "banks": 20,
+          "exact_variance": 0.016988535324861255,
+          "ratio_integral_variance": 0.01698853532486107,
+          "delta_variance": 0.015487613314423698,
+          "exact_over_delta": 1.0969111237455638,
+          "row_simulation": {
+            "draws": 200000,
+            "mean": -0.00020838092207563067,
+            "variance": 0.01694788565776038,
+            "variance_mc_se": 5.7484595143499126e-05
+          }
+        },
+        {
+          "banks": 40,
+          "exact_variance": 0.007887758703983876,
+          "ratio_integral_variance": 0.007887758703983772,
+          "delta_variance": 0.007545247512155135,
+          "exact_over_delta": 1.0453942950548631
+        }
+      ]
+    }
+  ],
+  "fixed_320_bank_designs": [
+    {
+      "mocks": 4,
+      "banks_per_cap": 40,
+      "independent_batches": 1,
+      "exact_batch_variance": 0.016100559558289446,
+      "delta_batch_variance": 0.01540406518203722,
+      "average_contrast_sd": 0.12688798035389107,
+      "modeled_power_tau_point_15": 0.3533085309056799,
+      "modeled_tau_for_80_percent": 0.3302624432068202,
+      "replicate_covariance_sd_tau_point_15": null
+    },
+    {
+      "mocks": 4,
+      "banks_per_cap": 40,
+      "independent_batches": 2,
+      "exact_batch_variance": 0.03466993810726391,
+      "delta_batch_variance": 0.03161887063681324,
+      "average_contrast_sd": 0.13166232966810193,
+      "modeled_power_tau_point_15": 0.3338668506318944,
+      "modeled_tau_for_80_percent": 0.3426890596982831,
+      "replicate_covariance_sd_tau_point_15": 0.03547135850790224
+    },
+    {
+      "mocks": 5,
+      "banks_per_cap": 32,
+      "independent_batches": 1,
+      "exact_batch_variance": 0.020492243403540642,
+      "delta_batch_variance": 0.019379307809659727,
+      "average_contrast_sd": 0.14315112086023163,
+      "modeled_power_tau_point_15": 0.3399086359720314,
+      "modeled_tau_for_80_percent": 0.31213527873094565,
+      "replicate_covariance_sd_tau_point_15": null
+    },
+    {
+      "mocks": 5,
+      "banks_per_cap": 32,
+      "independent_batches": 2,
+      "exact_batch_variance": 0.04504571538527421,
+      "delta_batch_variance": 0.04005056947329677,
+      "average_contrast_sd": 0.1500761729677203,
+      "modeled_power_tau_point_15": 0.3143357950688701,
+      "modeled_tau_for_80_percent": 0.3272350771594035,
+      "replicate_covariance_sd_tau_point_15": 0.035597309121998495
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap": 20,
+      "independent_batches": 1,
+      "exact_batch_variance": 0.03466993810726391,
+      "delta_batch_variance": 0.03161887063681324,
+      "average_contrast_sd": 0.18619865227026727,
+      "modeled_power_tau_point_15": 0.2881170370837086,
+      "modeled_tau_for_80_percent": 0.3048351467260555,
+      "replicate_covariance_sd_tau_point_15": null
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap": 20,
+      "independent_batches": 2,
+      "exact_batch_variance": 0.08153129889410266,
+      "delta_batch_variance": 0.06675094912216128,
+      "average_contrast_sd": 0.20190505057341018,
+      "modeled_power_tau_point_15": 0.24807552130630264,
+      "modeled_tau_for_80_percent": 0.3305488786618101,
+      "replicate_covariance_sd_tau_point_15": 0.040229273544795933
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap": 16,
+      "independent_batches": 1,
+      "exact_batch_variance": 0.04504571538527421,
+      "delta_batch_variance": 0.04005056947329677,
+      "average_contrast_sd": 0.21223975920000052,
+      "modeled_power_tau_point_15": 0.2567996365442685,
+      "modeled_tau_for_80_percent": 0.3108251289828221,
+      "replicate_covariance_sd_tau_point_15": null
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap": 16,
+      "independent_batches": 2,
+      "exact_batch_variance": 0.11135242281993249,
+      "delta_batch_variance": 0.08582264887135022,
+      "average_contrast_sd": 0.23595807129650437,
+      "modeled_power_tau_point_15": 0.21053287425325304,
+      "modeled_tau_for_80_percent": 0.34556059723080257,
+      "replicate_covariance_sd_tau_point_15": 0.045243441630025825
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap": 10,
+      "independent_batches": 1,
+      "exact_batch_variance": 0.08153129889410266,
+      "delta_batch_variance": 0.06675094912216128,
+      "average_contrast_sd": 0.28553686083254237,
+      "modeled_power_tau_point_15": 0.18824455700534407,
+      "modeled_tau_for_80_percent": 0.3408713693616471,
+      "replicate_covariance_sd_tau_point_15": null
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap": 10,
+      "independent_batches": 2,
+      "exact_batch_variance": 0.23982131487878244,
+      "delta_batch_variance": 0.1501896355248629,
+      "average_contrast_sd": 0.3462811826238775,
+      "modeled_power_tau_point_15": 0.13534669959723067,
+      "modeled_tau_for_80_percent": 0.4133874014059313,
+      "replicate_covariance_sd_tau_point_15": 0.06797976279243372
+    }
+  ],
+  "known_noise_planning_grid": {
+    "mocks": [
+      4,
+      256
+    ],
+    "banks_per_cap_per_batch": [
+      5,
+      80
+    ],
+    "least_banks_at_80_percent": [
+      {
+        "mocks": 8,
+        "banks_per_cap_per_batch": 75,
+        "independent_batches": 1,
+        "total_banks": 1200,
+        "modeled_power_tau_point_15": 0.8032152931538392,
+        "summed_serial_bank_hours": 53.39368454514163
+      },
+      {
+        "mocks": 8,
+        "banks_per_cap_per_batch": 39,
+        "independent_batches": 2,
+        "total_banks": 1248,
+        "modeled_power_tau_point_15": 0.8045797452133306,
+        "summed_serial_bank_hours": 55.529431926947304
+      }
+    ]
+  }
+}

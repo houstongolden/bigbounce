@@ -1,0 +1,5 @@
+{
+  "exhaustive_rank_permutations": 40320,
+  "checked_closed_interval_cases": 500,
+  "eight_mock_iid_no_overlap_probability": 4.9333382666716e-07
+}

@@ -1,0 +1,312 @@
+{
+  "total_banks": 320,
+  "seed": 2026121001,
+  "results": [
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "between_mock_log_sd": 0,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "between_mock_log_sd": 0.15,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "between_mock_log_sd": 0.3,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 2,
+        "rate": 2e-05,
+        "wilson_95": [
+          5.484738516524055e-06,
+          7.292683754201227e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 1,
+        "rejections": 2,
+        "rate": 2e-05,
+        "wilson_95": [
+          5.484738516524055e-06,
+          7.292683754201227e-05
+        ]
+      }
+    },
+    {
+      "mocks": 9,
+      "banks_per_cap_per_batch": [
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "between_mock_log_sd": 0,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 22,
+        "rate": 0.00022,
+        "wilson_95": [
+          0.00014529606695801265,
+          0.0003331001438554905
+        ]
+      }
+    },
+    {
+      "mocks": 9,
+      "banks_per_cap_per_batch": [
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "between_mock_log_sd": 0.15,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 69,
+        "rate": 0.00069,
+        "wilson_95": [
+          0.0005453062169532077,
+          0.0008730538855344673
+        ]
+      }
+    },
+    {
+      "mocks": 9,
+      "banks_per_cap_per_batch": [
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "between_mock_log_sd": 0.3,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 578,
+        "rate": 0.00578,
+        "wilson_95": [
+          0.005328766618992924,
+          0.006269202438008654
+        ]
+      }
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap_per_batch": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "between_mock_log_sd": 0,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 2,
+        "rate": 2e-05,
+        "wilson_95": [
+          5.484738516524055e-06,
+          7.292683754201227e-05
+        ]
+      }
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap_per_batch": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "between_mock_log_sd": 0.15,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          3.841311258303963e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 9,
+        "rate": 9e-05,
+        "wilson_95": [
+          4.735143784232029e-05,
+          0.0001710547603804544
+        ]
+      }
+    },
+    {
+      "mocks": 10,
+      "banks_per_cap_per_batch": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "between_mock_log_sd": 0.3,
+      "trials": 100000,
+      "previous": {
+        "cutoff": 1,
+        "rejections": 1,
+        "rate": 1e-05,
+        "wilson_95": [
+          1.765247730378316e-06,
+          5.664709659040965e-05
+        ]
+      },
+      "sharp": {
+        "cutoff": 2,
+        "rejections": 123,
+        "rate": 0.00123,
+        "wilson_95": [
+          0.0010310834214437672,
+          0.0014672351948823183
+        ]
+      }
+    }
+  ]
+}

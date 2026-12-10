@@ -1,0 +1,7 @@
+# DESI planning comparison at 320 paint banks
+
+Compare three synthetic crossed-mock designs at the same total cost: eight mocks with ten banks per cap per batch, nine mocks with eight banks in the first mock and nine in the other eight, and ten mocks with eight banks each. The nine-mock low-allocation index is fixed before sampling and is unrelated to any candidate mock. All four cap-by-batch cells of each mock receive equal allocations.
+
+Reuse the released EZmock 1 cap correlations and the exact Gaussian-draw finite-bank log-SD-ratio simulator in the parent analysis. Evaluate between-mock log-contrast SDs 0, 0.15 and 0.30. Use 100,000 replicates per cell and separate deterministic seed streams spawned from seed 2026121001. Compare the original and the sharp interval-overlap cutoffs on the same simulated trials within each cell. Report rejection counts, rates and pointwise 95% Wilson intervals. The statistic uses closed intervals. Verify its calculation on a distinct prefix with a direct interval containment count. Do not apply the exchangeability-based Kendall test to uneven bank allocations.
+
+This compares planned operating characteristics under one finite-bank model. The sharp calibration requires independent, continuous, symmetric null errors. The existing pilot still specifies eight mocks and 320 banks. No held-out mock counts, identities or data are part of this analysis.
