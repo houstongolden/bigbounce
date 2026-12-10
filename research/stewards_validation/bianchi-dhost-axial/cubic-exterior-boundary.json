@@ -1353,6 +1353,54 @@
       "name": "resonant",
       "independent_direct_total": 432.47033228567886,
       "independent_absolute_error": 2.6608745429257397e-08
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 1.88,
+      "rtol": 1e-09,
+      "total": 15.317871941520568,
+      "wave_error": 4.926669754073227e-10,
+      "nfev": 826710,
+      "seconds": 90.09798258301453,
+      "name": "resonant",
+      "independent_absolute_error": 1.4495410052717261e-05
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 1.88,
+      "rtol": 3e-11,
+      "total": 15.317889136226967,
+      "wave_error": 4.718072157263681e-10,
+      "nfev": 1260654,
+      "seconds": 121.86704737498076,
+      "name": "resonant",
+      "independent_absolute_error": 2.699296345554103e-06
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 1.88,
+      "rtol": 1e-09,
+      "total": 631.3441379868792,
+      "wave_error": 5.299008807263213e-10,
+      "nfev": 706950,
+      "seconds": 81.98442816600436,
+      "name": "resonant",
+      "independent_absolute_error": 1.1146577207910013e-06
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 1.88,
+      "rtol": 3e-11,
+      "total": 631.3441389967845,
+      "wave_error": 5.282100285714834e-10,
+      "nfev": 1079406,
+      "seconds": 109.36189954201109,
+      "name": "resonant",
+      "independent_absolute_error": 2.124563025063253e-06
     }
   ]
 }

@@ -32,11 +32,17 @@ Run from this directory with NumPy and SciPy available. Matplotlib is needed to 
 ```sh
 python cubic_exterior_boundary.py > boundary-rows.jsonl
 python summarize_cubic_exterior_boundary.py boundary-rows.jsonl > boundary-summary.json
-python check_cubic_exterior_boundary.py > boundary-direct.jsonl
+python check_cubic_exterior_boundary.py --clock -6.5 --rtol 1e-13 > boundary-direct-shallow.jsonl
+python check_cubic_exterior_boundary.py --clock -8 --rtol 1e-9 > boundary-direct-earlier.jsonl
+python check_cubic_exterior_boundary.py --clock -8 --rtol 3e-11 > boundary-direct-earlier-tight.jsonl
 python plot_cubic_exterior_boundary.py boundary-summary.json boundary.png
 ```
 
 The [archived result](cubic-exterior-boundary.json) includes the four-coordinate contributions, fitted phase maps, root locations, and validation errors. The direct check evolves each held-out corrected state through the shifted equations and then the original reduced equations, independently of the six-column recombination.
+
+## Direct earlier-start verification
+
+At the held-out phase 1.88, the separate direct integration at −8 returned 15.31787194 and 631.34413799 at relative tolerance \(10^{-9}\). Tightening the exterior tolerance to \(3\times10^{-11}\) gave 15.31788914 and 631.34413900 at 0.80 and 0.82 respectively. Both tighter replays agreed with the shared-column result within \(2.70\times10^{-6}\) coefficient units. Their matching-wave discrepancies were below \(5.3\times10^{-10}\) in the norm of the stored linear coordinates. The comparison evaluates the same finite-start convention and two wavelengths.
 
 ## How close is a curve to changing its number of roots?
 
