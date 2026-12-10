@@ -37,3 +37,18 @@ python plot_cubic_exterior_boundary.py boundary-summary.json boundary.png
 ```
 
 The [archived result](cubic-exterior-boundary.json) includes the four-coordinate contributions, fitted phase maps, root locations, and validation errors. The direct check evolves each held-out corrected state through the shifted equations and then the original reduced equations, independently of the six-column recombination.
+
+## How close is a curve to changing its number of roots?
+
+Write the exit coefficient as (C(	heta)) in the first and third real Fourier harmonics. At a fixed phase, a repeated root requires (C=C'=0). In harmonic coefficient space the two constraint rows are orthogonal, with squared lengths 2 and 10. The least squared coefficient perturbation at that phase is (C^2/2+(C')^2/10). Minimize over a half turn by checking the roots of (C') and of the difference between the first and third harmonic, since the derivative of the objective is (C'(C+C''/5)). Division by the squared norm of the original coefficients expresses the result as a relative squared RMS phase-curve distance. The code checks the projected repeated-root constraints directly and compares each analytic minimum with an independent dense phase grid.
+
+| (k/k_0) | Start | Abrupt | Gradual | Leading seed | Scalar correction |
+|---:|---:|---:|---:|---:|---:|
+| 0.80 | −6.5 | 12.70% | 3.32% | 68.50% | 24.99% |
+| 0.80 | −8 | 1.10% | 3.43% | 69.96% | 7.35% |
+| 0.82 | −6.5 | 0.71% | 3.44% | 68.00% | 4.09% |
+| 0.82 | −8 | 9.91% | 3.29% | 69.22% | 23.09% |
+
+The 0.80 corrected endpoints sit on different sides of the repeated-root set, with both a finite margin and a smaller absolute coefficient excursion than gradual preparation. At 0.82 both corrected endpoints have one root, while the abrupt pair changes from one to three. In coefficient space the straight chord between the 0.80 abrupt endpoints passes through a one-root region even though both endpoints have three. Chord fractions describe interpolation of the endpoint coefficient vectors. Actual intermediate start clocks require separate integrations.
+
+The [root-margin archive](cubic-boundary-root-margin.json) includes all 16 projections and the chord events. To reproduce it, run `python cubic_boundary_root_margin.py cubic-exterior-boundary.json`.
