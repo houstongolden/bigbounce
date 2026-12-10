@@ -60,3 +60,25 @@ The 0.80 corrected endpoints sit on different sides of the repeated-root set, wi
 The nearest repeated root is double for all 12 abrupt, leading-seed, and corrected curves. In each case the root count differs just below and above the computed perturbation. All four gradual-onset curves instead reach a triple root first. The straight perturbation reaches that triple root from a one-root curve and continues into another one-root curve. Small signed slope perturbations at the triple root recover both one- and three-root curves.
 
 The [root-margin archive](cubic-boundary-root-margin.json) includes all 16 projections and the chord events. To reproduce it, run `python cubic_boundary_root_margin.py cubic-exterior-boundary.json`.
+
+## Two direct implementations of the finite boundary convention
+
+At the held-out phase of 1.88 radians, the particular-form replay integrates all four combinations of start clock (−6.5 and −8) and wavenumber ratio (0.80 and 0.82). It evaluates the shifted source with regrouped scalar particular terms and takes the exterior solve in segments. The original-form replay evaluates the direct shifted six-state equation. Both apply the same finite-start scalar convention and then run the reduced equations to the exit.
+
+| Start | Wavenumber ratio | Particular form | Original form | Earlier tight replay |
+|---:|---:|---:|---:|---:|
+| −6.5 | 0.80 | −244.74595416 | −244.74595425 | |
+| −6.5 | 0.82 | 432.47033238 | 432.47033229 | |
+| −8 | 0.80 | 15.31788986 | 15.31788995 | 15.31788914 |
+| −8 | 0.82 | 631.34413871 | Pending | 631.34413900 |
+
+The three available direct pairs differ by at most \(9.52\times10^{-8}\) coefficient units. At the two earlier-start wavenumbers, the particular-form values differ from the archived tighter replay by at most \(7.29\times10^{-7}\). These tests check numerical agreement for one prescribed boundary state. Selecting the physical incoming state and establishing convergence toward the remote exterior require separate evidence.
+
+Replay the inexpensive comparison with the archived outputs:
+
+```sh
+python compare_cubic_resonant_replays.py cubic-exterior-boundary.json \
+  cubic-resonant-particular-replay.json cubic-resonant-original-replay.jsonl
+```
+
+The full integrations are in `replay_cubic_particular_form.py` and `replay_cubic_original_form.py`. They require NumPy and SciPy. See the [comparison archive](cubic-resonant-replay-comparison.json) for unrounded values and errors.
