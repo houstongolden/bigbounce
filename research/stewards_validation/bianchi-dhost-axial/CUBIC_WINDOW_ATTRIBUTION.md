@@ -25,12 +25,14 @@ affine source at zero higher-order state using the actual pair forcing.
 This includes the direct effect on the third harmonic of the induced lapse
 and shift, alongside the second-harmonic state subsequently converted into
 tensor response. The spatial curvature at exit projects onto
-(r=(2A_{m exit},0,9,0)).
+(r=(2A_{
+m exit},0,9,0)).
 
 Evolve three systems that each receive the source in one window and
 retain the same homogeneous operator all the way to exit. Separately
 evolve the adjoint (lambda'=-M^mathsf{T}lambda) backward from
-(lambda_{m exit}=r^mathsf{T}) and integrate the weighted source in
+(lambda_{
+m exit}=r^mathsf{T}) and integrate the weighted source in
 each window. The two implementations agree within (3.8	imes10^{-8})
 relative on the twelve signed entries. The summed forward contributions
 agree with the direct full-state projection within (2.4	imes10^{-5})
@@ -47,6 +49,35 @@ Changing the initial state, wave phase, or the boundaries can change the
 attribution. The calculation leaves quantum initial data and observable
 predictions open.
 
+## How the earlier contribution accumulates
+
+The earliest window covers most of the interval in the scalar clock.
+To test whether its result is spread uniformly, divide it into four
+equal clock bins and repeat the signed forward and adjoint calculations.
+
+| Half-width | Input | First quarter | Second quarter | Third quarter | Fourth quarter |
+| ---: | --- | ---: | ---: | ---: | ---: |
+| 0.01 | Displacement | −976.847 | +1125.652 | −609.365 | −418.589 |
+| 0.01 | Velocity | +5928.389 | +2647.868 | −197.723 | +438.679 |
+| 0.02 | Displacement | −772.940 | +848.011 | −515.860 | −441.330 |
+| 0.02 | Velocity | +5367.619 | +3302.665 | −306.973 | +454.721 |
+
+The first two bins supply about 63–67% of the sum of absolute early-bin
+contributions for displacement, and about 92–93% for velocity. In both
+displacement trials the first two bins partially cancel, so the signed
+response depends on the later two. For the velocity trials the first
+two bins add and dominate. The bin boundaries are defined in the field
+clock and do not have equal proper-time duration. The subdivided terms
+sum to the original before-bridge contribution within the numerical
+closure tolerance.
+
+Claude Code Sonnet 5.5 via first-party OAuth independently confirmed
+the adjoint sign and window construction and suggested the subdivision.
+Recomputing the reviewer’s tolerance concern from the archived values,
+the velocity case at half-width 0.01 has an absolute difference of
+\(3.0238\times10^{-6}\) and a relative difference of
+\(3.43\times10^{-10}\) for the before-bridge term.
+
 ## Replay
 
 From this directory, with the Python and SciPy versions in the parent
@@ -55,6 +86,8 @@ report, run:
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B cubic_window_attribution.py > window-replay.json
 cmp cubic-window-attribution.json window-replay.json
+OPENBLAS_NUM_THREADS=1 python -B cubic_prebridge_subwindows.py > subwindow-replay.json
+cmp cubic-prebridge-subwindows.json subwindow-replay.json
 python -B plot_cubic_window_attribution.py
 ```
 

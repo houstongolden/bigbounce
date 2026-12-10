@@ -46,8 +46,10 @@ def four_coordinate_operator(material, wave, k, unit):
     return coefficients
 
 
-def replay_windowed(material, clocks, h_unit, unit, k, initial):
-    start, left, right, end = clocks
+def replay_windowed(material, clocks, h_unit, unit, k, initial, windows=WINDOWS):
+    start, end = clocks[0], clocks[-1]
+    left, right = clocks[-3:-1]
+    window_count = len(windows)
     rhs, _ = feedback_equations_for_material(material, h_unit, unit, k)
     full = integrate(rhs, (start, end), np.r_[initial, np.zeros(12)], dense=True)
     expected, *_ = curvature(full.y[:, -1])
@@ -63,14 +65,14 @@ def replay_windowed(material, clocks, h_unit, unit, k, initial):
 
     def advance(phi, stacked, active):
         matrix, source = coefficients(phi)
-        rates = matrix@stacked.reshape(4, 3)
+        rates = matrix@stacked.reshape(4, window_count)
         rates[:, active] += source
         return rates.ravel()
 
-    state = np.zeros(12)
+    state = np.zeros(4*window_count)
     for index, span in enumerate(spans):
         state = integrate(lambda phi, stack: advance(phi, stack, index), span, state).y[:, -1]
-    separated = state.reshape(4, 3)
+    separated = state.reshape(4, window_count)
     forward = projection@separated
     np.testing.assert_allclose(separated.sum(axis=1), full.y[SECTOR, -1], rtol=2e-7, atol=2e-8)
 
@@ -90,8 +92,8 @@ def replay_windowed(material, clocks, h_unit, unit, k, initial):
     np.testing.assert_allclose(forward.sum(), expected, rtol=2e-7, atol=2e-8)
     return {
         "total": float(expected),
-        "forward": dict(zip(WINDOWS, forward.tolist(), strict=True)),
-        "adjoint": dict(zip(WINDOWS, reverse, strict=True)),
+        "forward": dict(zip(windows, forward.tolist(), strict=True)),
+        "adjoint": dict(zip(windows, reverse, strict=True)),
     }
 
 
