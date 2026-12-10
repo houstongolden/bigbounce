@@ -363,3 +363,42 @@ python check_cubic_free_mode_subspaces.py cubic-dressed-common-free-modes-082.js
 python check_cubic_common_mode_transition.py cubic-dressed-common-free-modes.json cubic-dressed-phase-summary-080.json --scalar-subspace subspaces-080.json
 python check_cubic_common_mode_transition.py cubic-dressed-common-free-modes-082.json cubic-dressed-phase-summary-082.json --scalar-subspace subspaces-082.json
 ```
+
+### Select the scalar state by its relative past hierarchy
+
+In the exact kinetic exterior, let \((Z_f,\widetilde P_f)\) be the difference from the exact scalar particular state. With constant momentum unit \(u_0\), define \(b=u_0D^2/(VC)\). The shifted free equations give \(\dot Z_f=\delta Z_f+b\widetilde P_f\) and \(b\dot{\widetilde P}_f=-(4K^2+\delta^2)Z_f-\delta b\widetilde P_f\). Since \(C=D(D+2\ell)\) and \(D\), \(\ell\) and \(\delta\) all scale as \(1/V\), \(\dot b/b=-3H\) and \(\dot\delta=-3H\delta\). Eliminating the free momentum gives
+
+\[
+\ddot Z_f+3H\dot Z_f+4K^2 Z_f=0.
+\]
+
+Put \(\tau=t_\star-t>0\), \(V\propto\tau\), and \(K=\kappa\tau^{-p}\), with \(p<1\). Then \(x=2\kappa\tau^{1-p}/(1-p)\) takes the equation to Bessel order zero. The two free solutions are \(J_0(x)\) and \(Y_0(x)\). Both decay absolutely as \(x^{-1/2}\). Their associated velocity quadratures are \(J_1(x)\) and \(Y_1(x)\), since \(\dot Z_f/(2K)=-\partial_x Z_f\). The linear tensor satisfies the same equation with \(K^2\) in place of \(4K^2\), so its squared envelope \(s^2=[A^2+(\dot A/K)^2]/4\) decays as \(x^{-1}\). For every nonzero real combination of the scalar Bessel solutions, the ratio
+
+\[
+\frac{\sqrt{Z_f^2+[\dot Z_f/(2K)]^2}}{s^2}
+\]
+
+grows as \(\sqrt{x}\) toward the exact kinetic past. The two quadratures give this growth even when \(Z_f\) passes through zero. Thus absolute decay leaves both free scalar modes, while a uniformly bounded hierarchy relative to the squared linear envelope selects the unique scalar particular state in this formal exact exterior. Independent Codex/Astra reproduced the eliminated equation and endpoint argument. [Bessel asymptotics](https://dlmf.nist.gov/10.17)
+
+The relative hierarchy is a boundary assumption in the chosen perturbation variables. Establishing it from a physical incoming state requires controlling the approach to the kinetic exterior and justifying the perturbative hierarchy and choice of variables there. This argument treats the scalar sector and leaves the tensor dressing and its boundary condition open. An interacting quantum-vacuum prescription would require a separately justified construction. [In-in initial conditions](https://arxiv.org/abs/0904.4207)
+
+#### A finite-past tolerance on the modeled background
+
+Transport the two scalar reference modes backward at the archived held-out phase for each wavenumber. At any earlier slice the matrix \(M\) maps the two constant reference coefficients to \((Z_f,\dot Z_f/(2K))/s^2\). If a proposed incoming prescription imposes a uniform phase cap \(\eta\) on this local norm, then at the witness phase \(\lVert c\rVert\leq\eta/\sigma_{\min}(M)\). Comparing this bound with the smaller scalar-only repeated-root threshold of the two dressed maps gives a sufficient strict upper limit on \(\eta\) for preserving their fitted zero counts. It applies to constant coefficients in the prescribed scalar family with the reference tensor coefficients fixed.
+
+| Wavenumber ratio | Witness phase | Minimum amplification at −8.25 | Estimated limiting cap at −8.25 |
+|---:|---:|---:|---:|
+| 0.80 | 1.88 | 2.760388 | 4.2898% |
+| 0.82 | 1.35 | 2.760340 | 3.5894% |
+
+Across the four slices the measured minimum amplification differs by at most 0.11% from the leading estimate \(\sqrt{(VK)/(VK)_{-6.5}}\). The model's kinetic constraint defect at −8.25 is about \(1.10\times10^{-6}\). These results quantify the condition an incoming prescription would need to satisfy. No physical cap has been inferred for the modeled exterior.
+
+![The relative scalar amplification rises from about one at −6.5 to 2.76 at −8.25. The scalar caps sufficient for preserving the fitted zero count at −8.25 are below 4.29 percent and 3.59 percent at the two wavenumbers.](cubic-dressed-scalar-hierarchy.png)
+
+Replay the [0.80 transport receipt](cubic-dressed-scalar-hierarchy-080.json) and [0.82 transport receipt](cubic-dressed-scalar-hierarchy-082.json) with:
+
+```sh
+python check_cubic_scalar_incoming_hierarchy.py cubic-dressed-common-free-modes.json cubic-dressed-mode-subspaces-080.json > hierarchy-080.json
+python check_cubic_scalar_incoming_hierarchy.py cubic-dressed-common-free-modes-082.json cubic-dressed-mode-subspaces-082.json > hierarchy-082.json
+python plot_cubic_scalar_incoming_hierarchy.py hierarchy-080.json hierarchy-082.json hierarchy.png
+```

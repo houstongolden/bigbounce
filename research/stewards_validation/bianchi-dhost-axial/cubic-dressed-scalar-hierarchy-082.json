@@ -1,0 +1,88 @@
+{
+  "factor": 0.82,
+  "witness_phase": 1.35,
+  "reference_clock": -6.5,
+  "minimum_scalar_critical_norm_over_two_starts": 0.013003330426673607,
+  "slices": [
+    {
+      "clock": -6.5,
+      "kinetic_constraint_fractional_defect": 2.8967954830205755e-05,
+      "kinetic_growth_estimate": 1.0,
+      "local_scalar_transfer": [
+        [
+          -0.7802239124674963,
+          -0.6244162929646532
+        ],
+        [
+          0.6244162929646532,
+          -0.7802239124674963
+        ]
+      ],
+      "singular_values": [
+        0.9993223006146751,
+        0.9993223006146751
+      ],
+      "sufficient_strict_upper_limit_on_relative_past_cap": 0.012994518077636272
+    },
+    {
+      "clock": -7.0,
+      "kinetic_constraint_fractional_defect": 1.1375329927565403e-05,
+      "kinetic_growth_estimate": 1.3366691845299834,
+      "local_scalar_transfer": [
+        [
+          1.281282724248343,
+          0.3825390114024876
+        ],
+        [
+          -0.38250455185571897,
+          1.2807669876743566
+        ]
+      ],
+      "singular_values": [
+        1.337175641522825,
+        1.3366587550032578
+      ],
+      "sufficient_strict_upper_limit_on_relative_past_cap": 0.017381015459013525
+    },
+    {
+      "clock": -8.0,
+      "kinetic_constraint_fractional_defect": 1.7540819252648276e-06,
+      "kinetic_growth_estimate": 2.38822006058311,
+      "local_scalar_transfer": [
+        [
+          -1.2554619945191887,
+          -2.030723503533233
+        ],
+        [
+          2.0318266600335773,
+          -1.2552319284312377
+        ]
+      ],
+      "singular_values": [
+        2.3884441906341336,
+        2.387317299038159
+      ],
+      "sufficient_strict_upper_limit_on_relative_past_cap": 0.031043075672707147
+    },
+    {
+      "clock": -8.25,
+      "kinetic_constraint_fractional_defect": 1.099121462067032e-06,
+      "kinetic_growth_estimate": 2.761131668131881,
+      "local_scalar_transfer": [
+        [
+          -2.410009950570326,
+          -1.3476966418979741
+        ],
+        [
+          1.3485233780532855,
+          -2.4089917752424155
+        ]
+      ],
+      "singular_values": [
+        2.761651069843706,
+        2.760339515929884
+      ],
+      "sufficient_strict_upper_limit_on_relative_past_cap": 0.03589360681544055
+    }
+  ]
+}
