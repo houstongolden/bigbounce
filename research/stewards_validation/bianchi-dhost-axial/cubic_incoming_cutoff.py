@@ -75,10 +75,10 @@ def scan(case):
             **diagnostic(material,k,clock)}
 
 
-def wave_configuration(theta, beginning=min(CLOCKS)):
+def wave_configuration(theta, beginning=min(CLOCKS), *, factor=FACTOR):
     reference = json.loads((ROOT/"smooth-exterior-bridge.json").read_text())
     end = reference["tensor_output_phi"]
-    k = FACTOR*reference["fixed_comoving_k"]
+    k = factor*reference["fixed_comoving_k"]
     unit = reference["canonical_momentum_unit"]
     material, _, _ = prepare("DOP853", HALF_WIDTH, min(CLOCKS), end)
     scale = momentum_scale(material, MATCH, k, unit)

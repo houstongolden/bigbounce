@@ -8,7 +8,7 @@ import numpy as np
 from scipy.integrate import quad, solve_ivp
 from scipy.optimize import brentq
 
-from cubic_incoming_cutoff import CALIBRATION, MATCH, exit_coefficient, fit_basis, integrate, projective_roots, reduced_rhs, wave_configuration
+from cubic_incoming_cutoff import CALIBRATION, FACTOR, MATCH, exit_coefficient, fit_basis, integrate, projective_roots, reduced_rhs, wave_configuration
 from second_harmonic_response import auxiliary_sources
 
 CLOCKS = (-7.5, -8.)
@@ -24,9 +24,9 @@ def switch_integrate(rhs, span, initial, method):
     return result
 
 
-def scan(case, method="DOP853"):
+def scan(case, method="DOP853", *, factor=FACTOR):
     clock, theta, ramp_widths = case
-    material, wave, end, k, unit = wave_configuration(theta, beginning=clock)
+    material, wave, end, k, unit = wave_configuration(theta, beginning=clock, factor=factor)
     widths = np.array(ramp_widths[1:])
 
     def exterior(phi, state):
