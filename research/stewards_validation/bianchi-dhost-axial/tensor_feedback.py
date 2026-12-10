@@ -100,14 +100,8 @@ def retarded_split(terms, incoming, outgoing, target, left, right, bounce, *, va
     return {"incoming_propagated": initial, "direct": direct, "windows": windows}
 
 
-def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.),
-                       zero_initial_cubic_velocity=False, *, include_metric_exit=False,
-                       include_retarded_budget=False):
-    H0=abs(sol(left)[0])
-    volume0=math.exp(3*sol(left)[4])
-    momentum_unit=volume0*H0
-    k=ratio*H0*math.exp(axis(left))
-
+def feedback_equations(sol, axis, H0, momentum_unit, k):
+    """Use one canonical normalization at every integration or restart slice."""
     def local(phi,state):
         H,y,_,_,mean=sol(phi)
         volume=math.exp(3*mean)
@@ -130,6 +124,19 @@ def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.
                                       tensor_sources(A,v,K,F,G,h0,h2),strict=True):
             equations.extend((p*momentum_unit/volume+da,volume/momentum_unit*(-mode**2*F*K*K*a+dp)))
         return np.array(equations)/y
+
+    return rhs, local
+
+
+def integrate_feedback(sol,axis,left,right,ratio,method,rtol,initial_pair=(1.,0.),
+                       zero_initial_cubic_velocity=False, *, include_metric_exit=False,
+                       include_retarded_budget=False):
+    H0=abs(sol(left)[0])
+    volume0=math.exp(3*sol(left)[4])
+    momentum_unit=volume0*H0
+    k=ratio*H0*math.exp(axis(left))
+
+    rhs, local = feedback_equations(sol, axis, H0, momentum_unit, k)
 
     initial=np.array(tuple(initial_pair)+(0.,)*12)
     if zero_initial_cubic_velocity:
