@@ -220,3 +220,37 @@ python replay_cubic_dressed_seed.py --rtol 3e-10 > tight.jsonl
 python replay_cubic_dressed_seed.py --factor 0.82 --theta 1.35 > phase135.jsonl
 python plot_cubic_dressed_seed.py cubic-resonant-particular-replay.json pilot.jsonl tight.jsonl comparison.png
 ```
+
+## Full phase comparison at two wavenumbers
+
+At each start and wavenumber, phases \(0,\pi/2,\pi/4,-\pi/4\) determine the cubic \(a\cos^3\theta+b\cos^2\theta\sin\theta+c\cos\theta\sin^2\theta+d\sin^3\theta\). The fixed-wave equations and dressed seed are homogeneous cubic in the matched linear quadratures. The earlier held-out transports are outside the calibration phases. We find the maximum difference analytically over a half-turn and check it against a dense phase grid. An independent Codex/Astra fit, cubic discriminant check, and finer phase scan reproduced the first-wavenumber result.
+
+| Wavenumber ratio | Earlier scalar maximum start difference | Dressed maximum start difference | Earlier scalar zero counts | Dressed zero counts |
+|---:|---:|---:|---:|---:|
+| 0.80 | 331.91368 | 0.00420830 | 1 → 3 | 1 → 1 |
+| 0.82 | 205.61493 | 0.00472492 | 1 → 1 | 1 → 1 |
+
+The fitted dressed zero moves by \(1.14\times10^{-5}\) radians at 0.80 and \(1.20\times10^{-5}\) radians at 0.82. Direct integrations at the earlier start on either side of each fitted zero give:
+
+| Wavenumber ratio | Lower phase | Exit at lower phase | Upper phase | Exit at upper phase |
+|---:|---:|---:|---:|---:|
+| 0.80 | 2.090024 | +0.310108 | 2.092024 | −0.311721 |
+| 0.82 | 1.147158 | −0.325062 | 1.149158 | +0.326750 |
+
+These are sign brackets of the earlier-start crossings. Both are wider than the respective fitted displacement between the two starts. The minimum perturbation of fitted harmonic coefficients that produces a repeated root is 3.10%–3.22% in relative RMS. This measures distance in phase-curve space. Physical uncertainty remains open.
+
+At 0.80, the held-out phase 1.88 differs from the fitted maps by at most \(9.43\times10^{-8}\) at matching tolerance and \(1.07\times10^{-5}\) in the tighter integrations. At 0.82, the held-out phase 1.35 differs by at most \(1.77\times10^{-8}\). These comparisons establish the phase curves and zero counts at the two modeled start clocks and selected wavenumbers. Intermediate start times and continuation past the modeled exterior need separate checks.
+
+![Dressed phase curves with held-out diamonds, earlier scalar curves, and signed differences of dressed exit coefficients between the two starts.](cubic-dressed-phase-maps.png)
+
+The calibration records and phase summaries are archived for [0.80](cubic-dressed-phase-summary-080.json) and [0.82](cubic-dressed-phase-summary-082.json), together with the direct sign checks at [0.80](cubic-dressed-root-bracket-080.jsonl) and [0.82](cubic-dressed-root-bracket-082.jsonl). Reproduce the fits and comparison figure with:
+
+```sh
+python scan_cubic_dressed_phase_map.py 0.8 > phase080.jsonl
+python scan_cubic_dressed_phase_map.py 0.82 > phase082.jsonl
+python summarize_cubic_dressed_phase_map.py cubic-exterior-boundary.json phase080.jsonl cubic-dressed-seed-tight.jsonl > summary080.json
+python summarize_cubic_dressed_phase_map.py cubic-exterior-boundary.json phase082.jsonl cubic-dressed-seed-phase135.jsonl > summary082.json
+python plot_cubic_dressed_phase_maps.py cubic-exterior-boundary.json phase-maps.png summary080.json summary082.json
+python check_cubic_dressed_root.py 0.8 2.0910240443332633
+python check_cubic_dressed_root.py 0.82 1.1481580698475662
+```
