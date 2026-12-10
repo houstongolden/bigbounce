@@ -339,3 +339,27 @@ python verify_cubic_common_free_modes.py common-modes-082.json cubic-dressed-pha
 python plot_cubic_common_free_modes.py common-modes-082.json cubic-dressed-phase-summary-082.json common-modes-082.png
 python check_cubic_common_mode_transition.py common-modes-082.json cubic-dressed-phase-summary-082.json
 ```
+
+### Separate the scalar and tensor directions
+
+Set either the tensor or the scalar pair to zero at the common reference slice. In each tangent chart the two remaining amplitudes that produce a repeated phase zero solve a two-by-two system. Cramer's rule writes the squared amplitude as a polynomial numerator divided by the squared determinant. Evaluate all stationary points and the chart endpoints. At the two rank-deficient scalar phases for ratio 0.80, the value and slope constraints are incompatible for both starts, with relative residual greater than 0.79 in the chart. They therefore provide no finite-amplitude candidate.
+
+| Wavenumber ratio | Start | Scalar-only norm | Tensor-only norm | Tensor/scalar ratio |
+|---:|---:|---:|---:|---:|
+| 0.80 | −6.5 | 0.0155412462 | 11.7888857 | 758.55 |
+| 0.80 | −8.0 | 0.0155404410 | 11.7883880 | 758.56 |
+| 0.82 | −6.5 | 0.0130036256 | 11.7429958 | 903.06 |
+| 0.82 | −8.0 | 0.0130033304 | 11.7427435 | 903.06 |
+
+The scalar-only norm is within 0.86 parts per million of the full four-mode minimum in all four cases. All eight restricted fits change from one to three zeros between 99% and 101% of the respective critical amplitude. An independent Codex/Astra calculation agrees on the two-chart minima, changes in zero count, and incompatible rank losses.
+
+Direct integrations at −6.5 with the tensor pair held at zero give \(+0.316370\) and \(-0.316376\) at ratio 0.80 and \(-0.310472\) and \(+0.310477\) at ratio 0.82. All four agree with the phase fits within `2.93e-6` coefficient units. The paired tests isolate the sensitivity of this cubic response to the specified incoming scalar family. The large tensor-only amplitudes are thresholds of the fitted model in its stated norm. Establishing physical perturbation bounds would require a prescription for the incoming state and a validity check at those amplitudes.
+
+Replay the [0.80 subspace calculation](cubic-dressed-mode-subspaces-080.json), [0.82 subspace calculation](cubic-dressed-mode-subspaces-082.json), and direct scalar-only [0.80](cubic-dressed-scalar-transition-080.jsonl) and [0.82](cubic-dressed-scalar-transition-082.jsonl) integrations with:
+
+```sh
+python check_cubic_free_mode_subspaces.py cubic-dressed-common-free-modes.json cubic-dressed-phase-summary-080.json > subspaces-080.json
+python check_cubic_free_mode_subspaces.py cubic-dressed-common-free-modes-082.json cubic-dressed-phase-summary-082.json > subspaces-082.json
+python check_cubic_common_mode_transition.py cubic-dressed-common-free-modes.json cubic-dressed-phase-summary-080.json --scalar-subspace subspaces-080.json
+python check_cubic_common_mode_transition.py cubic-dressed-common-free-modes-082.json cubic-dressed-phase-summary-082.json --scalar-subspace subspaces-082.json
+```

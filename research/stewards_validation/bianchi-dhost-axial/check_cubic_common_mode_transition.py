@@ -31,8 +31,17 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("analysis", type=Path)
     parser.add_argument("baseline", type=Path)
+    parser.add_argument("--scalar-subspace", type=Path, help="Use the scalar-only minimizer from a subspace receipt.")
     args = parser.parse_args()
-    run = partial(check, analysis=json.loads(args.analysis.read_text()), baseline=json.loads(args.baseline.read_text()))
+    analysis = json.loads(args.analysis.read_text())
+    baseline = json.loads(args.baseline.read_text())
+    if args.scalar_subspace:
+        subspaces = json.loads(args.scalar_subspace.read_text())
+        assert subspaces["factor"] == analysis["factor"] == baseline["factor"]
+        assert subspaces["results"][0]["start"] == analysis["reference_clock"] == baseline["maps"][0]["clock"]
+        estimate = subspaces["results"][0]["scalar"]
+        analysis["root_change_estimates"][0] = {**estimate, "mode_amplitudes": [*estimate["mode_amplitudes"], 0., 0.]}
+    run = partial(check, analysis=analysis, baseline=baseline)
     with ProcessPoolExecutor(max_workers=2) as pool:
         rows = list(pool.map(run, (.99, 1.01)))
     assert rows[0]["exit"]*rows[1]["exit"] < 0

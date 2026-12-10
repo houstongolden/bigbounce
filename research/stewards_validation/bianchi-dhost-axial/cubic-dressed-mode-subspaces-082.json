@@ -1,0 +1,70 @@
+{
+  "factor": 0.82,
+  "reference_clock": -6.5,
+  "results": [
+    {
+      "start": -6.5,
+      "full_mode_norm": 0.013003617621047953,
+      "scalar": {
+        "norm": 0.013003625591241552,
+        "phase": 0.6489722986080579,
+        "mode_amplitudes": [
+          0.006410329185830795,
+          -0.011313795041739004
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      },
+      "tensor": {
+        "norm": 11.742995796641853,
+        "phase": 0.6528534230001791,
+        "mode_amplitudes": [
+          -10.68284220272332,
+          -4.875944293330454
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      }
+    },
+    {
+      "start": -8.0,
+      "full_mode_norm": 0.013003322456678948,
+      "scalar": {
+        "norm": 0.013003330426673607,
+        "phase": 0.6489583403953081,
+        "mode_amplitudes": [
+          0.006410502745133673,
+          -0.011313357447720338
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      },
+      "tensor": {
+        "norm": 11.742743503793568,
+        "phase": 0.6528381603530323,
+        "mode_amplitudes": [
+          -10.682388234215182,
+          -4.876331265345606
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      }
+    }
+  ]
+}
