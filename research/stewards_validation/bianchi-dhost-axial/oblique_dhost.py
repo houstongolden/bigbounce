@@ -50,6 +50,15 @@ def frame(h, shear, n):
 def lagrangian_matrix(phi, state, n, wave_squared, polynomial):
     """L^(2)/V = z^T M z, with z=(q, qdot, lapse, three shift amplitudes)."""
     h, y, shear, *_ = state
+    return quadratic_adm_matrix(h, shear, n, wave_squared, GAMMA*y**3, material(phi, y, polynomial)[:5])
+
+
+def quadratic_adm_matrix(h, shear, n, wave_squared, b, material_coefficients, *, derivative_scale=1.):
+    """Use the local ADM coefficients of a supplied background."""
+    # Probe rates in units comparable to the background and mode frequencies.
+    scale = np.asarray([1., 1., 1., derivative_scale, derivative_scale, derivative_scale,
+                        1., derivative_scale, derivative_scale, derivative_scale])
+    probes = PROBES * scale
     basis, hubble, _, v = frame(h, shear, n)
     _, e, f = basis
     edot = v*n
@@ -58,13 +67,13 @@ def lagrangian_matrix(phi, state, n, wave_squared, polynomial):
     ef_dot = outer(edot, f) + outer(f, edot)
     polarization = np.array([ee+ff, ee-ff, outer(e, f)+outer(f, e)])
     derivative = np.array([eedot, eedot, ef_dot])
-    perturbation = np.einsum("bi,ijk->bjk", PROBES[:, :3], polarization)
-    velocity = (np.einsum("bi,ijk->bjk", PROBES[:, 3:6], polarization)
-                + np.einsum("bi,ijk->bjk", PROBES[:, :3], derivative))
-    alpha = PROBES[:, 6]
-    shift = np.einsum("bi,j->bij", PROBES[:, 7:] @ basis, n)
+    perturbation = np.einsum("bi,ijk->bjk", probes[:, :3], polarization)
+    velocity = (np.einsum("bi,ijk->bjk", probes[:, 3:6], polarization)
+                + np.einsum("bi,ijk->bjk", probes[:, :3], derivative))
+    alpha = probes[:, 6]
+    shift = np.einsum("bi,j->bij", probes[:, 7:] @ basis, n)
     shift_transpose = shift.swapaxes(-1, -2)
-    shift_longitudinal = PROBES[:, 7]
+    shift_longitudinal = probes[:, 7]
 
     # E = h^{-1}(hdot - Lie_N h)/2 before division by the lapse.
     # E = H + E1 cos(kx) + E2 cos²(kx) + s_n Q sin²(kx) at quadratic order.
@@ -80,10 +89,9 @@ def lagrangian_matrix(phi, state, n, wave_squared, polynomial):
     j2 += shift_longitudinal*(trace(hubble @ perturbation) - theta*tq)
     gravity = j2 + (tq-alpha)*j1 + (tq*tq/2-tq*alpha+alpha*alpha)*j0
 
-    b = GAMMA*y**3
     braiding = (b/3)*(shift_longitudinal*tq + (tq-3*alpha)*te
                      + (tq*tq/2-3*tq*alpha+6*alpha*alpha)*theta)
-    pressure, xpx, matter_lapse, Ft, Gt, _, _ = material(phi, y, polynomial)
+    pressure, xpx, matter_lapse, Ft, Gt = material_coefficients
     scalar = pressure*tq*tq/2 + (pressure-2*xpx)*alpha*tq + matter_lapse*alpha*alpha
     curvature = wave_squared*(Ft*(tq*tq-trace(perturbation @ perturbation))/2 + Gt*alpha*tq)
     action = gravity + braiding + scalar + curvature
@@ -91,7 +99,7 @@ def lagrangian_matrix(phi, state, n, wave_squared, polynomial):
     matrix = np.diag(diagonal.copy())
     matrix[PAIRS] = (action[SIZE:] - diagonal[PAIRS[0]] - diagonal[PAIRS[1]])/2
     matrix[(PAIRS[1], PAIRS[0])] = matrix[PAIRS]
-    return matrix
+    return matrix / np.outer(scale, scale)
 
 
 def directions(sol, axis_log, left, ratio, angle):
