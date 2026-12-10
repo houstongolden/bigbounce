@@ -33,6 +33,12 @@ In a canonical Bianchi I era with negligible anisotropic stress, `s ∝ a⁻³`.
 
 A useful next test is a smooth, specified transition that matches the background and linear mode transfer while fixing the higher-order incoming data. The measured cancellation direction in the [full-state calculation](TENSOR-STATE-TRANSPORT.md) makes that higher-order acceptance essential.
 
+## Where the axial mode reaches high frequency
+
+Carry the interior computation's comoving axial wavenumber into the tuned exterior and keep the induced axial scale factor continuous. With `K = k/a_parallel`, the luminal principal frequency obeys `|dK/dt|/K² = |H+2s|/K`. Measure curvature by `R = (R_abcd R^abcd)^(1/4)` from the three directional rates and their time derivatives.
+
+At the interface, `K/R = 0.109` and the principal-frequency drift is `1.55`. On the earlier exterior, both solvers locate the illustrative thresholds `K/R ≥ 100` and `|dK/dt|/K² ≤ 0.01` at **1.9568 e-folds** of contraction before the interface. The drift at the crossing is `0.00118`. This selects a candidate region to prepare a high-frequency axial state in this tuned model. Finite-frequency mass terms, polarization mixing, state selection, and transfer of the higher-order perturbations remain to be checked. Codex/Astra independently checked the directional redshift, curvature invariant, and interpretation of the thresholds.
+
 ## Reproduction
 
 On the Pro, Python 3.14.4 with NumPy 2.5.5 and SciPy 1.18.1:

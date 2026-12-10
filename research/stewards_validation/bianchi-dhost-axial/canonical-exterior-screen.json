@@ -1,6 +1,7 @@
 {
   "grid_size": 4097,
   "reference_clock": -0.020392528009166168,
+  "fixed_k": 8.906660565627987e-06,
   "results": {
     "DOP853": {
       "source_turnaround": -0.35600042460504616,
@@ -54,42 +55,61 @@
       ],
       "rescaled_exterior": {
         "potential_scale": 0.07808765017418558,
-        "normalized_constraint_error": 1.285183071075835e-11,
+        "normalized_constraint_error": 1.2153056339059276e-11,
+        "scale_separation_threshold": {
+          "phi": -5.03416569135311,
+          "hubble": -1.47861430622509e-08,
+          "epsilon": 3.001192409095618,
+          "shear_fraction": 0.11415503287643068,
+          "contraction_efolds_to_interface": 1.956763178550012,
+          "axial_k_over_curvature": 100.0,
+          "axial_frequency_drift": 0.0011804302473317019
+        },
         "snapshots": [
           {
             "phi": -0.04,
             "hubble": -1.7379176298581075e-05,
             "epsilon": 7.323794126969401,
             "shear_fraction": 0.010375647257436416,
-            "contraction_efolds_to_interface": 0.0
+            "contraction_efolds_to_interface": 0.0,
+            "axial_k_over_curvature": 0.10894068558446648,
+            "axial_frequency_drift": 1.5542680589775029
           },
           {
             "phi": -1.0,
-            "hubble": -3.2922065670598473e-06,
-            "epsilon": 4.6459408671742874,
-            "shear_fraction": 0.05303871206013197,
-            "contraction_efolds_to_interface": 0.2826447965570373
+            "hubble": -3.29220656705983e-06,
+            "epsilon": 4.645940867174562,
+            "shear_fraction": 0.05303871206012911,
+            "contraction_efolds_to_interface": 0.28264479655704366,
+            "axial_k_over_curvature": 0.625402469618852,
+            "axial_frequency_drift": 0.24065233065120864
           },
           {
             "phi": -4.0,
-            "hubble": -5.682808778847946e-08,
-            "epsilon": 3.0082336119366153,
-            "shear_fraction": 0.11378274437715763,
-            "contraction_efolds_to_interface": 1.508527527641118
+            "hubble": -5.6828087788481076e-08,
+            "epsilon": 3.008233611937451,
+            "shear_fraction": 0.11378274437712325,
+            "contraction_efolds_to_interface": 1.5085275276411603,
+            "axial_k_over_curvature": 30.055188345462625,
+            "axial_frequency_drift": 0.003935727717246543
           },
           {
             "phi": -8.0,
-            "hubble": -3.116458222947629e-10,
-            "epsilon": 3.000004661203504,
-            "shear_fraction": 0.11421796725555926,
-            "contraction_efolds_to_interface": 3.2431974473479515
+            "hubble": -3.116458222947009e-10,
+            "epsilon": 3.0000046612017917,
+            "shear_fraction": 0.11421796725565966,
+            "contraction_efolds_to_interface": 3.2431974473478737,
+            "axial_k_over_curvature": 3127.6088526224826,
+            "axial_frequency_drift": 3.7728939475917215e-05
           },
           {
             "phi": -12.0,
-            "hubble": -1.7101979625537334e-12,
-            "epsilon": 3.0000000026353355,
-            "shear_fraction": 0.11421821417267095,
-            "contraction_efolds_to_interface": 4.978283162599649
+            "hubble": -1.7101979625535692e-12,
+            "epsilon": 3.000000002635326,
+            "shear_fraction": 0.11421821417268092,
+            "contraction_efolds_to_interface": 4.978283162599666,
+            "axial_k_over_curvature": 324805.8264280882,
+            "axial_frequency_drift": 3.632976751498716e-07
           }
         ]
       }
@@ -146,42 +166,61 @@
       ],
       "rescaled_exterior": {
         "potential_scale": 0.07808765066729527,
-        "normalized_constraint_error": 1.334043986389588e-12,
+        "normalized_constraint_error": 9.501566200498246e-13,
+        "scale_separation_threshold": {
+          "phi": -5.034165667951974,
+          "hubble": -1.4786143303060997e-08,
+          "epsilon": 3.001192409187734,
+          "shear_fraction": 0.11415503576860186,
+          "contraction_efolds_to_interface": 1.956763168899451,
+          "axial_k_over_curvature": 99.99999999999977,
+          "axial_frequency_drift": 0.001180430216131057
+        },
         "snapshots": [
           {
             "phi": -0.04,
             "hubble": -1.7379176298581566e-05,
             "epsilon": 7.32379415427316,
             "shear_fraction": 0.010375647257482988,
-            "contraction_efolds_to_interface": 0.0
+            "contraction_efolds_to_interface": 0.0,
+            "axial_k_over_curvature": 0.10894068535453476,
+            "axial_frequency_drift": 1.5542680589757132
           },
           {
             "phi": -1.0,
-            "hubble": -3.2922065538467263e-06,
-            "epsilon": 4.645940890778558,
-            "shear_fraction": 0.053038712701660946,
-            "contraction_efolds_to_interface": 0.28264479587975727
+            "hubble": -3.2922065538466094e-06,
+            "epsilon": 4.645940890777996,
+            "shear_fraction": 0.05303871270167556,
+            "contraction_efolds_to_interface": 0.28264479587974356,
+            "axial_k_over_curvature": 0.625402470775678,
+            "axial_frequency_drift": 0.24065232825687088
           },
           {
             "phi": -4.0,
-            "hubble": -5.682808710899557e-08,
-            "epsilon": 3.008233612185525,
-            "shear_fraction": 0.11378274725018216,
-            "contraction_efolds_to_interface": 1.5085275274191392
+            "hubble": -5.6828087108991934e-08,
+            "epsilon": 3.0082336121853492,
+            "shear_fraction": 0.11378274725019324,
+            "contraction_efolds_to_interface": 1.5085275274191299,
+            "axial_k_over_curvature": 30.05518898657123,
+            "axial_frequency_drift": 0.003935727530044626
           },
           {
             "phi": -8.0,
-            "hubble": -3.11645815909777e-10,
-            "epsilon": 3.0000046612027056,
-            "shear_fraction": 0.1142179701545029,
-            "contraction_efolds_to_interface": 3.2431974499479406
+            "hubble": -3.116458159097571e-10,
+            "epsilon": 3.0000046612025115,
+            "shear_fraction": 0.11421797015451528,
+            "contraction_efolds_to_interface": 3.2431974499479406,
+            "axial_k_over_curvature": 3127.6089897686174,
+            "axial_frequency_drift": 3.772893682226308e-05
           },
           {
             "phi": -12.0,
-            "hubble": -1.7101979129484863e-12,
-            "epsilon": 3.0000000026353217,
-            "shear_fraction": 0.11421821707158024,
-            "contraction_efolds_to_interface": 4.978283168038894
+            "hubble": -1.7101979129484134e-12,
+            "epsilon": 3.0000000026353293,
+            "shear_fraction": 0.11421821707158167,
+            "contraction_efolds_to_interface": 4.978283168038905,
+            "axial_k_over_curvature": 324805.84797268646,
+            "axial_frequency_drift": 3.6329764143019104e-07
           }
         ]
       }
