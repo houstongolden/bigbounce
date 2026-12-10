@@ -22,7 +22,8 @@ def probe(clock, factor, theta, rtol):
     seed = kinetic_boundary(a, u*p, d, b-d, k, u)
     state = np.array([a, p, *seed])
     exterior = shifted_six_state(material, comoving_k, unit)
-    stops = [clock, *[point for point in (-7.75, -7.5, -7., -6.5, -6., -5.5) if clock < point < MATCH], MATCH]
+    exterior_stops = (-8., -7.75, -7.5, -7., -6.5, -6., -5.5)
+    stops = [clock, *[point for point in exterior_stops if clock < point < MATCH], MATCH]
     nfev = 0
     for left, right in zip(stops, stops[1:]):
         result = solve_ivp(exterior, (left, right), state, method="DOP853", rtol=rtol, atol=rtol/100, t_eval=[right])
@@ -45,8 +46,12 @@ if __name__ == "__main__":
     parser.add_argument("--factor", type=float, choices=(0.8, 0.82), default=0.8)
     parser.add_argument("--theta", type=float, default=1.88)
     parser.add_argument("--rtol", type=float, default=3e-9)
+    parser.add_argument("--clock", action="append", type=float, help="An exterior start clock, repeatable")
     args = parser.parse_args()
+    clocks = args.clock or (-6.5, -8.)
+    if any(not math.isfinite(clock) or clock >= MATCH for clock in clocks):
+        parser.error(f"start clocks must be finite and earlier than the match at {MATCH:g}")
     run = partial(probe, factor=args.factor, theta=args.theta, rtol=args.rtol)
-    with ProcessPoolExecutor(max_workers=2) as pool:
-        for result in pool.map(run, (-6.5, -8.)):
+    with ProcessPoolExecutor(max_workers=min(2, len(clocks))) as pool:
+        for result in pool.map(run, clocks):
             print(json.dumps(result, allow_nan=False), flush=True)

@@ -53,7 +53,7 @@ def scan(case):
         "tensor_output_phi", "fixed_comoving_k", "canonical_momentum_unit",
     ))
     k = k0*FACTOR
-    material, _, _ = prepare("DOP853", HALF_WIDTH, min(CLOCKS), end)
+    material, _, _ = prepare("DOP853", HALF_WIDTH, min(beginning, min(CLOCKS)), end)
     scale = momentum_scale(material, MATCH, k, unit)
     rhs = reduced_rhs(material,k,unit)
     transfer = matching_transfer(rhs, clock, method)

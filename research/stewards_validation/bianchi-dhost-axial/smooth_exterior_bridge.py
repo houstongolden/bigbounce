@@ -30,7 +30,7 @@ def switch(phi, left, right, *, steepness=1.):
     return float(value), value * (1-value) * slope/span
 
 
-def legs(method):
+def legs(method, *, early=-8.):
     reference = brentq(lambda phi: matter(phi)[0] - 1, -.12, 0., xtol=5e-16)
 
     def fraction(seed):
@@ -54,7 +54,7 @@ def legs(method):
     segments = [
         solve_ivp(exterior_rhs, (RESCALED_CUT, edge), initial, method=method,
                   rtol=5e-13, atol=2e-14, dense_output=True)
-        for edge in (-8., -.019)
+        for edge in (min(-8., early), -.019)
     ]
     assert all(segment.success for segment in segments)
 

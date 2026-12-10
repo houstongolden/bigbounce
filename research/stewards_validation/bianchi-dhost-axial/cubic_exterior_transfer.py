@@ -28,7 +28,7 @@ def curvature(state):
 
 
 def prepare(method, width, early, end):
-    seed, exterior, interior, axis = legs(method)
+    seed, exterior, interior, axis = legs(method, early=early)
     left, right = RESCALED_CUT-width, RESCALED_CUT+width
     background, _ = make_bridge(seed, exterior, interior, left, right, method)
     material = bridge_material(background, axis(right), right, early, end, method)
