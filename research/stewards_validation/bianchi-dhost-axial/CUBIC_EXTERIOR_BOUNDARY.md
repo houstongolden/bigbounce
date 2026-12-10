@@ -99,3 +99,38 @@ For each phase curve write \(C_\lambda=a x^3+b x^2y+c xy^2+d y^3\), with \((x,y)
 At ratio 0.80, restoring just \(5\times10^{-5}\) of the frozen tensor seed leaves one root at −6.5 and reduces the −8 curve from three roots to one. At the same multiplier the maximum between-start coefficient change is 298.62, down from 331.91 with the tensor increment set to zero. A smaller coefficient excursion can therefore coexist with a change in phase topology. The scale here measures one prescribed direction relative to the archived seed. The calculation places no prior on its amplitude, assigns no uncertainty to the physical incoming solution, and gives no bound on tensor perturbations in other directions.
 
 Reproduce the [numerical archive](cubic-tensor-seed-sensitivity.json) with `python cubic_tensor_seed_sensitivity.py cubic-exterior-boundary.json`.
+
+## Which temporal harmonic should enter the tensor seed?
+
+At the corrected scalar boundary, set \(Z=0\) and \(u\widetilde P=(K^2A^2-v^2)/(4D)\). With \(C=y^2/2\) and axial expansion rate \(\ell=H+2s\), the scalar constraints on that slice give
+
+\[
+N_2=\frac{\ell vA}{4C},\qquad
+\xi_2=\frac{K^2 A^2-v^2}{4D}-\frac{v A}{4}\left(1+\frac{\ell^2}{C}\right).
+\]
+
+Here \(N_2\) is the lapse perturbation and \(\xi_2\) is the shift divergence. The third spatial harmonic has canonical pair \((a_3,p_3)\). At frozen background, use \(m_3=u p_3\) and positive temporal projection \(Q_+=(a_3+m_3/(3iK))/2\). If \(F_a,F_m\) are its proper-time sources in these two coordinates, then \([F_a+F_m/(3iK)]/2\) is the drive of \(Q_+\).
+
+Insert the positive-frequency input \(A=z\), \(v=iKz\) for the coefficient of \(z^3\). The drive of \(Q_+\) is
+
+\[
+ z^3\left[\frac{K^2}{8}\left(\frac{1}{D}-\frac{\ell}{C}\right)
+           -\frac{iK}{16}\left(1+\frac{\ell^2}{C}\right)\right].
+\]
+
+The spatial third harmonic is driven at its own positive temporal frequency. The negative temporal tensor projection has zero drive at the positive third frequency for the frozen input. The lapse term proportional to \(\ell/C\) contributes at the same order as the shift term proportional to \(1/D\). In the exact kinetic exterior, \(C=D(D+2\ell)\), so the real bracket is proportional to \((D+\ell)/[D(D+2\ell)]\).
+
+An independent real-phase Fourier projection of the original source functions reproduced the closed form to within \(6.0\times10^{-13}\) of the leading term on the 12 sampled slices. Including the first linear WKB velocity correction changed the projected coefficient relative to the leading term by at most 0.312% across the entire sample and by at most 0.018% at −8. For the old tensor seed, \(v^2+K^2A^2\) is phase-independent in the frozen limit. Its positive tensor projection contains only the negative fundamental temporal frequency. The numerical third-to-fundamental amplitude ratio is below \(3.1\times10^{-16}\) on these slices. Thus the seed direction from the previous sensitivity test and the leading resonant drive have different temporal harmonics.
+
+If the prescribed scalar relation holds exactly throughout a kinetic-shear exterior, the resonant envelope in the adiabatically normalized tensor variable \(\sqrt{3K/u}\,Q_+\) scales as \(K/(VD)\). This uses \(z\propto(VK)^{-1/2}\) in magnitude. With \(VD\) constant and \(K\propto |t|^{-p}\), its phase-matched primitive grows as \(|t|^{1-p}\) for \(p<1\). The primitive leaves a free homogeneous coefficient.
+
+The leading asymptotic of the scalar momentum alone is insufficient to apply this result to the coupled exterior. A residual \(m\) in \(u\widetilde P\) changes the lapse by \(Dm/C\), and a residual \(Z\) changes the shift by \((J/D+\delta)Z\), with \(J=\ell\delta+4K^2\) and \(\delta=\ell-D\). For a positive-frequency linear wave, the resulting change in the positive tensor source is
+
+\[
+z\left[\left(\frac{iKD}{2C}+\frac{1-\ell D/C}{4}\right)m
++\frac{J/D+\delta}{4}Z\right].
+\]
+
+The \(m=Kz^2\) test changes the source by 3.22 times its leading value in magnitude on the sampled slices, even though this residual is one order smaller in \(D/K\) than the prescribed scalar momentum. The \(Z=z^2\) test changes the source by 9.56 times that value. These are normalized response directions. Their physical coefficients require a coupled scalar solution. An independent Codex/Astra review checked the phase signs and identified the scalar residual as a leading-order dependency. No tensor seed has been propagated through the bounce in this check. [Case 1 action](https://arxiv.org/abs/2002.08269v2)
+
+Reproduce the [12-slice archive](cubic-tensor-resonant-source.json) with `python cubic_tensor_resonant_source.py`.
