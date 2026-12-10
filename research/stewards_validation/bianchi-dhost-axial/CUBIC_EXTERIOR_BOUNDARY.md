@@ -197,3 +197,26 @@ The mixed normalized particular amplitude approaches a nonzero scale when \(VD\)
 A separate Codex/Astra calculation checked the exact scalar solution, projector coupling, and both mixed coefficients. All 96 rational substitutions passed. Local real-phase Fourier checks at \(K/|D|=100,200,400,800\) showed that each normalized tensor substitution defect falls by approximately half per doubling. The largest deviation of \(C/[D(D+2\ell)]\) from unity on the six sampled modeled slices is \(1.88\times10^{-4}\). The algebraic and Fourier checks do not propagate the dressed state through the bounce. [Background model](https://arxiv.org/html/2002.08269v2#S4.SS1)
 
 Reproduce the [exact identities and spectral checks](cubic-exact-kinetic-seed.json) with `python cubic_exact_kinetic_seed.py`.
+
+## Two-start transport of the dressed seed
+
+We used the exact kinetic scalar particular state and the truncated tensor dressing as incoming data in the modeled exterior. Each pair uses the same matched linear phase and wavenumber at both starts. We integrated the original shifted exterior equations, undid the scalar momentum shift at the match, and evolved the reduced equations to the same exit. These runs set both extra homogeneous contributions to zero. The earlier scalar prescription in the comparison uses the same (k/k_0=0.80) and phase 1.88.
+
+| Wavenumber ratio | Phase | Exterior relative tolerance | Exit at −6.5 | Exit at −8 | Absolute start difference |
+|---:|---:|---:|---:|---:|---:|
+| 0.80 | 1.88 | \(3\times10^{-9}\) | 34.28461049 | 34.28628378 | 0.00167328 |
+| 0.80 | 1.88 | \(3\times10^{-10}\) | 34.28461399 | 34.28629432 | 0.00168032 |
+| 0.82 | 1.35 | \(3\times10^{-9}\) | 101.87347742 | 101.86927222 | 0.00420520 |
+
+At the first phase and wavenumber the start difference drops from 260.06384 with the earlier scalar prescription to 0.00168032 with the dressed seed. The largest change at either endpoint when tightening the dressed run is \(1.06\times10^{-5}\). The second wavenumber and phase give a separate two-start check at one tolerance. These tests cover two individual phases and a finite interval. They do not establish uniform phase-map agreement or the stability of its phase-zero count.
+
+![At phase 1.88, the earlier scalar prescription changes the exit coefficient by 260.06 between starts. The dressed seed changes it by 0.00168.](cubic-dressed-seed.png)
+
+Use the archived [first pair](cubic-dressed-seed-pilot.jsonl), [tighter pair](cubic-dressed-seed-tight.jsonl), and [second phase](cubic-dressed-seed-phase135.jsonl). Replay with NumPy and SciPy installed.
+
+```sh
+python replay_cubic_dressed_seed.py > pilot.jsonl
+python replay_cubic_dressed_seed.py --rtol 3e-10 > tight.jsonl
+python replay_cubic_dressed_seed.py --factor 0.82 --theta 1.35 > phase135.jsonl
+python plot_cubic_dressed_seed.py cubic-resonant-particular-replay.json pilot.jsonl tight.jsonl comparison.png
+```

@@ -1,0 +1,52 @@
+"""Two-start local pilot of the exact-kinetic scalar and truncated tensor dressing."""
+import argparse
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
+import json
+import math
+
+import numpy as np
+from scipy.integrate import solve_ivp
+
+from check_cubic_exterior_boundary import shifted_six_state
+from cubic_exact_kinetic_seed import kinetic_boundary
+from cubic_incoming_cutoff import MATCH, exit_coefficient, integrate, reduced_rhs, wave_configuration
+
+
+def probe(clock, factor, theta, rtol):
+    material, wave, end, comoving_k, unit = wave_configuration(theta, beginning=clock, factor=factor)
+    a, p = wave(clock)
+    _, _, volume, terms, _, _ = material(clock)
+    d, _, b, _, _, _, inverse_axis_sq, _ = terms
+    k, u = comoving_k * math.sqrt(inverse_axis_sq), unit / volume
+    seed = kinetic_boundary(a, u*p, d, b-d, k, u)
+    state = np.array([a, p, *seed])
+    exterior = shifted_six_state(material, comoving_k, unit)
+    stops = [clock, *[point for point in (-7.75, -7.5, -7., -6.5, -6., -5.5) if clock < point < MATCH], MATCH]
+    nfev = 0
+    for left, right in zip(stops, stops[1:]):
+        result = solve_ivp(exterior, (left, right), state, method="DOP853", rtol=rtol, atol=rtol/100, t_eval=[right])
+        if not result.success:
+            raise RuntimeError(result.message)
+        state = result.y[:, -1]
+        nfev += result.nfev
+    linear = wave(MATCH)
+    np.testing.assert_allclose(state[:2], linear, rtol=1e-6, atol=1e-6)
+    _, _, volume, terms, _, _ = material(MATCH)
+    d, _, b, delta, _, _, inverse_axis_sq, _ = terms
+    state[3] += volume*((b-d)*delta + 4*comoving_k**2*inverse_axis_sq)*state[2]/(unit*d)
+    late = integrate(reduced_rhs(material, comoving_k, unit), (MATCH, end), np.r_[linear, state[2:]], "DOP853")
+    return {"clock": clock, "factor": factor, "theta": theta, "rtol": rtol, "exterior_nfev": nfev,
+            "initial_higher": seed, "matched_higher": state[2:].tolist(), "exit": exit_coefficient(late.y[:, -1])}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--factor", type=float, choices=(0.8, 0.82), default=0.8)
+    parser.add_argument("--theta", type=float, default=1.88)
+    parser.add_argument("--rtol", type=float, default=3e-9)
+    args = parser.parse_args()
+    run = partial(probe, factor=args.factor, theta=args.theta, rtol=args.rtol)
+    with ProcessPoolExecutor(max_workers=2) as pool:
+        for result in pool.map(run, (-6.5, -8.)):
+            print(json.dumps(result, allow_nan=False), flush=True)
