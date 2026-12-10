@@ -270,3 +270,32 @@ Each third-start output uses the same solver tolerance, wavelength, and matched 
 python replay_cubic_dressed_seed.py --clock=-8.25 --rtol 3e-10
 python replay_cubic_dressed_seed.py --clock=-8.25 --factor 0.82 --theta 1.35
 ```
+
+## How much free incoming data can change the result?
+
+Keep the same linear trajectory and dressed particular solution. At each incoming clock transport four homogeneous perturbations in the two scalar and two tensor coordinates. Define \(m=u\,\Delta\widetilde P\) and \(m_3=u\,\Delta p_3\). The velocity-scaled local coordinates are
+
+\[
+\left(\Delta Z,\;\frac{D^2m/C+\delta\Delta Z}{2K},\;\Delta a_3,\;\frac{m_3}{3K}\right).
+\]
+
+Divide the scalar pair by \(s^2\) and the tensor pair by \(s^3\), where \(s=\sqrt{v^2+K^2A^2}/(2K)\) for the incoming linear wave. The second scalar coordinate uses the exact scalar velocity difference at fixed wave. The last coordinate is the velocity quadrature of a pure tensor perturbation. These scales define the Euclidean norm used here. They are local to each clock and do not identify the same free mode at different starts.
+
+At wavenumber ratio 0.80 and phase 1.88 the tight dressed exit gap between −6.5 and −8 is 0.00168032. Since transport is affine in the higher-order incoming state at fixed linear wave, the projection of the four homogeneous columns gives the exact linear response of the modeled equations. The following minimum amplitudes use the measured local gradient and perturb one start at a time.
+
+| Start | Scalar gain | Tensor gain | Scalar-only amplitude to match the small gap | Tensor-only amplitude to match the small gap | Combined amplitude to cancel the entire exit coefficient |
+|---:|---:|---:|---:|---:|---:|
+| −6.5 | 1597.66 | 2.66851 | \(1.052\times10^{-6}\) | \(6.297\times10^{-4}\) | 0.02146 |
+| −8 | 2319.80 | 0.468390 | \(7.243\times10^{-7}\) | \(3.587\times10^{-3}\) | 0.01478 |
+| −8.25 | 1240.37 | 0.350523 | \(1.355\times10^{-6}\) | \(4.794\times10^{-3}\) | 0.02764 |
+
+A gain is the Euclidean norm of the two exit sensitivities in the indicated local pair. The gap threshold is the gap divided by that gain. No prior or bound on physical incoming perturbations is assumed. Small agreement across starts for the chosen dressed state is therefore distinct from insensitivity to independently specified free data. The results are at one phase and wavenumber, and do not give a phase-map root bound under free perturbations.
+
+The new directions reproduce the earlier archived seed columns at −6.5 and −8 after changing basis. At −8 the initial `3e-9` solve exceeded the preset agreement tolerance in two archived projections. Tightening to `3e-11` passed the same test, with maximum absolute difference 0.0147 across columns that reach about two million in the old normalization. Independent Codex/Astra inversion of the old columns gives combined gains 1597.663 and 2319.802, matching the fresh transport at the stated precision. The −8.25 gain is a fresh transport without a matching old column archive.
+
+Replay the [three local response rows](cubic-dressed-free-mode-response.jsonl) with:
+
+```sh
+python cubic_dressed_free_modes.py cubic-exterior-boundary.json --clock=-6.5 --rtol 3e-9
+python cubic_dressed_free_modes.py cubic-exterior-boundary.json --clock=-8 --clock=-8.25 --rtol 3e-11
+```
