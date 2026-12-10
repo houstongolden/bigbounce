@@ -1,0 +1,45 @@
+{
+  "factor": 0.8,
+  "maps": [
+    {
+      "clock": -6.5,
+      "exact_seed_basis": [
+        839.5748325296412,
+        433.84110198796924,
+        28.816276360601343,
+        31.966874524599348
+      ],
+      "maximum_seed_replacement_shift": 0.00041146269340522064,
+      "truncated_seed_roots": [
+        2.0910125997338094
+      ],
+      "exact_seed_roots": [
+        2.091013753916712
+      ],
+      "held_out_phase": 1.88,
+      "held_out_predicted_shift": 0.0003157653924639029,
+      "held_out_direct_shift": 0.0003157644197031573
+    },
+    {
+      "clock": -8.0,
+      "exact_seed_basis": [
+        839.5779743471396,
+        433.8471381815215,
+        28.806665189441812,
+        31.964841775502006
+      ],
+      "maximum_seed_replacement_shift": 2.9706299083633104e-05,
+      "truncated_seed_roots": [
+        2.0910240443332633
+      ],
+      "exact_seed_roots": [
+        2.0910239732183244
+      ],
+      "held_out_phase": 1.88,
+      "held_out_predicted_shift": -1.6698452588774626e-05,
+      "held_out_direct_shift": -1.6685364968793692e-05
+    }
+  ],
+  "truncated_seed_between_start_gap": 0.004208302173875217,
+  "exact_seed_between_start_gap": 0.003802777887228882
+}

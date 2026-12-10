@@ -402,3 +402,56 @@ python check_cubic_scalar_incoming_hierarchy.py cubic-dressed-common-free-modes.
 python check_cubic_scalar_incoming_hierarchy.py cubic-dressed-common-free-modes-082.json cubic-dressed-mode-subspaces-082.json > hierarchy-082.json
 python plot_cubic_scalar_incoming_hierarchy.py hierarchy-080.json hierarchy-082.json hierarchy.png
 ```
+
+### Exact kinetic tensor subtraction
+
+Keep the selected scalar particular state. Use the linear-wave argument \(x=K\tau/(1-p)=-K/(2D)\), half the argument of the scalar Bessel functions above, and let \(B=A'\), \(S=A^2+B^2\) and \(M=m_3/K\). Primes denote differentiation in \(x\). The proper-time sources \((AE,-3vE)/(16D)\), with \(v=-KB\) and \(E=K^2S\), give
+
+\[
+a_3'=-M+\frac{xAS}{8},\qquad
+M'=-\frac Mx+9a_3+\frac{3xBS}{8},\qquad
+a_3''+\frac{a_3'}x+9a_3=\frac{A^3-xBS}{4}.
+\]
+
+Using \(B'=-A-B/x\), direct substitution gives the exact local particular solution
+
+\[
+a_*=-\frac{xA^2B}{8}=-\frac{A^2v}{16D},\qquad
+M_*=\frac{3xAB^2}{8}.
+\]
+
+The difference from this particular solution is exactly homogeneous: \(c_3J_0(3x)+d_3Y_0(3x)\). All such additions decay absolutely. The polynomial particular already contains a leading third-frequency term, so zero homogeneous coefficients relative to this polynomial are a different boundary choice from the earlier oscillatory subtraction.
+
+To implement the earlier subtraction exactly, write \(A=c_1J_0(x)+d_1Y_0(x)\), \(c_1+i d_1=R e^{i\alpha}\), and \(\vartheta=x-\pi/4-\alpha\). At leading order \(a_*\) is proportional to \((\sin\vartheta+\sin3\vartheta)/\sqrt{x}\), while \(M_*/3\) is proportional to \((\cos\vartheta-\cos3\vartheta)/\sqrt{x}\) with the same coefficient. The fixed homogeneous correction
+
+\[
+\frac{\sqrt{3}}{16\pi}\left[\Re\big[(c_1+i d_1)^3\big] J_0(3x)
++\Im\big[(c_1+i d_1)^3\big] Y_0(3x)\right]
+\]
+
+uses the real and imaginary parts of the cubed complex coefficient and cancels the third-frequency term in both quadratures. After subtracting the remaining leading fundamental term, a residual of order \(x^{-3/2}\) is possible and unique. Every additional nonzero homogeneous wave would introduce an \(x^{-1/2}\) third-frequency residual. This selects a classical tensor state on the exact kinetic exterior under the stated subtraction and the chosen scalar boundary condition. [Bessel asymptotics](https://dlmf.nist.gov/10.17)
+
+Independent Codex/Astra derived the exact polynomial state and identified the distinction between the two subtraction choices. Thirty-six exact rational substitutions check the coupled first-order equations. In a grid of 64 linear phases at each doubling from \(x=40\) to \(1280\), the maximum \(\sqrt{x}\)-normalized difference from the original truncated dressing drops from \(1.07\times10^{-5}\) to \(1.05\times10^{-8}\), consistent with \(x^{-2}\) decay on the sampled grid.
+
+![The largest normalized difference between the exact and truncated tensor seeds falls approximately as the inverse square of the kinetic phase argument.](cubic-exact-kinetic-tensor-convergence.png)
+
+An independent integration of the exact-kinetic first-order equations from \(x=40\) to \(640\) verifies the closed-form seed to \(1.85\times10^{-13}\) in its two quadratures. On the modeled background, six direct runs compare this seed with the archived truncated seed at the same phases and tolerances. The largest absolute exit shift is \(3.16\times10^{-4}\). From −8 to −8.25 the same-tolerance exit shifts are \(+3.61\times10^{-5}\) and \(-8.76\times10^{-5}\) for ratios 0.80 and 0.82 respectively.
+
+The seed replacements differ only in the cubic tensor coordinates. A homogeneous tensor adjoint therefore carries their exit difference independently of the scalar response. Fitting these corrections at the four calibration phases and adding them to the truncated phase maps gives the following results. The adjoint-predicted shifts match the four direct held-out differences within \(4.34\times10^{-8}\) in exit coefficient units.
+
+| Wavenumber ratio | Largest phase-map correction | Truncated between-start gap | Exact-seed between-start gap | Exact-seed zero counts at −6.5 and −8 |
+|---:|---:|---:|---:|:---:|
+| 0.80 | 0.00041146 | 0.00420830 | 0.00380278 | 1, 1 |
+| 0.82 | 0.00140388 | 0.00472492 | 0.00398160 | 1, 1 |
+
+The exact-kinetic seed preserves the fitted zero counts and reduces both between-start gaps in this model. Its boundary prescription is still conditional on the selected scalar state and on extending the kinetic asymptotic conditions to the physical incoming solution. Only two phases have a direct third-start check.
+
+The following commands reproduce the exact kinetic checks, direct runs, and phase-map corrections. [Checks](cubic-exact-kinetic-tensor-check.json) · [0.80 runs](cubic-dressed-bessel-tensor-080.jsonl) · [0.82 runs](cubic-dressed-bessel-tensor-082.jsonl) · [0.80 phase map](cubic-dressed-bessel-tensor-phase-080.json) · [0.82 phase map](cubic-dressed-bessel-tensor-phase-082.json)
+
+```sh
+python cubic_exact_kinetic_tensor.py --plot tensor-convergence.png
+python replay_cubic_dressed_seed.py --bessel-tensor --factor 0.80 --theta 1.88 --rtol 3e-10 --clock -6.5 --clock -8 --clock -8.25
+python replay_cubic_dressed_seed.py --bessel-tensor --factor 0.82 --theta 1.35 --rtol 3e-9 --clock -6.5 --clock -8 --clock -8.25
+python check_cubic_bessel_tensor_phase_map.py cubic-dressed-phase-summary-080.json cubic-dressed-bessel-tensor-080.jsonl
+python check_cubic_bessel_tensor_phase_map.py cubic-dressed-phase-summary-082.json cubic-dressed-bessel-tensor-082.jsonl
+```

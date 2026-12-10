@@ -13,13 +13,13 @@ from cubic_exact_kinetic_seed import kinetic_boundary
 from cubic_incoming_cutoff import MATCH, exit_coefficient, integrate, reduced_rhs, wave_configuration
 
 
-def probe(clock, factor, theta, rtol, *, shift_at_start=None):
+def probe(clock, factor, theta, rtol, *, shift_at_start=None, boundary=kinetic_boundary):
     material, wave, end, comoving_k, unit = wave_configuration(theta, beginning=clock, factor=factor)
     a, p = wave(clock)
     _, _, volume, terms, _, _ = material(clock)
     d, _, b, _, _, _, inverse_axis_sq, _ = terms
     k, u = comoving_k * math.sqrt(inverse_axis_sq), unit / volume
-    seed = np.array(kinetic_boundary(a, u*p, d, b-d, k, u))
+    seed = np.array(boundary(a, u*p, d, b-d, k, u))
     if shift_at_start is not None:
         seed += shift_at_start(material, wave, comoving_k, unit)
     state = np.r_[a, p, seed]
@@ -49,11 +49,16 @@ if __name__ == "__main__":
     parser.add_argument("--theta", type=float, default=1.88)
     parser.add_argument("--rtol", type=float, default=3e-9)
     parser.add_argument("--clock", action="append", type=float, help="An exterior start clock, repeatable")
+    parser.add_argument("--bessel-tensor", action="store_true", help="Use the exact kinetic Bessel tensor seed.")
     args = parser.parse_args()
     clocks = args.clock or (-6.5, -8.)
     if any(not math.isfinite(clock) or clock >= MATCH for clock in clocks):
         parser.error(f"start clocks must be finite and earlier than the match at {MATCH:g}")
-    run = partial(probe, factor=args.factor, theta=args.theta, rtol=args.rtol)
+    boundary = kinetic_boundary
+    if args.bessel_tensor:
+        from cubic_exact_kinetic_tensor import kinetic_bessel_boundary
+        boundary = kinetic_bessel_boundary
+    run = partial(probe, factor=args.factor, theta=args.theta, rtol=args.rtol, boundary=boundary)
     with ProcessPoolExecutor(max_workers=min(2, len(clocks))) as pool:
         for result in pool.map(run, clocks):
             print(json.dumps(result, allow_nan=False), flush=True)

@@ -1,0 +1,41 @@
+{
+  "exact_rational_cases": 36,
+  "phases_per_argument": 64,
+  "asymptotic_comparison": [
+    {
+      "x": 40,
+      "max_normalized_difference": 1.0726923531366382e-05,
+      "max_normalized_exact_norm": 0.016490945168583373
+    },
+    {
+      "x": 80,
+      "max_normalized_difference": 2.6862349567627582e-06,
+      "max_normalized_exact_norm": 0.0161808958142906
+    },
+    {
+      "x": 160,
+      "max_normalized_difference": 6.713702058663066e-07,
+      "max_normalized_exact_norm": 0.016026402481910194
+    },
+    {
+      "x": 320,
+      "max_normalized_difference": 1.6761584295753553e-07,
+      "max_normalized_exact_norm": 0.015949937614584256
+    },
+    {
+      "x": 640,
+      "max_normalized_difference": 4.198275184128147e-08,
+      "max_normalized_exact_norm": 0.015911735306138815
+    },
+    {
+      "x": 1280,
+      "max_normalized_difference": 1.0495657796386257e-08,
+      "max_normalized_exact_norm": 0.01589256368896902
+    }
+  ],
+  "exact_transport": {
+    "x_start": 40.0,
+    "x_end": 640.0,
+    "max_quadrature_absolute_error": 1.8455110486689796e-13
+  }
+}

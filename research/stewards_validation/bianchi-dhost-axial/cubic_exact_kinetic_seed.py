@@ -15,6 +15,10 @@ def linear_rate(d, k):
     return 1j*k - d + 1j*d*d/(2*k) + d**3/k**2
 
 
+def kinetic_scalar_momentum(amplitude, velocity, d, ell, k, u):
+    return ((k*amplitude)**2 - velocity**2 + (d + ell)*amplitude*velocity) / (4*d) / u
+
+
 def kinetic_boundary(amplitude, velocity, d, ell, k, u):
     """Particular seed with zero independently specified scalar and tensor modes."""
     rate = linear_rate(d, k)
@@ -22,8 +26,8 @@ def kinetic_boundary(amplitude, velocity, d, ell, k, u):
     z_bar = z.conjugate()
     q_plus = z**3/24 - z_bar**3/48
     q_plus += abs(z)**2 * ((1j*k/(16*d) + 1/32)*z_bar + 5*z/32)
-    scaled_momentum = ((k*amplitude)**2 - velocity**2 + (d + ell)*amplitude*velocity) / (4*d)
-    return (0., scaled_momentum/u, 2*q_plus.real, -6*k*q_plus.imag/u)
+    return (0., kinetic_scalar_momentum(amplitude, velocity, d, ell, k, u),
+            2*q_plus.real, -6*k*q_plus.imag/u)
 
 
 def scalar_identity(d, ell, k, amplitude, velocity):
