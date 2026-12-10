@@ -38,3 +38,7 @@ cmp result.json replay.json
 python -B verify.py
 python -B plot.py
 ```
+
+## Sharper null calibration
+
+The follow-up [proves a sharp heterogeneous-null calibration](SHARP_CALIBRATION.md) and replays the same simulation grid. The eight-mock rejection region and the grid minimum at the reference effect stay the same.

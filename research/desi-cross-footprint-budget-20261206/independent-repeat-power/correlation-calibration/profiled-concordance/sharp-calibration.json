@@ -1,0 +1,1166 @@
+{
+  "enumeration": [
+    {
+      "mocks": 1,
+      "pairings": 1,
+      "assignments_per_pairing": 4
+    },
+    {
+      "mocks": 2,
+      "pairings": 3,
+      "assignments_per_pairing": 16
+    },
+    {
+      "mocks": 3,
+      "pairings": 15,
+      "assignments_per_pairing": 64
+    },
+    {
+      "mocks": 4,
+      "pairings": 105,
+      "assignments_per_pairing": 256
+    }
+  ],
+  "rejection_cutoffs": {
+    "8": {
+      "previous": 1,
+      "sharp": 1,
+      "sharp_size": "1/128"
+    },
+    "9": {
+      "previous": 1,
+      "sharp": 2,
+      "sharp_size": "9/256"
+    },
+    "10": {
+      "previous": 1,
+      "sharp": 2,
+      "sharp_size": "5/256"
+    },
+    "16": {
+      "previous": 4,
+      "sharp": 4,
+      "sharp_size": "9/512"
+    },
+    "32": {
+      "previous": 10,
+      "sharp": 11,
+      "sharp_size": "75973189/2147483648"
+    },
+    "64": {
+      "previous": 24,
+      "sharp": 25,
+      "sharp_size": "354757791313306637/9223372036854775808"
+    }
+  },
+  "gaussian_cells": [
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 352,
+        "rate": 0.029333333333333333,
+        "wilson_95": [
+          0.02646161286263883,
+          0.03250629847215777
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 938,
+        "rate": 0.07816666666666666,
+        "wilson_95": [
+          0.07349773321713515,
+          0.08310558958327921
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 3132,
+        "rate": 0.261,
+        "wilson_95": [
+          0.25321958833943276,
+          0.2689333808015369
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 1280,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 354,
+        "rate": 0.0295,
+        "wilson_95": [
+          0.02661993564455498,
+          0.032681202350533824
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 1280,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 3722,
+        "rate": 0.31016666666666665,
+        "wilson_95": [
+          0.3019523918835469,
+          0.31850244204362493
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 1280,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 24,
+        "rate": 0.002,
+        "wilson_95": [
+          0.0013444113556504364,
+          0.0029743276912235833
+        ]
+      },
+      "kendall": {
+        "rejections": 8998,
+        "rate": 0.7498333333333334,
+        "wilson_95": [
+          0.7420050506341085,
+          0.7575017131439155
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 2560,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 370,
+        "rate": 0.030833333333333334,
+        "wilson_95": [
+          0.027887420307651754,
+          0.034079530969774736
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 2560,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 6,
+        "rate": 0.0005,
+        "wilson_95": [
+          0.00022917399417092033,
+          0.0010905251100732018
+        ]
+      },
+      "kendall": {
+        "rejections": 6492,
+        "rate": 0.541,
+        "wilson_95": [
+          0.5320724526583631,
+          0.5499013057735207
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 2560,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 89,
+        "rate": 0.007416666666666667,
+        "wilson_95": [
+          0.006031344222761411,
+          0.00911726128360946
+        ]
+      },
+      "kendall": {
+        "rejections": 10859,
+        "rate": 0.9049166666666667,
+        "wilson_95": [
+          0.8995380824031255,
+          0.9100360887768008
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 1,
+        "rate": 8.333333333333333e-05,
+        "wilson_95": [
+          1.4710531040911575e-05,
+          0.0004719219224726834
+        ]
+      },
+      "kendall": {
+        "rejections": 584,
+        "rate": 0.048666666666666664,
+        "wilson_95": [
+          0.04495919619651618,
+          0.052663007732176866
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 6,
+        "rate": 0.0005,
+        "wilson_95": [
+          0.00022917399417092033,
+          0.0010905251100732018
+        ]
+      },
+      "kendall": {
+        "rejections": 2216,
+        "rate": 0.18466666666666667,
+        "wilson_95": [
+          0.17782540195842098,
+          0.19170975676871613
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 114,
+        "rate": 0.0095,
+        "wilson_95": [
+          0.007914574668022388,
+          0.01139936409200112
+        ]
+      },
+      "kendall": {
+        "rejections": 7497,
+        "rate": 0.62475,
+        "wilson_95": [
+          0.6160483193038235,
+          0.6333718359248963
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 2560,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 3,
+        "rate": 0.00025,
+        "wilson_95": [
+          8.502612075945309e-05,
+          0.0007348329930463527
+        ]
+      },
+      "kendall": {
+        "rejections": 591,
+        "rate": 0.04925,
+        "wilson_95": [
+          0.045520552309451415,
+          0.05326794493026436
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 2560,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 203,
+        "rate": 0.016916666666666667,
+        "wilson_95": [
+          0.01475912596166458,
+          0.01938339918136231
+        ]
+      },
+      "kendall": {
+        "rejections": 8687,
+        "rate": 0.7239166666666667,
+        "wilson_95": [
+          0.715847223027656,
+          0.7318427950749293
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 2560,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 3270,
+        "rate": 0.2725,
+        "wilson_95": [
+          0.264607436087796,
+          0.28053817261333625
+        ]
+      },
+      "kendall": {
+        "rejections": 11920,
+        "rate": 0.9933333333333333,
+        "wilson_95": [
+          0.9917111612878203,
+          0.9946397531771237
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 5120,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00032001912336748956
+        ]
+      },
+      "kendall": {
+        "rejections": 566,
+        "rate": 0.04716666666666667,
+        "wilson_95": [
+          0.04351641519764865,
+          0.051106748788414494
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 5120,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 1065,
+        "rate": 0.08875,
+        "wilson_95": [
+          0.08379256402477789,
+          0.09397065170419189
+        ]
+      },
+      "kendall": {
+        "rejections": 11292,
+        "rate": 0.941,
+        "wilson_95": [
+          0.9366414008856115,
+          0.9450763422475784
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 5120,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 6854,
+        "rate": 0.5711666666666667,
+        "wilson_95": [
+          0.5622903898149165,
+          0.5799973941298577
+        ]
+      },
+      "kendall": {
+        "rejections": 11998,
+        "rate": 0.9998333333333334,
+        "wilson_95": [
+          0.999392461417776,
+          0.9999542927985643
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 9,
+        "rate": 0.00075,
+        "wilson_95": [
+          0.00039463787482792764,
+          0.0014249012198545106
+        ]
+      },
+      "kendall": {
+        "rejections": 578,
+        "rate": 0.04816666666666667,
+        "wilson_95": [
+          0.04447815501095448,
+          0.05214436893686193
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 127,
+        "rate": 0.010583333333333333,
+        "wilson_95": [
+          0.00890268757543137,
+          0.01257722447649151
+        ]
+      },
+      "kendall": {
+        "rejections": 3487,
+        "rate": 0.29058333333333336,
+        "wilson_95": [
+          0.2825278680081684,
+          0.29877283333466875
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 2350,
+        "rate": 0.19583333333333333,
+        "wilson_95": [
+          0.18883088861672134,
+          0.20303045634999387
+        ]
+      },
+      "kendall": {
+        "rejections": 10850,
+        "rate": 0.9041666666666667,
+        "wilson_95": [
+          0.8987698628455665,
+          0.9093047883630447
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 5120,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11,
+        "rate": 0.0009166666666666666,
+        "wilson_95": [
+          0.0005119440179746715,
+          0.0016408217369999777
+        ]
+      },
+      "kendall": {
+        "rejections": 587,
+        "rate": 0.048916666666666664,
+        "wilson_95": [
+          0.0451997588777152,
+          0.05292228504141616
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 5120,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 3609,
+        "rate": 0.30075,
+        "wilson_95": [
+          0.2926098679396526,
+          0.30901765968100936
+        ]
+      },
+      "kendall": {
+        "rejections": 11478,
+        "rate": 0.9565,
+        "wilson_95": [
+          0.9527019778648106,
+          0.9600058446755549
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 5120,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11186,
+        "rate": 0.9321666666666667,
+        "wilson_95": [
+          0.927527857580655,
+          0.9365288725570476
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 10240,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 7,
+        "rate": 0.0005833333333333334,
+        "wilson_95": [
+          0.0002825997268770215,
+          0.0012037127075132065
+        ]
+      },
+      "kendall": {
+        "rejections": 578,
+        "rate": 0.04816666666666667,
+        "wilson_95": [
+          0.04447815501095448,
+          0.05214436893686193
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 10240,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 8468,
+        "rate": 0.7056666666666667,
+        "wilson_95": [
+          0.697447770535812,
+          0.7137539282647762
+        ]
+      },
+      "kendall": {
+        "rejections": 11994,
+        "rate": 0.9995,
+        "wilson_95": [
+          0.9989094748899269,
+          0.999770826005829
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 10240,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11931,
+        "rate": 0.99425,
+        "wilson_95": [
+          0.9927300130485512,
+          0.9954536480480001
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 2560,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 19,
+        "rate": 0.0015833333333333333,
+        "wilson_95": [
+          0.0010139083285070159,
+          0.0024717640676364767
+        ]
+      },
+      "kendall": {
+        "rejections": 606,
+        "rate": 0.0505,
+        "wilson_95": [
+          0.046723959646091946,
+          0.054563737545815415
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 2560,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 538,
+        "rate": 0.044833333333333336,
+        "wilson_95": [
+          0.041274201971510195,
+          0.048683788770462
+        ]
+      },
+      "kendall": {
+        "rejections": 5966,
+        "rate": 0.49716666666666665,
+        "wilson_95": [
+          0.4882231777890642,
+          0.5061119689859682
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 2560,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 7405,
+        "rate": 0.6170833333333333,
+        "wilson_95": [
+          0.6083499343229448,
+          0.6257417945323334
+        ]
+      },
+      "kendall": {
+        "rejections": 11941,
+        "rate": 0.9950833333333333,
+        "wilson_95": [
+          0.9936636306342463,
+          0.9961861637637659
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 10240,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 17,
+        "rate": 0.0014166666666666668,
+        "wilson_95": [
+          0.0008847199065949999,
+          0.002267725829256282
+        ]
+      },
+      "kendall": {
+        "rejections": 591,
+        "rate": 0.04925,
+        "wilson_95": [
+          0.045520552309451415,
+          0.05326794493026436
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 10240,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 9270,
+        "rate": 0.7725,
+        "wilson_95": [
+          0.7649128637517887,
+          0.779912725825976
+        ]
+      },
+      "kendall": {
+        "rejections": 11991,
+        "rate": 0.99925,
+        "wilson_95": [
+          0.9985750987801455,
+          0.999605362125172
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 40,
+      "total_banks": 10240,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11998,
+        "rate": 0.9998333333333334,
+        "wilson_95": [
+          0.999392461417776,
+          0.9999542927985643
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 20480,
+      "tau": 0,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 17,
+        "rate": 0.0014166666666666668,
+        "wilson_95": [
+          0.0008847199065949999,
+          0.002267725829256282
+        ]
+      },
+      "kendall": {
+        "rejections": 591,
+        "rate": 0.04925,
+        "wilson_95": [
+          0.045520552309451415,
+          0.05326794493026436
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 20480,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11806,
+        "rate": 0.9838333333333333,
+        "wilson_95": [
+          0.9814170872119357,
+          0.9859399076163524
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    },
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 20480,
+      "tau": 0.3,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    }
+  ],
+  "finite_cells": [
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00019203605610462553
+        ]
+      },
+      "kendall": {
+        "rejections": 610,
+        "rate": 0.0305,
+        "wilson_95": [
+          0.028205504315115832,
+          0.0329748175415664
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0.15,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 2,
+        "rate": 0.0001,
+        "wilson_95": [
+          2.7424035272726838e-05,
+          0.0003645736136206778
+        ]
+      },
+      "kendall": {
+        "rejections": 1545,
+        "rate": 0.07725,
+        "wilson_95": [
+          0.07363045508654104,
+          0.08103191139889543
+        ]
+      }
+    },
+    {
+      "mocks": 8,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 320,
+      "tau": 0,
+      "scenario": "finite_unequal",
+      "trials": 20000,
+      "profile": {
+        "rejections": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.00019203605610462553
+        ]
+      },
+      "kendall": {
+        "rejections": 686,
+        "rate": 0.0343,
+        "wilson_95": [
+          0.03186576200486064,
+          0.03691310037779521
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 2,
+        "rate": 0.0001,
+        "wilson_95": [
+          2.7424035272726838e-05,
+          0.0003645736136206778
+        ]
+      },
+      "kendall": {
+        "rejections": 964,
+        "rate": 0.0482,
+        "wilson_95": [
+          0.04531733102164136,
+          0.05125619275865477
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0.15,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 9,
+        "rate": 0.00045,
+        "wilson_95": [
+          0.0002367711161400211,
+          0.0008550921075141104
+        ]
+      },
+      "kendall": {
+        "rejections": 3629,
+        "rate": 0.18145,
+        "wilson_95": [
+          0.17617019286368005,
+          0.18685215330766422
+        ]
+      }
+    },
+    {
+      "mocks": 16,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 640,
+      "tau": 0,
+      "scenario": "finite_unequal",
+      "trials": 20000,
+      "profile": {
+        "rejections": 1,
+        "rate": 5e-05,
+        "wilson_95": [
+          8.82628227297485e-06,
+          0.0002831905702260402
+        ]
+      },
+      "kendall": {
+        "rejections": 1102,
+        "rate": 0.0551,
+        "wilson_95": [
+          0.052022295561156666,
+          0.058348578121565235
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 13,
+        "rate": 0.00065,
+        "wilson_95": [
+          0.00037991805802007017,
+          0.0011118683512116193
+        ]
+      },
+      "kendall": {
+        "rejections": 924,
+        "rate": 0.0462,
+        "wilson_95": [
+          0.04337685890233302,
+          0.04919743302218753
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0.15,
+      "scenario": "finite_common",
+      "trials": 20000,
+      "profile": {
+        "rejections": 222,
+        "rate": 0.0111,
+        "wilson_95": [
+          0.009738979516161561,
+          0.012648793339497541
+        ]
+      },
+      "kendall": {
+        "rejections": 6188,
+        "rate": 0.3094,
+        "wilson_95": [
+          0.3030308235279866,
+          0.3158423806166005
+        ]
+      }
+    },
+    {
+      "mocks": 32,
+      "banks_per_cap_per_batch": 10,
+      "total_banks": 1280,
+      "tau": 0,
+      "scenario": "finite_unequal",
+      "trials": 20000,
+      "profile": {
+        "rejections": 9,
+        "rate": 0.00045,
+        "wilson_95": [
+          0.0002367711161400211,
+          0.0008550921075141104
+        ]
+      },
+      "kendall": {
+        "rejections": 1060,
+        "rate": 0.053,
+        "wilson_95": [
+          0.04998006320660253,
+          0.05619161702755501
+        ]
+      }
+    }
+  ],
+  "lowest_80_percent_grid_cells": [
+    {
+      "mocks": 64,
+      "banks_per_cap_per_batch": 80,
+      "total_banks": 20480,
+      "tau": 0.15,
+      "scenario": "gaussian",
+      "trials": 12000,
+      "profile": {
+        "rejections": 11806,
+        "rate": 0.9838333333333333,
+        "wilson_95": [
+          0.9814170872119357,
+          0.9859399076163524
+        ]
+      },
+      "kendall": {
+        "rejections": 12000,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9996799808766326,
+          1.0
+        ]
+      }
+    }
+  ]
+}
