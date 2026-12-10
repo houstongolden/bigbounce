@@ -13,14 +13,16 @@ from cubic_exact_kinetic_seed import kinetic_boundary
 from cubic_incoming_cutoff import MATCH, exit_coefficient, integrate, reduced_rhs, wave_configuration
 
 
-def probe(clock, factor, theta, rtol):
+def probe(clock, factor, theta, rtol, *, shift_at_start=None):
     material, wave, end, comoving_k, unit = wave_configuration(theta, beginning=clock, factor=factor)
     a, p = wave(clock)
     _, _, volume, terms, _, _ = material(clock)
     d, _, b, _, _, _, inverse_axis_sq, _ = terms
     k, u = comoving_k * math.sqrt(inverse_axis_sq), unit / volume
-    seed = kinetic_boundary(a, u*p, d, b-d, k, u)
-    state = np.array([a, p, *seed])
+    seed = np.array(kinetic_boundary(a, u*p, d, b-d, k, u))
+    if shift_at_start is not None:
+        seed += shift_at_start(material, wave, comoving_k, unit)
+    state = np.r_[a, p, seed]
     exterior = shifted_six_state(material, comoving_k, unit)
     exterior_stops = (-8., -7.75, -7.5, -7., -6.5, -6., -5.5)
     stops = [clock, *[point for point in exterior_stops if clock < point < MATCH], MATCH]
@@ -38,7 +40,7 @@ def probe(clock, factor, theta, rtol):
     state[3] += volume*((b-d)*delta + 4*comoving_k**2*inverse_axis_sq)*state[2]/(unit*d)
     late = integrate(reduced_rhs(material, comoving_k, unit), (MATCH, end), np.r_[linear, state[2:]], "DOP853")
     return {"clock": clock, "factor": factor, "theta": theta, "rtol": rtol, "exterior_nfev": nfev,
-            "initial_higher": seed, "matched_higher": state[2:].tolist(), "exit": exit_coefficient(late.y[:, -1])}
+            "initial_higher": seed.tolist(), "matched_higher": state[2:].tolist(), "exit": exit_coefficient(late.y[:, -1])}
 
 
 if __name__ == "__main__":

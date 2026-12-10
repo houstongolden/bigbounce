@@ -18,24 +18,8 @@ FACTOR = 0.8
 NAMES = ("scalar_amplitude", "scalar_momentum", "tensor_amplitude", "tensor_momentum")
 
 
-def response(clock, reference, rtol):
-    material, wave, end, k, unit = wave_configuration(PHASE, beginning=clock, factor=FACTOR)
-    a0, p0 = wave(clock)
-    _, _, volume, terms, _, _ = material(clock)
-    d, c, _, delta, _, _, ai2, _ = terms
-    u = unit / volume
-    physical_k = k * math.sqrt(ai2)
-    v0 = u*p0
-    energy = v0**2 + (physical_k*a0)**2
-    wave_scale = math.sqrt(energy)/(2*physical_k)
-    scalar_scale, tensor_scale = wave_scale**2, wave_scale**3
-    b = d*d*u/c
-    # State columns in (Z, shifted canonical momentum, a3, canonical p3).
-    columns = np.array([[scalar_scale, 0., 0., 0.],
-                        [-delta*scalar_scale/b, 2*physical_k*scalar_scale/b, 0., 0.],
-                        [0., 0., tensor_scale, 0.],
-                        [0., 0., 0., 3*physical_k*tensor_scale/u]])
-
+def propagate_columns(material, wave, k, unit, columns, start, finish, rtol):
+    """Carry four homogeneous perturbations through the canonical exterior."""
     def exterior(phi, state):
         a, p = state[:2]
         z, p_shifted, a3, p3 = state[2:].reshape(4, 4)
@@ -55,16 +39,22 @@ def response(clock, reference, rtol):
         p3_dot = (-9*k2*a3 - 3*(2*z + lapse)*k2*a/2 + 3*v*shift/4)/u
         return np.r_[v, -k2*a/u, np.stack((z_dot, shifted_dot, a3_dot, p3_dot)).ravel()]/y
 
-    state = np.r_[a0, p0, columns.ravel()]
+    state = np.r_[wave(start), columns.ravel()]
     checkpoints = (-8., -7.75, -7.5, -7., -6.5, -6., -5.5)
-    stops = [clock, *[stop for stop in checkpoints if clock < stop < MATCH], MATCH]
+    bounds = sorted((start, finish))
+    stops = [start, *sorted((stop for stop in checkpoints if bounds[0] < stop < bounds[1]),
+                            reverse=finish < start), finish]
     for left, right in zip(stops, stops[1:]):
         result = solve_ivp(exterior, (left, right), state, method="DOP853", rtol=rtol, atol=rtol/100, t_eval=[right])
         if not result.success:
             raise RuntimeError(result.message)
         state = result.y[:, -1]
-    np.testing.assert_allclose(state[:2], wave(MATCH), rtol=1e-6, atol=1e-6)
-    carried = state[2:].reshape(4, 4)
+    np.testing.assert_allclose(state[:2], wave(finish), rtol=1e-6, atol=1e-6)
+    return state[2:].reshape(4, 4)
+
+
+def project_exit(material, wave, end, k, unit, shifted_columns):
+    carried = shifted_columns.copy()
     _, _, volume, terms, _, _ = material(MATCH)
     d_match, _, b_match, delta_match, _, _, ai2_match, _ = terms
     carried[1] += volume*((b_match-d_match)*delta_match + 4*k*k*ai2_match)*carried[0]/(unit*d_match)
@@ -74,7 +64,29 @@ def response(clock, reference, rtol):
         return (operator(phi)[0] @ state.reshape(4, 4)).ravel()
 
     final = integrate(late, (MATCH, end), carried.ravel(), "DOP853").y[:, -1].reshape(4,4)
-    sensitivity = np.array([2*wave(end)[0], 0., 9., 0.]) @ final
+    return np.array([2*wave(end)[0], 0., 9., 0.]) @ final
+
+
+def response(clock, reference, rtol):
+    material, wave, end, k, unit = wave_configuration(PHASE, beginning=clock, factor=FACTOR)
+    a0, p0 = wave(clock)
+    _, _, volume, terms, _, _ = material(clock)
+    d, c, _, delta, _, _, ai2, _ = terms
+    u = unit / volume
+    physical_k = k * math.sqrt(ai2)
+    v0 = u*p0
+    energy = v0**2 + (physical_k*a0)**2
+    wave_scale = math.sqrt(energy)/(2*physical_k)
+    scalar_scale, tensor_scale = wave_scale**2, wave_scale**3
+    b = d*d*u/c
+    # State columns in (Z, shifted canonical momentum, a3, canonical p3).
+    columns = np.array([[scalar_scale, 0., 0., 0.],
+                        [-delta*scalar_scale/b, 2*physical_k*scalar_scale/b, 0., 0.],
+                        [0., 0., tensor_scale, 0.],
+                        [0., 0., 0., 3*physical_k*tensor_scale/u]])
+
+    carried = propagate_columns(material, wave, k, unit, columns, clock, MATCH, rtol)
+    sensitivity = project_exit(material, wave, end, k, unit, carried)
     total_norm = float(np.linalg.norm(sensitivity))
     archive_error = None
     if reference:

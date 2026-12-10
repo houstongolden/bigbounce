@@ -299,3 +299,24 @@ Replay the [three local response rows](cubic-dressed-free-mode-response.jsonl) w
 python cubic_dressed_free_modes.py cubic-exterior-boundary.json --clock=-6.5 --rtol 3e-9
 python cubic_dressed_free_modes.py cubic-exterior-boundary.json --clock=-8 --clock=-8.25 --rtol 3e-11
 ```
+
+## Carry the same free modes across starts
+
+The one-start sensitivity test above defines a separate local frame at each clock. To hold the incoming perturbation fixed across clocks, define four modes at the common slice −6.5. Reconstruct the complex linear amplitude \(z\) at that slice. The scalar coordinate and its velocity divided by \(2K\) use \((\Re z^2,-\Im z^2)\) and \((\Im z^2,\Re z^2)\). The tensor coordinate and its pure-tensor velocity divided by \(3K\) use the corresponding pairs for \(z^3\). This is a specified four-parameter family with coefficients held fixed as the input phase changes.
+
+At \(k/k_0=0.80\) and the held-out phase 1.88, carry each mode backward to −8 and −8.25, then independently forward to the match and exit. Their exit response agrees with transport straight from −6.5 to within \(2.38\times10^{-6}\) and \(5.98\times10^{-6}\) coefficient units, respectively, per unit mode amplitude. This checks transport composition for the same perturbations. Adding a common transported mode gives the same shift to each exit curve in the fixed-wave affine system, up to numerical transport error.
+
+We fitted each mode response as a homogeneous cubic using the four calibration phases. The largest error against the direct phase-1.88 response is \(4.14\times10^{-7}\). At each phase the smallest perturbation producing a double zero solves two linear constraints, requiring the exit coefficient and its phase derivative to vanish. Searching over the phase and checking stationary points in two tangent charts gives critical Euclidean amplitudes of 0.01554123 for the −6.5 dressed curve and 0.01554043 for the −8 dressed curve in this reference mode basis. For both fits the root count is one at 99% of the critical amplitude and three at 101%. At −8 the new pair is near 89.28° and 92.38° at 101%. There is no probability assigned to these amplitudes, and other free-mode families can have different thresholds.
+
+![At 101 percent of the critical amplitude, a new zero pair appears near 91 degrees in the modeled exit curve.](cubic-dressed-common-free-modes.png)
+
+Two direct dressed-state integrations at −6.5 test the fitted tangent phase. The exits at 99% and 101% of the critical amplitude are \(+0.316370\) and \(-0.316376\). Both agree with the fitted values within \(3.0\times10^{-6}\) coefficient units. The direct sign change checks the fit at the center of the predicted new pair.
+
+The [shared transport and phase fits](cubic-dressed-common-free-modes.json), [independent tangent-chart check](cubic-dressed-common-free-mode-check.json), and [direct transition checks](cubic-dressed-common-free-mode-transition.jsonl) replay with:
+
+```sh
+python cubic_common_free_modes.py cubic-dressed-phase-summary-080.json > common-modes.json
+python verify_cubic_common_free_modes.py common-modes.json cubic-dressed-phase-summary-080.json
+python plot_cubic_common_free_modes.py common-modes.json cubic-dressed-phase-summary-080.json common-modes.png
+python check_cubic_common_mode_transition.py common-modes.json cubic-dressed-phase-summary-080.json
+```
