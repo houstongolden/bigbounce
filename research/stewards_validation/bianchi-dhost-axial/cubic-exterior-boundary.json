@@ -1,0 +1,1358 @@
+{
+  "rows": [
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "theta": 0.0,
+      "late": 749.9216467311114,
+      "components": {
+        "full_forcing": 3501.478836911104,
+        "ramp_correction": -3751.902035887342,
+        "scalar_amplitude": -90937.06542965889,
+        "scalar_momentum": -1710.1605894877528,
+        "tensor_amplitude": 170356.95495486577,
+        "tensor_momentum": 11336.054119994336
+      },
+      "abrupt": 4251.4004836422155,
+      "ramp": 499.49844775487327,
+      "prepared": 93297.18353935567,
+      "scalar_momentum_multiplier": 2.000493216870091,
+      "resonant": 830.2358246134099
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "theta": 0.0,
+      "late": 1699.8968030963983,
+      "components": {
+        "full_forcing": 4326.196700293123,
+        "ramp_correction": -4432.469016754173,
+        "scalar_amplitude": 75586.16618238567,
+        "scalar_momentum": -3027.7502433970194,
+        "tensor_amplitude": 83575.2354279506,
+        "tensor_momentum": -20675.411583125227
+      },
+      "abrupt": 6026.093503389522,
+      "ramp": 1593.624486635349,
+      "prepared": 141484.33328720357,
+      "scalar_momentum_multiplier": 1.999797652826152,
+      "resonant": -28.79432669964808
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 0.0,
+      "late": 749.9216467311114,
+      "components": {
+        "full_forcing": 8044.152593306717,
+        "ramp_correction": -8753.514750636987,
+        "scalar_amplitude": 145604.75663749676,
+        "scalar_momentum": -4116.971888084348,
+        "tensor_amplitude": 706274.1406322706,
+        "tensor_momentum": -326299.64294219017
+      },
+      "abrupt": 8794.074240037828,
+      "ramp": 40.5594894008409,
+      "prepared": 530256.3566795307,
+      "scalar_momentum_multiplier": 2.0003005068483826,
+      "resonant": 558.8932856221636
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 0.0,
+      "late": 1699.8968030963983,
+      "components": {
+        "full_forcing": 15677.637795800138,
+        "ramp_correction": -13141.099324468587,
+        "scalar_amplitude": 1166943.0662316133,
+        "scalar_momentum": -8703.925409138334,
+        "tensor_amplitude": -59631.14165827358,
+        "tensor_momentum": -313881.1695964826
+      },
+      "abrupt": 17377.534598896535,
+      "ramp": 4236.435274427948,
+      "prepared": 802104.3641666153,
+      "scalar_momentum_multiplier": 1.999904619757005,
+      "resonant": -29.486036859598244
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "theta": 1.5707963267948966,
+      "late": -5885.988135132914,
+      "components": {
+        "full_forcing": -1452.751446122232,
+        "ramp_correction": 1151.9268972385419,
+        "scalar_amplitude": 159728.60074254283,
+        "scalar_momentum": 3536.45144892897,
+        "tensor_amplitude": -46947.06177502485,
+        "tensor_momentum": 41641.615988142345
+      },
+      "abrupt": -7338.739581255146,
+      "ramp": -6186.812684016604,
+      "prepared": 150620.86682333413,
+      "scalar_momentum_multiplier": 2.000503870056984,
+      "resonant": -264.0547714041131
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "theta": 1.5707963267948966,
+      "late": 3453.2438568370953,
+      "components": {
+        "full_forcing": 1344.1278064286544,
+        "ramp_correction": -884.8207964000219,
+        "scalar_amplitude": -46347.939522609646,
+        "scalar_momentum": -2303.9304404296713,
+        "tensor_amplitude": 9782.830078556904,
+        "tensor_momentum": 170477.9488446912
+      },
+      "abrupt": 4797.37166326575,
+      "ramp": 3912.5508668657276,
+      "prepared": 136406.2806234745,
+      "scalar_momentum_multiplier": 1.9998053842894032,
+      "resonant": 189.95916346623653
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 1.5707963267948966,
+      "late": -5885.988135132914,
+      "components": {
+        "full_forcing": 5312.042818683981,
+        "ramp_correction": -14237.959147313373,
+        "scalar_amplitude": 1848044.6737891657,
+        "scalar_momentum": 248.8522016349914,
+        "tensor_amplitude": -443652.0575170734,
+        "tensor_momentum": -521607.7683259869
+      },
+      "abrupt": -573.9453164489332,
+      "ramp": -14811.904463762306,
+      "prepared": 882459.7548312914,
+      "scalar_momentum_multiplier": 2.0003091418113983,
+      "resonant": -76.16398255856654
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 1.5707963267948966,
+      "late": 3453.2438568370953,
+      "components": {
+        "full_forcing": -2866.2831625922363,
+        "ramp_correction": 8369.289481239015,
+        "scalar_amplitude": -261388.8946961736,
+        "scalar_momentum": -95.83144296999923,
+        "tensor_amplitude": -17649.021549344492,
+        "tensor_momentum": 1043816.2058062048
+      },
+      "abrupt": 586.960694244859,
+      "ramp": 8956.250175483874,
+      "prepared": 765269.4188119615,
+      "scalar_momentum_multiplier": 1.9999068178006285,
+      "resonant": 395.30673808948546
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "theta": 0.7853981633974483,
+      "late": 536.8081364074206,
+      "components": {
+        "full_forcing": -4661.506770865236,
+        "ramp_correction": 3482.404184062053,
+        "scalar_amplitude": -297402.74047324614,
+        "scalar_momentum": 2189.4191103243393,
+        "tensor_amplitude": 86764.050166484,
+        "tensor_momentum": 37298.160898569506
+      },
+      "abrupt": -4124.698634457815,
+      "ramp": -642.2944503957624,
+      "prepared": -175275.8089323261,
+      "scalar_momentum_multiplier": 1.9985781585031794,
+      "resonant": 251.0265792458722
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "theta": 0.7853981633974483,
+      "late": -36.93307158329898,
+      "components": {
+        "full_forcing": 382.63605728849444,
+        "ramp_correction": 6774.309510020406,
+        "scalar_amplitude": -353627.51153460925,
+        "scalar_momentum": -124.03243980728583,
+        "tensor_amplitude": 65732.12049020299,
+        "tensor_momentum": 105424.75748435943
+      },
+      "abrupt": 345.7029857051955,
+      "ramp": 7120.012495725602,
+      "prepared": -182248.96301414893,
+      "scalar_momentum_multiplier": 2.0034049902045177,
+      "resonant": 97.21577684803759
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 0.7853981633974483,
+      "late": 536.8081364074206,
+      "components": {
+        "full_forcing": -12889.96567415228,
+        "ramp_correction": 10176.081695629417,
+        "scalar_amplitude": -578205.2220763233,
+        "scalar_momentum": 6276.306462534511,
+        "tensor_amplitude": 184502.92175945657,
+        "tensor_momentum": -596259.1233915243
+      },
+      "abrupt": -12353.157537744859,
+      "ramp": -2177.0758421154424,
+      "prepared": -996038.2747836014,
+      "scalar_momentum_multiplier": 1.999928525238789,
+      "resonant": 199.00678981846795
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 0.7853981633974483,
+      "late": -36.93307158329898,
+      "components": {
+        "full_forcing": 8235.909271773238,
+        "ramp_correction": 8849.74767516703,
+        "scalar_amplitude": -1526107.8441112542,
+        "scalar_momentum": -3978.9581512606205,
+        "tensor_amplitude": -54355.525464152284,
+        "tensor_momentum": 513313.65610289114
+      },
+      "abrupt": 8198.97620018994,
+      "ramp": 17048.72387535697,
+      "prepared": -1062929.695423586,
+      "scalar_momentum_multiplier": 2.0002198330529057,
+      "resonant": 240.18519115092295
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "theta": -0.7853981633974483,
+      "late": 414.2546683275183,
+      "components": {
+        "full_forcing": -1620.647718757919,
+        "ramp_correction": 6367.262365547696,
+        "scalar_amplitude": -80295.5203001324,
+        "scalar_momentum": 777.3933958134342,
+        "tensor_amplitude": 154324.54237227887,
+        "tensor_momentum": -21552.096177681946
+      },
+      "abrupt": -1206.3930504304008,
+      "ramp": 5160.869315117296,
+      "prepared": 52047.92623984756,
+      "scalar_momentum_multiplier": 1.9985820202775755,
+      "resonant": 347.2914131248574
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "theta": -0.7853981633974483,
+      "late": -582.924054863899,
+      "components": {
+        "full_forcing": -1867.2332733092526,
+        "ramp_correction": 2149.0639843639738,
+        "scalar_amplitude": 79405.13248633074,
+        "scalar_momentum": 914.9241451488964,
+        "tensor_amplitude": 52426.22347634091,
+        "tensor_momentum": -135743.24797289996
+      },
+      "abrupt": -2450.1573281731517,
+      "ramp": -301.0933438091779,
+      "prepared": -5447.12519325257,
+      "scalar_momentum_multiplier": 2.0033982633456575,
+      "resonant": -617.1998846888423
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": -0.7853981633974483,
+      "late": 414.2546683275183,
+      "components": {
+        "full_forcing": 10823.083191305072,
+        "ramp_correction": 904.8804366954446,
+        "scalar_amplitude": -684628.875313119,
+        "scalar_momentum": -5607.947382272311,
+        "tensor_amplitude": 817598.6744940454,
+        "tensor_momentum": 138995.66096157435
+      },
+      "abrupt": 11237.33785963259,
+      "ramp": 12142.218296328034,
+      "prepared": 277594.850619861,
+      "scalar_momentum_multiplier": 1.9999286006531303,
+      "resonant": 21.843498868340248
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": -0.7853981633974483,
+      "late": -582.924054863899,
+      "components": {
+        "full_forcing": -8408.968727895899,
+        "ramp_correction": 9511.76040314044,
+        "scalar_amplitude": 970348.7763165769,
+        "scalar_momentum": 4111.534807916994,
+        "tensor_amplitude": -29848.515952746096,
+        "tensor_momentum": -965128.4095644671
+      },
+      "abrupt": -8991.892782759798,
+      "ramp": 519.8676203806426,
+      "prepared": -29508.507175479175,
+      "scalar_momentum_multiplier": 2.000219762237158,
+      "resonant": -767.9196068382698
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "theta": 1.88,
+      "late": -4738.6383458561,
+      "components": {
+        "full_forcing": 1814.4308273668667,
+        "ramp_correction": -4242.306518538512,
+        "scalar_amplitude": 221834.76380308025,
+        "scalar_momentum": 1338.4461985059277,
+        "tensor_amplitude": -96771.31891520879,
+        "tensor_momentum": 36323.77493851567
+      },
+      "abrupt": -2924.2075184892337,
+      "ramp": -7166.514037027746,
+      "prepared": 159801.4585064038,
+      "scalar_momentum_multiplier": 2.001919514923124,
+      "resonant": -244.7459540255477
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "theta": 1.88,
+      "late": 3411.9168977747913,
+      "components": {
+        "full_forcing": 2976.304555269431,
+        "ramp_correction": -4693.342162113493,
+        "scalar_amplitude": 35832.28549463188,
+        "scalar_momentum": -2977.380658546938,
+        "tensor_amplitude": -16165.447686709102,
+        "tensor_momentum": 169115.58188655198
+      },
+      "abrupt": 6388.2214530442225,
+      "ramp": 1694.8792909307294,
+      "prepared": 192193.26048897204,
+      "scalar_momentum_multiplier": 2.0003324410787777,
+      "resonant": 432.4703323122876
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "theta": 1.88,
+      "late": -4738.6383458561,
+      "components": {
+        "full_forcing": 3966.56161519051,
+        "ramp_correction": -16391.893122331167,
+        "scalar_amplitude": 1976890.9463468695,
+        "scalar_momentum": 393.8643732140988,
+        "tensor_amplitude": -639520.3870800576,
+        "tensor_momentum": -398915.1819544959
+      },
+      "abrupt": -772.0767306655903,
+      "ramp": -17163.969852996757,
+      "prepared": 938077.1649548644,
+      "scalar_momentum_multiplier": 1.999151664003144,
+      "resonant": 15.317886436930621
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "theta": 1.88,
+      "late": 3411.9168977747913,
+      "components": {
+        "full_forcing": 3806.4118483226,
+        "ramp_correction": -4015.0209422028756,
+        "scalar_amplitude": -7938.662573395575,
+        "scalar_momentum": -3293.482142235848,
+        "tensor_amplitude": 1340.5295156790353,
+        "tensor_momentum": 1093203.4912826288
+      },
+      "abrupt": 7218.328746097392,
+      "ramp": 3203.307803894516,
+      "prepared": 1090530.2048287739,
+      "scalar_momentum_multiplier": 2.000006171205003,
+      "resonant": 631.3441368722215
+    }
+  ],
+  "maps": [
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "basis": [
+        4251.4004836422155,
+        3211.63224517444,
+        -11790.702646665566,
+        -7338.739581255146
+      ],
+      "peak": 9202.310200347361,
+      "roots": [
+        0.5535820186678753,
+        2.112974073345211,
+        2.6275794819892826
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "basis": [
+        499.49844775487327,
+        -2020.1002178440826,
+        5890.731408532492,
+        -6186.812684016604
+      ],
+      "peak": 7166.851442038831,
+      "roots": [
+        0.5685068268610771
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "prepared",
+      "basis": [
+        93297.18353935567,
+        -472105.17615313194,
+        -267567.7265055796,
+        150620.86682333413
+      ],
+      "peak": 184560.72584284094,
+      "roots": [
+        0.17901508709166603,
+        1.2291872558094328,
+        2.258594074982039
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "resonant",
+      "basis": [
+        830.2358246134099,
+        127.91573775285923,
+        15.91359480911791,
+        -264.0547714041131
+      ],
+      "peak": 833.5118402554855,
+      "roots": [
+        1.0112931348865386
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "scalar_amplitude",
+      "basis": [
+        -90937.06542965889,
+        -466764.57600048196,
+        -443208.93744078313,
+        159728.60074254283
+      ],
+      "peak": 319165.7552118538,
+      "roots": [
+        1.3015846716871486,
+        2.6177250404106815,
+        2.8761067572995485
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "scalar_momentum",
+      "basis": [
+        -1710.1605894877528,
+        -1539.5455330480872,
+        5905.867072685904,
+        3536.45144892897
+      ],
+      "peak": 4503.901492524074,
+      "roots": [
+        0.5192844085198628,
+        2.0871791184968504,
+        2.6938048942210546
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "tensor_amplitude",
+      "basis": [
+        170356.95495486577,
+        -48597.902583012044,
+        170593.80234689367,
+        -46947.06177502485
+      ],
+      "peak": 177136.40154298377,
+      "roots": [
+        1.3015846716880084
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "tensor_momentum",
+      "basis": [
+        11336.054119994336,
+        41585.215718235675,
+        10932.244162289375,
+        41641.615988142345
+      ],
+      "peak": 43055.85988174689,
+      "roots": [
+        2.876106757293326
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "abrupt",
+      "basis": [
+        6026.093503389522,
+        -843.4280888782928,
+        -9002.24137590266,
+        4797.37166326575
+      ],
+      "peak": 6388.668527494488,
+      "roots": [
+        2.5117267973790147
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "ramp",
+      "basis": [
+        1593.624486635349,
+        6582.477659210533,
+        8049.7834587305015,
+        3912.5508668657276
+      ],
+      "peak": 7334.322741686183,
+      "roots": [
+        2.7618552080602115
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "prepared",
+      "basis": [
+        141484.33328720357,
+        -386441.8375222746,
+        -406926.6868344875,
+        136406.2806234745
+      ],
+      "peak": 193757.87192568326,
+      "roots": [
+        0.2799321634649905,
+        1.3052548834762412,
+        2.365661724417058
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "resonant",
+      "basis": [
+        -28.79432669964808,
+        820.3771542509658,
+        -706.574250827292,
+        189.95916346623653
+      ],
+      "peak": 620.6600647387196,
+      "roots": [
+        0.03620182133333927
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "scalar_amplitude",
+      "basis": [
+        75586.16618238567,
+        -566052.6986020842,
+        -463395.17373867676,
+        -46347.939522609646
+      ],
+      "peak": 355966.1979801968,
+      "roots": [
+        0.12074358144848896,
+        1.687268180580931,
+        2.13718506617775
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "scalar_momentum",
+      "basis": [
+        -3027.7502433970194,
+        834.6239472678037,
+        4146.240019459511,
+        -2303.9304404296713
+      ],
+      "peak": 3047.475946363582,
+      "roots": [
+        0.9031718281440435,
+        0.9215833224635412,
+        2.4752311513089253
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "tensor_amplitude",
+      "basis": [
+        83575.2354279506,
+        9034.549937986521,
+        83525.89711708097,
+        9782.830078556904
+      ],
+      "peak": 84062.50188657123,
+      "roots": [
+        1.6872681805798457
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "tensor_momentum",
+      "basis": [
+        -20675.411583125227,
+        170585.1152834337,
+        -22201.408856448455,
+        170477.9488446912
+      ],
+      "peak": 171916.0123682872,
+      "roots": [
+        0.12074358144880877
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "basis": [
+        8794.074240037828,
+        -32788.053217622335,
+        -10372.081561986983,
+        -573.9453164489332
+      ],
+      "peak": 16305.646514787662,
+      "roots": [
+        0.24349055916297768,
+        1.642746500989011,
+        1.7920621200553857
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "basis": [
+        40.5594894008409,
+        -5438.635510434022,
+        14052.280120326515,
+        -14811.904463762306
+      ],
+      "peak": 17164.627422196,
+      "roots": [
+        0.007605786764979952
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "prepared",
+      "basis": [
+        530256.3566795307,
+        -2683648.994264501,
+        -1546288.7909296586,
+        882459.7548312914
+      ],
+      "peak": 1045206.4760738827,
+      "roots": [
+        0.17878241970022168,
+        1.2245015717098582,
+        2.2656117842225125
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "resonant",
+      "basis": [
+        558.8932856221636,
+        326.71071137488775,
+        -246.56381210726613,
+        -76.16398255856654
+      ],
+      "peak": 582.393316232494,
+      "roots": [
+        1.0449777040263193,
+        1.8245304910332383,
+        2.306673538703766
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "scalar_amplitude",
+      "basis": [
+        145604.75663749676,
+        -1697538.9000243982,
+        -1931521.8641928323,
+        1848044.6737891657
+      ],
+      "peak": 2041580.8875599373,
+      "roots": [
+        0.07901585613092685,
+        1.0097424725002577,
+        2.5827731998999965
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "scalar_momentum",
+      "basis": [
+        -4116.971888084348,
+        16558.020764375415,
+        5062.174363926358,
+        248.8522016349914
+      ],
+      "peak": 8013.316625729227,
+      "roots": [
+        0.22796392352618033,
+        1.6325918966620003,
+        1.7936702778973252
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "tensor_amplitude",
+      "basis": [
+        706274.1406322706,
+        -451680.5422809856,
+        710911.5276651595,
+        -443652.0575170734
+      ],
+      "peak": 838238.5814031725,
+      "roots": [
+        1.0097424725028183
+      ]
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "tensor_momentum",
+      "basis": [
+        -326299.64294219017,
+        -518199.5195058705,
+        -320368.5472039253,
+        -521607.7683259869
+      ],
+      "peak": 612194.4152559463,
+      "roots": [
+        2.582773199895004
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "abrupt",
+      "basis": [
+        17377.534598896535,
+        23724.599370421638,
+        -18498.88798379735,
+        586.960694244859
+      ],
+      "peak": 20240.315800576853,
+      "roots": [
+        1.0846864921149129,
+        1.5376331693105838,
+        2.6628693249147743
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "ramp",
+      "basis": [
+        4236.435274427948,
+        14419.082510819015,
+        20609.305090636804,
+        8956.250175483874
+      ],
+      "peak": 17567.341796655623,
+      "roots": [
+        2.195962541646768
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "prepared",
+      "basis": [
+        802104.3641666153,
+        -2226747.6788761537,
+        -2347045.2863367,
+        765269.4188119615
+      ],
+      "peak": 1098670.032478614,
+      "roots": [
+        0.2761473246674475,
+        1.311234417031871,
+        2.365190252626062
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "resonant",
+      "basis": [
+        -29.486036859598244,
+        1030.3687395202203,
+        -716.8431311364885,
+        395.30673808948546
+      ],
+      "peak": 782.4817571564945,
+      "roots": [
+        0.029192348218891162
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "scalar_amplitude",
+      "basis": [
+        1166943.0662316133,
+        -3269133.915788967,
+        -1952905.0773186747,
+        -261388.8946961736
+      ],
+      "peak": 1751703.9038929367,
+      "roots": [
+        0.29214454588479644,
+        1.7946275444041166,
+        1.8585114910821723
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "scalar_momentum",
+      "basis": [
+        -8703.925409138334,
+        -11345.85342618302,
+        8891.417115035858,
+        -95.83144296999923
+      ],
+      "peak": 10037.62290774393,
+      "roots": [
+        1.0738041066513624,
+        1.5598650203400473,
+        2.647589524696357
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "tensor_amplitude",
+      "basis": [
+        -59631.14165827358,
+        -17009.123674892573,
+        -59451.355720129926,
+        -17649.021549344492
+      ],
+      "peak": 62009.76200090846,
+      "roots": [
+        1.8585114911243363
+      ]
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "tensor_momentum",
+      "basis": [
+        -313881.1695964826,
+        1047016.6146434674,
+        -325081.38242913457,
+        1043816.2058062048
+      ],
+      "peak": 1093242.1759767397,
+      "roots": [
+        0.29214454588495115
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "factor": 0.8,
+      "name": "abrupt",
+      "start_difference_peak": 15915.317990888929
+    },
+    {
+      "factor": 0.8,
+      "name": "ramp",
+      "start_difference_peak": 9997.782556721007
+    },
+    {
+      "factor": 0.8,
+      "name": "prepared",
+      "start_difference_peak": 860651.7600309881
+    },
+    {
+      "factor": 0.8,
+      "name": "resonant",
+      "start_difference_peak": 331.9136836296187
+    },
+    {
+      "factor": 0.8,
+      "name": "scalar_amplitude",
+      "start_difference_peak": 1825544.6166140672
+    },
+    {
+      "factor": 0.8,
+      "name": "scalar_momentum",
+      "start_difference_peak": 8123.12354890743
+    },
+    {
+      "factor": 0.8,
+      "name": "tensor_amplitude",
+      "start_difference_peak": 670476.5367400476
+    },
+    {
+      "factor": 0.8,
+      "name": "tensor_momentum",
+      "start_difference_peak": 653521.3126451056
+    },
+    {
+      "factor": 0.82,
+      "name": "abrupt",
+      "start_difference_peak": 15650.726259862955
+    },
+    {
+      "factor": 0.82,
+      "name": "ramp",
+      "start_difference_peak": 10233.02007939053
+    },
+    {
+      "factor": 0.82,
+      "name": "prepared",
+      "start_difference_peak": 904916.3144639668
+    },
+    {
+      "factor": 0.82,
+      "name": "resonant",
+      "start_difference_peak": 205.61493330383954
+    },
+    {
+      "factor": 0.82,
+      "name": "scalar_amplitude",
+      "start_difference_peak": 1567512.3749785868
+    },
+    {
+      "factor": 0.82,
+      "name": "scalar_momentum",
+      "start_difference_peak": 7793.080527489527
+    },
+    {
+      "factor": 0.82,
+      "name": "tensor_amplitude",
+      "start_difference_peak": 145556.02409554934
+    },
+    {
+      "factor": 0.82,
+      "name": "tensor_momentum",
+      "start_difference_peak": 924342.1507170697
+    }
+  ],
+  "verification": [
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "held_out_absolute_error": 4.7157027438515797e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "held_out_absolute_error": 3.3125888876384124e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "prepared",
+      "held_out_absolute_error": 9.531504474580288e-08
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "resonant",
+      "held_out_absolute_error": 1.9919053784178686e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "scalar_amplitude",
+      "held_out_absolute_error": 2.868473529815674e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "scalar_momentum",
+      "held_out_absolute_error": 1.359901489195181e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "tensor_amplitude",
+      "held_out_absolute_error": 5.624315235763788e-08
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "tensor_momentum",
+      "held_out_absolute_error": 9.64064383879304e-09
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "abrupt",
+      "held_out_absolute_error": 7.753251338726841e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "ramp",
+      "held_out_absolute_error": 3.5775724427367095e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "prepared",
+      "held_out_absolute_error": 7.564958650618792e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "resonant",
+      "held_out_absolute_error": 7.237126169457042e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "scalar_amplitude",
+      "held_out_absolute_error": 2.4585460778325796e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "scalar_momentum",
+      "held_out_absolute_error": 2.558545020292513e-08
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "tensor_amplitude",
+      "held_out_absolute_error": 2.4995642888825387e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "tensor_momentum",
+      "held_out_absolute_error": 1.0855728760361671e-08
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "held_out_absolute_error": 1.0236922207695898e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "held_out_absolute_error": 8.430288289673626e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "prepared",
+      "held_out_absolute_error": 6.536138243973255e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "resonant",
+      "held_out_absolute_error": 8.394508625997332e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "scalar_amplitude",
+      "held_out_absolute_error": 1.1338852345943451e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "scalar_momentum",
+      "held_out_absolute_error": 9.314930480286421e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "tensor_amplitude",
+      "held_out_absolute_error": 3.860448487102985e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "tensor_momentum",
+      "held_out_absolute_error": 2.654443960636854e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "abrupt",
+      "held_out_absolute_error": 3.923801159544382e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "ramp",
+      "held_out_absolute_error": 1.118032741942443e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "prepared",
+      "held_out_absolute_error": 3.1471718102693558e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "resonant",
+      "held_out_absolute_error": 1.309033564211859e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "scalar_amplitude",
+      "held_out_absolute_error": 3.6560686567099765e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "scalar_momentum",
+      "held_out_absolute_error": 1.3074063645035494e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "tensor_amplitude",
+      "held_out_absolute_error": 3.670901605801191e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "tensor_momentum",
+      "held_out_absolute_error": 5.457550287246704e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 6.220670911716297e-08
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 7.969924809003714e-08
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 4.859341061091982e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 5.523230356629938e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 1.0820543138834182e-05
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 4.958492354489863e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 1.1212689059902914e-05
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 2.236725777038373e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 1.1026398169633467e-05
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 4.7106641432037577e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 0.0003941450590900786
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 5.956007953500375e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 1.5544764210062567e-05
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 2.778340331133222e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 0.00040768452709016856
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 1.6470021364511922e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 4.0137192627298646e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 1.5612658899044618e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 0.0003853100679407362
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 5.775045792688616e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "abrupt",
+      "independent_absolute_error": 1.4785882740397938e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "ramp",
+      "independent_absolute_error": 9.518589649815112e-08
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "abrupt",
+      "independent_absolute_error": 4.75367460239795e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "ramp",
+      "independent_absolute_error": 5.273119313642383e-06
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "name": "prepared",
+      "independent_absolute_error": 2.143438905477524e-06
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "name": "prepared",
+      "independent_absolute_error": 3.289896994829178e-07
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "name": "prepared",
+      "independent_absolute_error": 2.3526023142039776e-05
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "name": "prepared",
+      "independent_absolute_error": 1.127202995121479e-05
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "theta": 1.88,
+      "name": "resonant",
+      "independent_direct_total": -244.745954248953,
+      "independent_absolute_error": 2.2340532268572133e-07
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "theta": 1.88,
+      "name": "resonant",
+      "independent_direct_total": 432.47033228567886,
+      "independent_absolute_error": 2.6608745429257397e-08
+    }
+  ]
+}
