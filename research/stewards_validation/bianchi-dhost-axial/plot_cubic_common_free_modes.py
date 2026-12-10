@@ -16,8 +16,10 @@ def draw(analysis, baseline, output):
     direction = np.array(estimate["mode_amplitudes"]) @ np.array(analysis["response_basis"])
     before, after = reference + .99*direction, reference + 1.01*direction
     near = np.degrees(estimate["phase"])
-    fig, (left, right) = plt.subplots(1, 2, figsize=(9.1, 3.7), constrained_layout=True)
-    fig.suptitle("A shared incoming mode can add two phase zeros", x=.02, ha="left", fontsize=15, weight="bold")
+    fig, (left, right) = plt.subplots(1, 2, figsize=(9.1, 4), constrained_layout=True)
+    ratio = analysis["factor"]
+    fig.suptitle(f"Incoming-mode sensitivity at wavenumber ratio {ratio:.2f}",
+                 x=.02, ha="left", fontsize=15, weight="bold")
     label = "Exit cubic coefficient"
     for ax, limits in ((left, (0., 180.)), (right, (near-4, near+4))):
         phase = np.linspace(*limits, 1501)
@@ -32,7 +34,8 @@ def draw(analysis, baseline, output):
             ax.spines[edge].set_visible(False)
         ax.grid(axis="y", alpha=.2)
         ax.set_axisbelow(True)
-    left.legend(frameon=False, fontsize=8, loc="upper right")
+    handles, names = left.get_legend_handles_labels()
+    fig.legend(handles, names, frameon=False, fontsize=8, loc="outside lower center", ncols=2)
     right.set_title("Near the new zero pair", fontsize=11)
     fig.savefig(output, dpi=170, facecolor="white")
 

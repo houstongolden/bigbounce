@@ -16,8 +16,6 @@ from summarize_cubic_exterior_boundary import peak, values
 
 ANCHOR = -6.5
 EARLY_STARTS = (-8., -8.25)
-FACTOR = 0.8
-HELD_OUT = 1.88
 NAMES = ("scalar_real", "scalar_imaginary", "tensor_real", "tensor_imaginary")
 
 
@@ -38,9 +36,9 @@ def reference_columns(material, wave, k, unit):
     return np.stack((curvature, scalar_momentum, tensor, tensor_momentum))
 
 
-def probe(theta, *, check_round_trip):
+def probe(theta, *, factor, check_round_trip):
     early = min(EARLY_STARTS) if check_round_trip else ANCHOR
-    material, wave, end, k, unit = wave_configuration(theta, beginning=early, factor=FACTOR)
+    material, wave, end, k, unit = wave_configuration(theta, beginning=early, factor=factor)
     columns = reference_columns(material, wave, k, unit)
     rtol = 3e-11
     carried = propagate_columns(material, wave, k, unit, columns, ANCHOR, MATCH, rtol)
@@ -94,15 +92,16 @@ def repeat_root_estimate(basis, responses):
 
 
 def analyze(rows, reference):
-    assert tuple(row["phase"] for row in rows) == (*CALIBRATION, HELD_OUT)
+    held_out_phase = reference["maps"][0]["held_out_phase"]
+    assert tuple(row["phase"] for row in rows) == (*CALIBRATION, held_out_phase)
     response_curves = np.array([fit_basis([sample["exit_response"][i] for sample in rows[:-1]])
                                 for i in range(len(NAMES))])
-    predictions = np.array([values(basis, HELD_OUT) for basis in response_curves])
+    predictions = np.array([values(basis, held_out_phase) for basis in response_curves])
     expected = np.array(rows[-1]["exit_response"])
     np.testing.assert_allclose(predictions, expected, rtol=2e-6, atol=2e-5)
     for row in reference["maps"]:
         row["root_change_estimate"] = repeat_root_estimate(np.array(row["basis"]), response_curves)
-    return {"factor": FACTOR, "reference_clock": ANCHOR, "modes": list(NAMES), "transport": rows,
+    return {"factor": reference["factor"], "reference_clock": ANCHOR, "modes": list(NAMES), "transport": rows,
             "response_basis": response_curves.tolist(), "held_out_fit_abs_errors": np.abs(predictions-expected).tolist(),
             "root_change_estimates": [{"start": row["clock"], **row["root_change_estimate"]} for row in reference["maps"]]}
 
@@ -112,8 +111,11 @@ if __name__ == "__main__":
     parser.add_argument("phase_map", type=Path)
     args = parser.parse_args()
     baseline = json.loads(args.phase_map.read_text())
-    assert baseline["factor"] == FACTOR
+    factor = baseline["factor"]
+    held_out_phase = baseline["maps"][0]["held_out_phase"]
+    assert baseline["maps"][0]["clock"] == ANCHOR
+    assert all(row["held_out_phase"] == held_out_phase for row in baseline["maps"])
     with ProcessPoolExecutor(max_workers=3) as pool:
-        calibration = list(pool.map(partial(probe, check_round_trip=False), CALIBRATION))
-        held_out = probe(HELD_OUT, check_round_trip=True)
+        calibration = list(pool.map(partial(probe, factor=factor, check_round_trip=False), CALIBRATION))
+        held_out = probe(held_out_phase, factor=factor, check_round_trip=True)
     print(json.dumps(analyze([*calibration, held_out], baseline), indent=2, allow_nan=False))

@@ -320,3 +320,22 @@ python verify_cubic_common_free_modes.py common-modes.json cubic-dressed-phase-s
 python plot_cubic_common_free_modes.py common-modes.json cubic-dressed-phase-summary-080.json common-modes.png
 python check_cubic_common_mode_transition.py common-modes.json cubic-dressed-phase-summary-080.json
 ```
+
+### Repeat at wavenumber ratio 0.82
+
+With the same reference mode construction and a held-out phase of 1.35, the largest exit-response differences after round trips via −8 and −8.25 are `6.11e-6` and `1.00e-5` coefficient units per unit mode amplitude. The four-phase response fits predict the held-out response within `2.30e-7` coefficient units.
+
+The critical norms are 0.01300362 for the −6.5 fit and 0.01300332 for the −8 fit. The independent tangent-chart check agrees with both values within `1.55e-14`. As at wavenumber ratio 0.80, each fit has one zero at 99% of its critical amplitude and three at 101%. For the −6.5 fit, full-state integration at the predicted tangent phase of about 37.2° gives −0.310472 and +0.310477 at these two amplitudes. Both values agree with the fits within `2.73e-6` coefficient units.
+
+![At wavenumber ratio 0.82, the exit curve develops a new pair of zeros near 37 degrees as the incoming mode amplitude increases.](cubic-dressed-common-free-modes-082.png)
+
+The critical norm is smaller at 0.82 than at 0.80 for the two tested starts and this reference basis. The calculation fixes the background and mode family. It neither bounds the threshold over wavenumber nor constrains the physical distribution of incoming data.
+
+The [shared transport and fits](cubic-dressed-common-free-modes-082.json), [independent minimization](cubic-dressed-common-free-mode-check-082.json), and [direct sign checks](cubic-dressed-common-free-mode-transition-082.jsonl) replay with:
+
+```sh
+python cubic_common_free_modes.py cubic-dressed-phase-summary-082.json > common-modes-082.json
+python verify_cubic_common_free_modes.py common-modes-082.json cubic-dressed-phase-summary-082.json
+python plot_cubic_common_free_modes.py common-modes-082.json cubic-dressed-phase-summary-082.json common-modes-082.png
+python check_cubic_common_mode_transition.py common-modes-082.json cubic-dressed-phase-summary-082.json
+```
