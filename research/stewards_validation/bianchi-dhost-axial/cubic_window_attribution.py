@@ -14,9 +14,9 @@ ZERO = (0., 0., 0.)
 WINDOWS = ("before_bridge", "bridge", "after_bridge")
 
 
-def integrate(rhs, span, initial, dense=False):
+def integrate(rhs, span, initial, dense=False, *, tolerance=8e-13):
     result = solve_ivp(rhs, span, initial, method="DOP853",
-                       rtol=8e-13, atol=8e-15, dense_output=dense)
+                       rtol=tolerance, atol=tolerance/100, dense_output=dense)
     if not result.success:
         raise RuntimeError(result.message)
     return result
@@ -46,12 +46,13 @@ def four_coordinate_operator(material, wave, k, unit):
     return coefficients
 
 
-def replay_windowed(material, clocks, h_unit, unit, k, initial, windows=WINDOWS):
+def replay_windowed(material, clocks, h_unit, unit, k, initial, windows=WINDOWS, *, tolerance=8e-13):
     start, end = clocks[0], clocks[-1]
     left, right = clocks[-3:-1]
     window_count = len(windows)
     rhs, _ = feedback_equations_for_material(material, h_unit, unit, k)
-    full = integrate(rhs, (start, end), np.r_[initial, np.zeros(12)], dense=True)
+    full = integrate(rhs, (start, end), np.r_[initial, np.zeros(12)], dense=True,
+                     tolerance=tolerance)
     expected, *_ = curvature(full.y[:, -1])
     coefficients = four_coordinate_operator(material, lambda phi: full.sol(phi)[:2], k, unit)
     projection = np.array([2*full.y[0, -1], 0., 9., 0.])
@@ -71,7 +72,7 @@ def replay_windowed(material, clocks, h_unit, unit, k, initial, windows=WINDOWS)
 
     state = np.zeros(4*window_count)
     for index, span in enumerate(spans):
-        state = integrate(lambda phi, stack: advance(phi, stack, index), span, state).y[:, -1]
+        state = integrate(lambda phi, stack: advance(phi, stack, index), span, state, tolerance=tolerance).y[:, -1]
     separated = state.reshape(4, window_count)
     forward = projection@separated
     np.testing.assert_allclose(separated.sum(axis=1), full.y[SECTOR, -1], rtol=2e-7, atol=2e-8)
@@ -84,7 +85,7 @@ def replay_windowed(material, clocks, h_unit, unit, k, initial, windows=WINDOWS)
     weight = projection
     reverse = []
     for lo, hi in reversed(spans):
-        dual = integrate(backward, (hi, lo), np.r_[weight, 0.]).y[:, -1]
+        dual = integrate(backward, (hi, lo), np.r_[weight, 0.], tolerance=tolerance).y[:, -1]
         weight = dual[:4]
         reverse.append(float(dual[4]))
     reverse = reverse[::-1]

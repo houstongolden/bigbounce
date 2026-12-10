@@ -31,7 +31,12 @@ def prepare(method, width, early, end):
     seed, exterior, interior, axis = legs(method)
     left, right = RESCALED_CUT-width, RESCALED_CUT+width
     background, _ = make_bridge(seed, exterior, interior, left, right, method)
-    axis_log = axial_log_scale(background, axis(right), right, early, end, method)
+    material = bridge_material(background, axis(right), right, early, end, method)
+    return material, left, right
+
+
+def bridge_material(background, anchor_axis, right, early, end, method):
+    axis_log = axial_log_scale(background, anchor_axis, right, early, end, method)
 
     @lru_cache(maxsize=128)
     def material(phi):
@@ -46,13 +51,13 @@ def prepare(method, width, early, end):
         point = (p, ell, braid, x, 1-a, potential, f, g, kinetic)
         return h, y, volume, terms, point, beta
 
-    return material, left, right
+    return material
 
 
-def checks(phi, state, local, material, left, right, h_unit, momentum_unit):
+def checks(phi, state, local, material, left, right, h_unit, momentum_unit, *, switch_profile=switch):
     volume, y, k_phys, f, g, wave, velocity, mean, second, flow0, flow2, dpz = local(phi, state)
     h, _, _, terms, point, beta = material(phi)
-    polynomial = (0., COEFFICIENTS["x3"][1]*switch(phi,left,right)[0])
+    polynomial = (0., COEFFICIENTS["x3"][1]*switch_profile(phi,left,right)[0])
     source = auxiliary_sources(wave, velocity, k_phys, f, g)
     source_direct = direct_average(wave, velocity, k_phys, f, g)
     scalar = independent_scalar(state[6], state[7]*momentum_unit/volume, (*terms[:6], 4*k_phys*k_phys), source)

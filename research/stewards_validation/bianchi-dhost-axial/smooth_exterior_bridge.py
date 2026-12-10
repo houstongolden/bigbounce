@@ -18,15 +18,15 @@ from regular_axial import background as interior_background
 ROOT = Path(__file__).resolve().parent
 
 
-def switch(phi, left, right):
+def switch(phi, left, right, *, steepness=1.):
     if phi <= left:
         return 0., 0.
     if phi >= right:
         return 1., 0.
     span = right - left
     z = (phi - left) / span
-    value = expit(1/(1-z) - 1/z)
-    slope = 1/z**2 + 1/(1-z)**2
+    value = expit(steepness * (1/(1-z) - 1/z))
+    slope = steepness * (1/z**2 + 1/(1-z)**2)
     return float(value), value * (1-value) * slope/span
 
 
@@ -72,9 +72,9 @@ def legs(method):
     return seed, exterior, interior, outgoing_axis
 
 
-def make_bridge(seed, exterior, interior, left, right, method):
+def make_bridge(seed, exterior, interior, left, right, method, *, switch_profile=switch):
     def rates(phi, shift):
-        w, wp = switch(phi, left, right)
+        w, wp = switch_profile(phi, left, right)
         _, h0, y0, dh0, dy0 = exterior(min(phi, right))
         _, h1, y1, dh1, dy1 = interior(max(phi, left))
         h = (1-w)*h0 + w*h1
@@ -102,7 +102,7 @@ def make_bridge(seed, exterior, interior, left, right, method):
     assert alpha_bridge.success and abs(alpha_bridge.y[0,-1]-alpha_right) < 2e-12
 
     def sample(phi):
-        w, wp = switch(phi, left, right)
+        w, wp = switch_profile(phi, left, right)
         h, y, dh, dy = rates(phi, shift)
         if phi <= left:
             alpha = exterior(phi)[0]
