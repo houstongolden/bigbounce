@@ -455,3 +455,14 @@ python replay_cubic_dressed_seed.py --bessel-tensor --factor 0.82 --theta 1.35 -
 python check_cubic_bessel_tensor_phase_map.py cubic-dressed-phase-summary-080.json cubic-dressed-bessel-tensor-080.jsonl
 python check_cubic_bessel_tensor_phase_map.py cubic-dressed-phase-summary-082.json cubic-dressed-bessel-tensor-082.jsonl
 ```
+
+#### A separate wavenumber at ratio 0.84
+
+We ran the exact kinetic tensor seed at both starts and the four calibration phases, with phase 1.2 reserved for a direct check at each start. The two cubic fits each have one phase zero. The zeros lie at 12.01352° and 12.01414°, separated by about 0.00061° between starts. The largest held-out absolute error is \(7.01\times10^{-8}\), and the maximum between-start exit gap is 0.00409077 coefficient units. The normalized RMS distances to a repeated root are 3.1142% and 3.1140%. Independent Codex/Astra reproduced the roots, held-out differences, and the between-start maximum. This extends the tested cases to a third discrete wavenumber.
+
+The exact seed, held-out runs, and fitted phase map can be reproduced with the archived commands. [Ten direct integrations](cubic-dressed-bessel-grid-084.jsonl) · [Fitted phase map](cubic-dressed-bessel-phase-084.json)
+
+```sh
+python scan_cubic_dressed_phase_map.py 0.84 --bessel-tensor --held-out-phase 1.2 > grid-084.jsonl
+python summarize_cubic_bessel_tensor_grid.py grid-084.jsonl 1.2
+```
