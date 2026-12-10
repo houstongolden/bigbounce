@@ -169,3 +169,31 @@ On that branch the remaining formal source is \(O(Dz^3)\). If this estimate is u
 The exact-background numerical check uses 27 choices of \(\ell/D\), \(g\), and \(h/D\) at both \(K/|D|=1000\) and 2000. At 2000 the maximum difference between the projected source divided by \(iKz^3\) and \(g/2\) is \(5.26\times10^{-4}\). Doubling \(K/|D|\) reduces the normalized tensor discrepancy and both scalar substitution defects by at least 47% in these cases, up to numerical roundoff. This evaluates truncated states in the local equations. It does not evolve those states through the bounce.
 
 The [modeled-slice check and exact-scaling controls](cubic-coupled-source-cancellation.json) replay with `python cubic_coupled_source_cancellation.py`.
+
+## An exact scalar particular state and a dressed tensor seed
+
+On the exact kinetic-shear background the scalar equations admit a closed particular state for an arbitrary real linear solution \((A,v)\). Let \(m=u\widetilde P\). Set
+
+\[
+Z=0,\qquad m=\frac{K^2A^2-v^2+(D+\ell)Av}{4D}.
+\]
+
+The constraints give \(N_2=Av/(4D)\), \(\xi_2=(K^2A^2-v^2)/(4D)\), and \(\dot Z=0\). Differentiating this \(m\) with \(\dot v=-3Hv-K^2A\), \(\dot D=-3HD\), and \(\dot\ell=-3H\ell\) gives
+
+\[
+4D\dot m=(D-2\ell)K^2A^2+(3D+2\ell)v^2+
+ [4K^2-3H(D+\ell)]Av.
+\]
+
+Substitution into the original momentum equation gives the same expression. This scalar particular state includes the zero-temporal-frequency mode of the spatial harmonic \(2k\). It can coexist with separately specified free scalar modes. Let \(E=v^2+K^2A^2\). The proper-time tensor sources in \((a_3,m_3=up_3)\) become \((AE,-3vE)/(16D)\).
+
+With \(Q_\pm=(a_3\pm m_3/(3iK))/2\), the time-dependent equations have diagonal entries \(\pm3iK-D\) and coupling \(+D\) to the opposite branch. The source is \(F_\pm=E[A\mp v/(iK)]/(32D)\). Let \(z\) be the positive temporal component of \(A\), normalized by \(\dot z/z=iK-D+iD^2/(2K)+\cdots\).
+
+- At the positive third temporal harmonic, \(F_+\sim-Dz^3/16\) and \(F_-\sim-iKz^3/8\). The opposite tensor branch gives \(Q_-^{(+3)}\sim-z^3/48\), which changes the effective positive drive to \(-Dz^3/12\). The corresponding particular solution is \(Q_+^{(+3)}\sim z^3/24\). Its normalized amplitude decays as \((VK)^{-1}\) into the exact kinetic past for \(p<1\).
+- For the negative fundamental temporal harmonic, use \(S=|z|^2\bar z\). The sources through order \(K\) are \(F_+/S=K^2/(4D)-iK/8\) and \(F_-/S=iK/4\). The frequency mismatch in the positive tensor branch is \(-4iK\). The leading mixed particular coefficient is \(iK/(16D)\), whose logarithmic time derivative is \(2D\). Retaining this derivative and the coupling between tensor branches gives \(Q_+^{(-1)}/S=iK/(16D)+1/32\) and \(Q_-^{(-1)}/S=5/32\) through order unity.
+
+The mixed normalized particular amplitude approaches a nonzero scale when \(VD\) is constant, and its mismatch phase continues to oscillate toward the past. The leading undressed improper past integral therefore has no ordinary endpoint limit. Subtracting the explicit oscillatory particular term and specifying the residual homogeneous amplitude is a different boundary prescription. The real finite seed uses both formulas and their reality-related conjugates with zero additional free modes. This choice is a diagnostic and needs testing in the modeled exterior where the background is only approximately kinetic.
+
+A separate Codex/Astra calculation checked the exact scalar solution, projector coupling, and both mixed coefficients. All 96 rational substitutions passed. Local real-phase Fourier checks at \(K/|D|=100,200,400,800\) showed that each normalized tensor substitution defect falls by approximately half per doubling. The largest deviation of \(C/[D(D+2\ell)]\) from unity on the six sampled modeled slices is \(1.88\times10^{-4}\). The algebraic and Fourier checks do not propagate the dressed state through the bounce. [Background model](https://arxiv.org/html/2002.08269v2#S4.SS1)
+
+Reproduce the [exact identities and spectral checks](cubic-exact-kinetic-seed.json) with `python cubic_exact_kinetic_seed.py`.
