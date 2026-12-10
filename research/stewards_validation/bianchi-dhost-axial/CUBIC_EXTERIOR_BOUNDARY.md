@@ -151,6 +151,21 @@ The leading lapse and shift are then \(N_2=iKz^2(1+8g)/(4D)\) and \(\xi_2=K^2z^2
 
 We substituted the truncated ansatz into the original scalar and tensor source equations on six modeled exterior slices at each of two wavenumbers. For each slice we used \(g=-0.5,0,0.5\). Across all 36 cases the third-frequency tensor source is 0.022%–1.693% of the earlier leading coefficient. With \(g=0\), it is 0.196%–0.201% at −6.5 and 0.0343%–0.0351% at −8. Real-phase Fourier projection agrees with direct evaluation of the complex coefficient to \(1.5\times10^{-12}\), in units of the previous leading source. On an exact kinetic background, doubling \(K/|D|\) from 1,000 to 2,000 reduces the normalized source and both normalized scalar substitution defects by about half in all nine shear and curvature combinations.
 
-The measured finite remainder belongs to the truncated ansatz. The first surviving coupled source requires the next adiabatic order and boundary conditions for the free scalar and tensor modes. These local tests do not determine that source or a remote-past incoming state. [Case 1 action](https://arxiv.org/html/2002.08269v2#S4.SS1)
+The measured finite remainder belongs to the truncated ansatz. Its size alone does not give the next-order coupled source. [Case 1 action](https://arxiv.org/html/2002.08269v2#S4.SS1)
 
-The [36-case check and exact-scaling controls](cubic-coupled-source-cancellation.json) replay with `python cubic_coupled_source_cancellation.py`.
+### Next order on the exact kinetic branch
+
+The linear Riccati equation gives \(\dot z/z=iK-D+iD^2/(2K)\) through this order. Let \(Z=(g+ih/K)z^2\) and add \(n z^2\) to \(u\widetilde P\) above. Write \(R=C/D^2\) and \(S=n+2Rh\). At order unity in the curvature equation and order \(iK\) in the momentum equation, respectively,
+
+\[
+S=R[\dot g-(\ell+D)g]-(D+\ell)/4,
+\qquad S=-R[\dot g+(\ell-D)g]-(D+\ell)/4.
+\]
+
+It follows that \(\dot g=Dg\) and \(S=-R\ell g-(D+\ell)/4\). In the tensor projection, the order-\(iK\) coefficient becomes \(g/2\). The individual \(n\) and \(h\) terms enter only through \(S\). Thus choosing \(g=0\) cancels both orders in the positive co-rotating channel. For \(p<1\), a nonzero \(g\) grows as \(|t|^{(1-p)/2}\) toward the past, even though \(Z\) can decay. Requiring bounded normalized \(g\) in the remote past is a boundary condition that selects the zero branch in this sector.
+
+On that branch the remaining formal source is \(O(Dz^3)\). If this estimate is uniform in the kinetic exterior, its normalized envelope is \(O(D/(VK))\), which is integrable at past infinity for \(p<1\). That statement concerns this one channel and depends on the remainder estimate. It does not select the other temporal sectors or the free tensor mode, and it does not establish an incoming state for the full bounce. A second independent Pro Codex/Astra calculation verified the two scalar compatibility equations and the tensor coefficient.
+
+The exact-background numerical check uses 27 choices of \(\ell/D\), \(g\), and \(h/D\) at both \(K/|D|=1000\) and 2000. At 2000 the maximum difference between the projected source divided by \(iKz^3\) and \(g/2\) is \(5.26\times10^{-4}\). Doubling \(K/|D|\) reduces the normalized tensor discrepancy and both scalar substitution defects by at least 47% in these cases, up to numerical roundoff. This evaluates truncated states in the local equations. It does not evolve those states through the bounce.
+
+The [modeled-slice check and exact-scaling controls](cubic-coupled-source-cancellation.json) replay with `python cubic_coupled_source_cancellation.py`.

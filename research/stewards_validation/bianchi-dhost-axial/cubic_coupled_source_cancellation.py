@@ -71,6 +71,42 @@ def check(frame, curvature_coefficient):
     }
 
 
+def check_next_kinetic_order(frame, g, h_over_d):
+    d, ell, c, _, k = frame
+    three_h = 2*d + ell
+    delta = ell - d
+    j = ell * delta + 4*k**2
+    a = c/d**2
+    d_dot, ell_dot, k_dot = -three_h*d, -three_h*ell, -ell*k
+    v = 1j*k - d + 1j*d**2/(2*k)
+    g_dot = d*g
+    h, h_dot = h_over_d*d, h_over_d*d_dot
+    b = (3 + ell/d)/4 + 2*a*g
+    b_dot = 2*a*g_dot
+    n = -a*ell*g - (d + ell)/4 - 2*a*h
+    n_dot = -a*(ell_dot*g + ell*g_dot) - (d_dot + ell_dot)/4 - 2*a*h_dot
+    curvature = g + 1j*h/k
+    curvature_dot = 2*v*curvature + g_dot + 1j*(h_dot/k - h*k_dot/k**2)
+    momentum = k**2/(2*d) + 1j*k*b + n
+    momentum_dot = 2*v*momentum + k*k_dot/d - k**2*d_dot/(2*d**2)
+    momentum_dot += 1j*(k_dot*b + k*b_dot) + n_dot
+    hz, ha, hxi = auxiliary_sources(1., v, k, 1., 1.)
+    lapse = (d*momentum + ha - ell*hxi)/c
+    z_dot_rhs = delta*curvature + d*lapse + hxi
+    m_dot_rhs = -(c/d**2)*(4*k**2 + delta**2)*curvature
+    m_dot_rhs -= (delta + three_h)*momentum + (delta + j/d)*hxi + hz
+    source = projected_source(frame, 1., v, curvature, momentum)
+    return {
+        "g": g,
+        "h_over_d": h_over_d,
+        "k_over_abs_d": k/abs(d),
+        "source_over_i_k": [(source/(1j*k)).real, (source/(1j*k)).imag],
+        "source_error_over_k": abs(source/(1j*k) - g/2),
+        "scalar_curvature_residual_over_abs_d": abs(z_dot_rhs - curvature_dot)/abs(d),
+        "scalar_momentum_residual_over_k_d": abs(m_dot_rhs - momentum_dot)/(k*abs(d)),
+    }
+
+
 def main():
     reference = json.loads((ROOT / "smooth-exterior-bridge.json").read_text())
     material, _, _ = prepare("DOP853", HALF_WIDTH, min(CLOCKS), reference["tensor_output_phi"])
@@ -88,16 +124,29 @@ def main():
                 sampled.append({"clock": clock, "factor": factor, **check(frame, curvature)})
 
     kinetic_scaling = []
-    for shear_ratio in (0.1, 1., 3.):
-        d, ell = -1., -shear_ratio
+    for rate_ratio in (0.1, 1., 3.):
+        d, ell = -1., -rate_ratio
         c = d*(d + 2*ell)
         for curvature in (-0.5, 0., 0.5):
             cases = [check(Exterior(d, ell, c, -2*(2*d + ell)*c, k), curvature) for k in (1e3, 2e3)]
             for key in ("scalar_curvature_defect_over_k", "scalar_momentum_defect_over_k_squared",
                         "coupled_source_over_previous_leading"):
-                assert cases[1][key] <= 0.52*cases[0][key], (shear_ratio, curvature, key, cases)
-            kinetic_scaling.append({"ell_over_d": shear_ratio, "samples": cases})
-    print(json.dumps({"modeled_exterior": sampled, "exact_kinetic_scaling": kinetic_scaling}, indent=2, allow_nan=False))
+                assert cases[1][key] <= 0.52*cases[0][key], (rate_ratio, curvature, key, cases)
+            kinetic_scaling.append({"ell_over_d": rate_ratio, "samples": cases})
+    next_order = []
+    for rate_ratio in (0.1, 1., 3.):
+        d, ell = -1., -rate_ratio
+        c = d*(d + 2*ell)
+        for g in (-0.5, 0., 0.5):
+            for h_over_d in (-1/3, 0., 1/3):
+                cases = [check_next_kinetic_order(Exterior(d, ell, c, -2*(2*d + ell)*c, k), g, h_over_d)
+                         for k in (1e3, 2e3)]
+                for key in ("source_error_over_k", "scalar_curvature_residual_over_abs_d",
+                            "scalar_momentum_residual_over_k_d"):
+                    assert cases[1][key] < 0.53*cases[0][key] + 1e-9, (rate_ratio, g, h_over_d, key, cases)
+                next_order.append({"ell_over_d": rate_ratio, "samples": cases})
+    print(json.dumps({"modeled_exterior": sampled, "exact_kinetic_scaling": kinetic_scaling,
+                      "exact_kinetic_next_order": next_order}, indent=2, allow_nan=False))
 
 
 if __name__ == "__main__":
