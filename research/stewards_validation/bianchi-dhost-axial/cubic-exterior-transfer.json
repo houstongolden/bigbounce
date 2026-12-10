@@ -1,0 +1,139 @@
+{
+  "input_phi": -5.1,
+  "output_phi": 0.0931431588607898,
+  "fixed_k": 8.906660565627987e-06,
+  "results": {
+    "DOP853": [
+      {
+        "half_width": 0.01,
+        "phase": "displacement",
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "outgoing_linear_tensor": -10.569953127001616,
+        "outgoing_third_harmonic": -876.4305514868743,
+        "outgoing_tensor_term": -3439.1453063124227,
+        "outgoing_scalar_geometry_term": 2562.7147548255484,
+        "restart_full_state_curvature": -876.4305515062165,
+        "reset_higher_orders_curvature": 0.13762809465264558,
+        "maximum_second_order_metric_coefficient": 25564.54584865315,
+        "maximum_cubic_tensor_coefficient": 672623.2389587262
+      },
+      {
+        "half_width": 0.01,
+        "phase": "velocity",
+        "initial_pair": [
+          0.0,
+          142.10758701074005
+        ],
+        "outgoing_linear_tensor": 3.441033170955277,
+        "outgoing_third_harmonic": 8817.32926392096,
+        "outgoing_tensor_term": 7998.524768220438,
+        "outgoing_scalar_geometry_term": 818.8044957005219,
+        "restart_full_state_curvature": 8817.329262919628,
+        "reset_higher_orders_curvature": 0.011401007400139013,
+        "maximum_second_order_metric_coefficient": 25542.760231732278,
+        "maximum_cubic_tensor_coefficient": 674066.7235951571
+      },
+      {
+        "half_width": 0.02,
+        "phase": "displacement",
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "outgoing_linear_tensor": -10.56963690742637,
+        "outgoing_third_harmonic": -877.0368015483855,
+        "outgoing_tensor_term": -3440.4255854546836,
+        "outgoing_scalar_geometry_term": 2563.388783906298,
+        "restart_full_state_curvature": -877.0368015515655,
+        "reset_higher_orders_curvature": 0.017503225887742776,
+        "maximum_second_order_metric_coefficient": 25565.993678990584,
+        "maximum_cubic_tensor_coefficient": 674287.0811644606
+      },
+      {
+        "half_width": 0.02,
+        "phase": "velocity",
+        "initial_pair": [
+          0.0,
+          142.10747686956523
+        ],
+        "outgoing_linear_tensor": 3.441951055629459,
+        "outgoing_third_harmonic": 8818.234002248262,
+        "outgoing_tensor_term": 7998.982020413728,
+        "outgoing_scalar_geometry_term": 819.2519818345338,
+        "restart_full_state_curvature": 8818.23400223044,
+        "reset_higher_orders_curvature": 0.001562689063205654,
+        "maximum_second_order_metric_coefficient": 25544.205237942944,
+        "maximum_cubic_tensor_coefficient": 673187.5660448658
+      }
+    ],
+    "Radau": [
+      {
+        "half_width": 0.01,
+        "phase": "displacement",
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "outgoing_linear_tensor": -10.56996227866416,
+        "outgoing_third_harmonic": -876.4296369115982,
+        "outgoing_tensor_term": -3439.1395759695633,
+        "outgoing_scalar_geometry_term": 2562.709939057965,
+        "restart_full_state_curvature": -876.4296369160002,
+        "reset_higher_orders_curvature": 0.13762802419110343,
+        "maximum_second_order_metric_coefficient": 25564.54755563621,
+        "maximum_cubic_tensor_coefficient": 672623.4250988087
+      },
+      {
+        "half_width": 0.01,
+        "phase": "velocity",
+        "initial_pair": [
+          0.0,
+          142.10758912640406
+        ],
+        "outgoing_linear_tensor": 3.4410049713045696,
+        "outgoing_third_harmonic": 8817.319443532477,
+        "outgoing_tensor_term": 7998.523947283943,
+        "outgoing_scalar_geometry_term": 818.7954962485335,
+        "restart_full_state_curvature": 8817.31944353305,
+        "reset_higher_orders_curvature": 0.011400840758584213,
+        "maximum_second_order_metric_coefficient": 25542.76187846636,
+        "maximum_cubic_tensor_coefficient": 674066.8105531519
+      },
+      {
+        "half_width": 0.02,
+        "phase": "displacement",
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "outgoing_linear_tensor": -10.569646061162791,
+        "outgoing_third_harmonic": -877.0358839850555,
+        "outgoing_tensor_term": -3440.419857919407,
+        "outgoing_scalar_geometry_term": 2563.3839739343516,
+        "restart_full_state_curvature": -877.0358839821906,
+        "reset_higher_orders_curvature": 0.017503216709601404,
+        "maximum_second_order_metric_coefficient": 25565.995385905804,
+        "maximum_cubic_tensor_coefficient": 674287.077459449
+      },
+      {
+        "half_width": 0.02,
+        "phase": "velocity",
+        "initial_pair": [
+          0.0,
+          142.10747898516
+        ],
+        "outgoing_linear_tensor": 3.441922860629469,
+        "outgoing_third_harmonic": 8818.224193747845,
+        "outgoing_tensor_term": 7998.9812114973265,
+        "outgoing_scalar_geometry_term": 819.2429822505177,
+        "restart_full_state_curvature": 8818.224193748749,
+        "reset_higher_orders_curvature": 0.0015626684653767557,
+        "maximum_second_order_metric_coefficient": 25544.206880766673,
+        "maximum_cubic_tensor_coefficient": 673187.6700481942
+      }
+    ]
+  }
+}

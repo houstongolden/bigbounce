@@ -220,7 +220,7 @@ def background_residuals(sample, left, right):
     return {"scalar_relative_residual": scalar_error, "metric_relative_residual": metric_error}
 
 
-def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, method, *, test_oblique):
+def axial_log_scale(sample, anchor_axis, right, early, end, method):
     def axis_rhs(phi, _state):
         state = sample(phi)
         return ((state["H"]+2*state["shear"])/state["y"],)
@@ -233,6 +233,12 @@ def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, me
 
     def log_axial(phi):
         return (axial if phi < right else forward).sol(phi)[0]
+
+    return log_axial
+
+
+def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, method, *, test_oblique):
+    log_axial = axial_log_scale(sample, anchor_axis, right, early, end, method)
 
     def coefficients(phi):
         state = sample(phi)
