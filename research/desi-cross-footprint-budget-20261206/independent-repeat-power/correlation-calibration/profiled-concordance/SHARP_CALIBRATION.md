@@ -33,7 +33,13 @@ The eight-mock worst-case size is **1/128**. Its 5% rejection region is unchange
 
 At 32 mocks and ten banks per cap per batch, the finite-bank reference alternative rose from **0.23%** to **1.11%** rejection. At 64 mocks and 80 banks, the Gaussian reference alternative rose from **96.88%** to **98.38%**. The lowest tested design reaching 80% for the sign test still used **20,480 banks**. The replay changes no current sampling or 32/32 operating decision. A separate Codex reviewer checked the argument, edge cases and equality construction.
 
+### Holding the total at 320 banks
+
+The [fixed-budget comparison](FIXED_BUDGET_PROTOCOL.md) allocated the same 320 banks across eight, nine, or ten synthetic mocks. At the reference between-mock log SD of 0.15, the sharp test rejected **0, 69, and 9 times out of 100,000**. Nine mocks yielded the highest rejection rate at **0.069%** (pointwise Wilson interval **0.055–0.087%**). At log SD 0.30, rejection was **0.002%, 0.578%, and 0.123%**, respectively. Under the simulated common-center null, rejection was **0%, 0.022%, and 0.002%**. Compare these model-specific frequencies with the exact least-favorable bounds above. The test remains too weak in these configurations to serve as a confirmatory gate for this pilot. [All numerical results](fixed-budget.json)
+
 ```sh
 OPENBLAS_NUM_THREADS=1 python -B sharp_calibration.py > sharp-replay.json
 cmp sharp-calibration.json sharp-replay.json
+OPENBLAS_NUM_THREADS=1 python -B fixed_budget.py > fixed-budget-replay.json
+cmp fixed-budget.json fixed-budget-replay.json
 ```
