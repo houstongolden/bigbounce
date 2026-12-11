@@ -1,0 +1,554 @@
+[
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "cases": [
+      {
+        "start": -7.0,
+        "mode": 1,
+        "frequency_squared": 9.492315407736712e-12,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998446107647,
+        "adiabaticity": 0.00012044382549118749,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.0230804588029,
+            "wronskian_error": 1.1200231853081277e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02858619197244,
+            "wronskian_error": 1.1180443237890358e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.07405390741346,
+            "wronskian_error": 1.1003180588886607e-09
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 1,
+        "frequency_squared": 1.2574137988767662e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999984162664631,
+        "adiabaticity": 0.00038453516856888913,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.01564248581343,
+            "wronskian_error": 5.438138828139927e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02856134897036,
+            "wronskian_error": 5.410250025761343e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.13534015081282,
+            "wronskian_error": 5.161915339613188e-11
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 1,
+        "frequency_squared": 1.6195509591273735e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999871957831176,
+        "adiabaticity": 0.0010937218828819919,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 198.99630006998464,
+            "wronskian_error": 1.5767653849252383e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.0283757837188,
+            "wronskian_error": 1.5772272377034824e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.2940656560599,
+            "wronskian_error": 1.5778134354604845e-10
+          }
+        }
+      },
+      {
+        "start": -7.0,
+        "mode": 3,
+        "frequency_squared": 8.543081506957414e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999999827345258,
+        "adiabaticity": 4.014785579767295e-05,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20580217967043,
+            "wronskian_error": 4.439261402922057e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20636575011319,
+            "wronskian_error": 4.43928183102571e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.2110200993096,
+            "wronskian_error": 4.439212553108973e-09
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 3,
+        "frequency_squared": 1.1316692327381677e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998240292354,
+        "adiabaticity": 0.0001281755899359745,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20594370756258,
+            "wronskian_error": 1.0718177456681133e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20636841985117,
+            "wronskian_error": 1.0718382847940688e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.20988357241407,
+            "wronskian_error": 1.0719171106288172e-09
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 3,
+        "frequency_squared": 1.4575626840962815e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999985772849463,
+        "adiabaticity": 0.0003645095742230898,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.2014661490988,
+            "wronskian_error": 1.5826984167688352e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20638284704849,
+            "wronskian_error": 1.5823031773720686e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.24702004588224,
+            "wronskian_error": 1.5902568151204832e-10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "cases": [
+      {
+        "start": -7.0,
+        "mode": 1,
+        "frequency_squared": 9.492300693615105e-12,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998446105239,
+        "adiabaticity": 0.00012044391884230697,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.02280222173923,
+            "wronskian_error": 1.1277929701236644e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02830425028105,
+            "wronskian_error": 1.1182752501781579e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.0737413596182,
+            "wronskian_error": 1.1165433022597426e-09
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 1,
+        "frequency_squared": 1.2574118497543864e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999984162640082,
+        "adiabaticity": 0.00038453546662085055,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.01535359010853,
+            "wronskian_error": 7.101519372554321e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02827941191225,
+            "wronskian_error": 5.4001247917767614e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.13511536314513,
+            "wronskian_error": 5.523226320747199e-11
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 1,
+        "frequency_squared": 1.6195484487107005e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999871957632701,
+        "adiabaticity": 0.0010937227309293434,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 198.9960104699128,
+            "wronskian_error": 1.5772538830560734e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.0280938631748,
+            "wronskian_error": 1.5759127336423262e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.2938469668914,
+            "wronskian_error": 1.5777601447553025e-10
+          }
+        }
+      },
+      {
+        "start": -7.0,
+        "mode": 3,
+        "frequency_squared": 8.543068264247969e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999999827344991,
+        "adiabaticity": 4.0147886914524875e-05,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20553161826385,
+            "wronskian_error": 4.439269174483229e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20610049464244,
+            "wronskian_error": 4.441840673052866e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.21079865303133,
+            "wronskian_error": 4.4418420053204954e-09
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 3,
+        "frequency_squared": 1.1316674785280261e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998240289627,
+        "adiabaticity": 0.00012817568927999618,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20568437354163,
+            "wronskian_error": 1.0717871035126336e-09
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20610316504191,
+            "wronskian_error": 1.0718135268206197e-09
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.20956943192148,
+            "wronskian_error": 1.0719090060007375e-09
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 3,
+        "frequency_squared": 1.4575604247212763e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999985772827409,
+        "adiabaticity": 0.00036450985675563335,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20120633957796,
+            "wronskian_error": 1.5831247424102912e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20611760186706,
+            "wronskian_error": 1.5830181609999272e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.2467099020581,
+            "wronskian_error": 1.5907763994960078e-10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "cases": [
+      {
+        "start": -7.0,
+        "mode": 1,
+        "frequency_squared": 9.492315785312655e-12,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998446107767,
+        "adiabaticity": 0.00012044381769289248,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.02308039433262,
+            "wronskian_error": 3.465849829353829e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02858629333906,
+            "wronskian_error": 3.3926639275705384e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.07405538220138,
+            "wronskian_error": 3.540279180924699e-11
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 1,
+        "frequency_squared": 1.2574138401165024e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999984162665665,
+        "adiabaticity": 0.00038453514594602336,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.01564274279298,
+            "wronskian_error": 1.0825118579305126e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.0285613434762,
+            "wronskian_error": 1.084643486137793e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.1353379854749,
+            "wronskian_error": 9.00790553259867e-12
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 1,
+        "frequency_squared": 1.6195510020686478e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999871957838232,
+        "adiabaticity": 0.0010937218237772963,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 198.99630027939205,
+            "wronskian_error": 3.7623237858497305e-12
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02837575647837,
+            "wronskian_error": 3.439915019498585e-12
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.29406368520165,
+            "wronskian_error": 3.682387728076719e-12
+          }
+        }
+      },
+      {
+        "start": -7.0,
+        "mode": 3,
+        "frequency_squared": 8.543081846775848e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999999827345271,
+        "adiabaticity": 4.0147853198184785e-05,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20580269037711,
+            "wronskian_error": 1.0055023480504133e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20636602111266,
+            "wronskian_error": 1.0117973126000379e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.2110183903421,
+            "wronskian_error": 9.097878006514293e-11
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 3,
+        "frequency_squared": 1.1316692698540336e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998240292469,
+        "adiabaticity": 0.00012817558239522705,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20594353855584,
+            "wronskian_error": 3.3393066090070533e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.206368473808,
+            "wronskian_error": 3.2718272535703363e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.20988546860549,
+            "wronskian_error": 3.2809754912932476e-11
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 3,
+        "frequency_squared": 1.457562722744377e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999985772850247,
+        "adiabaticity": 0.0003645095545258015,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20146597751415,
+            "wronskian_error": 1.0762502000716268e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20638284091204,
+            "wronskian_error": 1.2316814235191487e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.24702141618508,
+            "wronskian_error": 8.895550962506604e-12
+          }
+        }
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "cases": [
+      {
+        "start": -7.0,
+        "mode": 1,
+        "frequency_squared": 9.492301071183137e-12,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998446105358,
+        "adiabaticity": 0.00012044391104508995,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.02280215750412,
+            "wronskian_error": 3.4999558806703135e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02830435000897,
+            "wronskian_error": 3.310418605906307e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.07374284115318,
+            "wronskian_error": 3.68771679859492e-11
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 1,
+        "frequency_squared": 1.2574118909918171e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999984162641115,
+        "adiabaticity": 0.0003845354438640484,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 199.015353877875,
+            "wronskian_error": 1.0199840971836238e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02827940635916,
+            "wronskian_error": 1.0839329434020328e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.13511320365006,
+            "wronskian_error": 9.50883816130954e-12
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 1,
+        "frequency_squared": 1.619548491650293e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999871957639758,
+        "adiabaticity": 0.0010937226717147917,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 198.99601068149798,
+            "wronskian_error": 3.398170633772679e-12
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 199.02809383585478,
+            "wronskian_error": 3.5136338283336954e-12
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 199.29384499641512,
+            "wronskian_error": 3.3288927170360694e-12
+          }
+        }
+      },
+      {
+        "start": -7.0,
+        "mode": 3,
+        "frequency_squared": 8.543068604059282e-11,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999999827345003,
+        "adiabaticity": 4.014788431543497e-05,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20553212841132,
+            "wronskian_error": 1.005322491920424e-10
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20610076572639,
+            "wronskian_error": 1.0142087170095238e-10
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.21079694963228,
+            "wronskian_error": 1.0284906259983018e-10
+          }
+        }
+      },
+      {
+        "start": -6.0,
+        "mode": 3,
+        "frequency_squared": 1.131667515641817e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999998240289742,
+        "adiabaticity": 0.0001281756816946596,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.20568420426035,
+            "wronskian_error": 3.247668800554493e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20610321824267,
+            "wronskian_error": 3.2304381392123105e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.20957132701392,
+            "wronskian_error": 3.2158276042082434e-11
+          }
+        }
+      },
+      {
+        "start": -5.1,
+        "mode": 3,
+        "frequency_squared": 1.4575604633678576e-10,
+        "status": "computed",
+        "principal_to_canonical_frequency": 0.9999985772828194,
+        "adiabaticity": 0.000364509837022118,
+        "values": {
+          "canonical_instantaneous": {
+            "exit_amplitude": 126.2012061674082,
+            "wronskian_error": 1.0764722446765518e-11
+          },
+          "canonical_wkb": {
+            "exit_amplitude": 126.20611758898256,
+            "wronskian_error": 1.0382361637084614e-11
+          },
+          "archived_principal_pair_normalized": {
+            "exit_amplitude": 126.24671127237562,
+            "wronskian_error": 9.07984798459438e-12
+          }
+        }
+      }
+    ]
+  }
+]
