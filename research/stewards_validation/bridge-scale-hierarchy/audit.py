@@ -8,17 +8,29 @@ import sys
 import numpy as np
 from scipy.optimize import brentq
 
-parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("archive", type=Path, help="Path to the pinned bianchi-dhost-axial directory")
-source = parser.parse_args().archive
-sys.path.insert(0, str(source))
-from canonical_exterior_screen import RESCALED_CUT
-from smooth_exterior_bridge import axial_log_scale, legs, make_bridge
+EARLIEST_FIELD = -7.0
 
-archive = json.loads((source / "tensor-state-transport.json").read_text())
-k = archive["fixed_k"]
-end = archive["exit_phi"]
-earliest = -7.0
+
+def parse_archive(description):
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument("archive", type=Path, help="Path to the pinned bianchi-dhost-axial directory")
+    return parser.parse_args().archive
+
+
+def bridge_background(source, method, width):
+    sys.path.insert(0, str(source))
+    try:
+        from canonical_exterior_screen import RESCALED_CUT
+        from smooth_exterior_bridge import axial_log_scale, legs, make_bridge
+    finally:
+        sys.path.pop(0)
+    archive = json.loads((source / "tensor-state-transport.json").read_text())
+    end = archive["exit_phi"]
+    seed, exterior, interior, axial = legs(method, early=EARLIEST_FIELD)
+    left, right = RESCALED_CUT - width, RESCALED_CUT + width
+    background, _ = make_bridge(seed, exterior, interior, left, right, method)
+    axis = axial_log_scale(background, axial(right), right, EARLIEST_FIELD, end, method)
+    return background, axis, left, right, RESCALED_CUT, end, archive["fixed_k"]
 
 
 def curvature_scale(H, shear, H_dot, shear_dot):
@@ -46,11 +58,8 @@ def isolate_scalar(sample, K, curvature):
             "k_over_threshold": K / threshold, "third_harmonic_over_threshold": 3 * K / threshold}
 
 
-def run(method, width, resolution):
-    seed, exterior, interior, axial = legs(method, early=earliest)
-    left, right = RESCALED_CUT - width, RESCALED_CUT + width
-    background, _ = make_bridge(seed, exterior, interior, left, right, method)
-    axis = axial_log_scale(background, axial(right), right, earliest, end, method)
+def run(source, method, width, resolution):
+    background, axis, left, right, cut, end, k = bridge_background(source, method, width)
 
     def point(phi):
         data = background(phi)
@@ -96,7 +105,7 @@ def run(method, width, resolution):
         boundaries.append(row)
 
     tracks = {
-        "exterior": [point(phi) for phi in np.linspace(earliest, left, resolution)],
+        "exterior": [point(phi) for phi in np.linspace(EARLIEST_FIELD, left, resolution)],
         "bridge": [point(phi) for phi in np.linspace(left, right, resolution)],
         "interior": [point(phi) for phi in np.linspace(right, end, resolution)],
     }
@@ -129,12 +138,13 @@ def run(method, width, resolution):
             ],
         }
     return {"method": method, "width": width, "resolution": resolution,
-            "checkpoints": [point(phi) for phi in (earliest, -6., -5.1, left, RESCALED_CUT, right, 0., end)],
+            "checkpoints": [point(phi) for phi in (EARLIEST_FIELD, -6., -5.1, left, cut, right, 0., end)],
             "summary": summary, "fixed_metric_scalar_boundaries": boundaries, "figure_data": figure_data}
 
 
 if __name__ == "__main__":
     assert math.isclose(curvature_scale(.7, 0, -.2, 0),
                         (12 * ((-.2 + .7**2)**2 + .7**4))**.25)
-    print(json.dumps([run(m,w,n) for m in ("DOP853","Radau") for w in (.01,.02)
+    source = parse_archive(__doc__)
+    print(json.dumps([run(source,m,w,n) for m in ("DOP853","Radau") for w in (.01,.02)
                       for n in (1001,2001)], indent=2, allow_nan=False))
