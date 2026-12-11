@@ -1,0 +1,213 @@
+{
+  "retarded_record_sha256": "bb44574e98d44486724a09ced8a868fee67f208b8c1afb45bc269ececf734450",
+  "reference_clock": -0.020392528009241486,
+  "exit_clock": 0.0931431588607898,
+  "fixed_comoving_k": 8.906660565627987e-06,
+  "minimum_scalar_constraint_coefficient_on_grid": 1.0113145965727022e-08,
+  "background_checks": {
+    "transverse_euler_relative_residual": 2.057215376434433e-16,
+    "lapse_constraint_relative_residual": 1.9102627379884247e-09
+  },
+  "cases": [
+    {
+      "cut_phi": -0.020392528009241486,
+      "contraction_efolds_until_bounce": 4.579155162889036e-06,
+      "local_wavenumber_over_hubble": 0.5,
+      "reference_phase_over_pi": 0,
+      "initial_linear_pair": [
+        1.0,
+        0.0
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 0.0,
+      "exit_linear_tensor": 0.9999999998953982,
+      "exit_linear_difference_to_reference": 0.0,
+      "outgoing_ricci_cubic_coefficients": [
+        4.1850740012354194e-10,
+        4.120883483516608e-10
+      ],
+      "outgoing_spatial_peak": 8.305957484752029e-10,
+      "cubic_two_solver_absolute_error": 1.4744494418757718e-22
+    },
+    {
+      "cut_phi": -0.020392528009241486,
+      "contraction_efolds_until_bounce": 4.579155162889036e-06,
+      "local_wavenumber_over_hubble": 0.5,
+      "reference_phase_over_pi": -0.19591301811713094,
+      "initial_linear_pair": [
+        0.8164970487029997,
+        -0.2886748170446675
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 0.0,
+      "exit_linear_tensor": 0.8164908778832723,
+      "exit_linear_difference_to_reference": 0.0,
+      "outgoing_ricci_cubic_coefficients": [
+        -2.3054623076125644e-06,
+        4.372992414772706e-06
+      ],
+      "outgoing_spatial_peak": 5.574973985945666e-06,
+      "cubic_two_solver_absolute_error": 7.343775652694784e-19
+    },
+    {
+      "cut_phi": -0.04,
+      "contraction_efolds_until_bounce": 0.0004235984256035545,
+      "local_wavenumber_over_hubble": 0.5123171363853882,
+      "reference_phase_over_pi": 0,
+      "initial_linear_pair": [
+        0.9999999775160022,
+        0.00010860701080789204
+      ],
+      "reference_transfer_determinant_error": 1.1102230246251565e-16,
+      "reference_transfer_round_trip_error": 5.551115123125783e-16,
+      "exit_linear_tensor": 0.9999999998953982,
+      "exit_linear_difference_to_reference": 0.0,
+      "outgoing_ricci_cubic_coefficients": [
+        -9.021359571266289e-07,
+        1.8890926596737478e-07
+      ],
+      "outgoing_spatial_peak": 7.882496007443857e-07,
+      "cubic_two_solver_absolute_error": 1.9090005048743794e-19
+    },
+    {
+      "cut_phi": -0.04,
+      "contraction_efolds_until_bounce": 0.0004235984256035545,
+      "local_wavenumber_over_hubble": 0.5123171363853882,
+      "reference_phase_over_pi": -0.19591301811713094,
+      "initial_linear_pair": [
+        0.8166194232917363,
+        -0.29542471577893803
+      ],
+      "reference_transfer_determinant_error": 1.1102230246251565e-16,
+      "reference_transfer_round_trip_error": 5.551115123125783e-16,
+      "exit_linear_tensor": 0.8164908778832718,
+      "exit_linear_difference_to_reference": 5.551115123125783e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -4.805957002155617e-05,
+        9.078761672120507e-05
+      ],
+      "outgoing_spatial_peak": 0.00011584816383376587,
+      "cubic_two_solver_absolute_error": 9.867595022333697e-17
+    },
+    {
+      "cut_phi": -0.08,
+      "contraction_efolds_until_bounce": 0.002291199891699422,
+      "local_wavenumber_over_hubble": 0.5712211089084438,
+      "reference_phase_over_pi": 0,
+      "initial_linear_pair": [
+        0.9999992540083736,
+        0.0006965880652152796
+      ],
+      "reference_transfer_determinant_error": 2.220446049250313e-16,
+      "reference_transfer_round_trip_error": 1.7763568394002505e-15,
+      "exit_linear_tensor": 0.9999999998953988,
+      "exit_linear_difference_to_reference": 5.551115123125783e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -5.284202445296393e-06,
+        1.298825351084237e-06
+      ],
+      "outgoing_spatial_peak": 4.6973714939710885e-06,
+      "cubic_two_solver_absolute_error": 6.420509740187597e-19
+    },
+    {
+      "cut_phi": -0.08,
+      "contraction_efolds_until_bounce": 0.002291199891699422,
+      "local_wavenumber_over_hubble": 0.5712211089084438,
+      "reference_phase_over_pi": -0.19591301811713094,
+      "initial_linear_pair": [
+        0.8172004297462795,
+        -0.3275612185847558
+      ],
+      "reference_transfer_determinant_error": 2.220446049250313e-16,
+      "reference_transfer_round_trip_error": 1.7763568394002505e-15,
+      "exit_linear_tensor": 0.8164908778832722,
+      "exit_linear_difference_to_reference": 1.1102230246251565e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -0.0002657246519841603,
+        0.000502120054552881
+      ],
+      "outgoing_spatial_peak": 0.0006406798875394598,
+      "cubic_two_solver_absolute_error": 3.2038174196946656e-16
+    },
+    {
+      "cut_phi": -0.12,
+      "contraction_efolds_until_bounce": 0.00481814579363227,
+      "local_wavenumber_over_hubble": 0.6716891993548343,
+      "reference_phase_over_pi": 0,
+      "initial_linear_pair": [
+        0.9999961318469537,
+        0.0018620188554045937
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 1.4021355309793467e-15,
+      "exit_linear_tensor": 0.9999999998953983,
+      "exit_linear_difference_to_reference": 1.1102230246251565e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -1.1685291466905313e-05,
+        3.6232201058497713e-06
+      ],
+      "outgoing_spatial_peak": 1.083012860181427e-05,
+      "cubic_two_solver_absolute_error": 5.234663614031576e-18
+    },
+    {
+      "cut_phi": -0.12,
+      "contraction_efolds_until_bounce": 0.00481814579363227,
+      "local_wavenumber_over_hubble": 0.6716891993548343,
+      "reference_phase_over_pi": -0.19591301811713094,
+      "initial_linear_pair": [
+        0.8180936306955539,
+        -0.38213885383347274
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 1.4021355309793467e-15,
+      "exit_linear_tensor": 0.8164908778832719,
+      "exit_linear_difference_to_reference": 4.440892098500626e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -0.0006018266814165065,
+        0.001138198244293427
+      ],
+      "outgoing_spatial_peak": 0.0014520048705266347,
+      "cubic_two_solver_absolute_error": 1.8084492237058214e-16
+    },
+    {
+      "cut_phi": -0.16,
+      "contraction_efolds_until_bounce": 0.007510833411759813,
+      "local_wavenumber_over_hubble": 0.8275637925235457,
+      "reference_phase_over_pi": 0,
+      "initial_linear_pair": [
+        0.9999885950937318,
+        0.003932641363061067
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 2.6872782327004966e-15,
+      "exit_linear_tensor": 0.9999999998953987,
+      "exit_linear_difference_to_reference": 4.440892098500626e-16,
+      "outgoing_ricci_cubic_coefficients": [
+        -1.8679861692998356e-05,
+        7.67693213248728e-06
+      ],
+      "outgoing_spatial_peak": 1.8710906573155286e-05,
+      "cubic_two_solver_absolute_error": 7.15573433840433e-18
+    },
+    {
+      "cut_phi": -0.16,
+      "contraction_efolds_until_bounce": 0.007510833411759813,
+      "local_wavenumber_over_hubble": 0.8275637925235457,
+      "reference_phase_over_pi": -0.19591301811713094,
+      "initial_linear_pair": [
+        0.8192279148168076,
+        -0.46656965309535636
+      ],
+      "reference_transfer_determinant_error": 0.0,
+      "reference_transfer_round_trip_error": 2.6872782327004966e-15,
+      "exit_linear_tensor": 0.8164908778832723,
+      "exit_linear_difference_to_reference": 0.0,
+      "outgoing_ricci_cubic_coefficients": [
+        -0.0010311825380009592,
+        0.001952892248168804
+      ],
+      "outgoing_spatial_peak": 0.0024905456427711035,
+      "cubic_two_solver_absolute_error": 7.762887554996212e-16
+    }
+  ]
+}

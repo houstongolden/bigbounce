@@ -1,0 +1,3553 @@
+{
+  "repository": "houstongolden/bigbounce",
+  "retrieved_at_utc": "2026-12-11T07:44:55.661581+00:00",
+  "inventory": [
+    {
+      "headRefOid": "219f8ab74431bd48f064563f0faeb42e515a1984",
+      "number": 43,
+      "title": "Trace cubic tensor state through the smooth axial bounce bridge"
+    },
+    {
+      "headRefOid": "969bac56f2826c3beeb8d5d05943435ff7edccca",
+      "number": 42,
+      "title": "Construct and test a smooth ADM bridge into Case 1"
+    },
+    {
+      "headRefOid": "b8e864911f2d6aa95d34bfaccefcab3a54023360",
+      "number": 41,
+      "title": "Test a canonical exterior for the sheared Case 1 bounce"
+    },
+    {
+      "headRefOid": "f30845d5bb1c9c5309428f4bb851b02ff5b6abeb",
+      "number": 40,
+      "title": "Test full-state transport and boundary cancellation in the DHOST bounce"
+    },
+    {
+      "headRefOid": "28d37999ad8086f97d6ff39ba69723da0744765d",
+      "number": 39,
+      "title": "Test profiled concordance for the eight-mock DESI pilot"
+    },
+    {
+      "headRefOid": "f289e1665c16ff8abbc83e5d0d8310f358c24b77",
+      "number": 38,
+      "title": "Quantify exact concordance resolution for the DESI pilot"
+    },
+    {
+      "headRefOid": "468edd290917081f05b75f7e6dd448d8ed52fce2",
+      "number": 37,
+      "title": "Test DHOST curvature sensitivity to the preparation slice"
+    },
+    {
+      "headRefOid": "c88a1917dd77eed246efd1a251f470e22a7fb567",
+      "number": 36,
+      "title": "Identify the incoming geometric shear in the DHOST preparations"
+    },
+    {
+      "headRefOid": "39eba763b236360f6f747d36cc8735df595d7589",
+      "number": 35,
+      "title": "Trace the DHOST curvature harmonic to its incoming and retarded sources"
+    },
+    {
+      "headRefOid": "1d4f2c60b3460a864519c6da80fe7ece265260d9",
+      "number": 34,
+      "title": "Test phase and boundary sensitivity of the DHOST curvature harmonic"
+    },
+    {
+      "headRefOid": "4e6c4e3fe1edb3c35bd20a981b175ff7c541da14",
+      "number": 33,
+      "title": "Measure the intrinsic curvature harmonic in the DHOST standing wave"
+    },
+    {
+      "headRefOid": "246a1356cffe8590f11efefa5fe2155798d1254c",
+      "number": 32,
+      "title": "Measure the full spatial tensor correction in the DHOST bounce"
+    },
+    {
+      "headRefOid": "3be89bb0a0bce1a8af1d774c62da5ea827837239",
+      "number": 31,
+      "title": "Check DESI mock eligibility before catalogue access"
+    },
+    {
+      "headRefOid": "0b52565375edef223a1c96cbcdd5861456aa53dd",
+      "number": 30,
+      "title": "Generate independent DESI baselines for bound mock inputs"
+    },
+    {
+      "headRefOid": "5b6250c03264e9d6d67ed6097aeb3e21e32a99f2",
+      "number": 29,
+      "title": "Bind the native DESI painter to allocated work"
+    },
+    {
+      "headRefOid": "61a71b9ad25be6e6bf3df295a7cd12dddb1f0c9e",
+      "number": 28,
+      "title": "Bind DESI bank receipts and replay blinded shell-9 contrasts"
+    },
+    {
+      "headRefOid": "f4ba32144ee257f16c29d397f0ed628bdf9d7ffd",
+      "number": 27,
+      "title": "Rehearse blinded DESI pilot intake before catalogue access"
+    },
+    {
+      "headRefOid": "ca0e4e819414be07976c0ed6baf213b907725a23",
+      "number": 26,
+      "title": "Measure finite paint-bank noise for the DESI crossed-mock pilot"
+    },
+    {
+      "headRefOid": "b530c2fde79dc01bdbb6f9babc484b80b4a7dc8b",
+      "number": 25,
+      "title": "Measure phase and boundary sensitivity of tensor feedback"
+    },
+    {
+      "headRefOid": "922b92dde6bea288fef15d1565d4767bcfa851ca",
+      "number": 24,
+      "title": "Calculate axial tensor feedback and the third harmonic"
+    },
+    {
+      "headRefOid": "516387ca93be0adea50a63f8cf1129f5d7efc77b",
+      "number": 23,
+      "title": "Verify the axial second-harmonic scalar response"
+    },
+    {
+      "headRefOid": "92ac3206707e1ac12b45a1016e661448eb71d25b",
+      "number": 22,
+      "title": "Evolve the tensor-sourced homogeneous metric response"
+    },
+    {
+      "headRefOid": "82cadbc76ecb26a19dc5b39e493aac0345ff46e7",
+      "number": 21,
+      "title": "Derive the homogeneous tensor contact and shape response"
+    },
+    {
+      "headRefOid": "ba95213cf332abcf1b1f6c5dd7b60443d3343ac6",
+      "number": 20,
+      "title": "Verify regular axial cubic interactions at the DHOST crossing"
+    },
+    {
+      "headRefOid": "6f74aa8d4a353edbe6aa898328ec0c9a56229d73",
+      "number": 19,
+      "title": "Measure the cubic DHOST contraction and initial-state limits"
+    },
+    {
+      "headRefOid": "c29689b8145e7dc892ce9c5d78cb344b91f7f450",
+      "number": 18,
+      "title": "Screen oblique DHOST stability and integrate coupled bounce modes"
+    },
+    {
+      "headRefOid": "3f2badb8b7713ae4a00cada693207cdee29fe4bf",
+      "number": 17,
+      "title": "Evolve axial DHOST modes through the constraint zero"
+    },
+    {
+      "headRefOid": "7890543598c0a2f1e309f1e09acbc66149f1bbb0",
+      "number": 16,
+      "title": "Screen DHOST axial scalar stability with incoming Bianchi I shear"
+    },
+    {
+      "headRefOid": "584bac3fd859537719faca7439405618ac4e45c5",
+      "number": 15,
+      "title": "Test gradient stability of a reconstructed Bianchi I scalar bounce"
+    },
+    {
+      "headRefOid": "b919fe2122773c3c1262d756ce79c09fa1712037",
+      "number": 14,
+      "title": "Evolve coupled Bianchi I scalar and tensor modes before the bounce"
+    },
+    {
+      "headRefOid": "36345c5728a07726be11ca03325abe4fe6ceffc0",
+      "number": 13,
+      "title": "Measure directional spectator power on the Bianchi I crossing history"
+    },
+    {
+      "headRefOid": "a779f7c1a07a0241b2718d3189fb9c59b5993d04",
+      "number": 12,
+      "title": "Bound Bianchi I crossing over arbitrary wavevector directions"
+    },
+    {
+      "headRefOid": "793f58579ab0ba38b9603415996067c5b2cf8762",
+      "number": 11,
+      "title": "Verify precision and numerical calibration for DESI matched mocks"
+    },
+    {
+      "headRefOid": "c48e210f6339b8150154ecd20f234f10f2ec9d1a",
+      "number": 10,
+      "title": "Stage atomic Supabase publication for BigBounce figures"
+    },
+    {
+      "headRefOid": "218673d2ab9034394b8f660f2f613da4e46fa7f7",
+      "number": 9,
+      "title": "Stage BigBounce figure galleries on Supabase"
+    }
+  ],
+  "pull_requests": [
+    {
+      "baseRefName": "main",
+      "body": "## Scope\n\nAdds an opt-in Supabase read path for the BigBounce portfolio and paper figure galleries. The selected source preserves order, citation labels, image links, and candidate status. Empty and unavailable reads remain distinct. The Convex figure build snapshot refresh is skipped in Supabase mode.\n\n## Verification\n\n- Compared all 63 figures across five papers with two anonymous Convex reads and the hosted anonymous Supabase REST API. Checked ordinals, versions, statuses, labels, asset paths and text.\n- Local Next.js used the hosted read-only API and rendered the exact ordered gallery shipped by the current public site. The Explore count and Paper 3 gallery also rendered.\n- All 56 distinct published image URLs returned HTTP 200 with image content types.\n- TypeScript, targeted ESLint, the reader regression, and the staged diff check passed.\n\n## Before cutover\n\nHosted figures audited on December 5 share a December 2 ingestion timestamp. Both checked-in figure seed scripts still write to Convex. Verify the intended publisher and retraction workflow before enabling Supabase in production. This draft leaves the current production configuration and both databases unchanged.\n",
+      "files": [
+        {
+          "path": "site/.env.example",
+          "additions": 5,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/SUPABASE_PUBLIC_FIGURES.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "site/scripts/extract-figures-from-convex.mjs",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/scripts/test-supabase-figures.test.mjs",
+          "additions": 44,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "site/src/app/explore/figures/page.tsx",
+          "additions": 17,
+          "deletions": 14,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/src/app/explore/page.tsx",
+          "additions": 7,
+          "deletions": 9,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/src/app/papers/[slug]/page.tsx",
+          "additions": 8,
+          "deletions": 4,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/src/lib/livePapers.ts",
+          "additions": 12,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/src/lib/supabaseFigures.ts",
+          "additions": 67,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/supabase-public-figures",
+      "headRefOid": "218673d2ab9034394b8f660f2f613da4e46fa7f7",
+      "isDraft": true,
+      "number": 9,
+      "state": "OPEN",
+      "title": "Stage BigBounce figure galleries on Supabase",
+      "updatedAt": "2026-12-05T18:19:25Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/9"
+    },
+    {
+      "baseRefName": "codex/supabase-public-figures",
+      "body": "## Scope\n\nStacked on the opt-in Supabase figure reader. Both figure seeders can now submit one complete paper pool to the transactional Supabase publisher. An expected revision protects against stale writers. The publication preserves legacy identities and the other pool, records tombstones for omitted rows, and excludes withdrawn figures from raw public reads under a restrictive policy. Legacy seed paths keep their current behavior.\n\n## Verification on the Pro\n\n- Read-only hosted inspection confirmed 63 rows, generated IDs, no duplicate paper-and-ordinal identities, and the current status constraints.\n- Disposable PostgreSQL 17.12 verified retries, stale-revision rejection, collision protection, withdrawal, public permissions, and hidden tombstones even with a second permissive read policy. Two concurrent local writers using the same revision produced exactly one successful commit.\n- Both actual seed commands completed a fixture-backed call to the shared publisher. Publisher tests and the API docs guard passed.\n\nThe SQL has not been applied to the hosted database. This stack still needs a hosted PostgREST publication and withdrawal rehearsal before any production reader switch. Keep the existing rollback gate and retraction reconciliation in place.\n",
+      "files": [
+        {
+          "path": "README.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/.env.example",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/SUPABASE_PUBLIC_FIGURES.md",
+          "additions": 14,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "site/scripts/sql/figure-publisher-transport-receipt.json",
+          "additions": 30,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "site/scripts/sql/publish-paper-figure-pool.sql",
+          "additions": 136,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "site/scripts/sql/test-paper-figure-pool.sql",
+          "additions": 98,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "site/scripts/test-figure-publisher.test.mjs",
+          "additions": 41,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "tools/publish_supabase_figure_pool.mjs",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "tools/seed_paper_figure_candidates.mjs",
+          "additions": 23,
+          "deletions": 16,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "tools/seed_paper_figures.mjs",
+          "additions": 23,
+          "deletions": 13,
+          "changeType": "MODIFIED"
+        }
+      ],
+      "headRefName": "codex/supabase-figure-publication",
+      "headRefOid": "c48e210f6339b8150154ecd20f234f10f2ec9d1a",
+      "isDraft": true,
+      "number": 10,
+      "state": "OPEN",
+      "title": "Stage atomic Supabase publication for BigBounce figures",
+      "updatedAt": "2026-12-06T22:31:26Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/10"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## Research contribution\n\nThe frozen DESI planning scenarios compare the ability of independent matched mock pairs to detect a directional change or certify equivalence of marginal decision rates. They distinguish the proposed equivalence audit from the existing 499-pair rank-test reserve.\n\nThe sharper calibrated test gives 1.62% probability of certifying a two-percentage-point margin with 499 pairs and 96.72% with 2,000, assuming equal decision rates and 5% discordance. An independent directed-rounding calculation bounded worst-case size below 4.9% for all six frozen cutoffs through 2,000 pairs.\n\n## Verification and scope\n\n- Exact integer thresholds matched the archived decision rules. An exact rational check covered the conditional CDF at both parameter boundaries, and a second execution reproduced the directed-rounding receipt byte-for-byte.\n- Claude Code, native Grok Bot and signed-in Antigravity Gemini Hydrogen independently reviewed the standalone test design. The audit records their boundary concerns and the scope of the multiplicity guarantee.\n- The calculation is planning-only. No survey measurements, reserved mock identities, GPU jobs or production records entered the analysis.\n",
+      "files": [
+        {
+          "path": "research/desi-paired-decision-planning-20261206/PROTOCOL.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/RESULTS.md",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/PROTOCOL.md",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/RESULTS.md",
+          "additions": 43,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/ROUNDING-AUDIT.md",
+          "additions": 31,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/buffer-check.json",
+          "additions": 74,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/buffer_check.py",
+          "additions": 16,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/direct-power-check.json",
+          "additions": 5,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/direct_power_check.py",
+          "additions": 54,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/directed-check.jsonl",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/directed_check.py",
+          "additions": 165,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/envelope.py",
+          "additions": 121,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/paired-equivalence-envelope.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/plot.py",
+          "additions": 33,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/nuisance-envelope/result.json",
+          "additions": 707,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/paired-decision-precision.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/plan.py",
+          "additions": 111,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/plot.py",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-paired-decision-planning-20261206/result.json",
+          "additions": 658,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-paired-decision-planning",
+      "headRefOid": "793f58579ab0ba38b9603415996067c5b2cf8762",
+      "isDraft": true,
+      "number": 11,
+      "state": "OPEN",
+      "title": "Verify precision and numerical calibration for DESI matched mocks",
+      "updatedAt": "2026-12-09T09:03:18Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/11"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## Research result\n\nDerives the exact geometric crossing envelope for oblique comoving wavevectors in a homogeneous constant-w Bianchi I contraction. Principal axes attain the extrema. The all-direction guarantee for the specified factor-of-2,000 band and 1% final shear cap requires an initial shear-to-fluid ratio at or below 4.220e-23.\n\n## Verification and scope\n\n- Replayed the checked-in standard-library calculation byte for byte.\n- Compared exact polar integration plus azimuth quadrature with 200,000 uniformly sampled directions per shape.\n- A separate Codex/Astra reviewer derived the envelope and reproduced the fast axisymmetric fraction independently.\n- The result covers crossing geometry. Dynamic freeze-out, the perturbation spectrum, and bounce matching remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-oblique-crossing/REPORT.md",
+          "additions": 94,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-oblique-crossing/oblique-crossing.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-oblique-crossing/oblique_crossing.py",
+          "additions": 100,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-oblique-crossing/plot_crossing.py",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-oblique-crossing/result.json",
+          "additions": 48,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/bianchi-oblique-crossing",
+      "headRefOid": "a779f7c1a07a0241b2718d3189fb9c59b5993d04",
+      "isDraft": true,
+      "number": 12,
+      "state": "OPEN",
+      "title": "Bound Bianchi I crossing over arbitrary wavevector directions",
+      "updatedAt": "2026-12-09T17:22:33Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/12"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## Research result\n\nEvolves a massless spectator on the same homogeneous Bianchi I contraction as #12 and compares at equal final physical wavelength. At the longest tested wavelength the monopole is 0.99690 of the isotropic reference, while transverse and axial ratios are 1.21694 and 0.66929. The endpoint power still grows at roughly 2.99 per contraction e-fold in logarithmic units.\n\n## Reproduction and next step\n\n- Field and volume-rescaled evolutions agree within 7e-9. The reference also passes the exact finite-start Hankel control. The numerical receipt replayed byte for byte.\n- Codex/Astra on the Pro independently derived the equation, initial velocity and Wronskian.\n- The calculation isolates a spectator with zero linear stress. The report specifies a canonical dominant-matter potential for the same trajectory as preparation for the coupled Einstein\u2013scalar calculation. Curvature conversion and the bounce remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-spectator-transfer/REPORT.md",
+          "additions": 100,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-spectator-transfer/plot_transfer.py",
+          "additions": 37,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-spectator-transfer/result.json",
+          "additions": 165,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-spectator-transfer/spectator-transfer.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-spectator-transfer/spectator_transfer.py",
+          "additions": 146,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/bianchi-spectator-transfer",
+      "headRefOid": "36345c5728a07726be11ca03325abe4fe6ceffc0",
+      "isDraft": true,
+      "number": 13,
+      "state": "OPEN",
+      "title": "Measure directional spectator power on the Bianchi I crossing history",
+      "updatedAt": "2026-12-09T17:25:37Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/13"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## Coupled pre-bounce result\n\nEvolves the canonical scalar and two tensor modes on the reconstructed axisymmetric Bianchi I background using the Pereira\u2013Pitrou\u2013Uzan equations. The directional scalar-power modulation is large on this pre-bounce slice. Removing only the off-diagonal coupling changes scalar power by at most 0.0026% across the sampled directions and wavelengths.\n\nThe leading nominal square-root-in-shear-ratio contribution cancels. The off-diagonal pump starts at order shear-to-density ratio for the declared constant-w trajectory.\n\n## Verification\n\n- Exact finite-start isotropic Hankel solution, canonical Wronskian, axial tensor degeneracy and the odd-mode symmetry.\n- Comparison with a coupling-disabled control and explicit starting-slice and tolerance sensitivity.\n- Finite-difference pump check and 12-, 48- and 96-node angular quadrature.\n- Codex/Astra independently audited the published-equation mapping. The Pro's first-party Claude Code Sonnet 5.5 review reproduced the analytic suppression coefficient.\n\nThe integration ends at the 1% pre-bounce shear slice. A physical action and matching through the bounce remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/REPORT.md",
+          "additions": 128,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/angular-check.json",
+          "additions": 34,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/coupled-modes.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/coupled_modes.py",
+          "additions": 175,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/plot_modes.py",
+          "additions": 48,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/result.json",
+          "additions": 223,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/verify_angular.py",
+          "additions": 25,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-coupled-modes/verify_pumps.py",
+          "additions": 65,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/bianchi-coupled-modes",
+      "headRefOid": "b919fe2122773c3c1262d756ce79c09fa1712037",
+      "isDraft": true,
+      "number": 14,
+      "state": "OPEN",
+      "title": "Evolve coupled Bianchi I scalar and tensor modes before the bounce",
+      "updatedAt": "2026-12-09T17:32:04Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/14"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## Stability result\n\nReconstructs an explicit two-derivative scalar action for flat Bianchi I with the near-dust asymptote and 1% incoming shear at the stated slice. The exact background satisfies the field equation, with a positive scalar kinetic term and a negative gradient coefficient around the bounce. The instability interval is 3.47767 bounce-time units, versus 2 in the isotropic control.\n\n## Directional result\n\nFor a symmetric window and the axisymmetric shear shape, the leading short-wavelength growth integral is strictly concave in the squared axial direction cosine and peaks in the interior. The tested model peaks at 28.65 degrees from the axis. The weak-shear limiting angle is 35.264 degrees.\n\nThe report includes an independent Codex/Astra background check, Claude Code Sonnet 5.5's independent angular argument, an exact clean replay, and a figure. Finite-mode transfer, low-frequency matching, and higher-derivative completions are separate questions.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-px-bounce/REPORT.md",
+          "additions": 124,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-px-bounce/plot_bounce.py",
+          "additions": 57,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-px-bounce/px-gradient-bounce.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-px-bounce/px_bounce.py",
+          "additions": 131,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-px-bounce/result.json",
+          "additions": 1915,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/bianchi-px-bounce",
+      "headRefOid": "584bac3fd859537719faca7439405618ac4e45c5",
+      "isDraft": true,
+      "number": 15,
+      "state": "OPEN",
+      "title": "Test gradient stability of a reconstructed Bianchi I scalar bounce",
+      "updatedAt": "2026-12-09T17:37:35Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/15"
+    },
+    {
+      "baseRefName": "main",
+      "body": "## DHOST axial principal-action check\n\nExtends the Case 1 f(X) ADM action to the axial scalar sector of axisymmetric Bianchi I and compares with its isotropic reduction on the declared background. The cubic and mixed polynomials pass the numerical kinetic and gradient sign screen away from the lapse-elimination pole with 1% incoming shear. The isotropic control agrees with the published coefficient formulas.\n\n## Provenance and verification\n\n- The preprint's printed negative sign for g yields Hdot < 0 at the declared H=phi=0 test slice. The calculation uses the positive profile in the cited antecedent and makes that choice explicit.\n- Codex/Astra independently derived the axial coefficients. First-party Claude Code Sonnet 5.5 independently checked the local source-sign control.\n- Includes a byte-for-byte numerical replay, tolerance refinement, source links, a reproducible figure and the numerical receipt.\n\nOblique modes, regular-gauge evolution at the shift denominator zero, cutoff validity and finite-mode transfer remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/REPORT.md",
+          "additions": 111,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/axial_dhost.py",
+          "additions": 199,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/dhost-axial-screen.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_axial.py",
+          "additions": 41,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/result.json",
+          "additions": 5777,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/bianchi-dhost-axial",
+      "headRefOid": "7890543598c0a2f1e309f1e09acbc66149f1bbb0",
+      "isDraft": true,
+      "number": 16,
+      "state": "OPEN",
+      "title": "Screen DHOST axial scalar stability with incoming Bianchi I shear",
+      "updatedAt": "2026-12-09T17:44:25Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/16"
+    },
+    {
+      "baseRefName": "codex/bianchi-dhost-axial",
+      "body": "Builds on #16 with a regular first-order evolution of the axial scalar sector through the zero of the shift-constraint coefficient. Evaluates two DHOST corrections, isotropic and 1% incoming shear, and four nonzero wavenumbers per case.\n\nIncludes the derivation, executable reference, numerical receipt, and transfer figure. Validation covers solver tolerance, symplectic determinant, comparison with the eliminated action away from the zero, and isotropic long-wavelength quadrature. An independent Codex/Astra derivation on the Pro checked the equations and background cancellations.\n\nThe transfer spans the two internal g=1 slices. The oblique sector, effective-theory cutoff, and matching to external backgrounds remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/REGULAR-TRANSFER.md",
+          "additions": 44,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_regular_axial.py",
+          "additions": 39,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/regular-axial-transfer.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/regular-transfer-results.json",
+          "additions": 14076,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/regular_axial.py",
+          "additions": 180,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-regular-axial-transfer",
+      "headRefOid": "3f2badb8b7713ae4a00cada693207cdee29fe4bf",
+      "isDraft": true,
+      "number": 17,
+      "state": "OPEN",
+      "title": "Evolve axial DHOST modes through the constraint zero",
+      "updatedAt": "2026-12-09T17:46:05Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/17"
+    },
+    {
+      "baseRefName": "codex/dhost-regular-axial-transfer",
+      "body": "## Directional result\n\nThe mixed DHOST correction that passed the axial screen fails the oblique gradient stability test on the same 1%-shear positive-g reconstruction. The refined perpendicular minimum is \u22120.00801024, away from the constraint zero. The first resolved negative angular band opens around 63.1 degrees at entry. The cubic control remains positive on the numerical screen.\n\nThe coupled finite-wavelength Hamiltonian evolution is regular across the constraint zero for all 80 sampled modes. Includes the derivation, reproducible finite-wavelength and directional screens, and a figure. The axial sub-block agrees with #17 after matching the endpoint momentum convention. Both numerical receipts reproduced byte for byte. Independent Codex/Astra derivations and a targeted Claude Code Sonnet 5.5 algebra check are documented with their scope. All numerics ran locally on the Pro.\n\nThe result is a directional principal-symbol counterexample on one background. Observable growth and the physical domain of a high-frequency instability require a cutoff calculation and matching to the exterior background.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md",
+          "additions": 59,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/directional-boundary.json",
+          "additions": 97,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/directional_boundary.py",
+          "additions": 107,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/oblique-results.json",
+          "additions": 7411,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/oblique-stability.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/oblique_dhost.py",
+          "additions": 262,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_oblique.py",
+          "additions": 47,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-oblique-stability",
+      "headRefOid": "c29689b8145e7dc892ce9c5d78cb344b91f7f450",
+      "isDraft": true,
+      "number": 18,
+      "state": "OPEN",
+      "title": "Screen oblique DHOST stability and integrate coupled bounce modes",
+      "updatedAt": "2026-12-09T18:27:49Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/18"
+    },
+    {
+      "baseRefName": "codex/dhost-oblique-stability",
+      "body": "The same sheared cubic reconstruction recollapses before bouncing. The connected contraction is 0.01518189 e-folds. The largest previously tested mode is nonadiabatic at the internal contracting entry in the local principal-frequency diagnostic.\n\nAdds a backward background integration with independent DOP853, Radau and RK4 checks, a directional frequency audit, an isolated identical-scalar P(X) l=2 scattering threshold, and a figure. Both numerical receipts reproduced byte for byte. The isolated truncation loses a propagating scalar in the bounce interior. Its threshold cannot serve as the full coupled DHOST cutoff. The work establishes a matching limitation and the terms that a full cutoff calculation still needs.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUTOFF-AND-MATCHING.md",
+          "additions": 54,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/branch-extension-results.json",
+          "additions": 1616,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/branch_extension.py",
+          "additions": 112,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cutoff-audit-results.json",
+          "additions": 351,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cutoff-branch-audit.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cutoff_audit.py",
+          "additions": 206,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_cutoff_audit.py",
+          "additions": 62,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-cutoff-and-matching",
+      "headRefOid": "6f74aa8d4a353edbe6aa898328ec0c9a56229d73",
+      "isDraft": true,
+      "number": 19,
+      "state": "OPEN",
+      "title": "Measure the cubic DHOST contraction and initial-state limits",
+      "updatedAt": "2026-12-09T18:36:07Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/19"
+    },
+    {
+      "baseRefName": "codex/dhost-cutoff-and-matching",
+      "body": "Derive the exact collinear ADM density for the axial scalar and one fixed tensor polarization. Reduce the cubic Hamiltonian in the canonical variables of the preceding transfer calculation. For the cubic Case 1 reconstruction, both the pure scalar density and the mixed scalar\u2013tensor vertex remain regular at the constraint zero for fixed nonzero Fourier legs.\n\nVerification includes 32 high-precision full-density checks, six exact-action mixed derivative checks on the physical background, and spatial Fourier checks for balanced and unequal signed triads at four entry wavenumbers. Independent Codex/Astra checks covered the Legendre reduction and the zero-mode limitation. Recomputed JSON matched byte for byte. The report and plot describe what the axial result supplies toward the scattering calculation and the remaining quartic and non-collinear terms.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/AXIAL-CUBIC-INTERACTIONS.md",
+          "additions": 53,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/axial-cubic-crossing.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/axial-cubic-results.json",
+          "additions": 4567,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/axial_cubic.py",
+          "additions": 254,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_axial_cubic.py",
+          "additions": 34,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-axial-cubic-interactions",
+      "headRefOid": "ba95213cf332abcf1b1f6c5dd7b60443d3343ac6",
+      "isDraft": true,
+      "number": 20,
+      "state": "OPEN",
+      "title": "Verify regular axial cubic interactions at the DHOST crossing",
+      "updatedAt": "2026-12-09T19:08:34Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/20"
+    },
+    {
+      "baseRefName": "codex/dhost-axial-cubic-interactions",
+      "body": "Keep the homogeneous axial scale in the cubic Case 1 Bianchi I branch. At fixed homogeneous canonical momenta the lapse Hessian is -2C. Eliminating this lapse gives a positive quartic contribution S\u00b2/(4C) while C is positive. In the frozen equipartition test S crosses zero twice and the fixed-volume shape force remains 3 VQ at each zero.\n\nTwenty high-precision exact lapse solves check the contact. A time-dependent standing-wave check gives a nonzero shape-momentum impulse across four wavenumbers, with independent Radau and integration-by-parts replay. Independent Codex/Astra reviews cover the lapse sign and shape projection. The artifact preserves the limits of the frozen diagnostic and the remaining pieces of the scattering calculation.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/HOMOGENEOUS-TENSOR-CONTACT.md",
+          "additions": 55,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous-shape-source.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous-tensor-contact.json",
+          "additions": 2927,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous_tensor_contact.py",
+          "additions": 201,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_homogeneous_tensor_contact.py",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-homogeneous-quartic",
+      "headRefOid": "82cadbc76ecb26a19dc5b39e493aac0345ff46e7",
+      "isDraft": true,
+      "number": 21,
+      "state": "OPEN",
+      "title": "Derive the homogeneous tensor contact and shape response",
+      "updatedAt": "2026-12-09T19:13:00Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/21"
+    },
+    {
+      "baseRefName": "codex/dhost-homogeneous-quartic",
+      "body": "Evolve both homogeneous scale variables and their canonical momenta under the standing-wave tensor stress, using the regular lapse constraint from the parent calculation. Report the log volume, axial-to-transverse scale ratio, momenta, and proper-time response between the fixed field slices for four incoming wavenumbers.\n\nTen high-precision derivatives of the exact Hamilton equations verify the linearization. DOP853 and Radau agree for the sampled trajectories, the earlier independent shape impulse agrees, and replay reproduces the archived JSON byte for byte. This is a retarded basis response with explicit incoming conditions. It does not determine the full scattering amplitude.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/HOMOGENEOUS-METRIC-RESPONSE.md",
+          "additions": 55,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous-metric-response.json",
+          "additions": 22199,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous-metric-response.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/homogeneous_metric_response.py",
+          "additions": 174,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_homogeneous_metric_response.py",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-homogeneous-metric-response",
+      "headRefOid": "92ac3206707e1ac12b45a1016e661448eb71d25b",
+      "isDraft": true,
+      "number": 22,
+      "state": "OPEN",
+      "title": "Evolve the tensor-sourced homogeneous metric response",
+      "updatedAt": "2026-12-09T19:17:10Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/22"
+    },
+    {
+      "baseRefName": "codex/dhost-homogeneous-metric-response",
+      "body": "Project the axial standing tensor wave onto the scalar second harmonic. Derive the regular forced equations and the quartic term from eliminating the lapse and shift at fixed canonical scalar momentum. Compare the second-harmonic and homogeneous auxiliary contributions without treating their sum as a scattering amplitude.\n\nDirect spatial averaging, a separate solve of the momentum and auxiliary equations, DOP853 and Radau, and an independent Codex/Astra derivation agree in their tested scopes. The numerical replay matched byte for byte.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/SECOND-HARMONIC-RESPONSE.md",
+          "additions": 61,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_second_harmonic.py",
+          "additions": 25,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/second-harmonic-response.json",
+          "additions": 17886,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/second-harmonic-response.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/second_harmonic_response.py",
+          "additions": 139,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-second-harmonic-response",
+      "headRefOid": "516387ca93be0adea50a63f8cf1129f5d7efc77b",
+      "isDraft": true,
+      "number": 23,
+      "state": "OPEN",
+      "title": "Verify the axial second-harmonic scalar response",
+      "updatedAt": "2026-12-09T19:20:12Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/23"
+    },
+    {
+      "baseRefName": "codex/dhost-second-harmonic-response",
+      "body": "Feed the order-amplitude-squared homogeneous and second-harmonic metric responses back into the tensor equations. Retain the signs of the gradient projection and shift advection. Evolve the fundamental correction and the generated third harmonic for four incoming wavelengths.\n\nExact Fourier projection with complex-step differentiation verifies the sources across the crossing. DOP853 and Radau agree on the corrections, and the archived JSON replays byte for byte. An independent Codex/Astra review checked the auxiliary variation and Fourier factors. These finite-time standing-wave coefficients do not fix the physical scattering amplitude or cutoff.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-FEEDBACK.md",
+          "additions": 54,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_feedback.py",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-feedback.json",
+          "additions": 19437,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-feedback.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+          "additions": 128,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-tensor-feedback",
+      "headRefOid": "922b92dde6bea288fef15d1565d4767bcfa851ca",
+      "isDraft": true,
+      "number": 24,
+      "state": "OPEN",
+      "title": "Calculate axial tensor feedback and the third harmonic",
+      "updatedAt": "2026-12-09T19:24:09Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/24"
+    },
+    {
+      "baseRefName": "codex/dhost-tensor-feedback",
+      "body": "Scan standing-wave inputs on a fixed incoming quadratic-energy circle. Reconstruct the outgoing cubic fundamental and third harmonic with four input phases and verify with three held-out phases, a half-amplitude scale test, and a separate Radau integration. The pure-velocity input removes the earlier near-zero antinode sum. The maximum antinode correction across phases is about 0.1% of the largest fundamental-mode correction for the largest sampled wavenumber.\n\nA separate integration imposes zero incoming cubic coordinate velocity to expose sensitivity to higher-order initial data. Both the parent default result and the new phase records replay byte for byte. An independent Codex/Astra derivation checked the interpolation and boundary condition. The report preserves the scope of the finite-time result.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-PHASE-SCAN.md",
+          "additions": 36,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_phase_scan.py",
+          "additions": 44,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-phase-scan.json",
+          "additions": 604,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-phase-scan.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+          "additions": 8,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_phase_scan.py",
+          "additions": 103,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-tensor-phase-scan",
+      "headRefOid": "b530c2fde79dc01bdbb6f9babc484b80b4a7dc8b",
+      "isDraft": true,
+      "number": 25,
+      "state": "OPEN",
+      "title": "Measure phase and boundary sensitivity of tensor feedback",
+      "updatedAt": "2026-12-09T19:28:14Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/25"
+    },
+    {
+      "baseRefName": "research/desi-independent-repeat-power-20261206",
+      "body": "Use the exact finite-sample Gaussian variance of a paired log standard-deviation ratio to size the DESI cross-mock pilot. For ten banks per cap, variance is about 22% higher than the earlier delta-method estimate. With eight mocks and two batches of ten banks per cap, the known-noise planning model yields 24.8% power at between-mock log SD 0.15. The least replicated design in the tested grid that reaches 80% projects to 1,248 banks and 55.5 summed serial CPU bank-hours.\n\nThe moment series, separate ratio-distribution integral, four simulations from Gaussian rows, independent Codex Astra algebra review, and pinned-input byte-identical replay agree. The PR includes the derivation, inputs by digest, figure and plotting code. All results use published mock-1 calibration. No reserved identity or additional realization was read.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/REPORT.md",
+          "additions": 37,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/finite-paint-variance.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/finite-paint-variance.py",
+          "additions": 147,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/plot.py",
+          "additions": 39,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/result.json",
+          "additions": 270,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-finite-paint-variance",
+      "headRefOid": "ca0e4e819414be07976c0ed6baf213b907725a23",
+      "isDraft": true,
+      "number": 26,
+      "state": "OPEN",
+      "title": "Measure finite paint-bank noise for the DESI crossed-mock pilot",
+      "updatedAt": "2026-12-09T19:45:33Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/26"
+    },
+    {
+      "baseRefName": "codex/desi-finite-paint-variance",
+      "body": "Add a custodian-side metadata preflight for the frozen 320-bank DESI pilot. It verifies pinned development, reserve and historical seed metadata, rejects overlapping realization IDs and seed allocation, and produces an owner-only worklist plus a redacted keyed commitment.\n\nSynthetic CLI rehearsal verified all 320 work items, deterministic replay and commitment changes, output redaction and permissions, and protection from overwriting an existing worklist. Fourteen negative cases cover reserve overlap, missing or duplicated identities, wrong family or seed namespace, duplicate cap inputs, malformed digests and seed errors. A separate CLI check rejected a tampered input pin. Independent Codex review informed the reserve attestation and canonical identity requirements.\n\nThe tool takes no network actions and opens no catalogue or bank file. The real reserve, assigned custodian, native input binding, and draw fingerprint review remain part of the acceptance path. Stacked on #26.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/README.md",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/intake.py",
+          "additions": 137,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_intake.py",
+          "additions": 133,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-blind-intake",
+      "headRefOid": "f4ba32144ee257f16c29d397f0ed628bdf9d7ffd",
+      "isDraft": true,
+      "number": 27,
+      "state": "OPEN",
+      "title": "Rehearse blinded DESI pilot intake before catalogue access",
+      "updatedAt": "2026-12-09T19:48:47Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/27"
+    },
+    {
+      "baseRefName": "codex/desi-blind-intake",
+      "body": "Verify the archived paint banks against the previously committed worklist, approved raw and input digests, native receipt fields, and globally distinct recorded draw fingerprints. Recompute shell-9 ratios directly from the overlapping 48\u00d724 and 32\u00d732 rectangles and feed the existing blinded diagnostic.\n\nThe synthetic 320-bank CLI fixture produced the expected diagnostic and withheld output on missing archive data and a tampered pin. Tests covered swapped slots, incorrect painter or density manifests, draw reuse, shell order, closure and degenerate variance. A separate replay of 40 released EZmock 1 banks per cap recovered both published shell-9 SD ratios within 4\u00d710\u207b\u00b9\u2075 and checked 6,400 distinct fingerprints. The replay result matched byte for byte twice.\n\nStacked on #27. The verified historical bank replay and synthetic full-worklist test do not substitute for the independent mock pilot. The designated worker still has to bind the executed painter bundle and actual catalogue inputs to the trusted metadata.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/BANK-REPLAY.md",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/released-replay.json",
+          "additions": 17,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/replay_public_banks.py",
+          "additions": 56,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_verify_banks.py",
+          "additions": 152,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/verify_banks.py",
+          "additions": 146,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-bank-replay",
+      "headRefOid": "61a71b9ad25be6e6bf3df295a7cd12dddb1f0c9e",
+      "isDraft": true,
+      "number": 28,
+      "state": "OPEN",
+      "title": "Bind DESI bank receipts and replay blinded shell-9 contrasts",
+      "updatedAt": "2026-12-09T19:53:09Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/28"
+    },
+    {
+      "baseRefName": "codex/desi-bank-replay",
+      "body": "Bind an allocated DESI paint job to exact QSO/LRG catalogue, random and density files, an independent cap baseline, and a pinned painter bundle. Use the shared allocation math from both the archived development wrapper and the new manifest-bound worker. A retry cannot overwrite the completed bank.\n\nThe Pro ran the published South EZmock 1 seed on a single Open MPI CPU rank after hashing six input files. All 13,824 shell cells and 80 fingerprints match the published bank exactly. The native baseline closure residual was zero, bilinear closure was 5.20e-15, and the measured local processing time was 119.9 seconds. Targeted file, baseline, executable, and worklist rejection tests passed.\n\nStacked on #28. This is a one-bank reproducibility control. Painting new mocks requires custody approval, exact staged inputs and independently verified per-mock baselines. No sealed input was opened.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/PAINTER-WORKLIST.md",
+          "additions": 31,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/compare_development_paint.py",
+          "additions": 50,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/development-paint-replay.json",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/paint_work.py",
+          "additions": 150,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_paint_work.py",
+          "additions": 94,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-radial-allocation-20261206/allocation.py",
+          "additions": 19,
+          "deletions": 10,
+          "changeType": "MODIFIED"
+        }
+      ],
+      "headRefName": "codex/desi-painter-worklist",
+      "headRefOid": "5b6250c03264e9d6d67ed6097aeb3e21e32a99f2",
+      "isDraft": true,
+      "number": 29,
+      "state": "OPEN",
+      "title": "Bind the native DESI painter to allocated work",
+      "updatedAt": "2026-12-09T20:00:41Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/29"
+    },
+    {
+      "baseRefName": "codex/desi-painter-worklist",
+      "body": "Generate new per-realization cap manifests by measuring the unperturbed DESI cross-monopole from digest-bound QSO/LRG data and randoms. The native pypower and explicit compensated mesh calculations must agree before the manifest is written. The paint worker consumes the resulting manifest without requiring the released realization's baseline.\n\nOn the released high-latitude EZmock 1 inputs, both generated cap manifests passed the paint worker's input binder. All 18 shell values and four fitted scale factors matched the archived manual reference exactly. The maximum native/manual discrepancy relative to the native peak was 1.78e-12 in North and 5.55e-13 in South. Local CPU wall time was 31.65 s and 18.77 s respectively. Synthetic negative cases cover modes, coordinates, normalization and invalid spectra. The archived comparison replay matched byte for byte.\n\nStacked on #29. This is a released-catalogue regression. Eligibility and custody for additional realizations remain external to the baseline tool.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/PER-MOCK-BASELINES.md",
+          "additions": 37,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/compare_development_baselines.py",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/development-baseline-replay.json",
+          "additions": 29,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/make_baseline.py",
+          "additions": 101,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_make_baseline.py",
+          "additions": 41,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-external-radial-20261206/mesh_replay.py",
+          "additions": 14,
+          "deletions": 8,
+          "changeType": "MODIFIED"
+        }
+      ],
+      "headRefName": "codex/desi-per-mock-baseline",
+      "headRefOid": "0b52565375edef223a1c96cbcdd5861456aa53dd",
+      "isDraft": true,
+      "number": 30,
+      "state": "OPEN",
+      "title": "Generate independent DESI baselines for bound mock inputs",
+      "updatedAt": "2026-12-09T20:05:03Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/30"
+    },
+    {
+      "baseRefName": "codex/desi-per-mock-baseline",
+      "body": "Freeze the eight-mock candidate roster and sixteen cap-request digests against the pinned reserve before the baseline CLI opens a catalogue. The final allocator requires the same reserve pin and eligible roster, and checks each final cap manifest against its approved request before assigning seeds.\n\nSixteen end-to-end and targeted tests passed. They rejected a reserve overlap, mutated permit, replaced candidate, changed request, changed final source hashes, and a non-allowlisted control. Both released EZmock 1 request pins are included. Running the South native control through the new released-reference flag reproduced the prior cap manifest byte for byte. The independent review confirmed metadata gate ordering and noted that verified execution provenance still belongs in the custody receipt.\n\nStacked on #30. The PR includes the exact private handoff commands. It uses no new mock realization or reserve data.\n\nThe blinded reducer also requires every completion to report the same pinned historical fingerprint ledger before reading any bank. The full local suite passed 17 tests, including wrong or missing ledger digests in the first and last completions and a synthetic 320-bank pass. Claude Code Sonnet 5.5 independently reviewed the check ordering and claim boundaries. Metadata consistency still requires native execution provenance from the custodian.\n\n\nThe archive handoff now assembles the exact 320 assigned completion receipts under the shared writer lock and emits an atomic private index plus its SHA-256. All 17 local tests passed, including the full synthetic archive-to-blinded-reduction path, lock contention, a missing bank, a wrong ledger pin, and protection of an existing index. Real custody approval and native execution are still required.\n\n\n## Released North control and runtime\n\nOn the Pro, the allocated worker replayed published North seed 2026121301 with the independently checked North baseline. All 80 draw fingerprints matched. The maximum difference across 13,824 shell cells was 3.88 \u00d7 10\u207b\u00b9\u2070 against the 10\u207b\u2079 replay tolerance. One local rank took 186.6 seconds. The South comparison still reproduces its earlier receipt byte for byte, and the comparator rejects the wrong cap. The 17 local tests passed.\n\nPublished archive hashes and all 80 receipt-to-ledger seed and raw-digest pairs were verified before calculating the cap timing medians. At 160 banks per footprint, the medians imply 13.65 serial rank-hours if the approved mocks have comparable cost. This excludes baselines, data staging, retries and reduction. Both replays reuse released development inputs. The custodian-approved roster and independent new bank receipts remain open.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/BANK-REPLAY.md",
+          "additions": 17,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/EMPIRICAL-PAINT-NOISE.md",
+          "additions": 23,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/PAINTER-WORKLIST.md",
+          "additions": 9,
+          "deletions": 3,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/PER-MOCK-BASELINES.md",
+          "additions": 5,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/README.md",
+          "additions": 17,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/assemble_bank_index.py",
+          "additions": 72,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/compare_development_paint.py",
+          "additions": 13,
+          "deletions": 9,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/development-paint-north-replay.json",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/development-paint-timing.json",
+          "additions": 21,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/eligibility.py",
+          "additions": 107,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/empirical-paint-noise.json",
+          "additions": 90,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/empirical-paint-noise.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/empirical_paint_noise.py",
+          "additions": 124,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/intake.py",
+          "additions": 10,
+          "deletions": 1,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/make_baseline.py",
+          "additions": 16,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/plot_empirical_paint_noise.py",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/released-ezmock1/north-request.json",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/released-ezmock1/south-request.json",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_eligibility.py",
+          "additions": 118,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_intake.py",
+          "additions": 8,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/test_verify_banks.py",
+          "additions": 65,
+          "deletions": 9,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/blind-intake/verify_banks.py",
+          "additions": 21,
+          "deletions": 5,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/finite-paint-variance/REPORT.md",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "MODIFIED"
+        }
+      ],
+      "headRefName": "codex/desi-eligibility-gate",
+      "headRefOid": "3be89bb0a0bce1a8af1d774c62da5ea827837239",
+      "isDraft": true,
+      "number": 31,
+      "state": "OPEN",
+      "title": "Check DESI mock eligibility before catalogue access",
+      "updatedAt": "2026-12-09T21:51:57Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/31"
+    },
+    {
+      "baseRefName": "codex/dhost-tensor-phase-scan",
+      "body": "The largest outgoing cubic correction across position and incoming phase is 3.97846 \u00d7 10\u207b\u2077 per cubed reference amplitude at the largest sampled wavenumber. That is 1,589.74 times the independently maximized antinode value. The two retained harmonics cancel near the antinode and reinforce elsewhere. The report distinguishes the mixed-phase result from the zero-incoming-velocity case.\n\nA two-dimensional trigonometric grid, independent Codex/Astra review, and direct DOP853 and Radau reintegrations checked the result. The report, figure, and deterministic replays cover the specified finite-time calculation in the existing gauge. The study does not establish an invariant or a physical initial state.\n\nStacked on #25. No new data or paid compute was required.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-SPATIAL-ENVELOPE.md",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_spatial_envelope.py",
+          "additions": 43,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-spatial-direct-check.json",
+          "additions": 14,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-spatial-envelope.json",
+          "additions": 98,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-spatial-envelope.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_spatial_direct_check.py",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_spatial_envelope.py",
+          "additions": 96,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-tensor-spatial-envelope",
+      "headRefOid": "246a1356cffe8590f11efefa5fe2155798d1254c",
+      "isDraft": true,
+      "number": 32,
+      "state": "OPEN",
+      "title": "Measure the full spatial tensor correction in the DHOST bounce",
+      "updatedAt": "2026-12-09T20:49:58Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/32"
+    },
+    {
+      "baseRefName": "codex/dhost-tensor-spatial-envelope",
+      "body": "Evaluate the transverse induced Ricci eigenvalue difference at fixed scalar-field time and proper axial phase. The normalized cubic third harmonic remains nonzero in both wavelength conventions. For the largest sampled wavenumber at the metric-peak incoming phase, the spatial curvature correction peaks at 5.5750 \u00d7 10\u207b\u2076, or 2.70 times its own antinode value.\n\nThe direct warped-metric calculation checks the curvature expansion and axial reparameterization. DOP853 and Radau check the sourced amplitudes. The new output and the parent direct replay matched byte for byte. Codex/Astra independently derived the observable, its expansion and normalization limits.\n\nStacked on #32. The calculation covers the chosen clock slice, fixed-polarization sector, and two tested phases for each of four wavenumbers. No RunPod compute was used.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-INTRINSIC-RICCI.md",
+          "additions": 36,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_intrinsic_ricci.py",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-intrinsic-ricci.json",
+          "additions": 189,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-intrinsic-ricci.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+          "additions": 7,
+          "deletions": 3,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_intrinsic_ricci.py",
+          "additions": 119,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-tensor-intrinsic-ricci",
+      "headRefOid": "4e6c4e3fe1edb3c35bd20a981b175ff7c541da14",
+      "isDraft": true,
+      "number": 33,
+      "state": "OPEN",
+      "title": "Measure the intrinsic curvature harmonic in the DHOST standing wave",
+      "updatedAt": "2026-12-09T20:54:01Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/33"
+    },
+    {
+      "baseRefName": "codex/dhost-tensor-intrinsic-ricci",
+      "body": "Scan the normalized intrinsic transverse Ricci third harmonic across incoming phase for four wavenumbers and two cubic boundary choices. At K/|H| = 0.50, its phase maximum falls from 4.3730 \u00d7 10\u207b\u2076 to 2.0582 \u00d7 10\u207b\u2076 when zero initial cubic coordinate velocity replaces zero initial cubic canonical momentum. The third harmonic has three nodal phases modulo pi in the first preparation and one in the second at each sampled wavenumber.\n\nThree held-out phases per curve checked the cubic interpolation. Radau reintegrated each harmonic peak, and direct integration at all fitted nodes gave third-harmonic residuals below 3.4 \u00d7 10\u207b\u00b9\u2079. An independent Codex/Astra review confirmed the phase-degree argument and the distinction between homogeneous preparation and forced response. The report and figure stay within the parent clock slice and fixed-polarization sector.\n\nStacked on #33. No new data or RunPod compute was required.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-RICCI-PHASE-BOUNDARY.md",
+          "additions": 32,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_ricci_phase_boundary.py",
+          "additions": 45,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-ricci-phase-boundary.json",
+          "additions": 998,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-ricci-phase-boundary.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_ricci_phase_boundary.py",
+          "additions": 106,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-ricci-phase-boundary",
+      "headRefOid": "1d4f2c60b3460a864519c6da80fe7ece265260d9",
+      "isDraft": true,
+      "number": 34,
+      "state": "OPEN",
+      "title": "Test phase and boundary sensitivity of the DHOST curvature harmonic",
+      "updatedAt": "2026-12-09T20:57:50Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/34"
+    },
+    {
+      "baseRefName": "codex/dhost-ricci-phase-boundary",
+      "body": "Use a coupled scalar and tensor adjoint to separate propagated incoming data from the source of the outgoing intrinsic curvature third harmonic. At the canonical-momentum peak phase, the after-window share is 67.2 percent for the 10 percent clock-leg cut and 61.6 to 70.2 percent across the tested cuts. The two cubic preparations give the same sourced terms at fixed phase. Their different outgoing amplitudes come from the propagated initial contribution.\n\nThe terminal projection includes the scalar part of the outgoing curvature. The adjoint reconstructed the two-solver trajectories. An independent forward Radau integration isolated each main time window and agreed within 5.8 \u00d7 10\u207b\u00b9\u2079. Codex/Astra reviewed the coupled system and attribution limits. The report, plot, and deterministic replay use the prescribed gauge-invariant clock slice and finite-time preparations.\n\nStacked on #34. No new inputs or RunPod compute were required.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-RETARDED-BUDGET.md",
+          "additions": 37,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_retarded_budget.py",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-retarded-budget.json",
+          "additions": 404,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-retarded-budget.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+          "additions": 93,
+          "deletions": 2,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_retarded_budget.py",
+          "additions": 65,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-retarded-budget",
+      "headRefOid": "39eba763b236360f6f747d36cc8735df595d7589",
+      "isDraft": true,
+      "number": 35,
+      "state": "OPEN",
+      "title": "Trace the DHOST curvature harmonic to its incoming and retarded sources",
+      "updatedAt": "2026-12-09T21:02:58Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/35"
+    },
+    {
+      "baseRefName": "codex/dhost-retarded-budget",
+      "body": "In the parent axial standing-wave slice, zero cubic canonical momentum gives zero incoming cubic geometric shear. The zero-cubic-coordinate-velocity preparation instead carries an incoming shear because the normal derivative contains lapse and shift. Both preparations set the incoming intrinsic cubic harmonics to zero.\n\nA direct ADM Fourier projection checked the shear at four wavenumbers and two phases. DOP853 and Radau separately propagated the incoming cubic momentum in the homogeneous third-harmonic equation. At the largest wavenumber the predicted outgoing contribution agrees with the retarded result to 3.0 \u00d7 10\u207b\u00b9\u2077. Codex/Astra independently verified the geometric relation and the momentum normalization. The numerical record replays byte for byte.\n\nStacked on #35. The geometric condition is defined on the specified scalar slice and does not select a physical vacuum.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-GEOMETRIC-INITIAL-DATA.md",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-geometric-initial-data.json",
+          "additions": 325,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_geometric_initial_data.py",
+          "additions": 105,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-geometric-initial-data",
+      "headRefOid": "c88a1917dd77eed246efd1a251f470e22a7fb567",
+      "isDraft": true,
+      "number": 36,
+      "state": "OPEN",
+      "title": "Identify the incoming geometric shear in the DHOST preparations",
+      "updatedAt": "2026-12-09T21:24:11Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/36"
+    },
+    {
+      "baseRefName": "codex/dhost-geometric-initial-data",
+      "body": "Move the higher-order zero-data preparation earlier in contraction while matching both linear quadratures and the comoving mode at the reference slice. At the phase of the reference curvature peak, the outgoing third curvature harmonic grows by a factor of 446.6 between the reference cut and the earliest sampled cut.\n\nIndependent forward and backward canonical transfers check the matching, and DOP853 and Radau check the nonlinear output. The outgoing linear amplitudes agree within 5.6 \u00d7 10\u207b\u00b9\u2076. The draft records both phases, all five cuts, the figure, and the replay. An independent Codex/Astra review checked the momentum normalization and geometric prerequisites.\n\nStacked on #36. This compares finite-time preparations on one background. It leaves a physical incoming vacuum and external matching open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-ENTRY-SLICE-SCAN.md",
+          "additions": 33,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_entry_slice_scan.py",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-entry-slice-scan.json",
+          "additions": 213,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-entry-slice-scan.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_entry_slice_scan.py",
+          "additions": 124,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-entry-slice-scan",
+      "headRefOid": "468edd290917081f05b75f7e6dd448d8ed52fce2",
+      "isDraft": true,
+      "number": 37,
+      "state": "OPEN",
+      "title": "Test DHOST curvature sensitivity to the preparation slice",
+      "updatedAt": "2026-12-09T21:27:31Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/37"
+    },
+    {
+      "baseRefName": "main",
+      "body": "Evaluate a prospective cross-batch sign test for stable North\u2013South contrast variation between matched mocks. The working null allows heterogeneous, independent, centered-symmetric paint errors. Eight mocks yield four disjoint pairs and a minimum p-value of 0.0625, so this construction cannot reject at 5%. Ten mocks with the same 320-bank budget could reject, with 5.2% modeled power at the reference effect.\n\nUnder the Gaussian planning model, checked by independent quadrature and exact integer tail summation, the least-bank design in the stated grid at 80% uses 60 mocks and 11,760 banks. This is an extrapolation, not a spend request. A finite-bank simulation gives 80.39% at that design. Under a deliberate asymmetric mean-zero stress model, the null rejection rate rose to 82.83%, which illustrates the scope of the symmetry assumption.\n\nThe package includes the frozen protocol, plot, pinned calibration, synthetic outcomes, independent optimum verification, and SHA-256 manifest. An independent Codex reviewer checked the sign proof and Bartlett draws and prompted an added unequal-variance simulation. The recorded JSON replayed byte for byte. The analysis used only released calibration and local CPU. Real pilot layout, custody and the 32/32 operating decision are unaffected.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/PROTOCOL.md",
+          "additions": 11,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/REPORT.md",
+          "additions": 45,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/SHA256SUMS",
+          "additions": 14,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/STRESS_NOTE.md",
+          "additions": 5,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/analyze.py",
+          "additions": 135,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/calibration.json",
+          "additions": 270,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/concordance.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/development-paint-timing.json",
+          "additions": 21,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/finite-paint-variance.py",
+          "additions": 147,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/inputs.sha256",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/plot.py",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/protocol.sha256",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/result.json",
+          "additions": 113,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/verification.json",
+          "additions": 9,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/paired-mock-concordance/verify.py",
+          "additions": 53,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-paired-mock-concordance",
+      "headRefOid": "f289e1665c16ff8abbc83e5d0d8310f358c24b77",
+      "isDraft": true,
+      "number": 38,
+      "state": "OPEN",
+      "title": "Quantify exact concordance resolution for the DESI pilot",
+      "updatedAt": "2026-12-10T00:43:29Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/38"
+    },
+    {
+      "baseRefName": "main",
+      "body": "Compare an unknown-center profiled sign test with an exact Kendall test for the replicated North-minus-South DESI contrast. The profiled sign test can reject at 5% with eight mocks and independent symmetric paint noise even with unequal variances. At the reference effect it rejected 2 of 20,000 finite-bank pilots. Kendall detected 7.73% in the common-noise simulation at eight mocks, with a requirement for exchangeable batch ranks. Its null rejection rose from the 4.80% exact calibration to 5.51% in the unequal-noise stress case at sixteen mocks.\n\nThe package includes the preregistration, plotted design grid, exact null derivations, enumeration of all 40,320 eight-mock rank permutations, and checks of interval ties. Independent Claude Code Sonnet 5.5 and Codex review supported the main argument. The report corrects a sidedness error in the Claude comparison. The numerical JSON replay matched byte for byte on the Pro.\n\nThe work used the released mock-1 calibration and local CPU. The frozen design, existing operating choice, and blinded custody gates remain in place.\n\n\n### Sharp heterogeneous-null calibration\n\nFor n pairs of independent continuous observations symmetric about an unknown common center, the maximum interval overlap has the exact least-favorable lower tail of one plus a fair Binomial(n-1). A separated magnitude-band construction attains the bound. Independent Codex review and exhaustive small-n enumeration checked the proof and construction.\n\nThe eight-mock worst-case size is 1/128 at overlap one. Its 5% rejection region and both reference rejections out of 20,000 trials remain the same. Nine mocks can admit overlap two at size 9/256. The frozen simulation replay improves some larger designs but leaves the lowest tested 80% sign-test grid cost at 20,480 banks. All replays matched byte for byte. No held-out mock input was read.\n\n\nClaude Code Sonnet 5.5 on the Pro independently reproduced the conditioning argument and the eight- and nine-mock cutoffs. The equality construction works because at a point inside a noncrossing interval, the innermost crossing interval is absent. That point can therefore have depth at most one plus the other K\u22121 crossing intervals.\n\n\nAt exactly 320 total banks, the synthetic eight-, nine- and ten-mock alternatives gave 0, 69 and 9 rejections out of 100,000 at log SD 0.15. The most favorable of these three designs reached 0.069% simulated power (pointwise 95% interval 0.055\u20130.087%). The three-way comparison used the released mock-1 noise parameters and read no held-out inputs. A byte-identical replay and direct interval containment calculation verified the result.\n",
+      "files": [
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/FIXED_BUDGET_PROTOCOL.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/PROTOCOL.md",
+          "additions": 11,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/REPORT.md",
+          "additions": 44,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/REVIEW.md",
+          "additions": 7,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/SHA256SUMS",
+          "additions": 13,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/SHARP_CALIBRATION.md",
+          "additions": 45,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/analyze.py",
+          "additions": 137,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/calibration.json",
+          "additions": 270,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/finite-paint-variance.py",
+          "additions": 147,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed-budget-protocol.sha256",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed-budget.json",
+          "additions": 312,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed_budget.py",
+          "additions": 61,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/inputs.sha256",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/plot.py",
+          "additions": 35,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/profiled-concordance.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/protocol.sha256",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/result.json",
+          "additions": 1166,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/sharp-calibration.json",
+          "additions": 1166,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/sharp_calibration.py",
+          "additions": 97,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/verification.json",
+          "additions": 5,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/verify.py",
+          "additions": 33,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/desi-profiled-concordance",
+      "headRefOid": "28d37999ad8086f97d6ff39ba69723da0744765d",
+      "isDraft": true,
+      "number": 39,
+      "state": "OPEN",
+      "title": "Test profiled concordance for the eight-mock DESI pilot",
+      "updatedAt": "2026-12-10T02:05:41Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/39"
+    },
+    {
+      "baseRefName": "codex/dhost-entry-slice-scan",
+      "body": "## Result\n\nIn reconstructed Case 1, full-state transfer across the contracting clock slices \u22120.08 and g=1 preserves the outgoing normalized curvature third harmonic 0.00195289224817 within 7.59 \u00d7 10\u207b\u00b9\u2077 across two solvers. Resetting the higher-order data on the g=1 slice lowers it by a factor of 446.6. A constraint-compatible incoming cubic tensor coordinate cancels that specific outgoing coefficient within 2.23 \u00d7 10\u207b\u00b9\u2075.\n\nThis numerical result establishes preparation dependence and a cancellation direction for one observable. A physical exterior, its matching conditions, and admissible incoming cubic data remain open.\n\n## Reproduction\n\nThe new Python script reuses the original tensor feedback equations with one fixed normalization across restarts. The transport and original entry-slice JSON receipts both replayed byte for byte on the Pro. The plotted affine response and independent cancellation run are linked to the full numerical receipt. Codex/Astra performed the implementation and the Pro steward verified the integrated replay.\n\nStacked on #37.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/TENSOR-STATE-TRANSPORT.md",
+          "additions": 25,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_tensor_state_transport.py",
+          "additions": 44,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-state-transport.json",
+          "additions": 157,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor-state-transport.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+          "additions": 15,
+          "deletions": 8,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/tensor_state_transport.py",
+          "additions": 90,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-full-state-transport",
+      "headRefOid": "f30845d5bb1c9c5309428f4bb851b02ff5b6abeb",
+      "isDraft": true,
+      "number": 40,
+      "state": "OPEN",
+      "title": "Test full-state transport and boundary cancellation in the DHOST bounce",
+      "updatedAt": "2026-12-10T02:50:25Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/40"
+    },
+    {
+      "baseRefName": "codex/dhost-full-state-transport",
+      "body": "## Reduced canonical junction\n\nFor the reconstructed one-percent-shear Case 1 branch, 4,097 sampled cuts found one sign-changing constraint root when the canonical exterior retains the original potential. It reverses the scalar clock. Both solvers find positive mismatch at the sampled contracting, forward-clock cuts.\n\nA tuned exterior-amplitude control at scalar clock \u22120.04 obeys the homogeneous constraints in the chosen momentum-continuity prescription. It extends through 4.9783 e-folds back to scalar clock \u221212 and approaches \u03b5=3 with normalized shear 11.42%. The canonical shear evolution also limits an indefinitely isotropic ekpyrotic past for a nonzero conserved shear.\n\nThe calculation tests a reduced joining prescription. A full DHOST boundary action and nonlinear incoming perturbations remain open.\n\n## Verification\n\nThe complete numerical receipt replayed byte for byte on the Pro. DOP853 and Radau reproduced the root and exterior trace, and the figure is derived from the saved snapshots. Codex/Astra checked the applicability of the literature. Claude Code Sonnet 5.5 checked the momenta, constraint projection and shear argument, including the distinction between a tuned reduced prescription and a physical DHOST junction.\n\nStacked on #40.\n\n## Axial preparation window\n\nThe same comoving mode crosses illustrative principal-frequency thresholds K/R \u2265 100 and |dK/dt|/K\u00b2 \u2264 0.01 at 1.9568 mean contraction e-folds before the interface in the tuned exterior. Both solvers agreed. Codex/Astra independently checked the directional redshift, curvature and interpretation. The updated complete receipt replayed byte for byte. This tests a scale-separation diagnostic. Finite-frequency transfer, a vacuum prescription, and nonlinear boundary data remain open.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CANONICAL-EXTERIOR-SCREEN.md",
+          "additions": 56,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/canonical-exterior-screen.json",
+          "additions": 229,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/canonical-exterior-screen.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/canonical_exterior_screen.py",
+          "additions": 164,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_canonical_exterior_screen.py",
+          "additions": 30,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-canonical-exterior-screen",
+      "headRefOid": "b8e864911f2d6aa95d34bfaccefcab3a54023360",
+      "isDraft": true,
+      "number": 41,
+      "state": "OPEN",
+      "title": "Test a canonical exterior for the sheared Case 1 bounce",
+      "updatedAt": "2026-12-10T03:18:16Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/41"
+    },
+    {
+      "baseRefName": "codex/dhost-canonical-exterior-screen",
+      "body": "## Smooth ADM completion and linear transfer\n\nReconstruct a smooth family of pressure, braiding and curvature coefficients connecting the tuned canonical exterior to the sheared Case 1 interior. Fit endpoint volume and conserve shear. The four widths pass the positive kinetic and full-angle gradient determinant screens at each of 401 sampled times. The nineteen-direction speed grid finds a minimum squared speed of about 0.816.\n\nA fixed axial test state transfers through the bounce at all four widths. One 45\u00b0 coupled mode in the half-width 0.01 case crosses the constraint-coordinate zero with a finite regular generator. The relative matrix differences are approximately 3.6e-8 on a common background and 6.9e-6 with independently integrated backgrounds. The numerical evidence pertains to this specified class and sampled history. A covariant completion, the ultraviolet cutoff, and higher-order state selection remain open.\n\n## Verification\n\nDOP853/Radau results replayed byte for byte on the Pro. The coupled quadratic ADM refactor preserves 338 legacy matrices exactly with the original scales. Codex/Astra checked the background construction and perturbation equations. Claude Code Sonnet 5.5 reviewed the claim limits. The report links the full receipt and derived figure.\n\nStacked on #41.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/SMOOTH-EXTERIOR-BRIDGE.md",
+          "additions": 48,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/oblique_dhost.py",
+          "additions": 17,
+          "deletions": 9,
+          "changeType": "MODIFIED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/plot_smooth_exterior_bridge.py",
+          "additions": 27,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/smooth-exterior-bridge.json",
+          "additions": 766,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/smooth-exterior-bridge.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/smooth_exterior_bridge.py",
+          "additions": 409,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-smooth-exterior-bridge",
+      "headRefOid": "969bac56f2826c3beeb8d5d05943435ff7edccca",
+      "isDraft": true,
+      "number": 42,
+      "state": "OPEN",
+      "title": "Construct and test a smooth ADM bridge into Case 1",
+      "updatedAt": "2026-12-10T03:40:07Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/42"
+    },
+    {
+      "baseRefName": "codex/dhost-smooth-exterior-bridge",
+      "body": "## Result\n\nTwo classical standing-wave preparations propagated through two smooth bridge widths retain a higher-order state that materially affects the outgoing 3k intrinsic-curvature coefficient. Carrying the full state recovers the uninterrupted evolution. Resetting only quadratic and cubic dynamical coordinates at the bridge exit produces a different result with the same linear output.\n\nThe two integrators, pointwise Fourier/constraint/derivative checks, byte-exact replay and unchanged parent Case 1 replay all passed. The report specifies the finite-clock preparation and its limited perturbative scope. The test makes no quantum vacuum or observable claim.\n\nStacked on #42. This exact nonlinear experiment is ready for independent review.\n\n## Forcing-window attribution\n\nThe before-bridge forcing supplies 99.43\u201399.999% of the sum of absolute window contributions in the four trials. Signed forward propagation and backward adjoint quadrature agree on the per-window contributions. The post-bridge source reproduces the earlier higher-order reset. This conditional numerical experiment includes a signed magnitude figure and exact replay.\n\nThe four equal pre-bridge clock bins show a phase-dependent pattern. The first two supply 63\u201367% of the sum of absolute bin contributions for displacement, with opposite signs. For velocity they add and supply 92\u201393%. Both original and subdivided replays match their archived results byte for byte. Claude Code Sonnet 5.5 via first-party OAuth checked the adjoint construction and identified this partition-sensitivity measurement.\n\n## Clock, mode, and bridge sensitivity\n\nFourteen trials compare seven one-factor changes and two classical initial phases. Changing the launch clock or wavenumber reverses the sign in multiple trials. Varying switch steepness by \u00b120% changes the signed third-harmonic coefficient by at most 0.022%. The lowest absolute contribution share from before the bridge is 94.94%. The three sampled stability terms stayed positive, and independent constraint and vertex checks passed on 27 switch/wavenumber/clock probes. The new chart, signed table and replay are in `CUBIC_SENSITIVITY.md`.\n\n## Controlled restart of the incoming wave\n\nAt two exterior clocks the full-state restart reproduces the uninterrupted outgoing coefficient. Clearing only the higher-order state reverses both displacement outcomes and neither velocity outcome. Phase-only and radius-only controls use the local canonical oscillator coordinates and zero higher-order input. Phase alone flips both signs at the first restart clock, and radius changes only the magnitude. DOP853 and LSODA agree across all 24 signed coefficients with a maximum relative difference of 1.84 \u00d7 10\u207b\u2076. The signed table, two solver receipts and figure are in CUBIC_PREPARATION_CONTROLS.md. Independent reviews checked the controls and canonical-area normalization.\n\n## Phase map\n\nFour calibration phases recover the homogeneous cubic on a fixed background. Across three tested launch clocks, each half turn has three crossings. Twelve nonfit phases match the recovered cubic, and direct DOP853 and LSODA runs bracket all nine zeros with opposite signs. The figure, two numerical receipts, independent derivation check and replay appear in CUBIC_PHASE_MAP.md.\n\n## Matched linear wave with different higher-order history\n\nIn the longer-wavelength trial at 0.8 times the reference wavenumber, carrying the earlier higher-order state reduces the zero count from three per half turn to one. Both runs have the same local linear wave and subsequent background. DOP853 and LSODA agree on the count and each crossing angle. At one nonfit phase per tested wavenumber, propagation of the inherited difference state reproduces the change from the two full simulations. The signed phase curves, three numerical receipts and replay appear in CUBIC_PHASE_HISTORY.md.\n\n## Where two phase crossings merge\n\nFor the longer mode at 0.8 times the reference wavenumber, the cubic discriminant changes sign at 21.0008% of the inherited higher-order state. The pair meets at 153.323 degrees. Direct integrations at and on both sides of the predicted merger confirm the result, and the fitted angular separation follows the derived square-root law. The independent LSODA endpoint maps give the same merger. The chart, data and exact replay appear in CUBIC_PHASE_COALESCENCE.md.\n\n## Wavelength scan\n\nA 13-wavenumber scan found four sampled modes with three crossings at both inheritance endpoints but one crossing over an intervening interval. The reduced six-coordinate solver matches the full equations at 78 pointwise probes and the previously archived phase maps at three modes. Full 14-state integrations confirmed a merger and a reappearance at sampled wavelengths. Chart, signed root counts, full-state receipts and replay are in CUBIC_WAVELENGTH_MAP.md.\n\nThe fully carried phase-root count changes from three to one and back to three near wavenumber ratio 0.80. The sign-changing ratio brackets are 0.79921875\u20130.79937500 and 0.80000000\u20130.80015625. The original 14-state equations reproduce the sign at all four endpoint probes at their respective near-stationary phases. The numerical brackets establish at least one crossing in each interval. [Report, figure and replay](https://github.com/houstongolden/bigbounce/blob/450eff91b1de6c57cee42d3f7d59be35078f6982/research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_BRACKETS.md).\n\n\nThe two reference brackets agree between DOP853 and LSODA at all four endpoints. Holding the matched linear wave fixed, initializing higher harmonics 0.01 earlier shifts both brackets lower. Initializing 0.01 later shifts both higher. At ratio 0.8, restarting from the same pivot gives three roots if the nonlinear state is carried and one if it is cleared. The report documents the remaining sign-error and preparation limitations. [Sensitivity report, figure and replay](https://github.com/houstongolden/bigbounce/blob/f0f3693f0d042547aa32a7790e1c7cc8da7a15d6/research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_ROBUSTNESS.md).\n\n\nThe finite incoming history ladder preserves three phase roots at all five sampled starts before \u22125.50, yet starting at \u22128 instead of \u22127.50 changes the phase map by 79.1% of the earliest map's peak. The 20 independently propagated matched-state differences reproduce the direct differences. The whole-path alternate solver missed the matching tolerance at \u22128.00. [Incoming cutoff report, figure and replay](https://github.com/houstongolden/bigbounce/blob/399a1fe964a086a9037e16dc8deb70f25facdb3b/research/stewards_validation/bianchi-dhost-axial/CUBIC_INCOMING_CUTOFF.md).\n\n\nA finite gradual onset of higher-order forcing changes the two late-cutoff phase maps from three roots to one and reduces the peak-normalized shape gap to under 2%. The unnormalized gap stays around 25\u201327% under both fixed-clock and equal-cycle ramps. Across four sampled starts, the ramped peak divided by the square root of the wavenumber-to-curvature ratio varies by 0.29%. This is a finite preparation test. [Report, figure and replay](https://github.com/houstongolden/bigbounce/blob/e50a34dfe847ce4948be4d820b77258a432ca537/research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_SWITCH.md).\n\n\n### Follow-up at matched phase 1.88 radians\n\nFor the 0.16-clock-unit onset, independently propagating the scalar and tensor parts of the matched nonlinear state reproduces the direct exit at each of the four clocks. The post-match source contribution is the same \u22124738.638 at every clock. Each total is within 5 \u00d7 10\u207b\u2076 of independently evaluating the published four-phase fit at this phase.\n\n| Start | Inherited scalar | Inherited tensor | Total including shared later forcing |\n| ---: | ---: | ---: | ---: |\n| \u22126.50 | +16978.574 | \u221219406.450 | \u22127166.514 |\n| \u22127.00 | +21137.695 | \u221225990.240 | \u22129591.184 |\n| \u22127.50 | +26703.138 | \u221234796.545 | \u221212832.046 |\n| \u22128.00 | +34146.944 | \u221246572.276 | \u221217163.970 |\n\nThe matched components oppose each other. This isolates the dependence of the output on data at the match. It does not assign where each inherited term was generated earlier. In the exact kinetic-shear scalar asymptotic calculation, a first-subleading projected source survives with coefficient `\u2212i K D\u00b2/(8C)`, up to the common WKB normalization. Its phase-matched primitive has the observed scaling exponent. A full explanation still needs the upstream third-harmonic and source decomposition. This follow-up is in review separately from the linked ramp replay.\n\n\nSplitting the explicit exterior forcing itself at the same phase and ramp gives a second check. With only the scalar source enabled, the inherited output is +51,548,943 at \u22126.50 and +1,753,248,476 at \u22128.00. With only the direct tensor source enabled it is \u221251,551,371 and \u22121,753,260,901. Their sums reproduce the jointly integrated inherited outputs to within 5.2 \u00d7 10\u207b\u2075 absolute. The later fixed contribution was held aside in this check. The two large terms and their cancellation refer to this specific canonical variable and source split. The small combined response is the quantity used in the phase maps.\n\n\nThe split-source closure holds at 0.78, 0.80 and 0.82 times the reference wavenumber at matched phase 1.88. The largest cancellation ratio is 2.79 million. The leading-order phase-locked cancellation follows directly from the canonical-exterior scalar anti-branch response and direct lapse source. An exact regrouping before numerical evaluation reproduces the original full exit at two wavelengths within 1.0\u00d710\u207b\u2079 relative. [Derivation, figure and replay](https://github.com/houstongolden/bigbounce/blob/d32a5c3118e11c24a81d55d4589a224b8f318558/research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_CANCELLATION.md).\n\n\n### Leading local particular data as a boundary test\n\nAt phase 1.88, setting the leading frozen scalar and tensor particular data at each cutoff and then using full forcing gives absolute changes between \u22126.50 and \u22128.00 about 77.85 and 595.54 times the corresponding 0.16-ramp changes at ratios 0.80 and 0.82. The largest case was independently rerun in the original shifted equations and matched the regrouped evolution to 9.62 \u00d7 10\u207b\u00b9\u00b2 relative. This test changes the incoming data and uses one phase. The result leaves the earliest suitable state and the validity of any asymptotic prescription open.\n\n\n### Incoming boundary data and a scalar resonance correction\n\nThe extended test evolves the four incoming seed coordinates separately at two wavenumbers and two start clocks. The largest start-to-start change over matched phase is 331.91 at 0.80 k\u2080 and 205.61 at 0.82 k\u2080 under the corrected scalar convention, about 30\u00d7 and 50\u00d7 smaller than the gradual source-onset comparison. At 0.80 k\u2080 the root count still changes from one to three. The result applies to these finite starts and does not select an asymptotic state. The update includes the derivation, phase curves, signed component figure, and reproducible scripts.\n\n\n### Phase-root margins\n\nAn exact nearest-perturbation calculation in RMS phase-curve norm shows that the corrected 0.80 k\u2080 endpoints are 24.99% and 7.35% from a repeated root. Independent grid checks agree with the exact minima. All 12 abrupt, leading-seed, and corrected curves first approach a double root. The four gradual-onset curves first approach a triple root. The archive includes the local one- and three-root checks for each case.\n\n\n### Direct earlier-start replay\n\nThe original shifted exterior equations independently reproduce the corrected held-out phase at \u22128 for both wavenumbers. With exterior relative tolerance 3e\u221211, the largest absolute difference from the shared-column calculation is 2.70e\u22126 coefficient units. The archive includes both solver tolerances, the matching-wave discrepancy, and replay parameters.\n\n\n### Scalar versus tensor free-mode sensitivity\n\nAt ratios 0.80 and 0.82, the scalar-only repeated-root threshold stays within 0.86 parts per million of the four-mode minimum at both finite starts. The tensor-only threshold is 759\u2013903 times larger in the specified reference norm. An independent Codex/Astra calculation agrees with the minima, incompatible rank-loss phases, and root-count changes. Direct scalar-only integrations confirm the sign change at both wavenumbers, with exit values within 2.93e-6 of their phase fits. These thresholds describe the specified response family and normalization on the fixed background.\n\n\n### Exact kinetic scalar hierarchy and finite-start margin\n\nOn the exact kinetic power-law exterior, the homogeneous scalar sector reduces to Bessel order zero. Both independent solutions decay absolutely. Their amplitude relative to the squared linear envelope grows without bound, so a bounded relative hierarchy selects the scalar particular solution under that formal prescription. Independent Codex/Astra checked the derivation. On the modeled background, a free-scalar cap strictly below the estimated 4.2898% and 3.5894% of the squared linear envelope at \u22128.25 is sufficient to preserve the fitted zero counts in the two wavenumber cases, within the tested family and fixed reference tensor coefficients. The plot, matrices, and replay accompany the conditional result.\n\n\n### Exact kinetic tensor boundary\n\nThe selected scalar solution yields an exact local polynomial tensor particular solution. An explicit Bessel correction cancels its leading third-frequency term and implements the earlier oscillatory subtraction without truncation. An independent Codex/Astra derivation reproduced the polynomial, correction coefficient, and momentum sign. Six direct modeled-background runs shifted the held-out exits by at most 3.16e-4. The corrected four phase maps each retain one zero. Replacing the tensor seed reduces the maximum between-start gaps from 0.0042083 to 0.0038028 at ratio 0.80 and from 0.0047249 to 0.0039816 at ratio 0.82. The four adjoint corrections agree with direct held-out differences within 4.34e-8. This is evidence for the chosen classical boundary prescription on the tested model.\n\n\n### Exact seed at wavenumber ratio 0.84\n\nA separate ten-run grid at \u22126.5 and \u22128 used four calibration phases and one held-out phase per start. Both fits have one zero, at 12.01352\u00b0 and 12.01414\u00b0. The maximum held-out error is 7.01e-8 and the maximum between-start fitted exit gap is 0.00409077. Independent Codex/Astra reproduced the roots and gap. This checks a third discrete ratio.\n\n\n### Discrete wavenumber coverage and interpolation allowance\n\nTwenty additional exact-seed integrations at 0.78 and 0.81 give one fitted phase zero at both starts. Maximum held-out error is 1.03e-7. Independent Codex/Astra reproduced the fits. After first-harmonic alignment and RMS normalization, all ten fits at five ratios lie within 0.7464% of the 0.80 reference. Its nearest repeated-zero margin is 3.2214%. The aligned convex hull therefore has a strict 2.4750% relative RMS allowance for interpolation error before the root-count certificate would fail. This comparison does not bound the true curves between sampled ratios.\n",
+      "files": [
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_BOUNDARY.md",
+          "additions": 518,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_CANCELLATION.md",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_SWITCH.md",
+          "additions": 52,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_TRANSFER.md",
+          "additions": 59,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_INCOMING_CUTOFF.md",
+          "additions": 40,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_COALESCENCE.md",
+          "additions": 64,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_HISTORY.md",
+          "additions": 74,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_MAP.md",
+          "additions": 64,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_PREPARATION_CONTROLS.md",
+          "additions": 74,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_SENSITIVITY.md",
+          "additions": 72,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVELENGTH_MAP.md",
+          "additions": 68,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_BRACKETS.md",
+          "additions": 20,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_ROBUSTNESS.md",
+          "additions": 25,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/CUBIC_WINDOW_ATTRIBUTION.md",
+          "additions": 95,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_phase_interpolation.py",
+          "additions": 50,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_tensor_phase_map.py",
+          "additions": 97,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_common_mode_transition.py",
+          "additions": 49,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_dressed_root.py",
+          "additions": 18,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_exterior_boundary.py",
+          "additions": 78,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_free_mode_subspaces.py",
+          "additions": 88,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_cubic_scalar_incoming_hierarchy.py",
+          "additions": 70,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/check_exterior_contact_algebra.py",
+          "additions": 26,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/compare_cubic_bessel_phase_shapes.py",
+          "additions": 63,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/compare_cubic_resonant_replays.py",
+          "additions": 46,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-boundary-root-margin.json",
+          "additions": 549,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-coupled-source-cancellation.json",
+          "additions": 1394,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-078.jsonl",
+          "additions": 10,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-079.jsonl",
+          "additions": 10,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-081.jsonl",
+          "additions": 10,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-083.jsonl",
+          "additions": 10,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-084.jsonl",
+          "additions": 10,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-078.json",
+          "additions": 42,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-079.json",
+          "additions": 42,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-081.json",
+          "additions": 42,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-083.json",
+          "additions": 42,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-084.json",
+          "additions": 42,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-interpolation.json",
+          "additions": 51,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes-seven.json",
+          "additions": 235,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.json",
+          "additions": 171,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.png.figure.json",
+          "additions": 6,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-080.jsonl",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-082.jsonl",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-phase-080.json",
+          "additions": 45,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-phase-082.json",
+          "additions": 45,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-check-082.json",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-check.json",
+          "additions": 38,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-transition-082.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-transition.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes-082.json",
+          "additions": 149,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes-082.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes.json",
+          "additions": 149,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-free-mode-response.jsonl",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-mode-subspaces-080.json",
+          "additions": 88,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-mode-subspaces-082.json",
+          "additions": 70,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-map-080.jsonl",
+          "additions": 8,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-map-082.jsonl",
+          "additions": 8,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-maps.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-summary-080.json",
+          "additions": 53,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-summary-082.json",
+          "additions": 51,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-root-bracket-080.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-root-bracket-082.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy-080.json",
+          "additions": 88,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy-082.json",
+          "additions": 88,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-transition-080.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-transition-082.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-phase135.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-pilot.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-third-start-080.jsonl",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-third-start-082.jsonl",
+          "additions": 1,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-tight.jsonl",
+          "additions": 2,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-seed.json",
+          "additions": 215,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-tensor-check.json",
+          "additions": 41,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-tensor-convergence.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-boundary.json",
+          "additions": 1406,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-boundary.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-cancellation.json",
+          "additions": 148,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-cancellation.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-switch.json",
+          "additions": 568,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-switch.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-transfer.json",
+          "additions": 139,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-incoming-cutoff.json",
+          "additions": 389,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-incoming-cutoff.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-coalescence.json",
+          "additions": 104,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-coalescence.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history-lsoda.json",
+          "additions": 30,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history-memory.json",
+          "additions": 23,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history.json",
+          "additions": 283,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map-lsoda.json",
+          "additions": 71,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map.json",
+          "additions": 206,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-prebridge-subwindows.json",
+          "additions": 125,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls-lsoda.json",
+          "additions": 90,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls.json",
+          "additions": 90,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls.png",
+          "additions": 0,
+          "deletions": 0,
+          "changeType": "ADDED"
+        },
+        {
+          "path": "research/stewards_validation/bianchi-dhost-axial/cubic-resonant-original-replay.jsonl",
+          "additions": 3,
+          "deletions": 0,
+          "changeType": "ADDED"
+        }
+      ],
+      "headRefName": "codex/dhost-cubic-exterior-bridge",
+      "headRefOid": "219f8ab74431bd48f064563f0faeb42e515a1984",
+      "isDraft": true,
+      "number": 43,
+      "state": "OPEN",
+      "title": "Trace cubic tensor state through the smooth axial bounce bridge",
+      "updatedAt": "2026-12-11T00:24:38Z",
+      "url": "https://github.com/houstongolden/bigbounce/pull/43"
+    }
+  ],
+  "audit_replays": [
+    {
+      "pr": 43,
+      "head_sha": "219f8ab74431bd48f064563f0faeb42e515a1984",
+      "script": "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_phase_interpolation.py",
+      "args": [
+        "cubic-dressed-bessel-phase-shapes-seven.json"
+      ],
+      "inputs": {
+        "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_phase_interpolation.py": "784f0a481707c320c63e92834c1c17337a526c7fd402ab3e3dfcd780d7ac94c5",
+        "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes-seven.json": "524391f53a10f39833f5d1ecb10f7de05daf93a7ea7b687fca7083e6b13f5a1c"
+      },
+      "reference": "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-interpolation.json",
+      "expected_sha256": "c0642efac069d7e06b122447c9e5355915ab5eeaaa29529ecd911fdfa4dab937",
+      "replay_sha256": "c0642efac069d7e06b122447c9e5355915ab5eeaaa29529ecd911fdfa4dab937",
+      "equality": true,
+      "output": {
+        "relative_rms_allowance": 0.024750045468046804,
+        "widest_adjacent_sample_gap": 0.010000000000000009,
+        "strict_curvature_upper_limit_sufficient_on_all_sample_brackets": 1980.0036374437407,
+        "midpoint_checks": [
+          {
+            "bracket": [
+              0.78,
+              0.8
+            ],
+            "midpoint": 0.79,
+            "clock": -6.5,
+            "relative_rms_midpoint_residual": 0.0013275830551941817,
+            "relative_rms_residual_fraction_of_allowance": 0.053639620860823835,
+            "minimum_curvature_implied_by_midpoint_residual": 26.551661103883585
+          },
+          {
+            "bracket": [
+              0.78,
+              0.8
+            ],
+            "midpoint": 0.79,
+            "clock": -8.0,
+            "relative_rms_midpoint_residual": 0.0013271267413379408,
+            "relative_rms_residual_fraction_of_allowance": 0.05362118397120963,
+            "minimum_curvature_implied_by_midpoint_residual": 26.542534826758768
+          },
+          {
+            "bracket": [
+              0.82,
+              0.84
+            ],
+            "midpoint": 0.83,
+            "clock": -6.5,
+            "relative_rms_midpoint_residual": 0.0009395152619429031,
+            "relative_rms_residual_fraction_of_allowance": 0.037960142867448504,
+            "minimum_curvature_implied_by_midpoint_residual": 18.79030523885803
+          },
+          {
+            "bracket": [
+              0.82,
+              0.84
+            ],
+            "midpoint": 0.83,
+            "clock": -8.0,
+            "relative_rms_midpoint_residual": 0.0009392948070179123,
+            "relative_rms_residual_fraction_of_allowance": 0.037951235614115356,
+            "minimum_curvature_implied_by_midpoint_residual": 18.78589614035821
+          }
+        ]
+      }
+    },
+    {
+      "pr": 39,
+      "head_sha": "28d37999ad8086f97d6ff39ba69723da0744765d",
+      "script": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed_budget.py",
+      "args": [],
+      "inputs": {
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed_budget.py": "12c95a6693b2c9b70e7763b54d696eb00d0a3cac20ef9ab85ab1a4b8b154dc99",
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/inputs.sha256": "c5a559ae5180aa92a61515ce906aefd9a399b43edd15a41a54329ec1978c2169",
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/analyze.py": "d2307cedf3fd0be900f1811e3492fcadfcd6335dcfc3d2b41c869a70dd599472",
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/sharp_calibration.py": "1a33ae2a969a56efdde46635777709852256010aba1a10737a3ddb34f98ca08e",
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/finite-paint-variance.py": "195cf6c367afb789909bfc1f30f5faf7818bd5052e2890e2c8e05f7140527c4a",
+        "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/calibration.json": "ed8ba5f73f7adf60c078f691bfae8d31d3af33875dcdba1f763f0f166eaae5c0"
+      },
+      "reference": "research/desi-cross-footprint-budget-20261206/independent-repeat-power/correlation-calibration/profiled-concordance/fixed-budget.json",
+      "expected_sha256": "be31a274c32d10986563485de48d3cbeef342907089719837f28a84e0b07146a",
+      "replay_sha256": "be31a274c32d10986563485de48d3cbeef342907089719837f28a84e0b07146a",
+      "equality": true,
+      "output": {
+        "total_banks": 320,
+        "seed": 2026121001,
+        "results": [
+          {
+            "mocks": 8,
+            "banks_per_cap_per_batch": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "between_mock_log_sd": 0,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            }
+          },
+          {
+            "mocks": 8,
+            "banks_per_cap_per_batch": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "between_mock_log_sd": 0.15,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            }
+          },
+          {
+            "mocks": 8,
+            "banks_per_cap_per_batch": [
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10
+            ],
+            "between_mock_log_sd": 0.3,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 2,
+              "rate": 2e-05,
+              "wilson_95": [
+                5.484738516524055e-06,
+                7.292683754201227e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 1,
+              "rejections": 2,
+              "rate": 2e-05,
+              "wilson_95": [
+                5.484738516524055e-06,
+                7.292683754201227e-05
+              ]
+            }
+          },
+          {
+            "mocks": 9,
+            "banks_per_cap_per_batch": [
+              8,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "between_mock_log_sd": 0,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 22,
+              "rate": 0.00022,
+              "wilson_95": [
+                0.00014529606695801265,
+                0.0003331001438554905
+              ]
+            }
+          },
+          {
+            "mocks": 9,
+            "banks_per_cap_per_batch": [
+              8,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "between_mock_log_sd": 0.15,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 69,
+              "rate": 0.00069,
+              "wilson_95": [
+                0.0005453062169532077,
+                0.0008730538855344673
+              ]
+            }
+          },
+          {
+            "mocks": 9,
+            "banks_per_cap_per_batch": [
+              8,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9,
+              9
+            ],
+            "between_mock_log_sd": 0.3,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 578,
+              "rate": 0.00578,
+              "wilson_95": [
+                0.005328766618992924,
+                0.006269202438008654
+              ]
+            }
+          },
+          {
+            "mocks": 10,
+            "banks_per_cap_per_batch": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "between_mock_log_sd": 0,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 2,
+              "rate": 2e-05,
+              "wilson_95": [
+                5.484738516524055e-06,
+                7.292683754201227e-05
+              ]
+            }
+          },
+          {
+            "mocks": 10,
+            "banks_per_cap_per_batch": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "between_mock_log_sd": 0.15,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 0,
+              "rate": 0.0,
+              "wilson_95": [
+                0.0,
+                3.841311258303963e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 9,
+              "rate": 9e-05,
+              "wilson_95": [
+                4.735143784232029e-05,
+                0.0001710547603804544
+              ]
+            }
+          },
+          {
+            "mocks": 10,
+            "banks_per_cap_per_batch": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "between_mock_log_sd": 0.3,
+            "trials": 100000,
+            "previous": {
+              "cutoff": 1,
+              "rejections": 1,
+              "rate": 1e-05,
+              "wilson_95": [
+                1.765247730378316e-06,
+                5.664709659040965e-05
+              ]
+            },
+            "sharp": {
+              "cutoff": 2,
+              "rejections": 123,
+              "rate": 0.00123,
+              "wilson_95": [
+                0.0010310834214437672,
+                0.0014672351948823183
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "inventory_tip_recheck_utc": "2026-12-11T07:47:02.719554+00:00",
+  "inventory_tip_recheck": [
+    {
+      "headRefOid": "219f8ab74431bd48f064563f0faeb42e515a1984",
+      "number": 43
+    },
+    {
+      "headRefOid": "969bac56f2826c3beeb8d5d05943435ff7edccca",
+      "number": 42
+    },
+    {
+      "headRefOid": "b8e864911f2d6aa95d34bfaccefcab3a54023360",
+      "number": 41
+    },
+    {
+      "headRefOid": "f30845d5bb1c9c5309428f4bb851b02ff5b6abeb",
+      "number": 40
+    },
+    {
+      "headRefOid": "28d37999ad8086f97d6ff39ba69723da0744765d",
+      "number": 39
+    },
+    {
+      "headRefOid": "f289e1665c16ff8abbc83e5d0d8310f358c24b77",
+      "number": 38
+    },
+    {
+      "headRefOid": "468edd290917081f05b75f7e6dd448d8ed52fce2",
+      "number": 37
+    },
+    {
+      "headRefOid": "c88a1917dd77eed246efd1a251f470e22a7fb567",
+      "number": 36
+    },
+    {
+      "headRefOid": "39eba763b236360f6f747d36cc8735df595d7589",
+      "number": 35
+    },
+    {
+      "headRefOid": "1d4f2c60b3460a864519c6da80fe7ece265260d9",
+      "number": 34
+    },
+    {
+      "headRefOid": "4e6c4e3fe1edb3c35bd20a981b175ff7c541da14",
+      "number": 33
+    },
+    {
+      "headRefOid": "246a1356cffe8590f11efefa5fe2155798d1254c",
+      "number": 32
+    },
+    {
+      "headRefOid": "3be89bb0a0bce1a8af1d774c62da5ea827837239",
+      "number": 31
+    },
+    {
+      "headRefOid": "0b52565375edef223a1c96cbcdd5861456aa53dd",
+      "number": 30
+    },
+    {
+      "headRefOid": "5b6250c03264e9d6d67ed6097aeb3e21e32a99f2",
+      "number": 29
+    },
+    {
+      "headRefOid": "61a71b9ad25be6e6bf3df295a7cd12dddb1f0c9e",
+      "number": 28
+    },
+    {
+      "headRefOid": "f4ba32144ee257f16c29d397f0ed628bdf9d7ffd",
+      "number": 27
+    },
+    {
+      "headRefOid": "ca0e4e819414be07976c0ed6baf213b907725a23",
+      "number": 26
+    },
+    {
+      "headRefOid": "b530c2fde79dc01bdbb6f9babc484b80b4a7dc8b",
+      "number": 25
+    },
+    {
+      "headRefOid": "922b92dde6bea288fef15d1565d4767bcfa851ca",
+      "number": 24
+    },
+    {
+      "headRefOid": "516387ca93be0adea50a63f8cf1129f5d7efc77b",
+      "number": 23
+    },
+    {
+      "headRefOid": "92ac3206707e1ac12b45a1016e661448eb71d25b",
+      "number": 22
+    },
+    {
+      "headRefOid": "82cadbc76ecb26a19dc5b39e493aac0345ff46e7",
+      "number": 21
+    },
+    {
+      "headRefOid": "ba95213cf332abcf1b1f6c5dd7b60443d3343ac6",
+      "number": 20
+    },
+    {
+      "headRefOid": "6f74aa8d4a353edbe6aa898328ec0c9a56229d73",
+      "number": 19
+    },
+    {
+      "headRefOid": "c29689b8145e7dc892ce9c5d78cb344b91f7f450",
+      "number": 18
+    },
+    {
+      "headRefOid": "3f2badb8b7713ae4a00cada693207cdee29fe4bf",
+      "number": 17
+    },
+    {
+      "headRefOid": "7890543598c0a2f1e309f1e09acbc66149f1bbb0",
+      "number": 16
+    },
+    {
+      "headRefOid": "584bac3fd859537719faca7439405618ac4e45c5",
+      "number": 15
+    },
+    {
+      "headRefOid": "b919fe2122773c3c1262d756ce79c09fa1712037",
+      "number": 14
+    },
+    {
+      "headRefOid": "36345c5728a07726be11ca03325abe4fe6ceffc0",
+      "number": 13
+    },
+    {
+      "headRefOid": "a779f7c1a07a0241b2718d3189fb9c59b5993d04",
+      "number": 12
+    },
+    {
+      "headRefOid": "793f58579ab0ba38b9603415996067c5b2cf8762",
+      "number": 11
+    },
+    {
+      "headRefOid": "c48e210f6339b8150154ecd20f234f10f2ec9d1a",
+      "number": 10
+    },
+    {
+      "headRefOid": "218673d2ab9034394b8f660f2f613da4e46fa7f7",
+      "number": 9
+    }
+  ],
+  "pr_43_additional_source_paths": [
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_BOUNDARY.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_CANCELLATION.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_SWITCH.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_EXTERIOR_TRANSFER.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_INCOMING_CUTOFF.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_COALESCENCE.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_HISTORY.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_PHASE_MAP.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_PREPARATION_CONTROLS.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_SENSITIVITY.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVELENGTH_MAP.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_BRACKETS.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_WAVENUMBER_ROBUSTNESS.md",
+    "research/stewards_validation/bianchi-dhost-axial/CUBIC_WINDOW_ATTRIBUTION.md",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_phase_interpolation.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_bessel_tensor_phase_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_common_mode_transition.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_dressed_root.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_exterior_boundary.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_free_mode_subspaces.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_cubic_scalar_incoming_hierarchy.py",
+    "research/stewards_validation/bianchi-dhost-axial/check_exterior_contact_algebra.py",
+    "research/stewards_validation/bianchi-dhost-axial/compare_cubic_bessel_phase_shapes.py",
+    "research/stewards_validation/bianchi-dhost-axial/compare_cubic_resonant_replays.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-boundary-root-margin.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-coupled-source-cancellation.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-078.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-079.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-081.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-083.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-grid-084.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-078.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-079.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-081.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-083.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-084.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-interpolation.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes-seven.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-phase-shapes.png.figure.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-080.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-phase-080.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-bessel-tensor-phase-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-check-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-check.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-transition-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-mode-transition.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes-082.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-common-free-modes.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-free-mode-response.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-mode-subspaces-080.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-mode-subspaces-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-map-080.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-map-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-maps.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-summary-080.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-phase-summary-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-root-bracket-080.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-root-bracket-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy-080.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy-082.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-hierarchy.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-transition-080.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-scalar-transition-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-phase135.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-pilot.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-third-start-080.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-third-start-082.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed-tight.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-dressed-seed.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-seed.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-tensor-check.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exact-kinetic-tensor-convergence.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-boundary.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-boundary.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-cancellation.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-cancellation.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-switch.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-switch.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-exterior-transfer.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-incoming-cutoff.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-incoming-cutoff.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-coalescence.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-coalescence.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history-lsoda.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history-memory.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-history.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map-lsoda.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-phase-map.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-prebridge-subwindows.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls-lsoda.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-preparation-controls.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-resonant-original-replay.jsonl",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-resonant-particular-replay.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-resonant-replay-comparison.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-sensitivity.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-sensitivity.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-tensor-resonant-source.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-tensor-seed-sensitivity.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavelength-map-full.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavelength-map.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavelength-map.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavenumber-brackets.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavenumber-brackets.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavenumber-robustness.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-wavenumber-robustness.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-window-attribution.json",
+    "research/stewards_validation/bianchi-dhost-axial/cubic-window-attribution.png",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_boundary_root_margin.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_common_free_modes.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_coupled_source_cancellation.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_dressed_free_modes.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exact_kinetic_seed.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exact_kinetic_tensor.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exterior_boundary.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exterior_cancellation.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exterior_switch.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_exterior_transfer.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_incoming_cutoff.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_phase_coalescence.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_phase_history.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_phase_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_prebridge_subwindows.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_preparation_controls.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_sensitivity.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_tensor_resonant_source.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_tensor_seed_sensitivity.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_wavelength_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_wavenumber_brackets.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_wavenumber_robustness.py",
+    "research/stewards_validation/bianchi-dhost-axial/cubic_window_attribution.py",
+    "research/stewards_validation/bianchi-dhost-axial/homogeneous_metric_response.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_bessel_phase_shapes.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_common_free_modes.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_dressed_phase_maps.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_dressed_seed.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_exterior_boundary.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_exterior_cancellation.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_exterior_switch.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_incoming_cutoff.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_phase_coalescence.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_phase_history.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_phase_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_preparation_controls.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_scalar_incoming_hierarchy.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_sensitivity.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_wavelength_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/plot_cubic_window_attribution.py",
+    "research/stewards_validation/bianchi-dhost-axial/replay_cubic_dressed_seed.py",
+    "research/stewards_validation/bianchi-dhost-axial/replay_cubic_original_form.py",
+    "research/stewards_validation/bianchi-dhost-axial/replay_cubic_particular_form.py",
+    "research/stewards_validation/bianchi-dhost-axial/scan_cubic_dressed_phase_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/smooth_exterior_bridge.py",
+    "research/stewards_validation/bianchi-dhost-axial/summarize_cubic_bessel_tensor_grid.py",
+    "research/stewards_validation/bianchi-dhost-axial/summarize_cubic_dressed_phase_map.py",
+    "research/stewards_validation/bianchi-dhost-axial/summarize_cubic_exterior_boundary.py",
+    "research/stewards_validation/bianchi-dhost-axial/tensor_feedback.py",
+    "research/stewards_validation/bianchi-dhost-axial/verify_cubic_common_free_modes.py"
+  ],
+  "selected_package_acceptance": {
+    "open_pr_count": 35,
+    "packages": {
+      "axial-constraint-transfer": {
+        "checks": {
+          "pass": 7,
+          "fail": 0
+        },
+        "figures": {
+          "fig1_crossing_histories": {
+            "pdf_width_pt": 504.0,
+            "png_width_px": 2100,
+            "png_height_px": 840,
+            "png_dpi": [
+              299.9994,
+              299.9994
+            ]
+          },
+          "fig2_constraint_coefficients": {
+            "pdf_width_pt": 244.8,
+            "png_width_px": 1020,
+            "png_height_px": 1020,
+            "png_dpi": [
+              299.9994,
+              299.9994
+            ]
+          },
+          "fig3_momentum_transfer": {
+            "pdf_width_pt": 244.8,
+            "png_width_px": 1020,
+            "png_height_px": 855,
+            "png_dpi": [
+              299.9994,
+              299.9994
+            ]
+          }
+        },
+        "byte_exact_sha256": {
+          "regular-transfer-results.json": "cd3821c7109cd777c8bcb93de84859cd5fb3a1f958545a9bca3fdecb45c37107",
+          "result.json": "46e2205cc6a58a1b770a484f2a73b830f1790fb66f219d97ac151f3791182598"
+        }
+      },
+      "cubic-boundary-response": {
+        "checks": {
+          "pass": 6,
+          "fail": 0
+        },
+        "figures": {
+          "affine-boundary-cancellation": {
+            "pdf_width_pt": 244.8,
+            "png_width_px": 1020,
+            "png_height_px": 810,
+            "png_dpi": [
+              299.9994,
+              299.9994
+            ]
+          },
+          "full-state-restarts": {
+            "pdf_width_pt": 244.8,
+            "png_width_px": 1020,
+            "png_height_px": 765,
+            "png_dpi": [
+              299.9994,
+              299.9994
+            ]
+          }
+        },
+        "byte_exact_sha256": {
+          "tensor-state-transport.json": "bdd2339936f2cd95f78b4abd31e531e39e5b7d62ec6617e390333d3eb749cdfc"
+        }
+      }
+    },
+    "combined_checks": {
+      "pass": 13,
+      "fail": 0
+    }
+  }
+}

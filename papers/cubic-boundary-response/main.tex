@@ -1,0 +1,136 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\begin{document}
+
+\title{Incoming-state dependence of the cubic curvature harmonic\\ in an axial DHOST bounce sector}
+
+\author{Houston Golden}
+\affiliation{BigBounce Lab / Hubify, independent research}
+
+\begin{abstract}
+On one finite, axially symmetric Bianchi I DHOST bounce branch, the outgoing intrinsic-curvature third harmonic depends on the incoming nonlinear state even with the same linear wave. Carrying all 14 variables across either restart leaves the harmonic unchanged at the measured precision. Keeping only the linear pair and resetting the higher-order data on the contracting $g=1$ slice lowers the harmonic by a factor of 446.6. At fixed lower-order data and cubic canonical momentum, changing the incoming transverse third-harmonic coordinate produces an affine response and permits cancellation of this one outgoing coefficient. The result is a finite-time, fixed-polarization perturbative calculation at one comoving mode and one reference background shear. It makes no observational claim.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Bouncing cosmologies built from degenerate higher-order scalar--tensor (DHOST) actions are commonly analysed at linear order in perturbations. This note asks a narrow question about the next order. Given a fixed linear standing wave on a fixed background, does the outgoing cubic curvature response depend on the higher-order data supplied at entry? We answer it numerically on a single reconstructed branch, using the Case~1 parameters of Ref.~\cite{ilyas2020dhostbounce} and the antecedent profile of Ref.~\cite{cai2012nonsingularbouncingcosmology}. The result is the state dependence of one dimensionless coefficient, the third spatial harmonic of the transverse intrinsic-Ricci eigenvalue difference. Section~\ref{sec:lim} states what is not claimed.
+
+\section{Model and setup}
+We use reduced Planck units, $X=\dot\phi^2/(2N^2)$, $K(X,\phi)=(1-g)X+\beta X^2-V$ and $Q(X)=\gamma X$, with the Case~1 ADM reconstruction plus an intrinsic three-curvature term $F(X)\,{}^{(3)}R/2$, $F=1+f$, $f=2\times10^6 X^3$, $\beta=5$ and $\gamma=0.003$. The profiles used in the code are
+\begin{align}
+g(\phi)&=\frac{2.2}{e^{-\sqrt{200}\,\phi}+e^{\sqrt{200}\,\phi/2}},\\
+V(\phi)&=\frac{-2\times10^{-8}}{e^{-\sqrt{20}\,\phi}+e^{100\sqrt{20}\,\phi}},
+\end{align}
+so $g(0)=1.1$. The branch is a specified reconstruction from the published Case~1 parameters; the sign of the profile matters for the bounce, and an upstream source-sign control reports $\dot H<0$ at the declared isotropic $H=\phi=0$ slice for the opposite printed sign.
+
+Write $H_\perp=H-s$, $H_\parallel=H+2s$, $\dot s=-3Hs$, $\mathcal V=a_\perp^2a_\parallel$. The background initial slice has $H=\phi=0$ and unit scale factors; its positive field velocity solves $3H^2=\rho+3s^2$ with $\rho=(1-g)X+3\beta X^2+3\gamma H\dot\phi^3+V$ at $N=1$. The reference shear fraction $3s^2/\rho$ is 0.01 at the contracting $g=1$ root $\phi_\mathrm{ref}=-0.020392528009241486$; the outgoing $g=1$ root is $\phi_\mathrm{out}=0.0931431588607898$. The linear reference standing-wave phase is $-0.19591301811713094\pi$, and $K_\mathrm{ref}/|H_\mathrm{ref}|=0.5$ with proper wavenumber $K=k/a_\parallel$ and comoving $k=8.906660565627987\times10^{-6}$.
+
+Initial data are set at $\phi_\mathrm{in}=-0.16$ with the earlier linear pair from the committed entry-slice scan and twelve zero higher-order data. The first-order trajectory is held fixed in all transport and cubic displacement controls. We use $H_*=|H_\mathrm{in}|=1.0702183593630958\times10^{-5}$ and $P_*=\mathcal V_\mathrm{in}H_*=1.094606789093913\times10^{-5}$ throughout.
+
+\subsection{State and observable}
+In code order the dimensionless state is
+\begin{equation}
+(A,P,w,\eta_0,P_w,P_\eta,Z,P_Z,a_{1,0},P_{1,0},a_{1,2},P_{1,2},a_3,P_3).
+\end{equation}
+Here $A$ is the linear amplitude, $w$ and $\eta_0$ are the homogeneous volume and axial log-scale perturbations, $Z$ is the scalar $2k$ amplitude, and the remaining pairs separate the cubic tensor fundamental into its homogeneous and second-harmonic source responses plus the tensor $3k$ response. The full constrained evolution equations (homogeneous response, regular constrained $2k$ response, and the cubic tensor equations for $j\in\{1,3\}$) are implemented in \texttt{code/tensor\_state\_transport.py} and \texttt{code/tensor\_feedback.py}; we do not reproduce them here. The constraint reconstruction divides by a coefficient $C$ and integrates through $D=0$ on the sampled branch.
+
+On a fixed scalar-clock slice, with proper axial phase $u=2\pi d/L$, the transverse log warp factors are $p_x=p_0+\zeta+t$ and $p_y=p_0+\zeta-t$. Subtracting the two Ricci eigenvalues gives
+\begin{align}
+&\frac{R^x{}_x-R^y{}_y}{2(2\pi/L)^2}=-t_{uu}-2\zeta_u t_u,\\
+&t=\varepsilon A\cos u+\varepsilon^3(a_1\cos u+a_3\cos 3u),\;\;
+\zeta=\varepsilon^2 Z\cos 2u .
+\end{align}
+The observable is the coefficient of $\varepsilon^3\cos 3u$,
+\begin{equation}
+\mathcal R_3=9a_3+2AZ,
+\end{equation}
+where the gradient product supplies $+2AZ$ at $3k$ and $-2AZ$ at $k$.
+
+\subsection{Affine response}
+Hold the lower orders fixed. The difference between two solutions varying only $a_{3,\mathrm{in}}$ obeys $d(\mathcal V\,\delta\dot a_3)/dt=-9\mathcal V F K^2\delta a_3$ with $\delta P_{3,\mathrm{in}}=0$. If $U$ is the resulting unit-displacement coordinate at exit, then
+\begin{align}
+\mathcal R_3(a_{3,\mathrm{in}})&=\mathcal R_3(0)+9U a_{3,\mathrm{in}},\\
+a_{3,\mathrm{in}}^*&=-\mathcal R_3(0)/(9U).
+\end{align}
+
+\section{Methods (numerics)}
+The system is integrated in the scalar clock $\phi$ (time rates divided by $\dot\phi>0$) with two independent solvers, DOP853 and Radau, using the integration tolerances recorded in \texttt{data/results.json}. Three controls are compared: (i) a direct run from $\phi_\mathrm{in}$; (ii) complete-state restarts, carrying all 14 entries at $\phi=-0.08$ and at $\phi_\mathrm{ref}$; (iii) a reset control at $\phi_\mathrm{ref}$ that retains the first two carried entries and sets the remaining twelve to zero, with constraint fields reconstructed. The affine slope is obtained from a positive $10^{-4}$ displacement probe, and an independent check exponentiates the frozen two-component generator on a midpoint grid. A separate full-system evolution is initialised at the root estimated from the probe. Everything is replayed against the committed receipt, and tolerances are refined at three levels per solver.
+
+\section{Results}
+Table~\ref{tab:num} lists the numerical results; all values are taken from \texttt{FACTS.md} and \texttt{data/results.json}.
+\begin{table}[b]
+\caption{Numerical results for the outgoing coefficient $\mathcal R_3$.}
+\label{tab:num}
+\begin{ruledtabular}
+\begin{tabular}{lr}
+Quantity & Value\\
+\hline
+Direct outgoing $\mathcal R_3$, DOP853 & $1.952892248168804\times10^{-3}$\\
+Max abs.\ change over restarts & $7.59\times10^{-17}$\\
+Abs.\ diff.\ DOP853 vs Radau & $7.76\times10^{-16}$\\
+Reset outgoing $\mathcal R_3$, DOP853 & $4.372992414772722\times10^{-6}$\\
+Direct-to-reset ratio & $446.6$\\
+Slope per unit $a_{3,\mathrm{in}}$ & $8.999061598608058$\\
+Tuned $a_{3,\mathrm{in}}^*$ & $-2.1701065458545923\times10^{-4}$\\
+Max abs.\ cancelled $\mathcal R_3$ & $2.23\times10^{-15}$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\emph{State dependence.} The direct and reset runs share the same matched linear wave but differ in higher-order preparation; their outgoing $\mathcal R_3$ differs by the factor 446.6 (Fig.~\ref{fig:restart}). Complete-state restarts, which test evolution of a single preparation across computational interfaces, leave $\mathcal R_3$ unchanged to a maximum absolute change of $7.59\times10^{-17}$.
+
+\emph{Affine cancellation.} At fixed lower-order data and cubic canonical momentum, the outgoing coefficient is affine in the incoming cubic coordinate with slope $8.999061598608058$ (Fig.~\ref{fig:affine}). The transverse displacement changes incoming intrinsic curvature and is free at the retained perturbative order. At the tuned value $a_{3,\mathrm{in}}^*$ the coefficient is cancelled to a maximum absolute value of $2.23\times10^{-15}$ at baseline tolerance.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figures/full-state-restarts.pdf}
+\caption{Full-state restarts. Direct outgoing coefficient, complete-state restart at $\phi=-0.08$, complete-state restart at the contracting $g=1$ slice, and reset retaining only the linear pair at that slice. The horizontal scale is logarithmic. Solver markers are vertically offset for visibility.}
+\label{fig:restart}
+\end{figure}
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figures/affine-boundary-cancellation.pdf}
+\caption{Affine boundary cancellation. Outgoing $\mathcal R_3$ as a function of the incoming cubic coordinate at fixed canonical momentum and fixed lower-order data. The line is the affine prediction using the independent midpoint propagator and the DOP853 intercept. The diamond shows the fresh DOP853 integration at the root inferred from the full-system finite difference.}
+\label{fig:affine}
+\end{figure}
+
+\section{Verification}
+Table~\ref{tab:ver} is generated directly from \texttt{data/verification.json} (field \texttt{checks}). The relative change used in the refinement is $|{\rm fine}-{\rm coarse}|/|{\rm fine}|$; the absolute-tolerance vector scales with the relative tolerance, and the background and input vector are held fixed. The replay compares every nested field of the original receipt; the fallback numeric criterion is $|{\rm new}-{\rm original}|\le10^{-13}+10^{-9}|{\rm original}|$. The entry-slice scan is an immutable upstream input.
+
+\begin{table*}[t]
+\caption{Verification checks, from \texttt{data/verification.json}.}
+\label{tab:ver}
+\begin{ruledtabular}
+\begin{tabular}{lcp{0.6\textwidth}}
+Check & Status & Evidence\\
+\hline
+Full committed receipt replay & PASS & 125 numeric leaves, byte identical = True, max absolute difference 0, mixed-tolerance fraction 0\\
+Complete-state restart & PASS & 14 entries checked at both cuts by each solver, max absolute Ricci change 7.59e-17\\
+Independent solver agreement & PASS & DOP853 versus Radau, absolute terminal Ricci change 7.76e-16\\
+Tolerance refinement & PASS & 3 levels per solver, max relative headline change 6.5e-12 (limit 1e-08)\\
+Fresh tuned full-system integrations & PASS & Max absolute cancelled Ricci 7.84e-15 across six runs (limit 1e-11)\\
+Isolated third-mode propagation & PASS & Max relative gain difference 1.85e-11, max absolute Ricci at full-system root 3.62e-14, 512 $\to$ 2048 relative gain change 8.51e-10, zero-k gain 9\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+The checks separate three kinds of control. The byte replay and the 125-leaf comparison test reproducibility of the committed receipt. The restart and solver-agreement checks test integration consistency. The independent midpoint propagator is a separate evaluation of the isolated third-mode propagation and agrees with the forced solvers on the gain and on the null at the full-system root (Table~\ref{tab:ver}). These are null and consistency controls on one computation; they do not test the physical assumptions of Sec.~\ref{sec:lim}.
+
+\section{Limitations and scope}\label{sec:lim}
+The computation is a finite-time, fixed-polarization, axial perturbative calculation at one comoving mode and one reference background shear. The direct/reset comparison tests distinct higher-order preparations of a matched linear wave; the restart check tests evolution of a single preparation on the same background. The tuned zero concerns one dimensionless harmonic at one exit slice.
+
+We do \emph{not} claim: arbitrary physical access to incoming data (the degree-three response and cancellation do not imply it); any physical probability or naturalness prior for the cancelling data; observational conversion to a primordial spectrum or survey quantity; interacting-vacuum selection; all-mode scattering; angular dependence; a matched exterior or cosmological state prescription; or a validity range for the effective field theory. The reconstruction depends on the sign and parameters of the published Case~1 branch, and no claim is made beyond it.
+
+\section{Conclusions}
+On the stated branch, the third harmonic of the transverse intrinsic-Ricci difference is not fixed by the linear wave and background alone: higher-order boundary data change the outgoing coefficient, a complete-state restart leaves it unchanged, and one outgoing coefficient can be cancelled by an affine choice of incoming cubic coordinate. The significance is as a statement about state dependence in this sector; whether such data can arise physically, and whether anything survives in observables, requires separate evidence.
+
+\section*{Data and code availability}
+The code, data and figures are in the repository path \texttt{papers/cubic-boundary-response/code} (with \texttt{data/} and \texttt{figures/}). Sources and unchanged input receipts come from the branch \texttt{origin/codex/dhost-cubic-exterior-bridge} at commit \texttt{219f8ab74431bd48f064563f0faeb42e515a1984}, under \texttt{research/stewards\_validation/bianchi-dhost-axial/}; the study commit is \texttt{f30845d5bb1c9c5309428f4bb851b02ff5b6abeb}. SHA-256 of the entry-slice scan: \texttt{95466806304b580cf69e256249262dff75c199794ecaf95f5647adc4cfd3fbd0}; of the transport receipt: \texttt{bdd2339936f2cd95f78b4abd31e531e39e5b7d62ec6617e390333d3eb749cdfc}. Reproduction: \texttt{code/verify\_transport.py} and \texttt{code/make\_figures.py}.
+
+\begin{acknowledgments}
+AI coding assistants were used for code and drafting. The author reviewed the material and takes responsibility for it.
+\end{acknowledgments}
+
+\bibliography{references}
+\end{document}

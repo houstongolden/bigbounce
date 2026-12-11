@@ -1,0 +1,582 @@
+{
+  "provenance": {
+    "source_commit": "219f8ab74431bd48f064563f0faeb42e515a1984",
+    "source_ref": "origin/codex/dhost-cubic-exterior-bridge",
+    "upstream_receipt": "research/stewards_validation/bianchi-dhost-axial/regular-transfer-results.json",
+    "upstream_screen_receipt": "research/stewards_validation/bianchi-dhost-axial/result.json",
+    "upstream_script": "research/stewards_validation/bianchi-dhost-axial/regular_axial.py",
+    "script": "code/verify_transfer.py",
+    "raw_replay": "data/replay.json",
+    "python": "3.12.12",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "parameters": {
+    "beta": 5.0,
+    "gamma": 0.003,
+    "planck_mass": 1,
+    "entry_phi": -0.020392528009241486,
+    "exit_phi": 0.0931431588607898,
+    "entry_and_exit_g": 1,
+    "incoming_shear_fraction": 0.009999999975136375,
+    "entry_K_over_abs_H": [
+      0.05,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "f_polynomial_coefficients_X2_X3": {
+      "mixed": [
+        300.0,
+        600000.0
+      ],
+      "x3": [
+        0.0,
+        2000000.0
+      ]
+    },
+    "a_parallel_at_phi_zero": 1,
+    "mean_scale_at_phi_zero": 1,
+    "source_background_rtol": [
+      2e-11,
+      5e-13
+    ],
+    "source_transfer_rtol": [
+      2e-10,
+      5e-13
+    ],
+    "source_transfer_atol": 1e-16,
+    "state": [
+      "zeta",
+      "P/(V_entry*abs(H_entry))"
+    ],
+    "backgrounds": {
+      "isotropic": {
+        "sampled_minimum_C": 3.841379451942801e-08,
+        "sampled_minimum_phi_dot": 0.008459735031967421,
+        "sampled_D_sign_changes": 1,
+        "bounce_H": 0.0,
+        "bounce_phi_dot": 0.11547091984709153,
+        "bounce_s": 0.0,
+        "entry_H": -1.7813261095370886e-05,
+        "exit_H": 0.00024361046304229253
+      },
+      "one_percent_shear": {
+        "sampled_minimum_C": 3.839494394801577e-08,
+        "sampled_minimum_phi_dot": 0.0084586969927998,
+        "sampled_D_sign_changes": 1,
+        "bounce_H": 0.0,
+        "bounce_phi_dot": 0.1154709190308603,
+        "bounce_s": 1.7725104203235656e-06,
+        "entry_H": -1.7813259688431312e-05,
+        "exit_H": 0.00024361045884348332
+      }
+    }
+  },
+  "headline": {
+    "sample_count": 16,
+    "sheared_mixed_curvature_gain_ppm": [
+      6.350979886438068,
+      6.350944619315513,
+      6.350697746348999,
+      6.3498160567387885
+    ],
+    "max_absolute_determinant_defect": 6.661338147750939e-16,
+    "max_absolute_off_pole_reduced_replay_delta": 1.7673228942046044e-14,
+    "max_absolute_dop853_refinement_delta": 2.1094237467877974e-15,
+    "isotropic_zero_k": {
+      "curvature_from_unit_momentum_quadrature": 1.0013759694374474e-07,
+      "matrix_max_error": 2.101110224289615e-17
+    },
+    "on_shell_checks": {
+      "isotropic": {
+        "transverse_euler_relative_residual": 1.7477108488363205e-16,
+        "lapse_constraint_relative_residual": 1.3218800710278914e-08
+      },
+      "one_percent_shear": {
+        "transverse_euler_relative_residual": 2.462442019450177e-16,
+        "lapse_constraint_relative_residual": 1.3263685634362639e-08
+      }
+    },
+    "sign_convention_control": {
+      "g_at_phi_zero_as_printed": -1.1,
+      "literal_sign_Hdot_at_phi_zero_H_zero": -9.999999901806536e-09,
+      "positive_sign_Hdot_at_phi_zero_H_zero": 0.0002274038903762467,
+      "g_at_phi_zero_positive_profile": 1.1
+    }
+  },
+  "transfer_cases": {
+    "isotropic_mixed": [
+      {
+        "entry_K_over_abs_H": 0.05,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 7.50350581716555e-16,
+        "K_at_bounce": 8.906671332335463e-07,
+        "regular_transfer_matrix": [
+          [
+            0.9999999999875784,
+            1.0013759699159088e-07
+          ],
+          [
+            6.678046232693006e-08,
+            1.0000000000124283
+          ]
+        ],
+        "determinant": 1.0,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          6.762753799422257e-11,
+          1.455072675983226e-19
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          2.7152379778831504e-13,
+          1.781350512821959e-05
+        ],
+        "reduced_replay_max_absolute_delta": 4.440892098500626e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.1,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.403159495127941e-16,
+        "K_at_bounce": 1.7813342664670925e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999999503135,
+            1.001375970289079e-07
+          ],
+          [
+            2.671216483633028e-07,
+            1.0000000000497133
+          ]
+        ],
+        "determinant": 1.0000000000000002,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          2.705101519812553e-10,
+          5.82091080782942e-19
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          1.086092316686848e-12,
+          1.781350512793215e-05
+        ],
+        "reduced_replay_max_absolute_delta": 4.440892098500626e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.25,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 7.962739552596046e-16,
+        "K_at_bounce": 4.453335666167731e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999996894577,
+            1.0013759692310548e-07
+          ],
+          [
+            1.669501509743325e-06,
+            1.0000000003107088
+          ]
+        ],
+        "determinant": 0.9999999999999993,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          1.6906884500738116e-09,
+          3.638177764655711e-18
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          6.7879512481413816e-12,
+          1.7813505125920082e-05
+        ],
+        "reduced_replay_max_absolute_delta": 2.220446049250313e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.5,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.085038007638664e-16,
+        "K_at_bounce": 8.906671332335462e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999987578322,
+            1.0013759688550885e-07
+          ],
+          [
+            6.677880447489832e-06,
+            1.000000001242836
+          ]
+        ],
+        "determinant": 0.9999999999999994,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          6.762753803023352e-09,
+          1.4552773063805456e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          2.7150008862366077e-11,
+          1.7813505118734133e-05
+        ],
+        "reduced_replay_max_absolute_delta": 1.501574269113272e-15
+      }
+    ],
+    "isotropic_x3": [
+      {
+        "entry_K_over_abs_H": 0.05,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 1.5543122344752192e-15,
+        "K_at_bounce": 8.906671332335463e-07,
+        "regular_transfer_matrix": [
+          [
+            0.9999999999878451,
+            1.0013759705721521e-07
+          ],
+          [
+            9.556078911409088e-08,
+            1.000000000012164
+          ]
+        ],
+        "determinant": 0.9999999999999996,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          2.6025097095960498e-09,
+          5.600329167166358e-18
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          2.92796937391475e-13,
+          1.7813505128219655e-05
+        ],
+        "reduced_replay_max_absolute_delta": 6.661338147750939e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.1,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 1.3924265564421484e-15,
+        "K_at_bounce": 1.7813342664670925e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999999513833,
+            1.0013759710017246e-07
+          ],
+          [
+            3.82242945990971e-07,
+            1.0000000000486553
+          ]
+        ],
+        "determinant": 1.0000000000000004,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          1.0410038838552074e-08,
+          2.2401378659268155e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          1.1711848760071046e-12,
+          1.7813505127932402e-05
+        ],
+        "reduced_replay_max_absolute_delta": 7.561377887448822e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.25,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.321569972925957e-16,
+        "K_at_bounce": 4.453335666167731e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999996961457,
+            1.0013759695237385e-07
+          ],
+          [
+            2.389009225541351e-06,
+            1.0000000003040939
+          ]
+        ],
+        "determinant": 1.0000000000000004,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          6.506274274829471e-08,
+          1.400087247794455e-16
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          7.319779784598531e-12,
+          1.7813505125921627e-05
+        ],
+        "reduced_replay_max_absolute_delta": 6.730391661742899e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.5,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 1.2181214695781983e-15,
+        "K_at_bounce": 8.906671332335462e-06,
+        "regular_transfer_matrix": [
+          [
+            0.9999999987845813,
+            1.0013759689987167e-07
+          ],
+          [
+            9.555905688392417e-06,
+            1.0000000012163752
+          ]
+        ],
+        "determinant": 0.9999999999999996,
+        "phi_pole": 0.0012135543219035808,
+        "A_times_D_squared_at_pole": 0.000729966299396169,
+        "lapse_at_pole_for_input_basis": [
+          2.602509710980969e-07,
+          5.600349609090016e-16
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          2.9277323591592595e-11,
+          1.7813505118740302e-05
+        ],
+        "reduced_replay_max_absolute_delta": 1.7673228942046044e-14
+      }
+    ],
+    "one_percent_shear_mixed": [
+      {
+        "entry_K_over_abs_H": 0.05,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.881784197001252e-16,
+        "K_at_bounce": 8.906660565624349e-07,
+        "regular_transfer_matrix": [
+          [
+            1.0000063509798864,
+            9.917000732761589e-08
+          ],
+          [
+            -1.8471387059574797e-06,
+            0.9999936490602647
+          ]
+        ],
+        "determinant": 0.9999999999999996,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -3.627054716479295e-08,
+          -9.439330726637955e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.3175311250065286e-06,
+          1.7813470531646805e-05
+        ],
+        "reduced_replay_max_absolute_delta": 3.1884422893943424e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.1,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 7.966940703665529e-16,
+        "K_at_bounce": 1.7813321131248697e-06,
+        "regular_transfer_matrix": [
+          [
+            1.0000063509446193,
+            9.917000734160129e-08
+          ],
+          [
+            -1.6468227276461108e-06,
+            0.9999936490955517
+          ]
+        ],
+        "determinant": 1.0,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -3.5770981206188843e-08,
+          -9.309319789330659e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.317531958703521e-06,
+          1.7813470531330645e-05
+        ],
+        "reduced_replay_max_absolute_delta": 3.63795399241449e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.25,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.881784197001252e-16,
+        "K_at_bounce": 4.453330282812174e-06,
+        "regular_transfer_matrix": [
+          [
+            1.0000063506977463,
+            9.917000732682055e-08
+          ],
+          [
+            -2.4461932181836803e-07,
+            0.9999936493425609
+          ]
+        ],
+        "determinant": 1.0000000000000004,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -3.227401949546352e-08,
+          -8.399243221454923e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.31753779446172e-06,
+          1.7813470529117538e-05
+        ],
+        "reduced_replay_max_absolute_delta": 3.055053287866189e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.5,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 8.881784197001252e-16,
+        "K_at_bounce": 8.906660565624348e-06,
+        "regular_transfer_matrix": [
+          [
+            1.0000063498160567,
+            9.91700072644698e-08
+          ],
+          [
+            4.763129382286955e-06,
+            0.999993650224735
+          ]
+        ],
+        "determinant": 0.9999999999999994,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -1.9784870521494184e-08,
+          -5.148969810630528e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.317558634730373e-06,
+          1.781347052121359e-05
+        ],
+        "reduced_replay_max_absolute_delta": 2.220446049250313e-15
+      }
+    ],
+    "one_percent_shear_x3": [
+      {
+        "entry_K_over_abs_H": 0.05,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 1.1102230246251565e-15,
+        "K_at_bounce": 8.906660565624349e-07,
+        "regular_transfer_matrix": [
+          [
+            1.0000063509801511,
+            9.917000734588792e-08
+          ],
+          [
+            -1.818358344218018e-06,
+            0.9999936490600039
+          ]
+        ],
+        "determinant": 1.0000000000000007,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -3.3655423964116775e-08,
+          -8.75875069217052e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.317531135197124e-06,
+          1.7813470531646873e-05
+        ],
+        "reduced_replay_max_absolute_delta": 1.0251485177105923e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.1,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 7.912441412699105e-16,
+        "K_at_bounce": 1.7813321131248697e-06,
+        "regular_transfer_matrix": [
+          [
+            1.0000063509456723,
+            9.917000734042926e-08
+          ],
+          [
+            -1.5317012897267744e-06,
+            0.9999936490945098
+          ]
+        ],
+        "determinant": 0.9999999999999997,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          -2.5310488403298558e-08,
+          -6.586999651520966e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.3175319994658995e-06,
+          1.781347053133093e-05
+        ],
+        "reduced_replay_max_absolute_delta": 8.361600088268705e-16
+      },
+      {
+        "entry_K_over_abs_H": 0.25,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 7.919372259790013e-16,
+        "K_at_bounce": 4.453330282812174e-06,
+        "regular_transfer_matrix": [
+          [
+            1.0000063507043293,
+            9.917000732385653e-08
+          ],
+          [
+            4.7488927149449475e-07,
+            0.9999936493360493
+          ]
+        ],
+        "determinant": 1.0000000000000002,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          3.3104060530717356e-08,
+          8.615257622170643e-17
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.317538049226609e-06,
+          1.7813470529119333e-05
+        ],
+        "reduced_replay_max_absolute_delta": 2.0747957693546207e-15
+      },
+      {
+        "entry_K_over_abs_H": 0.5,
+        "entry_phi": -0.020392528009241486,
+        "exit_phi": 0.0931431588607898,
+        "max_absolute_delta_at_tighter_tolerances": 2.1094237467877974e-15,
+        "K_at_bounce": 8.906660565624348e-06,
+        "regular_transfer_matrix": [
+          [
+            1.000006349842389,
+            9.917000730621572e-08
+          ],
+          [
+            7.641158134314866e-06,
+            0.9999936501986892
+          ]
+        ],
+        "determinant": 1.0000000000000002,
+        "phi_pole": 0.002090962501720794,
+        "A_times_D_squared_at_pole": 0.0007760279172066432,
+        "lapse_at_pole_for_input_basis": [
+          2.417274496991807e-07,
+          6.290903371430075e-16
+        ],
+        "shift_divergence_at_pole_for_input_basis": [
+          5.317559653790204e-06,
+          1.7813470521220768e-05
+        ],
+        "reduced_replay_max_absolute_delta": 4.030169210508805e-15
+      }
+    ]
+  }
+}
