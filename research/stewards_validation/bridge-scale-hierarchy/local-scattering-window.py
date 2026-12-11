@@ -28,6 +28,7 @@ def evaluate(source, method, width, crossings, principal):
             K = k * math.exp(-axis(phi))
             tracks.append({
                 "phi": float(phi),
+                "field_offset": float(phi-center),
                 "least_speed_squared": float(np.min(speeds_squared)),
                 "fastest_speed_squared": fastest**2,
                 "fastest_principal_frequency_over_curvature_at_k": fastest*K/curvature,
@@ -36,7 +37,8 @@ def evaluate(source, method, width, crossings, principal):
         output.append({"center": tracks[len(tracks)//2],
                        "scan_min_speed_squared":min(p["least_speed_squared"] for p in tracks),
                        "scan_max_frequency_over_curvature_at_3k":max(
-                           p["fastest_principal_frequency_over_curvature_at_3k"] for p in tracks)})
+                           p["fastest_principal_frequency_over_curvature_at_3k"] for p in tracks),
+                       "figure_track": tracks if method == "DOP853" and width == .01 else None})
     return {"method": method, "width": width, "angular_samples": len(theta),
             "clock_samples_per_crossing": len(tracks), "crossings": output}
 
