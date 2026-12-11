@@ -116,9 +116,11 @@ agrees across 15° through 90° to $2.73\times10^{-17}$ absolute.
 The 41-clock scan through each root agrees with the longitudinal shift
 identity to $6.55\times10^{-18}$ absolute. Comparing $K$ and $3K$ changes
 the sampled local rate by at most $2.23\times10^{-13}$ fractionally. At
-each center and both window edges, a two-width extrapolation of the
-finite-window response divided by the field interval agrees with the
-instantaneous rate within 0.024%. Changing the preparation from zero
+each center and both window edges, we use linear extrapolation of the
+finite-window response divided by the field interval at three decreasing
+half-widths. The finer pair agrees with the instantaneous rate within
+0.014%, and the two extrapolations differ by less than 0.040% of that
+rate. Changing the preparation from zero
 shifted momenta to zero raw momenta changes the finite-window response
 at the two roots by 1.37% and 19.0%, respectively. These are distinct
 initial states. The measured geometric response arises predominantly

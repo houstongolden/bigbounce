@@ -9,7 +9,8 @@
     "center_lapse_term": 1.149392371727922e-06,
     "max_shift_constraint_residual": 9.114074512456272e-19,
     "max_fractional_momentum_dependence": 8.770761894538737e-15,
-    "max_fractional_extrapolation_error": 0.00023376783469029896,
+    "max_fractional_extrapolation_error": 0.0001319636450951278,
+    "max_fractional_change_between_extrapolations": 0.00039496409800276425,
     "shifted_finite_window": -3.76089428630534e-07,
     "raw_finite_window": -3.812351765425276e-07,
     "scan_columns": [
@@ -363,7 +364,8 @@
     "center_lapse_term": 1.1266322020694012e-05,
     "max_shift_constraint_residual": 3.2424421220894617e-18,
     "max_fractional_momentum_dependence": 1.4455103780619538e-13,
-    "max_fractional_extrapolation_error": 1.7347612625761113e-06,
+    "max_fractional_extrapolation_error": 4.770302197525158e-06,
+    "max_fractional_change_between_extrapolations": 1.4302697568240994e-05,
     "shifted_finite_window": -1.0932095160477526e-07,
     "raw_finite_window": -1.3013552267981068e-07,
     "scan_columns": [
@@ -717,7 +719,8 @@
     "center_lapse_term": 1.1493923717264338e-06,
     "max_shift_constraint_residual": 1.294266343404571e-18,
     "max_fractional_momentum_dependence": 8.215650382226158e-15,
-    "max_fractional_extrapolation_error": 0.00023376759507206374,
+    "max_fractional_extrapolation_error": 0.000131965684613197,
+    "max_fractional_change_between_extrapolations": 0.00039496623851541853,
     "shifted_finite_window": -3.7608942862702013e-07,
     "raw_finite_window": -3.8123517653901377e-07,
     "scan_columns": [
@@ -1071,7 +1074,8 @@
     "center_lapse_term": 1.1266322020696573e-05,
     "max_shift_constraint_residual": 3.249218385667496e-18,
     "max_fractional_momentum_dependence": 2.2293278334473143e-13,
-    "max_fractional_extrapolation_error": 1.7341455985556223e-06,
+    "max_fractional_extrapolation_error": 4.769955423422966e-06,
+    "max_fractional_change_between_extrapolations": 1.430311211824737e-05,
     "shifted_finite_window": -1.0932095158336346e-07,
     "raw_finite_window": -1.3013552265802346e-07,
     "scan_columns": [
@@ -1425,7 +1429,8 @@
     "center_lapse_term": 1.149392371727922e-06,
     "max_shift_constraint_residual": 8.402566836762659e-19,
     "max_fractional_momentum_dependence": 9.992007221626409e-15,
-    "max_fractional_extrapolation_error": 0.00023376780288922246,
+    "max_fractional_extrapolation_error": 0.00013196008004753615,
+    "max_fractional_change_between_extrapolations": 0.0003949688512301652,
     "shifted_finite_window": -3.7608943190224444e-07,
     "raw_finite_window": -3.8123518048431155e-07,
     "scan_columns": [
@@ -1779,7 +1784,8 @@
     "center_lapse_term": 1.1266322020692757e-05,
     "max_shift_constraint_residual": 3.943785402416022e-18,
     "max_fractional_momentum_dependence": 1.7275070263167436e-13,
-    "max_fractional_extrapolation_error": 1.754077653601288e-06,
+    "max_fractional_extrapolation_error": 4.770446234028384e-06,
+    "max_fractional_change_between_extrapolations": 1.4303416601402223e-05,
     "shifted_finite_window": -1.0932095300177049e-07,
     "raw_finite_window": -1.3013552407885105e-07,
     "scan_columns": [
@@ -2133,7 +2139,8 @@
     "center_lapse_term": 1.1493923717276611e-06,
     "max_shift_constraint_residual": 1.5415999640028266e-18,
     "max_fractional_momentum_dependence": 9.103828801926284e-15,
-    "max_fractional_extrapolation_error": 0.00023376780304581226,
+    "max_fractional_extrapolation_error": 0.0001319644962912779,
+    "max_fractional_change_between_extrapolations": 0.0003949629096968349,
     "shifted_finite_window": -3.760894319001496e-07,
     "raw_finite_window": -3.8123518048221673e-07,
     "scan_columns": [
@@ -2487,7 +2494,8 @@
     "center_lapse_term": 1.1266322020697432e-05,
     "max_shift_constraint_residual": 6.545870616381233e-18,
     "max_fractional_momentum_dependence": 2.0750068330244176e-13,
-    "max_fractional_extrapolation_error": 1.7539768307889429e-06,
+    "max_fractional_extrapolation_error": 4.769728074311507e-06,
+    "max_fractional_change_between_extrapolations": 1.4303344790111736e-05,
     "shifted_finite_window": -1.093209529924621e-07,
     "raw_finite_window": -1.301355240697193e-07,
     "scan_columns": [

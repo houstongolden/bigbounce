@@ -35,14 +35,18 @@ def scan(background, axis, center, mode, method, adm):
     rates = np.array([[local_rates(background, axis, phi, scale*mode, angle, adm)
                        for phi in clocks] for scale in (1, 3)])
     comparison = []
+    extrapolation_change = []
     for offset, scale in itertools.product((-.001, 0., .001), (1, 3)):
         phi = center + offset
         exact_rate, _, _ = local_rates(background, axis, phi, scale*mode, angle, adm)
         estimates = [transfer(background, axis, phi, scale*mode, angle, method, 1, adm,
                               half_window=half)["scalar_from_unit_even_tensor"] / (2*half)
-                     for half in (.000125, .0000625)]
-        extrapolated = (4*estimates[1]-estimates[0])/3
+                     for half in (.000025, .0000125, .00000625)]
+        # The transfer entry divided by the interval can have a linear term in width.
+        coarse = 2*estimates[1]-estimates[0]
+        extrapolated = 2*estimates[2]-estimates[1]
         comparison.append(abs(extrapolated-exact_rate)/abs(exact_rate))
+        extrapolation_change.append(abs(extrapolated-coarse)/abs(exact_rate))
     direct = rates[0, 20, :]
     raw = transfer(background, axis, center, mode, angle, method, 1, adm,
                    shifted_momenta=False)["scalar_from_unit_even_tensor"]
@@ -55,6 +59,7 @@ def scan(background, axis, center, mode, method, adm):
         "max_shift_constraint_residual": np.max(np.abs(rates[:, :, 0]-rates[:, :, 1]-rates[:, :, 2])),
         "max_fractional_momentum_dependence": np.max(np.abs(rates[1, :, 0]/rates[0, :, 0]-1)),
         "max_fractional_extrapolation_error": max(comparison),
+        "max_fractional_change_between_extrapolations": max(extrapolation_change),
         "shifted_finite_window": shifted,
         "raw_finite_window": raw,
         "scan_columns": ["phi_minus_root", "rate_at_k", "shear_term", "lapse_term", "rate_at_3k"],
