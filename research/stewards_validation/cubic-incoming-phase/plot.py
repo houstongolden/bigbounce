@@ -12,7 +12,7 @@ x = [item["factor"] for item in curve]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11})
 fig, axes = plt.subplots(2, 1, figsize=(8.4, 6), dpi=180, sharex=True)
 fig.subplots_adjust(left=0.15, right=0.92, bottom=0.17, top=0.82, hspace=0.24)
-fig.text(0.15, 0.93, "Before the bounce, a short incoming window",
+fig.text(0.15, 0.93, "Phase accumulation before bounce entry",
          fontsize=17, fontweight="bold", color="#14182a")
 fig.text(0.15, 0.88, "Axial tensor modes on the frozen BigBounce benchmark",
          fontsize=12, color="#45506a")

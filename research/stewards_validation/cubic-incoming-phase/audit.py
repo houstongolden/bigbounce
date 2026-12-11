@@ -17,6 +17,9 @@ anchor = archived["reference_phi"]
 entry = archived["early_phi"]
 k = archived["fixed_k"]
 profiles = COEFFICIENTS["x3"]
+gain_receipt_path = Path(__file__).resolve().parent.parent / "cubic-boundary-gain/receipt.json"
+gain_receipt = json.loads(gain_receipt_path.read_text())
+gain_zero_ratio = gain_receipt["first_coordinate_zero"]["k_over_reference_k"]
 
 
 def mismatch(initial_shear):
@@ -90,10 +93,15 @@ def solve(method, sample_count, step):
         return {"factor": factor, **diagnostic(factor)}
 
     return {
+        "gain_zero_wavenumber_ratio": gain_zero_ratio,
+        "at_gain_zero": {
+            "fundamental": diagnostic(gain_zero_ratio),
+            "third_harmonic": diagnostic(3 * gain_zero_ratio),
+        },
         "method": method, "samples": sample_count, "field_derivative_step": step,
         "field_range": [float(fields[0]), float(fields[-1])],
         "reference": diagnostic(1),
-        "representative_factors": {str(factor): diagnostic(factor) for factor in (5, 10, 30, 100, 108.70913, 300)},
+        "representative_factors": {str(factor): diagnostic(factor) for factor in (5, 10, 30, 100, 300)},
         "crossings": {str(threshold): crossing(threshold) for threshold in (0.1, 0.01)},
         "phase_crossings": {str(cycles): phase_crossing(cycles) for cycles in (1, 3)},
         "curve": [{"factor": float(factor), **diagnostic(factor)}
