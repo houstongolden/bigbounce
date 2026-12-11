@@ -30,6 +30,29 @@ The source principal matrix supplies the three gradient speeds. Sampling 181 dir
 
 The principal frequencies come from the gradient terms. At the archived momenta they stay below curvature throughout the sampled intervals. A finite-wavelength response there requires the time-dependent constrained Hamiltonian, including its lower-order terms.
 
+## Finite-window linear conversion
+
+Evolve the full constrained quadratic system through each ±0.001 field-clock
+window. The comoving vector is fixed so its physical magnitude is the
+archived $K$ or $3K$ and its angle is 45° at the central clock. Start with
+unit even-tensor displacement, zero scalar and odd-tensor displacement, and
+zero endpoint-shifted momenta. Measure the exit scalar metric coordinate
+in the archived gauge and normalization.
+
+| Window | Exit scalar coordinate at $K$ | Exit scalar coordinate at $3K$ |
+| --- | ---: | ---: |
+| Incoming crossing | −3.76755 × 10⁻⁷ | −3.76755 × 10⁻⁷ |
+| Outgoing crossing | −1.09398 × 10⁻⁷ | −1.09398 × 10⁻⁷ |
+
+Both bridge widths reproduce these rounded values. Comparing the two
+integrators and two step ceilings changes the result by at most
+3.23 × 10⁻¹⁵ absolute. The axial control is within 2.6 × 10⁻²¹ of zero.
+The maximum odd-to-even transfer is 4.4 × 10⁻¹⁴, and the maximum
+symplectic defect is 1.2 × 10⁻¹⁵. The finite-window conversion is resolved
+in the specified metric coordinate. Differences between $K$ and $3K$
+are below the numerical spread. A gauge-invariant observable and the
+nonlinear cutoff require separate calculations.
+
 ## Reproduce
 
 Use the same pinned archive directory as the [bridge audit](README.md).
@@ -38,4 +61,5 @@ Use the same pinned archive directory as the [bridge audit](README.md).
 python -B homogeneous-contact.py /path/to/bianchi-dhost-axial > homogeneous-contact-receipt.json
 python -B local-scattering-window.py /path/to/bianchi-dhost-axial > local-scattering-window-receipt.json
 python -B plot-local-window.py
+python -B finite-window-mixing.py /path/to/bianchi-dhost-axial > finite-window-mixing-receipt.json
 ```

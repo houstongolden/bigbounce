@@ -1,0 +1,386 @@
+[
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "branch": 0,
+    "mode": 1,
+    "center": -0.020287048188894024,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547173399309e-07,
+        "symplectic_defect": 2.220446049250313e-16,
+        "odd_to_even_max": 4.315318352959325e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.767547205595815e-07,
+        "symplectic_defect": 7.771561172376096e-16,
+        "odd_to_even_max": 4.315270127187934e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 1.7606452367854536e-22,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 4.319367368400729e-14
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "branch": 0,
+    "mode": 3,
+    "center": -0.020287048188894024,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.7675471733520015e-07,
+        "symplectic_defect": 3.3306690738754696e-16,
+        "odd_to_even_max": 6.6255041105804566e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.7675472055524577e-07,
+        "symplectic_defect": 3.3306690738754696e-16,
+        "odd_to_even_max": 6.625439143013094e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -4.6566216353348625e-23,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 2.7878496568210612e-14
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "branch": 1,
+    "mode": 1,
+    "center": 0.09272656789638474,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822679813904e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 2.9826729665147812e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.0939822679813904e-07,
+        "symplectic_defect": 2.220446049250313e-16,
+        "odd_to_even_max": 2.9826219213726854e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.4372879300734217e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 6.411267069803213e-16
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "branch": 1,
+    "mode": 3,
+    "center": 0.09272656789638474,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822679820851e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 3.1220458594275736e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.0939822679820851e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 3.122037206983802e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.559669982689379e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 6.132929507974827e-16
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "branch": 0,
+    "mode": 1,
+    "center": -0.02028704818889405,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.7675471733641723e-07,
+        "symplectic_defect": 2.220446049250313e-16,
+        "odd_to_even_max": 4.254187900509356e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.7675472055606787e-07,
+        "symplectic_defect": 7.771561172376096e-16,
+        "odd_to_even_max": 4.254150158197238e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 1.4158170024221228e-22,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 4.262350137230654e-14
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "branch": 0,
+    "mode": 3,
+    "center": -0.02028704818889405,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547173378336e-07,
+        "symplectic_defect": 5.551115123125783e-16,
+        "odd_to_even_max": 4.1129756495532864e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.7675472055524244e-07,
+        "symplectic_defect": 3.3306690738754696e-16,
+        "odd_to_even_max": 4.112998339281276e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 3.6084504560513516e-22,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 2.0384050783392616e-14
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "branch": 1,
+    "mode": 1,
+    "center": 0.09272656789638473,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.093982267753881e-07,
+        "symplectic_defect": 8.881784197001252e-16,
+        "odd_to_even_max": 6.411048633834086e-16
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.093982267753881e-07,
+        "symplectic_defect": 5.551115123125783e-16,
+        "odd_to_even_max": 6.410702871889607e-16
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.4372001171006028e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 6.41100169096939e-16
+    }
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "branch": 1,
+    "mode": 3,
+    "center": 0.09272656789638473,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822677545755e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 3.0942126065053984e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.0939822677545755e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 3.094151635547071e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.212121417887434e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 6.690189151222585e-16
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "branch": 0,
+    "mode": 1,
+    "center": -0.020287048188894024,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547206038682e-07,
+        "symplectic_defect": 7.771561172376096e-16,
+        "odd_to_even_max": 4.319399381016707e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.767547205672951e-07,
+        "symplectic_defect": 8.881784197001252e-16,
+        "odd_to_even_max": 4.3193967738529884e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 1.9122432712763283e-22,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 4.3193965705693025e-14
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "branch": 0,
+    "mode": 3,
+    "center": -0.020287048188894024,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547205863444e-07,
+        "symplectic_defect": 9.992007221626409e-16,
+        "odd_to_even_max": 3.997131141472499e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.767547205652502e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 3.9971294329762904e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -3.9078892396055286e-22,
+      "symplectic_defect": 6.661338147750939e-16,
+      "odd_to_even_max": 1.3287520994058414e-14
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "branch": 1,
+    "mode": 1,
+    "center": 0.09272656789638474,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822825163539e-07,
+        "symplectic_defect": 5.551115123125783e-16,
+        "odd_to_even_max": 2.8711451688050885e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.0939822824799735e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 2.8711379094983743e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.437299351117471e-21,
+      "symplectic_defect": 5.551115123125783e-16,
+      "odd_to_even_max": 6.411291947433739e-16
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "branch": 1,
+    "mode": 3,
+    "center": 0.09272656789638474,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822825278484e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 2.8432635905697817e-15
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.093982282479777e-07,
+        "symplectic_defect": 8.881784197001252e-16,
+        "odd_to_even_max": 2.843264829299973e-15
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.4053744136028213e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 6.690055738111628e-16
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "branch": 0,
+    "mode": 1,
+    "center": -0.02028704818889405,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547206038722e-07,
+        "symplectic_defect": 2.220446049250313e-16,
+        "odd_to_even_max": 4.270506637985826e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.76754720567299e-07,
+        "symplectic_defect": 8.881784197001252e-16,
+        "odd_to_even_max": 4.27050583353152e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 1.4850738485199997e-22,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 4.26643173836244e-14
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "branch": 0,
+    "mode": 3,
+    "center": -0.02028704818889405,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -3.767547205863474e-07,
+        "symplectic_defect": 4.440892098500626e-16,
+        "odd_to_even_max": 4.1890260205959285e-14
+      },
+      {
+        "scalar_from_unit_even_tensor": -3.7675472056525315e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 4.1890260398106174e-14
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": 4.481086480854534e-22,
+      "symplectic_defect": 5.551115123125783e-16,
+      "odd_to_even_max": 2.01305549542652e-14
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "branch": 1,
+    "mode": 1,
+    "center": 0.09272656789638473,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822824188888e-07,
+        "symplectic_defect": 2.220446049250313e-16,
+        "odd_to_even_max": 6.411212943612248e-16
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.093982282384675e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 6.411252567162098e-16
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.4372976694426808e-21,
+      "symplectic_defect": 4.440892098500626e-16,
+      "odd_to_even_max": 6.411287424326302e-16
+    }
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "branch": 1,
+    "mode": 3,
+    "center": 0.09272656789638473,
+    "oblique": [
+      {
+        "scalar_from_unit_even_tensor": -1.0939822824347163e-07,
+        "symplectic_defect": 6.661338147750939e-16,
+        "odd_to_even_max": 6.132604262789562e-16
+      },
+      {
+        "scalar_from_unit_even_tensor": -1.0939822823866452e-07,
+        "symplectic_defect": 1.1102230246251565e-15,
+        "odd_to_even_max": 6.132509702300178e-16
+      }
+    ],
+    "axial_reference": {
+      "scalar_from_unit_even_tensor": -2.341643671260031e-21,
+      "symplectic_defect": 2.220446049250313e-16,
+      "odd_to_even_max": 5.853724698271107e-16
+    }
+  }
+]
