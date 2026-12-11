@@ -50,8 +50,37 @@ integrators and two step ceilings changes the result by at most
 The maximum odd-to-even transfer is 4.4 × 10⁻¹⁴, and the maximum
 symplectic defect is 1.2 × 10⁻¹⁵. The finite-window conversion is resolved
 in the specified metric coordinate. Differences between $K$ and $3K$
-are below the numerical spread. A gauge-invariant observable and the
-nonlinear cutoff require separate calculations.
+are below the numerical spread.
+
+## Intrinsic curvature on the field-clock slice
+
+The same linear solution determines the intrinsic Ricci scalar of the
+$\phi=\mathrm{const}$ hypersurface. In the background orthonormal frame
+the linear metric amplitude is $h_{ij}^{(1)}=2Q_{ij}$ in the archived
+metric convention. For the exit physical wavevector $K n_i$, the spatial
+Fourier coefficient is
+
+$$
+\frac{\delta R^{(3)}_\phi}{K^2}
+= (\delta^{ij}-n^i n^j)h^{(1)}_{ij}
+=4\zeta.
+$$
+
+The contraction annihilates a longitudinal metric displacement
+$n_i\xi_j+n_j\xi_i$ and both transverse trace-free polarizations.
+The field labels the hypersurface independently of the choice of time
+coordinate, and its background intrinsic curvature vanishes on every
+slice. The first-order curvature is coordinate invariant when evaluated
+on the same field-clock slice. The incoming tensor and its momentum
+still use the specified polarization frame and endpoint preparation.
+
+Dividing by the exit physical wavenumber squared gives
+$-1.50702\times10^{-6}$ for the incoming-crossing window and
+$-4.37593\times10^{-7}$ for the outgoing-crossing window per unit of the
+prepared incoming tensor amplitude. These numbers follow from the
+archived transfer receipt by multiplication by four. The unnormalized
+curvature carries the factor $K^2$. The nonlinear cutoff and propagation
+to a later epoch remain open.
 
 ## Reproduce
 
