@@ -20,8 +20,9 @@ system. For each of four sampled finite axial wavenumbers, two backgrounds, and 
 polynomials (16 transfer matrices), the transfer between two internal slices is regular. For the
 1\% incoming-shear trajectory with the mixed correction, the curvature changes by 6.349816--6.350980 ppm
 from unit incoming curvature and zero incoming normalized momentum. The normalized outgoing momentum changes sign between
-sampled ratios 0.25 and 0.50. The 16 cases pass the seven checks recorded in the verification
-receipt: byte-exact replay, convergence, independent-generator agreement, an analytic null, unit determinant, and sampled regularity.
+sampled ratios 0.25 and 0.50 for the same trajectory and correction. The verification covers byte-exact
+replay of the two source receipts, numerical convergence, agreement with a separately implemented
+generator, the isotropic long-wavelength limit, unit determinant, and sampled regularity.
 The result is internal, linear, and axial. It supplies no initial quantum state, no spectrum, and no
 comparison with data.
 \end{abstract}
@@ -42,7 +43,7 @@ is limited to the stated background, correction choices, time interval, and wave
 \subsection{Background and gauge}
 We use the reduced Planck mass equal to one, cosmic time, scale factors $a_\perp,a_\parallel$, and the
 monotonically increasing field as the numerical clock. Write $H=(2p+\ell)/3$, $p=H-s$, $\ell=H+2s$ and
-$\mathcal V=a_\perp^2a_\parallel$, so that $\sigma^2=3s^2$ and $\dot s=-3Hs$. The bounce initial slice has
+$\mathcal V=a_\perp^2a_\parallel$, with $p=\dot a_\perp/a_\perp$ and $\ell=\dot a_\parallel/a_\parallel$, so that $\sigma^2=3s^2$ and $\dot s=-3Hs$. The bounce initial slice has
 $\phi=H=0$, positive $y=\dot\phi$, and unit scale factors. We choose $s_b=0$ or
 $s_b\simeq1.77251\times10^{-6}$ by imposing $3s^2/\rho\simeq0.01$ on the contracting entry slice.
 The scalar functions are
@@ -53,7 +54,7 @@ V(\phi)&=\frac{-2\times10^{-8}}{e^{-\sqrt{20}\phi}+e^{100\sqrt{20}\phi}},
 \end{align}
 with $\beta=5$ and $\gamma=0.003$. In the background $X=y^2/2$, $b=\gamma y^3$ and
 $\rho=(1-g)X+3\beta X^2+3Hb+V$, with Friedmann equation $3H^2=\rho+3s^2$. The higher-derivative term
-proportional to $f(X)\,{}^{(3)}R$ vanishes on this flat homogeneous background. The two tested perturbation polynomials are
+$f(X)\,{}^{(3)}R/2$ vanishes on this flat homogeneous background. The two tested perturbation polynomials are
 $f=300X^2+6\times10^5X^3$ (mixed) and $f=2\times10^6X^3$ (pure cubic in $X$, used here in the quadratic action).
 
 The positive profile has $g(0)=+1.1$ and follows the antecedent construction of
@@ -61,7 +62,8 @@ Ref.~\cite{cai2012nonsingularbouncingcosmology}. The Case~1 preprint \cite{ilyas
 $g(0)=-g_0$. On the declared isotropic $H=\phi=0$ slice the reconstruction reports
 $\dot H\simeq+2.274\times10^{-4}$ for the positive profile and $\dot H\simeq-10^{-8}$ for the printed sign.
 This calculation uses its own initial data and does not identify the original authors' numerical convention.
-The entry and exit fields are $-0.020392528009241486$ and $0.0931431588607898$.
+The entry and exit slices are the contracting and expanding roots of $g=1$, at
+$\phi_{\rm in}\simeq-0.02039252801$ and $\phi_{\rm out}\simeq0.09314315886$.
 
 \subsection{Quadratic action and constraints}
 We use uniform-field gauge with $h_{xx}=h_{yy}=a_\perp^2e^{2\zeta}$, $h_{zz}=a_\parallel^2$,
@@ -70,6 +72,18 @@ $N=1+\alpha$, and $\xi=\partial_zN^z$ for a real Fourier mode along the symmetry
 D&=p-b/2,\quad B=p+\ell-b,\quad \Delta=\ell-p,\\
 F&=1+f,\quad G=F-2Xf_X,\quad q=k^2/a_\parallel^2 .
 \end{align}
+For clarity, the ADM Lagrangian density used in the expansion, after integrating the
+$Q$ term by parts, is
+\begin{align}
+\frac{\mathcal L_{\rm ADM}}{N\sqrt h}={}&
+\frac12\bigl[\mathcal K_{ij}\mathcal K^{ij}-\mathcal K^2
++F\,{}^{(3)}R\bigr]\nonumber\\
+&+K(X,\phi)+\frac{\gamma}{3}\left(\frac{\dot\phi}{N}\right)^3\mathcal K ,
+\end{align}
+where $\mathcal K_{ij}=(\dot h_{ij}-\mathcal D_iN_j-\mathcal D_jN_i)/(2N)$,
+$\mathcal K=h^{ij}\mathcal K_{ij}$ and $X=\dot\phi^2/(2N^2)$ in uniform-field gauge.
+The background value of the lapse derivative of $NF$ is $G$. Rotations in the
+transverse plane separate the axial scalar from the tensor polarizations.
 The on-shell quadratic Fourier-mode Lagrangian is
 \begin{align}
 L/\mathcal V={}&-\dot\zeta^2+2B\alpha\dot\zeta+\Sigma\alpha^2
@@ -80,10 +94,12 @@ The gradient-independent $\zeta^2$ and $\alpha\zeta$ terms vanish by the transve
 equation and lapse constraint, respectively. With $u=-\dot\zeta+B\alpha+\xi$ and $\mathsf P=\mathcal Vu$
 (half the canonical momentum in this convention), the constraints and Hamiltonian evolution are
 \begin{align}
-C&=\Sigma+2BD-D^2=XK_X+2X^2K_{XX}+3Hb+\tfrac34b^2,\nonumber\\
+C&=\Sigma+2BD-D^2\nonumber\\
+ &=XK_X+2X^2K_{XX}+3Hb+\tfrac34b^2,\nonumber\\
 J&=(B-D)\Delta+Gq,\nonumber\\
 C\alpha&=Du-J\zeta,\qquad \dot\zeta=\Delta\zeta+D\alpha,\nonumber\\
-\xi&=u+\dot\zeta-B\alpha,\quad \dot{\mathsf P}=\mathcal V(Fq\zeta+Gq\alpha-\Delta\xi).
+\xi&=u+\dot\zeta-B\alpha,\nonumber\\
+\dot{\mathsf P}&=\mathcal V(Fq\zeta+Gq\alpha-\Delta\xi).
 \end{align}
 Away from the root the eliminated action has kinetic coefficient $\mathcal A=C/D^2$. The $D^{-2}$
 behavior of this coefficient is an elimination singularity on the tested path.
@@ -112,13 +128,13 @@ This is a continuation of the finite-wavenumber system. The derivation does not 
 exactly $k=0$ or make a statement about the independent homogeneous constraint count.
 
 \section{Methods (numerics)}
-The entry ratios $K_{\rm in}/|H_{\rm in}|=(0.05,0.10,0.25,0.50)$ give 16 transfer matrices over the two
+Let $K_{\rm in}=|k|/a_{\parallel,\rm in}$ be the entry physical wavenumber. The ratios $K_{\rm in}/|H_{\rm in}|=(0.05,0.10,0.25,0.50)$ give 16 transfer matrices over the two
 backgrounds (isotropic and 1\% incoming shear) and two correction polynomials. Matrix columns are the outputs
 of the two unit inputs in $Y$. The source integration uses background tolerances 2e-11 and 5e-13 and
 transfer tolerances 2e-10 and 5e-13 (relative) with absolute tolerance 1e-16. The independent check is a
 fixed-step RK4 integration of the displayed traceless generator with 1024, 2048 and 4096 steps, using the
 shared background trajectories, so it tests the transfer implementation and refinement but not an independent
-background derivation. The convergence metric is $\max|T_{\rm coarse}-T_{\rm fine}|/\max|T_{\rm fine}-I|$.
+background derivation. The convergence metric is $\max|T_{\rm coarse}-T_{\rm fine}|/\max|T_{\rm fine}-I|$, with maxima over matrix entries. The replay comparison uses the same metric with the replay matrix as the reference.
 Recorded runtimes are Python 3.12.12, NumPy 2.5.5 and SciPy 1.18.1.
 
 \section{Results}
@@ -134,13 +150,13 @@ Figure~\ref{fig:hist} shows curvature histories through the constraint zero; Fig
 coefficients $D$ and $C$, with $C$ positive at the crossing on both trajectories; Fig.~\ref{fig:mom} shows the
 outgoing momentum versus entry wavenumber.
 
-\begin{figure}[t]
-\includegraphics[width=\columnwidth]{figures/fig1_crossing_histories.pdf}
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/fig1_crossing_histories.pdf}
 \caption{Curvature histories through the constraint zero. Left, curvature change relative to unit incoming
 curvature and zero incoming momentum. Right, curvature sourced by unit incoming normalized momentum and zero
 incoming curvature. Both panels compare the mixed correction at $K_{\rm in}/|H_{\rm in}|=0.50$. Dotted lines
 mark the respective $D=0$ locations.}\label{fig:hist}
-\end{figure}
+\end{figure*}
 \begin{figure}[t]
 \includegraphics[width=\columnwidth]{figures/fig2_constraint_coefficients.pdf}
 \caption{Constraint coefficients near the crossing. The shift-reduction denominator $D$ vanishes at the
@@ -159,20 +175,20 @@ The 16 cases were replayed from \texttt{origin/codex/dhost-cubic-exterior-bridge
 \texttt{219f8ab74431bd48f064563f0faeb42e515a1984}. Across the 16 matrices the maximum determinant defect of the
 source receipt is $6.66\times10^{-16}$ and the source run's maximum change at tighter tolerances is
 $2.11\times10^{-15}$. The reduced-action comparison is performed separately on either side of the root with an
-exclusion $|\phi-\phi_{D=0}|\le0.001$; it is an off-root equivalence check using regular-solution restart data.
+exclusion $|\phi-\phi_{D=0}|\le0.001$; it is an off-root equivalence check using regular-solution restart data. The largest absolute matrix-entry difference is $1.77\times10^{-14}$.
 Table~\ref{tab:ver} lists the seven checks in the verification receipt.
 
 \begin{table*}[t]
-\caption{Verification checks, copied from \texttt{data/verification.json}.}\label{tab:ver}
+\caption{Verification checks summarized from \texttt{data/verification.json}.}\label{tab:ver}
 \begin{ruledtabular}
 \begin{tabular}{p{0.2\textwidth}p{0.4\textwidth}p{0.3\textwidth}}
 Check & Criterion & Observed (all pass)\\
 \hline
 Transfer receipt replay & byte-exact replay of the pinned receipt & 444493 bytes, byte exact\\
 Principal-screen receipt replay & byte-exact replay of the pinned receipt & 156297 bytes, byte exact\\
-Fixed-step convergence & relative change below 1e-5 and below the preceding change & 4.820e-6 (1024 to 2048 steps), then 6.852e-7 (2048 to 4096)\\
-Independent generator vs.\ replay & relative difference below 1e-5 across 16 cases & maximum 4.901e-7\\
-Isotropic $k\to0$ null & unit diagonal, zero lower-left; upper-right vs.\ Simpson quadrature within 1e-5 & 1.0013759439202656e-7 vs.\ 1.0013759603848212e-7; relative error 1.644e-8\\
+Fixed-step convergence & maximum fine-step relative change below $10^{-5}$ and below the preceding maximum & 4.820e-6 (1024 to 2048 steps), then 6.852e-7 (2048 to 4096)\\
+Independent generator vs.\ replay & relative difference below 1e-5 across 16 cases & maximum $4.900\times10^{-7}$\\
+Isotropic $k\to0$ null & diagonal and lower-left errors below $10^{-13}$, upper-right relative error below $10^{-5}$ vs.\ Simpson quadrature & exact unit diagonal and zero lower-left, upper-right relative error $1.644\times10^{-8}$\\
 Unit determinant & independent defect below 1e-12 & maximum 6.906e-14\\
 Sampled regularity & positive $C$ and field velocity; one sampled sign change of $D$ per branch & 16385 points per branch; minimum $C$ 3.8414e-8 and 3.8395e-8; minimum field velocity 0.008459735 and 0.008458697\\
 \end{tabular}
@@ -182,7 +198,8 @@ Sampled regularity & positive $C$ and field velocity; one sampled sign change of
 The null check is analytic: with $q=\Delta=J=0$ the matrix has unit diagonal and zero lower-left entry, and the
 upper-right entry equals the quadrature of $wD^2/(yC)$. The falsification-style controls are the sign-convention
 control (positive versus printed $g(0)$, giving $\dot H\simeq+2.274\times10^{-4}$ versus $-10^{-8}$) and the
-on-shell residual checks recorded in \texttt{data/results.json}.
+on-shell residual checks recorded in \texttt{data/results.json}. The largest normalized transverse
+Euler and lapse residuals are $2.46\times10^{-16}$ and $1.33\times10^{-8}$, respectively.
 
 \section{Limitations and scope}
 What is verified is numerical: the 16 transfer matrices, their regularity, determinants, convergence and
@@ -194,8 +211,10 @@ replay. The following are \emph{not} claimed.
 \item Evidence is bounded to the stated background, correction choices, time interval and four wavenumbers; the independent integration shares the source background integrator.
 \item The sign convention of the original authors' numerics is not identified.
 \end{itemize}
-The oblique mixed-correction counterexample from the original screen is a reason not to extend the axial result to a
-direction-independent claim.
+A separate \href{https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md}{directional study}
+of this reconstruction found a negative even-sector characteristic speed squared for the mixed
+correction with perpendicular propagation and 1\% incoming shear. This concerns the principal
+symbol of the oblique system. The transfer computed here concerns only axial modes.
 
 \section{Conclusions}
 For the reconstructed positive-$g$ Case~1 Bianchi~I trajectory, the traceless two-dimensional formulation gives
@@ -204,11 +223,12 @@ at the crossing. The calculation is internal, linear and axial. Extending it req
 treatment, a cutoff, exterior matching, and a vacuum prescription.
 
 \section*{Data and code availability}
-Code, data and figures are in the repository path \texttt{papers/axial-constraint-transfer/code} (with
-\texttt{data/} and \texttt{figures/}). Source work is in the branch \texttt{origin/codex/dhost-cubic-exterior-bridge}
+The \href{https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/axial-constraint-transfer}{companion code and data} include the \texttt{code/},
+\texttt{data/} and \texttt{figures/} directories. Source work is in the branch \texttt{origin/codex/dhost-cubic-exterior-bridge}
 at commit \path{219f8ab74431bd48f064563f0faeb42e515a1984}, from PR~\#16 (principal-symbol screen) and PR~\#17
 (regular transfer) of \url{https://github.com/houstongolden/bigbounce}. Upstream receipts:
-\path{research/stewards_validation/bianchi-dhost-axial/regular-transfer-results.json} and \path{.../result.json}.
+\path{regular-transfer-results.json} and \path{result.json}, both under
+\path{research/stewards_validation/bianchi-dhost-axial/} in that source tree.
 
 \begin{acknowledgments}
 AI coding assistants were used for code and drafting. The author takes responsibility for the content.
