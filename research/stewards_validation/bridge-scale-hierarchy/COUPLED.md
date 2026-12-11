@@ -22,10 +22,17 @@ For the sheared background the normalized elastic scattering operator acts joint
 
 Present a coupled cutoff only inside a controlled local scattering window. Compare the inferred scale to curvature and coefficient-variation rates through a scan around each boundary, and report the mode amplitudes at $K$ and $3K$ separately. When no local scattering window exists, the computation supports a breakdown of that approximation. It leaves the physical cutoff undetermined.
 
+## Principal frequency at the archived momenta
+
+The source principal matrix supplies the three gradient speeds. Sampling 181 directions at each of 41 field clocks over a ±0.001 interval around each isotropic crossing, both integrators and both bridge widths gave positive squared speeds at the sampled points. The largest principal frequency at $3K$, divided by the curvature scale, was 0.0761 at the incoming crossing and 0.0529 at the outgoing crossing. Throughout the sampled intervals the ratio stayed below 0.336. The comparison takes local physical directions at a common momentum magnitude, with $K$ set by the archived axial benchmark at that clock.
+
+The principal frequencies contain only the terms proportional to spatial momentum. At the archived momenta they give no local high-frequency hierarchy over curvature. A finite-wavelength response there requires the time-dependent constrained Hamiltonian, including its lower-order terms.
+
 ## Reproduce
 
 Use the same pinned archive directory as the [bridge audit](README.md).
 
 ```sh
 python -B homogeneous-contact.py /path/to/bianchi-dhost-axial > homogeneous-contact-receipt.json
+python -B local-scattering-window.py /path/to/bianchi-dhost-axial > local-scattering-window-receipt.json
 ```

@@ -1,0 +1,122 @@
+[
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.020287048188894024,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.4980785780273769,
+          "fastest_principal_frequency_over_curvature_at_k": 0.02537839987148661,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.07613519961445984
+        },
+        "scan_min_speed_squared": 0.399440145121081,
+        "scan_max_frequency_over_curvature_at_3k": 0.3356213906744001
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638474,
+          "least_speed_squared": 1.0000132278789693,
+          "fastest_speed_squared": 1.2288478521251345,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440744284,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223285
+        },
+        "scan_min_speed_squared": 0.5597422628871537,
+        "scan_max_frequency_over_curvature_at_3k": 0.0795344189422682
+      }
+    ]
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.02028704818889405,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.498078578027335,
+          "fastest_principal_frequency_over_curvature_at_k": 0.025378399871492444,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.07613519961447732
+        },
+        "scan_min_speed_squared": 0.39944014512108106,
+        "scan_max_frequency_over_curvature_at_3k": 0.3356213906739152
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638473,
+          "least_speed_squared": 1.000013227878969,
+          "fastest_speed_squared": 1.2288478521251438,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440745915,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223774
+        },
+        "scan_min_speed_squared": 0.5597422628871553,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894226732
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.020287048188894024,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.4980785780273769,
+          "fastest_principal_frequency_over_curvature_at_k": 0.0253783998714881,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.0761351996144643
+        },
+        "scan_min_speed_squared": 0.399440145121081,
+        "scan_max_frequency_over_curvature_at_3k": 0.33562139067440194
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638474,
+          "least_speed_squared": 1.0000132278789693,
+          "fastest_speed_squared": 1.2288478521251345,
+          "fastest_principal_frequency_over_curvature_at_k": 0.01763902444074575,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223724
+        },
+        "scan_min_speed_squared": 0.5597422628871537,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894227506
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.02028704818889405,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.498078578027335,
+          "fastest_principal_frequency_over_curvature_at_k": 0.025378399871492405,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.0761351996144772
+        },
+        "scan_min_speed_squared": 0.39944014512108106,
+        "scan_max_frequency_over_curvature_at_3k": 0.33562139067391294
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638473,
+          "least_speed_squared": 1.000013227878969,
+          "fastest_speed_squared": 1.2288478521251438,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440745735,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.052917073322237204
+        },
+        "scan_min_speed_squared": 0.5597422628871553,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894227484
+      }
+    ]
+  }
+]
