@@ -494,3 +494,25 @@ python summarize_cubic_bessel_tensor_grid.py grid-081.jsonl 1.2 > phase-081.json
 python compare_cubic_bessel_phase_shapes.py phase-078.json cubic-dressed-bessel-tensor-phase-080.json phase-081.json cubic-dressed-bessel-tensor-phase-082.json cubic-dressed-bessel-phase-084.json > shapes.json
 python plot_cubic_bessel_phase_shapes.py shapes.json phase-shapes.png
 ```
+
+#### Direct midpoint tests and a sufficient curvature criterion
+
+At 0.79 and 0.83, another twenty direct exact-seed integrations sample four calibration phases and one held-out phase at each start. All four fits have one real projective root. The maximum held-out error is \(1.23\times10^{-7}\) in exit coefficient units. An independent harmonic fit recovered all four roots and agreed with the reported held-out errors to within \(1.2\times10^{-13}\).
+
+| Midpoint | Roots at −6.5 and −8 (rad modulo π) | Maximum between-start exit difference | Largest aligned RMS difference from the original chord midpoint |
+|---:|---:|---:|---:|
+| 0.79 | 0.99166246, 0.99167327 | 0.00374345 | 0.13276% |
+| 0.83 | 2.24882808, 2.24883793 | 0.00376021 | 0.09395% |
+
+The largest observed chord error uses 5.36% of the 2.4750% RMS allowance. The seven wavenumbers have a maximum adjacent separation of 0.01. If the aligned coefficient curve is twice continuously differentiable and its first harmonic remains nonzero on each bracket, the interpolation remainder is bounded by \(Mh^2/8\), where \(M\) bounds the RMS norm of the second derivative with respect to the dimensionless wavenumber ratio and \(h\) is the bracket width. A uniform bound strictly below 1980 in these units would suffice for one zero on the sampled interval on each start. The measured midpoint errors give lower bounds on the maximum curvature in the original wider brackets. A uniform upper bound has yet to be established.
+
+[0.79 runs](cubic-dressed-bessel-grid-079.jsonl) · [0.79 fit](cubic-dressed-bessel-phase-079.json) · [0.83 runs](cubic-dressed-bessel-grid-083.jsonl) · [0.83 fit](cubic-dressed-bessel-phase-083.json) · [Seven-point shapes](cubic-dressed-bessel-phase-shapes-seven.json) · [Interpolation check](cubic-dressed-bessel-phase-interpolation.json)
+
+```sh
+python scan_cubic_dressed_phase_map.py 0.79 --bessel-tensor --held-out-phase 1.2 > grid-079.jsonl
+python scan_cubic_dressed_phase_map.py 0.83 --bessel-tensor --held-out-phase 1.2 > grid-083.jsonl
+python summarize_cubic_bessel_tensor_grid.py grid-079.jsonl 1.2 > phase-079.json
+python summarize_cubic_bessel_tensor_grid.py grid-083.jsonl 1.2 > phase-083.json
+python compare_cubic_bessel_phase_shapes.py cubic-dressed-bessel-phase-078.json phase-079.json cubic-dressed-bessel-tensor-phase-080.json cubic-dressed-bessel-phase-081.json cubic-dressed-bessel-tensor-phase-082.json phase-083.json cubic-dressed-bessel-phase-084.json > shapes-seven.json
+python check_cubic_bessel_phase_interpolation.py shapes-seven.json
+```
