@@ -10,8 +10,7 @@ from scipy.integrate import solve_ivp
 from audit import bridge_background, parse_archive
 
 
-def transfer(background, axis, center, mode, angle, method, refinement, adm):
-    initial, final = center - .001, center + .001
+def constrained_flow(background, axis, center, mode, angle, adm):
     centered = background(center)
     momentum = mode * np.exp(-axis(center))
     phase_scale = np.exp(3*centered["alpha"]) * max(momentum, abs(centered["H"]), abs(centered["shear"]))
@@ -44,7 +43,16 @@ def transfer(background, axis, center, mode, angle, method, refinement, adm):
         constraints = np.linalg.solve(hessian[3:, 3:], sources)
         full = np.vstack((np.eye(3,6), constraints))
         generator = np.vstack((full[3:6], hessian[:3] @ full * volume/phase_scale)) / state["y"]
-        return generator, shifted
+        return generator, shifted, constraints[3], direction
+
+    return local
+
+
+def transfer(background, axis, center, mode, angle, method, refinement, adm, *,
+             half_window=.001, shifted_momenta=True):
+    initial, final = center - half_window, center + half_window
+    identity = np.eye(6)
+    local = constrained_flow(background, axis, center, mode, angle, adm)
 
     def flow(phi, flat):
         return (local(phi)[0] @ flat.reshape(6,6)).ravel()
@@ -59,7 +67,8 @@ def transfer(background, axis, center, mode, angle, method, refinement, adm):
     if not evolved.success:
         raise RuntimeError("Constrained transfer did not converge")
     raw = evolved.y[:,-1].reshape(6,6)
-    matrix = np.linalg.solve(local(final)[1], raw @ local(initial)[1])
+    initial_map = local(initial)[1] if shifted_momenta else identity
+    matrix = np.linalg.solve(local(final)[1], raw @ initial_map)
     defect = np.max(np.abs(matrix.T @ adm.J6 @ matrix-adm.J6))
     odd_mixing = np.max(np.abs(matrix[np.ix_([0,1,3,4],[2,5])]))
     if defect >= 2e-6 or odd_mixing >= 1e-9:

@@ -1,0 +1,6 @@
+{
+  "caption": "Field-clock scalar response from shear and lapse around each isolated P_X = 0 root. The selected scan uses DOP853, bridge half-width 0.01, physical angle 45°, and zero shifted incoming momenta.",
+  "horizontal": "Field offset from P_X = 0 (×10⁻³)",
+  "vertical": "Field-clock rate per unit input tensor (×10⁻⁴)",
+  "data": "crossing-shear-receipt.json"
+}

@@ -30,7 +30,7 @@ The source principal matrix supplies the three gradient speeds. Sampling 181 dir
 
 The principal frequencies come from the gradient terms. At the archived momenta they stay below curvature throughout the sampled intervals. A finite-wavelength response there requires the time-dependent constrained Hamiltonian, including its lower-order terms.
 
-## Finite-window linear conversion
+## Finite-window response for a specified tensor preparation
 
 Evolve the full constrained quadratic system through each ±0.001 field-clock
 window. The comoving vector is fixed so its physical magnitude is the
@@ -48,9 +48,9 @@ Both bridge widths reproduce these rounded values. Comparing the two
 integrators and two step ceilings changes the result by at most
 3.23 × 10⁻¹⁵ absolute. The axial control is within 2.6 × 10⁻²¹ of zero.
 The maximum odd-to-even transfer is 4.4 × 10⁻¹⁴, and the maximum
-symplectic defect is 1.2 × 10⁻¹⁵. The finite-window conversion is resolved
-in the specified metric coordinate. Differences between $K$ and $3K$
-are below the numerical spread.
+symplectic defect is 1.2 × 10⁻¹⁵. The finite-window coordinate response
+is numerically resolved for this preparation. Differences between $K$ and
+$3K$ are below the numerical spread.
 
 ## Intrinsic curvature on the field-clock slice
 
@@ -82,6 +82,51 @@ archived transfer receipt by multiplication by four. The unnormalized
 curvature carries the factor $K^2$. The nonlinear cutoff and propagation
 to a later epoch remain open.
 
+## Shear and lapse at the $P_X=0$ roots
+
+An independent Grok Bot replay applied block constraint elimination and
+a fourth-order Magnus integrator to the pinned archived ADM matrix. It
+reported agreement within $2\times10^{-16}$ absolute for the
+finite-window values above. It also identified the dependence on the
+initial momentum prescription. The following check uses the two nearby
+$P_X=0$ roots, which are distinct from the energy–curvature crossings.
+
+The archived longitudinal shift equation gives the scalar field-clock rate
+for unit even-tensor displacement and vanishing scalar displacement:
+
+$$
+\left.\frac{d\zeta}{d\phi}\right|_{\mathrm{entry}}
+=\frac{-\delta+D\alpha}{\dot\phi},\qquad
+\delta=\frac{3s}{2}\sin^2\theta,\quad
+D=\frac{H_{ee}+H_{ff}-b}{2}.
+$$
+
+Here $s$ is the archived shear parameter, $\theta$ is measured from the
+symmetry axis, and $\alpha$ is the lapse perturbation. The explicit
+shear term scales with $\sin^2\theta$. The lapse term follows from the
+chosen momenta and the constrained system.
+At the two centers the shear term divided by $\sin^2\theta$
+agrees across 15° through 90° to $2.73\times10^{-17}$ absolute.
+
+| Root | Total rate at 45° | Shear term | Lapse term |
+| --- | ---: | ---: | ---: |
+| Incoming | −1.18252 × 10⁻⁴ | −1.19402 × 10⁻⁴ | +1.14939 × 10⁻⁶ |
+| Outgoing | −5.71368 × 10⁻⁵ | −6.84031 × 10⁻⁵ | +1.12663 × 10⁻⁵ |
+
+The 41-clock scan through each root agrees with the longitudinal shift
+identity to $6.55\times10^{-18}$ absolute. Comparing $K$ and $3K$ changes
+the sampled local rate by at most $2.23\times10^{-13}$ fractionally. At
+each center and both window edges, a two-width extrapolation of the
+finite-window response divided by the field interval agrees with the
+instantaneous rate within 0.024%. Changing the preparation from zero
+shifted momenta to zero raw momenta changes the finite-window response
+at the two roots by 1.37% and 19.0%, respectively. These are distinct
+initial states. The measured geometric response arises predominantly
+from the ordinary shear term with a smaller lapse contribution. The
+scan supplies no evidence of a momentum-dependent effect at these roots.
+
+![The shear term dominates the local scalar rate around both roots. The lapse correction is small near the incoming center and offsets part of the shear rate near the outgoing center.](crossing-shear.png)
+
 ## Reproduce
 
 Use the same pinned archive directory as the [bridge audit](README.md).
@@ -91,4 +136,6 @@ python -B homogeneous-contact.py /path/to/bianchi-dhost-axial > homogeneous-cont
 python -B local-scattering-window.py /path/to/bianchi-dhost-axial > local-scattering-window-receipt.json
 python -B plot-local-window.py
 python -B finite-window-mixing.py /path/to/bianchi-dhost-axial > finite-window-mixing-receipt.json
+python -B crossing-shear.py /path/to/bianchi-dhost-axial > crossing-shear-receipt.json
+python -B plot-crossing-shear.py
 ```
