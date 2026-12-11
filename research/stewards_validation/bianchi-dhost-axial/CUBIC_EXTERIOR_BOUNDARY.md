@@ -466,3 +466,31 @@ The exact seed, held-out runs, and fitted phase map can be reproduced with the a
 python scan_cubic_dressed_phase_map.py 0.84 --bessel-tensor --held-out-phase 1.2 > grid-084.jsonl
 python summarize_cubic_bessel_tensor_grid.py grid-084.jsonl 1.2
 ```
+
+#### Phase alignment and an interpolation margin
+
+Represent each cubic in the orthogonal harmonic basis \((\cos\theta,\sin\theta,\cos3\theta,\sin3\theta)\). Align the first harmonic to a positive cosine and divide the four coefficients by their Euclidean norm. The phase shift rotates the third harmonic by three times the first-harmonic phase. The coefficient normalization makes Euclidean differences equal to relative RMS curve differences. Both operations preserve the number of projective zeros.
+
+Use the aligned 0.80 curve at −6.5 as the reference. If \(m\) is its distance to a repeated zero and \(d\) is its largest distance to any sampled aligned shape, then every convex combination of the samples lies within distance \(d\) of that reference. When \(d<m\), any aligned curve less than \(m-d\) from the hull has the reference zero count. This follows because the ball of radius \(m\) contains no repeated zero, so continuous paths within it cannot change the count. Independent Codex/Astra verified the phase rotation and the strict inequality. The argument bounds an interpolation error that would be sufficient. It does not estimate the error of the physical curves at unsampled wavenumbers.
+
+We added direct grids at ratios 0.78 and 0.81, respectively below and between the previous samples. Each grid has four calibration phases and an independent phase of 1.2 at both starts. All four new curves retain one zero. Their maximum held-out error is \(1.03\times10^{-7}\).
+
+| Wavenumber ratio | Zero at −6.5 | Zero at −8 | Maximum between-start exit difference |
+|---:|---:|---:|---:|
+| 0.78 | 174.03549° | 174.03605° | 0.00362106 |
+| 0.81 | 3.04910° | 3.04969° | 0.00370844 |
+
+Across the ten exact-seed fits from 0.78, 0.80, 0.81, 0.82, and 0.84, the furthest normalized aligned shape is 0.7464% of the reference RMS away. The reference repeated-zero margin is 3.2214%, leaving a 2.4750% relative RMS allowance above the sampled hull. The two 0.80 and two 0.82 fits use the checked tensor adjoint corrections described above. The other six fits use direct integrations. A bound on the aligned interpolation error of the physical curves between samples is still required for a continuous-wavenumber result.
+
+![The five phase curves vary strongly in their matched zero angle but nearly overlap after aligning their first harmonics.](cubic-dressed-bessel-phase-shapes.png)
+
+The raw grids, fits, and shape comparison are archived. [0.78 runs](cubic-dressed-bessel-grid-078.jsonl) · [0.78 fit](cubic-dressed-bessel-phase-078.json) · [0.81 runs](cubic-dressed-bessel-grid-081.jsonl) · [0.81 fit](cubic-dressed-bessel-phase-081.json) · [Aligned shapes](cubic-dressed-bessel-phase-shapes.json)
+
+```sh
+python scan_cubic_dressed_phase_map.py 0.78 --bessel-tensor --held-out-phase 1.2 > grid-078.jsonl
+python scan_cubic_dressed_phase_map.py 0.81 --bessel-tensor --held-out-phase 1.2 > grid-081.jsonl
+python summarize_cubic_bessel_tensor_grid.py grid-078.jsonl 1.2 > phase-078.json
+python summarize_cubic_bessel_tensor_grid.py grid-081.jsonl 1.2 > phase-081.json
+python compare_cubic_bessel_phase_shapes.py phase-078.json cubic-dressed-bessel-tensor-phase-080.json phase-081.json cubic-dressed-bessel-tensor-phase-082.json cubic-dressed-bessel-phase-084.json > shapes.json
+python plot_cubic_bessel_phase_shapes.py shapes.json phase-shapes.png
+```
