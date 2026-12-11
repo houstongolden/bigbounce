@@ -18,19 +18,19 @@ from regular_axial import background as interior_background
 ROOT = Path(__file__).resolve().parent
 
 
-def switch(phi, left, right):
+def switch(phi, left, right, *, steepness=1.):
     if phi <= left:
         return 0., 0.
     if phi >= right:
         return 1., 0.
     span = right - left
     z = (phi - left) / span
-    value = expit(1/(1-z) - 1/z)
-    slope = 1/z**2 + 1/(1-z)**2
+    value = expit(steepness * (1/(1-z) - 1/z))
+    slope = steepness * (1/z**2 + 1/(1-z)**2)
     return float(value), value * (1-value) * slope/span
 
 
-def legs(method):
+def legs(method, *, early=-8.):
     reference = brentq(lambda phi: matter(phi)[0] - 1, -.12, 0., xtol=5e-16)
 
     def fraction(seed):
@@ -54,7 +54,7 @@ def legs(method):
     segments = [
         solve_ivp(exterior_rhs, (RESCALED_CUT, edge), initial, method=method,
                   rtol=5e-13, atol=2e-14, dense_output=True)
-        for edge in (-8., -.019)
+        for edge in (min(-8., early), -.019)
     ]
     assert all(segment.success for segment in segments)
 
@@ -72,9 +72,9 @@ def legs(method):
     return seed, exterior, interior, outgoing_axis
 
 
-def make_bridge(seed, exterior, interior, left, right, method):
+def make_bridge(seed, exterior, interior, left, right, method, *, switch_profile=switch):
     def rates(phi, shift):
-        w, wp = switch(phi, left, right)
+        w, wp = switch_profile(phi, left, right)
         _, h0, y0, dh0, dy0 = exterior(min(phi, right))
         _, h1, y1, dh1, dy1 = interior(max(phi, left))
         h = (1-w)*h0 + w*h1
@@ -102,7 +102,7 @@ def make_bridge(seed, exterior, interior, left, right, method):
     assert alpha_bridge.success and abs(alpha_bridge.y[0,-1]-alpha_right) < 2e-12
 
     def sample(phi):
-        w, wp = switch(phi, left, right)
+        w, wp = switch_profile(phi, left, right)
         h, y, dh, dy = rates(phi, shift)
         if phi <= left:
             alpha = exterior(phi)[0]
@@ -220,7 +220,7 @@ def background_residuals(sample, left, right):
     return {"scalar_relative_residual": scalar_error, "metric_relative_residual": metric_error}
 
 
-def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, method, *, test_oblique):
+def axial_log_scale(sample, anchor_axis, right, early, end, method):
     def axis_rhs(phi, _state):
         state = sample(phi)
         return ((state["H"]+2*state["shear"])/state["y"],)
@@ -233,6 +233,12 @@ def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, me
 
     def log_axial(phi):
         return (axial if phi < right else forward).sol(phi)[0]
+
+    return log_axial
+
+
+def linear_transfer(sample, anchor_axis, right, early, end, wavenumber, unit, method, *, test_oblique):
+    log_axial = axial_log_scale(sample, anchor_axis, right, early, end, method)
 
     def coefficients(phi):
         state = sample(phi)

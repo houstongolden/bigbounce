@@ -1,0 +1,38 @@
+[
+  {
+    "start": -6.5,
+    "minimum_in_two_charts": 0.013003617621063385,
+    "charts": [
+      {
+        "norm": 0.013003617621063385,
+        "tangent": 0.7585842530004061,
+        "relative_gram_floor": 0.0030421620056119256,
+        "candidates_checked": 4
+      },
+      {
+        "norm": 0.017516286976155603,
+        "tangent": 1.0,
+        "relative_gram_floor": 6.804122055747361e-06,
+        "candidates_checked": 5
+      }
+    ]
+  },
+  {
+    "start": -8.0,
+    "minimum_in_two_charts": 0.013003322456678939,
+    "charts": [
+      {
+        "norm": 0.013003322456678939,
+        "tangent": 0.7585620589290261,
+        "relative_gram_floor": 0.0030421620056119256,
+        "candidates_checked": 4
+      },
+      {
+        "norm": 0.017517789135216788,
+        "tangent": 1.0,
+        "relative_gram_floor": 6.804122055747361e-06,
+        "candidates_checked": 4
+      }
+    ]
+  }
+]

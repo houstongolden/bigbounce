@@ -1,0 +1,352 @@
+[
+  {
+    "case": "reference",
+    "input_phi": -5.1,
+    "output_phi": 0.0931431588607898,
+    "k": 8.906660565627987e-06,
+    "switch_steepness": 1.0,
+    "volume_adjustment": -0.4370904814436907,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9942681560078758,
+        "total": -877.0343329888583,
+        "forward": {
+          "before_bridge": -882.119655760785,
+          "bridge": 5.067817287162974,
+          "after_bridge": 0.017503225874830337
+        },
+        "adjoint": {
+          "before_bridge": -882.1196521399361,
+          "bridge": 5.0678172871633125,
+          "after_bridge": 0.017503225874823343
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          142.10747686956523
+        ],
+        "before_bridge_absolute_share": 0.9999772442707847,
+        "total": 8818.233522197965,
+        "forward": {
+          "before_bridge": 8818.032856715754,
+          "bridge": 0.1991026451250935,
+          "after_bridge": 0.0015626890607799643
+        },
+        "adjoint": {
+          "before_bridge": 8818.032857656253,
+          "bridge": 0.19910264512507386,
+          "after_bridge": 0.001562689060778599
+        }
+      }
+    }
+  },
+  {
+    "case": "earlier launch",
+    "input_phi": -5.5,
+    "output_phi": 0.0931431588607898,
+    "k": 8.906660565627987e-06,
+    "switch_steepness": 1.0,
+    "volume_adjustment": -0.4370904814436907,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9493923798987656,
+        "total": -124.01592063099815,
+        "forward": {
+          "before_bridge": -117.73976850622216,
+          "bridge": -6.252901272606741,
+          "after_bridge": -0.023249243795701403
+        },
+        "adjoint": {
+          "before_bridge": -117.7397715611531,
+          "bridge": -6.252901272606817,
+          "after_bridge": -0.02324924379569983
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          226.05629416387907
+        ],
+        "before_bridge_absolute_share": 0.9999227907053667,
+        "total": -19107.06159020763,
+        "forward": {
+          "before_bridge": -19105.586325651842,
+          "bridge": -1.4700634102432117,
+          "after_bridge": -0.0051793359701547415
+        },
+        "adjoint": {
+          "before_bridge": -19105.586344360938,
+          "bridge": -1.4700634102433872,
+          "after_bridge": -0.005179335970139665
+        }
+      }
+    }
+  },
+  {
+    "case": "later launch",
+    "input_phi": -4.7,
+    "output_phi": 0.0931431588607898,
+    "k": 8.906660565627987e-06,
+    "switch_steepness": 1.0,
+    "volume_adjustment": -0.4370904814436907,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9944501219513844,
+        "total": 392.5674208581303,
+        "forward": {
+          "before_bridge": 394.7705773428438,
+          "bridge": -2.1953650720228373,
+          "after_bridge": -0.007790735465178796
+        },
+        "adjoint": {
+          "before_bridge": 394.770576405453,
+          "bridge": -2.195365072023067,
+          "after_bridge": -0.007790735465174835
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          89.34356533482705
+        ],
+        "before_bridge_absolute_share": 0.999874915225226,
+        "total": -3420.6806775252476,
+        "forward": {
+          "before_bridge": -3420.2528020412,
+          "bridge": -0.4262472789486243,
+          "after_bridge": -0.0016277931219268287
+        },
+        "adjoint": {
+          "before_bridge": -3420.2528024941566,
+          "bridge": -0.4262472789485692,
+          "after_bridge": -0.001627793121917758
+        }
+      }
+    }
+  },
+  {
+    "case": "longer wavelength",
+    "input_phi": -5.1,
+    "output_phi": 0.0931431588607898,
+    "k": 7.125328452502389e-06,
+    "switch_steepness": 1.0,
+    "volume_adjustment": -0.4370904814436907,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9946049685907442,
+        "total": 749.9216463673158,
+        "forward": {
+          "before_bridge": 754.0116298805992,
+          "bridge": -4.075855044408838,
+          "after_bridge": -0.014126963135187538
+        },
+        "adjoint": {
+          "before_bridge": 754.0116274759839,
+          "bridge": -4.075855044407218,
+          "after_bridge": -0.014126963135180148
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          113.68598149565219
+        ],
+        "before_bridge_absolute_share": 0.9999988495111086,
+        "total": -5885.988134877311,
+        "forward": {
+          "before_bridge": -5885.993750703978,
+          "bridge": 0.006193454116589781,
+          "after_bridge": -0.0005783240991179524
+        },
+        "adjoint": {
+          "before_bridge": -5885.993749854626,
+          "bridge": 0.006193454116616711,
+          "after_bridge": -0.0005783240991161984
+        }
+      }
+    }
+  },
+  {
+    "case": "shorter wavelength",
+    "input_phi": -5.1,
+    "output_phi": 0.0931431588607898,
+    "k": 1.0687992678753584e-05,
+    "switch_steepness": 1.0,
+    "volume_adjustment": -0.4370904814436907,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.994899838529322,
+        "total": 1144.1022934134712,
+        "forward": {
+          "before_bridge": 1149.9975385089954,
+          "bridge": -5.874917824706275,
+          "after_bridge": -0.020321987522771562
+        },
+        "adjoint": {
+          "before_bridge": 1149.9975311164487,
+          "bridge": -5.874917824706752,
+          "after_bridge": -0.020321987522765303
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          170.52897224347828
+        ],
+        "before_bridge_absolute_share": 0.999952638132892,
+        "total": -11874.23041707936,
+        "forward": {
+          "before_bridge": -11873.6680321758,
+          "bridge": -0.5593867673483573,
+          "after_bridge": -0.002998955713433327
+        },
+        "adjoint": {
+          "before_bridge": -11873.66803357881,
+          "bridge": -0.5593867673484199,
+          "after_bridge": -0.0029989557134313246
+        }
+      }
+    }
+  },
+  {
+    "case": "slower switch",
+    "input_phi": -5.1,
+    "output_phi": 0.0931431588607898,
+    "k": 8.906660565627987e-06,
+    "switch_steepness": 0.8,
+    "volume_adjustment": -0.43794353207733433,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9942745460891708,
+        "total": -877.2222033354792,
+        "forward": {
+          "before_bridge": -882.3028796812603,
+          "bridge": 5.063170311498462,
+          "after_bridge": 0.01750332424589191
+        },
+        "adjoint": {
+          "before_bridge": -882.302876373579,
+          "bridge": 5.063170311484723,
+          "after_bridge": 0.017503324245884907
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          142.10742870011003
+        ],
+        "before_bridge_absolute_share": 0.9999767400752796,
+        "total": 8818.557397905617,
+        "forward": {
+          "before_bridge": 8818.35227811274,
+          "bridge": 0.20355599781090675,
+          "after_bridge": 0.0015629833884323481
+        },
+        "adjoint": {
+          "before_bridge": 8818.352278161597,
+          "bridge": 0.20355599781083977,
+          "after_bridge": 0.0015629833884309818
+        }
+      }
+    }
+  },
+  {
+    "case": "faster switch",
+    "input_phi": -5.1,
+    "output_phi": 0.0931431588607898,
+    "k": 8.906660565627987e-06,
+    "switch_steepness": 1.2,
+    "volume_adjustment": -0.4366444745699904,
+    "sampled_minimum_kinetic": 2.0244138222584977e-09,
+    "sampled_minimum_tensor_gradient": 1.0,
+    "sampled_minimum_angular_gradient_product": 0.815914454720996,
+    "passes_transition_screen": true,
+    "results": {
+      "displacement": {
+        "initial_pair": [
+          1.0,
+          0.0
+        ],
+        "before_bridge_absolute_share": 0.9942633204176561,
+        "total": -876.8864978702968,
+        "forward": {
+          "before_bridge": -881.9753050450329,
+          "bridge": 5.071299395389621,
+          "after_bridge": 0.01750315890553088
+        },
+        "adjoint": {
+          "before_bridge": -881.9752989803017,
+          "bridge": 5.071299395390196,
+          "after_bridge": 0.017503158905523872
+        }
+      },
+      "velocity": {
+        "initial_pair": [
+          0.0,
+          142.10750963586375
+        ],
+        "before_bridge_absolute_share": 0.9999776358051862,
+        "total": 8817.99457953317,
+        "forward": {
+          "before_bridge": 8817.797373537987,
+          "bridge": 0.195644859821491,
+          "after_bridge": 0.001562488851769563
+        },
+        "adjoint": {
+          "before_bridge": 8817.797372858478,
+          "bridge": 0.19564485982145416,
+          "after_bridge": 0.0015624888517682014
+        }
+      }
+    }
+  }
+]

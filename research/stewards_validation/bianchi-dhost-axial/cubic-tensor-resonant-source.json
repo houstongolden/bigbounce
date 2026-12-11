@@ -1,0 +1,194 @@
+[
+  {
+    "clock": -5.5,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      0.9999999999999857,
+      0.0022019567562733336
+    ],
+    "closed_form_relative_error": 1.5630929025228698e-14,
+    "relative_error_against_leading": 0.0022019567562733336,
+    "first_wkb_velocity_relative_error_against_leading": 0.00311580604308829,
+    "counterrotating_source_over_leading": 5.809139995129112e-15,
+    "archived_seed_third_over_its_fundamental": 2.4625487359619576e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219166044347204,
+    "scalar_curvature_residual_effect_over_leading": 9.559859836857651,
+    "volume_times_transverse_rate": -7.0178217128301846e-06
+  },
+  {
+    "clock": -6.0,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      0.999999999999984,
+      0.0012324089059926645
+    ],
+    "closed_form_relative_error": 4.8308799198397546e-14,
+    "relative_error_against_leading": 0.0012324089059926645,
+    "first_wkb_velocity_relative_error_against_leading": 0.0017438952939193273,
+    "counterrotating_source_over_leading": 1.8424562437047074e-14,
+    "archived_seed_third_over_its_fundamental": 2.700787031475867e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219702738107744,
+    "scalar_curvature_residual_effect_over_leading": 9.55988540074732,
+    "volume_times_transverse_rate": -7.0174527876802065e-06
+  },
+  {
+    "clock": -6.5,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      0.9999999999999617,
+      0.000689767055947498
+    ],
+    "closed_form_relative_error": 4.9460858942271394e-14,
+    "relative_error_against_leading": 0.000689767055947498,
+    "first_wkb_velocity_relative_error_against_leading": 0.0009760444271275714,
+    "counterrotating_source_over_leading": 1.472696284687703e-14,
+    "archived_seed_third_over_its_fundamental": 2.9239193158662347e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219913972038214,
+    "scalar_curvature_residual_effect_over_leading": 9.559893890768928,
+    "volume_times_transverse_rate": -7.017307912699289e-06
+  },
+  {
+    "clock": -7.0,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      0.9999999999999959,
+      0.0003860563388085139
+    ],
+    "closed_form_relative_error": 1.1747892196181372e-14,
+    "relative_error_against_leading": 0.0003860563388085139,
+    "first_wkb_velocity_relative_error_against_leading": 0.0005462839506212873,
+    "counterrotating_source_over_leading": 6.205771206557118e-14,
+    "archived_seed_third_over_its_fundamental": 2.414196997415123e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219997062226141,
+    "scalar_curvature_residual_effect_over_leading": 9.5598967405546,
+    "volume_times_transverse_rate": -7.017251022115074e-06
+  },
+  {
+    "clock": -7.5,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      1.0000000000000373,
+      0.00021607233779899663
+    ],
+    "closed_form_relative_error": 1.0436801030528261e-13,
+    "relative_error_against_leading": 0.00021607233779899663,
+    "first_wkb_velocity_relative_error_against_leading": 0.0003057504936043699,
+    "counterrotating_source_over_leading": 1.3478848656969422e-13,
+    "archived_seed_third_over_its_fundamental": 2.564313767401361e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2200297334529906,
+    "scalar_curvature_residual_effect_over_leading": 9.559897708120625,
+    "volume_times_transverse_rate": -7.017228682064977e-06
+  },
+  {
+    "clock": -8.0,
+    "factor": 0.8,
+    "positive_source_over_leading": [
+      1.0000000000000526,
+      0.00012093381400753874
+    ],
+    "closed_form_relative_error": 2.2410825051879513e-13,
+    "relative_error_against_leading": 0.00012093381400753874,
+    "first_wkb_velocity_relative_error_against_leading": 0.00017112593758310225,
+    "counterrotating_source_over_leading": 1.6881220457312587e-13,
+    "archived_seed_third_over_its_fundamental": 2.380589627610015e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2200425761773794,
+    "scalar_curvature_residual_effect_over_leading": 9.559898040633845,
+    "volume_times_transverse_rate": -7.017219909498145e-06
+  },
+  {
+    "clock": -5.5,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      1.0000000000000013,
+      0.002148250493913687
+    ],
+    "closed_form_relative_error": 1.7649275251815887e-14,
+    "relative_error_against_leading": 0.002148250493913687,
+    "first_wkb_velocity_relative_error_against_leading": 0.003039810716240754,
+    "counterrotating_source_over_leading": 1.0984808431441875e-14,
+    "archived_seed_third_over_its_fundamental": 2.7349578892713095e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2191656680949308,
+    "scalar_curvature_residual_effect_over_leading": 9.559861199284295,
+    "volume_times_transverse_rate": -7.0178217128301846e-06
+  },
+  {
+    "clock": -6.0,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      1.000000000000003,
+      0.0012023501522576243
+    ],
+    "closed_form_relative_error": 2.5383429786136362e-14,
+    "relative_error_against_leading": 0.0012023501522576243,
+    "first_wkb_velocity_relative_error_against_leading": 0.0017013612522385293,
+    "counterrotating_source_over_leading": 1.9666431985114386e-14,
+    "archived_seed_third_over_its_fundamental": 2.6996976206580624e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2197026202648003,
+    "scalar_curvature_residual_effect_over_leading": 9.55988582754216,
+    "volume_times_transverse_rate": -7.0174527876802065e-06
+  },
+  {
+    "clock": -6.5,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      1.000000000000006,
+      0.0006729434691158605
+    ],
+    "closed_form_relative_error": 7.094078861211288e-14,
+    "relative_error_against_leading": 0.0006729434691158605,
+    "first_wkb_velocity_relative_error_against_leading": 0.0009522384637381497,
+    "counterrotating_source_over_leading": 2.3366234715664697e-14,
+    "archived_seed_third_over_its_fundamental": 2.56267900340528e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219913935125843,
+    "scalar_curvature_residual_effect_over_leading": 9.559894024465377,
+    "volume_times_transverse_rate": -7.017307912699289e-06
+  },
+  {
+    "clock": -7.0,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      0.9999999999999941,
+      0.00037664033045304223
+    ],
+    "closed_form_relative_error": 1.0272645327613626e-13,
+    "relative_error_against_leading": 0.00037664033045304223,
+    "first_wkb_velocity_relative_error_against_leading": 0.0005329599515585446,
+    "counterrotating_source_over_leading": 2.6583990914326007e-14,
+    "archived_seed_third_over_its_fundamental": 3.0622646482832907e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.219997050663475,
+    "scalar_curvature_residual_effect_over_leading": 9.559896782435738,
+    "volume_times_transverse_rate": -7.017251022115074e-06
+  },
+  {
+    "clock": -7.5,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      0.9999999999997712,
+      0.0002108022806116582
+    ],
+    "closed_form_relative_error": 2.4014477477321423e-13,
+    "relative_error_against_leading": 0.0002108022806116582,
+    "first_wkb_velocity_relative_error_against_leading": 0.00029829316470648796,
+    "counterrotating_source_over_leading": 1.205222600729012e-13,
+    "archived_seed_third_over_its_fundamental": 2.6772833250092506e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2200297298309515,
+    "scalar_curvature_residual_effect_over_leading": 9.559897721240095,
+    "volume_times_transverse_rate": -7.017228682064977e-06
+  },
+  {
+    "clock": -8.0,
+    "factor": 0.82,
+    "positive_source_over_leading": [
+      1.0000000000000426,
+      0.00011798420916938286
+    ],
+    "closed_form_relative_error": 5.955979604153609e-13,
+    "relative_error_against_leading": 0.00011798420916938286,
+    "first_wkb_velocity_relative_error_against_leading": 0.00016695213377917114,
+    "counterrotating_source_over_leading": 3.9265026854858324e-13,
+    "archived_seed_third_over_its_fundamental": 2.1183101518647387e-16,
+    "scalar_momentum_residual_effect_over_leading": 3.2200425750428083,
+    "scalar_curvature_residual_effect_over_leading": 9.55989804474358,
+    "volume_times_transverse_rate": -7.017219909498145e-06
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "caption": "Five wavenumbers at the −6.5 start have different zero angles at the match. Their normalized curves nearly overlap once the first harmonics are aligned. The plot compares sampled wavenumbers.",
+  "horizontal": "Phase (degrees)",
+  "vertical": "Normalized exit coefficient (dimensionless)",
+  "data": "cubic-dressed-bessel-phase-shapes.json"
+}

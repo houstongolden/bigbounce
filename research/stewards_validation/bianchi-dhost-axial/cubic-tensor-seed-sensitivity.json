@@ -1,0 +1,121 @@
+{
+  "cases": [
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "baseline_root_count": 1,
+      "closest_negative_boundary": -0.0024956943777230665,
+      "closest_positive_boundary": null,
+      "intervals": [
+        {
+          "lower": null,
+          "upper": -0.004611321807780853,
+          "probe": -0.008038366927321124,
+          "root_count": 1
+        },
+        {
+          "lower": -0.004611321807780853,
+          "upper": -0.0024956943777230665,
+          "probe": -0.0035535080927519606,
+          "root_count": 3
+        },
+        {
+          "lower": -0.0024956943777230665,
+          "upper": null,
+          "probe": 0.0009313507418172031,
+          "root_count": 1
+        }
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "baseline_root_count": 3,
+      "closest_negative_boundary": -0.00011800146667380345,
+      "closest_positive_boundary": 4.260491857838228e-05,
+      "intervals": [
+        {
+          "lower": null,
+          "upper": -0.00011800146667380345,
+          "probe": -0.0005911775019169917,
+          "root_count": 1
+        },
+        {
+          "lower": -0.00011800146667380345,
+          "upper": 4.260491857838228e-05,
+          "probe": -3.7698274047710595e-05,
+          "root_count": 3
+        },
+        {
+          "lower": 4.260491857838228e-05,
+          "upper": null,
+          "probe": 0.0005157809538215705,
+          "root_count": 1
+        }
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "baseline_root_count": 1,
+      "closest_negative_boundary": -0.00014134499957532974,
+      "closest_positive_boundary": null,
+      "intervals": [
+        {
+          "lower": null,
+          "upper": -0.001277527991917243,
+          "probe": -0.005362165332289925,
+          "root_count": 1
+        },
+        {
+          "lower": -0.001277527991917243,
+          "upper": -0.00014134499957532974,
+          "probe": -0.0007094364957462864,
+          "root_count": 3
+        },
+        {
+          "lower": -0.00014134499957532974,
+          "upper": null,
+          "probe": 0.003943292340797353,
+          "root_count": 1
+        }
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "baseline_root_count": 1,
+      "closest_negative_boundary": -0.0002678262317547761,
+      "closest_positive_boundary": null,
+      "intervals": [
+        {
+          "lower": null,
+          "upper": -0.0007736175668694875,
+          "probe": -0.001623057191874608,
+          "root_count": 1
+        },
+        {
+          "lower": -0.0007736175668694875,
+          "upper": -0.0002678262317547761,
+          "probe": -0.0005207218993121318,
+          "root_count": 3
+        },
+        {
+          "lower": -0.0002678262317547761,
+          "upper": null,
+          "probe": 0.0005816133932503443,
+          "root_count": 1
+        }
+      ]
+    }
+  ],
+  "positive_example": {
+    "factor": 0.8,
+    "tensor_seed_scale": 5e-05,
+    "root_counts_at_shallow_and_earlier_start": [
+      1,
+      1
+    ],
+    "maximum_between_start_change": 298.61704238658587
+  }
+}

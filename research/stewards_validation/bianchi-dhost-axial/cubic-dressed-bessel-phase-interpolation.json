@@ -1,0 +1,51 @@
+{
+  "relative_rms_allowance": 0.024750045468046804,
+  "widest_adjacent_sample_gap": 0.010000000000000009,
+  "strict_curvature_upper_limit_sufficient_on_all_sample_brackets": 1980.0036374437407,
+  "midpoint_checks": [
+    {
+      "bracket": [
+        0.78,
+        0.8
+      ],
+      "midpoint": 0.79,
+      "clock": -6.5,
+      "relative_rms_midpoint_residual": 0.0013275830551941817,
+      "relative_rms_residual_fraction_of_allowance": 0.053639620860823835,
+      "minimum_curvature_implied_by_midpoint_residual": 26.551661103883585
+    },
+    {
+      "bracket": [
+        0.78,
+        0.8
+      ],
+      "midpoint": 0.79,
+      "clock": -8.0,
+      "relative_rms_midpoint_residual": 0.0013271267413379408,
+      "relative_rms_residual_fraction_of_allowance": 0.05362118397120963,
+      "minimum_curvature_implied_by_midpoint_residual": 26.542534826758768
+    },
+    {
+      "bracket": [
+        0.82,
+        0.84
+      ],
+      "midpoint": 0.83,
+      "clock": -6.5,
+      "relative_rms_midpoint_residual": 0.0009395152619429031,
+      "relative_rms_residual_fraction_of_allowance": 0.037960142867448504,
+      "minimum_curvature_implied_by_midpoint_residual": 18.79030523885803
+    },
+    {
+      "bracket": [
+        0.82,
+        0.84
+      ],
+      "midpoint": 0.83,
+      "clock": -8.0,
+      "relative_rms_midpoint_residual": 0.0009392948070179123,
+      "relative_rms_residual_fraction_of_allowance": 0.037951235614115356,
+      "minimum_curvature_implied_by_midpoint_residual": 18.78589614035821
+    }
+  ]
+}

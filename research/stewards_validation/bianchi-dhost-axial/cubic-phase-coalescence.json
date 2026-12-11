@@ -1,0 +1,104 @@
+{
+  "DOP853": [
+    {
+      "wavenumber_factor": 0.8,
+      "transitions": [
+        {
+          "weight": 0.21000824730882822,
+          "theta": 2.6759833481392428,
+          "angular_curvature": -15443.028486886382,
+          "weight_slope": -4748.332763457784,
+          "predicted_splitting_coefficient": 0.7841864519591555,
+          "splits": [
+            {
+              "offset": -0.01,
+              "left_theta": 2.6011950398387507,
+              "right_theta": 2.7565448095028193,
+              "half_separation_over_sqrt_offset": 0.7767488483203433
+            },
+            {
+              "offset": -0.001,
+              "left_theta": 2.6515049675156277,
+              "right_theta": 2.7010537942035353,
+              "half_separation_over_sqrt_offset": 0.7834357386136251
+            },
+            {
+              "offset": -0.0001,
+              "left_theta": 2.668171913766802,
+              "right_theta": 2.683854139985166,
+              "half_separation_over_sqrt_offset": 0.7841113109182007
+            },
+            {
+              "offset": -1e-05,
+              "left_theta": 2.673506525234782,
+              "right_theta": 2.678466108303841,
+              "half_separation_over_sqrt_offset": 0.7841789371516904
+            }
+          ],
+          "direct_probes": [
+            {
+              "weight": 0.20900824730882822,
+              "theta": 2.6759833481392428,
+              "direct": 4.748332763796043,
+              "cubic": 4.748332763457256
+            },
+            {
+              "weight": 0.21000824730882822,
+              "theta": 2.6759833481392428,
+              "direct": 2.363890416745562e-08,
+              "cubic": -2.2737367544323206e-13
+            },
+            {
+              "weight": 0.21100824730882822,
+              "theta": 2.6759833481392428,
+              "direct": -4.748332740551518,
+              "cubic": -4.748332763458166
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wavenumber_factor": 1.0,
+      "transitions": []
+    },
+    {
+      "wavenumber_factor": 1.2,
+      "transitions": []
+    }
+  ],
+  "independent_longer_mode": {
+    "weight": 0.2100082433297885,
+    "theta": 2.6759833475074815,
+    "angular_curvature": -15443.028555570438,
+    "weight_slope": -4748.3327966260085,
+    "predicted_splitting_coefficient": 0.7841864529541545,
+    "splits": [
+      {
+        "offset": -0.01,
+        "left_theta": 2.601195039099,
+        "right_theta": 2.7565448089621496,
+        "half_separation_over_sqrt_offset": 0.7767488493157471
+      },
+      {
+        "offset": -0.001,
+        "left_theta": 2.651504966851539,
+        "right_theta": 2.701053793602369,
+        "half_separation_over_sqrt_offset": 0.7834357396085181
+      },
+      {
+        "offset": -0.0001,
+        "left_theta": 2.6681719131250174,
+        "right_theta": 2.683854139363254,
+        "half_separation_over_sqrt_offset": 0.7841113119118281
+      },
+      {
+        "offset": -1e-05,
+        "left_theta": 2.673506524599888,
+        "right_theta": 2.678466107675194,
+        "half_separation_over_sqrt_offset": 0.7841789381394283
+      }
+    ],
+    "direct_probes": []
+  }
+}

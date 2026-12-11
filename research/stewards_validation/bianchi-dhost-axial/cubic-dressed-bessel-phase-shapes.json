@@ -1,0 +1,171 @@
+{
+  "reference": {
+    "factor": 0.8,
+    "clock": -6.5,
+    "relative_repeated_root_margin": 0.03221361543151705
+  },
+  "furthest_sample_distance": 0.007463569963470247,
+  "remaining_rms_allowance_above_convex_hull": 0.024750045468046804,
+  "samples": [
+    {
+      "factor": 0.78,
+      "clock": -6.5,
+      "first_harmonic_phase_radians": -1.9807030093240032,
+      "normalized_aligned_harmonics": [
+        0.9459135601903172,
+        0.0,
+        0.32058652735716653,
+        -0.04971735235460212
+      ],
+      "relative_repeated_root_margin": 0.032997397279325026,
+      "roots_radians": [
+        3.037492275577529
+      ],
+      "distance_from_reference": 0.004296939514809437
+    },
+    {
+      "factor": 0.78,
+      "clock": -8.0,
+      "first_harmonic_phase_radians": -1.9807031040023706,
+      "normalized_aligned_harmonics": [
+        0.945911947139445,
+        0.0,
+        0.3205912606304477,
+        -0.049717520716986756
+      ],
+      "relative_repeated_root_margin": 0.032995944539035704,
+      "roots_radians": [
+        3.0375021533908693
+      ],
+      "distance_from_reference": 0.004292026417665947
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "first_harmonic_phase_radians": 0.2050206819887332,
+      "normalized_aligned_harmonics": [
+        0.9445150846010054,
+        0.0,
+        0.324536349256705,
+        -0.050669645472269174
+      ],
+      "relative_repeated_root_margin": 0.03221361543151705,
+      "roots_radians": [
+        2.091013753916712
+      ],
+      "distance_from_reference": 0.0
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "first_harmonic_phase_radians": 0.20502067317096273,
+      "normalized_aligned_harmonics": [
+        0.9445133866382655,
+        0.0,
+        0.324541262308667,
+        -0.05066982849992235
+      ],
+      "relative_repeated_root_margin": 0.03221191698372009,
+      "roots_radians": [
+        2.0910239732183244
+      ],
+      "distance_from_reference": 5.201409056141301e-06
+    },
+    {
+      "factor": 0.81,
+      "clock": -6.5,
+      "first_harmonic_phase_radians": 1.3050425375155474,
+      "normalized_aligned_harmonics": [
+        0.9440078065958035,
+        0.0,
+        0.32588394600724496,
+        -0.05146760943474276
+      ],
+      "relative_repeated_root_margin": 0.032199210796065435,
+      "roots_radians": [
+        0.053216779964472466
+      ],
+      "distance_from_reference": 0.0016462364538650108
+    },
+    {
+      "factor": 0.81,
+      "clock": -8.0,
+      "first_harmonic_phase_radians": 1.3050425332916484,
+      "normalized_aligned_harmonics": [
+        0.9440061406893676,
+        0.0,
+        0.32588867776461705,
+        -0.051468204219649275
+      ],
+      "relative_repeated_root_margin": 0.03219776696934125,
+      "roots_radians": [
+        0.05322707725300045
+      ],
+      "distance_from_reference": 0.0016509125874867273
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "first_harmonic_phase_radians": 2.397008691777968,
+      "normalized_aligned_harmonics": [
+        0.9433867025683423,
+        0.0,
+        0.327783639155408,
+        -0.05078794462534572
+      ],
+      "relative_repeated_root_margin": 0.031047880707081674,
+      "roots_radians": [
+        1.1481475898069717
+      ],
+      "distance_from_reference": 0.003439786677611556
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "first_harmonic_phase_radians": 2.397008687036932,
+      "normalized_aligned_harmonics": [
+        0.9433849479166706,
+        0.0,
+        0.32778863268133157,
+        -0.0507883089811404
+      ],
+      "relative_repeated_root_margin": 0.031046137816985737,
+      "roots_radians": [
+        1.1481581491759456
+      ],
+      "distance_from_reference": 0.0034450888853145294
+    },
+    {
+      "factor": 0.84,
+      "clock": -6.5,
+      "first_harmonic_phase_radians": -1.6926593016073135,
+      "normalized_aligned_harmonics": [
+        0.9420891227390199,
+        0.0,
+        0.3311135855520017,
+        -0.05321539513825969
+      ],
+      "relative_repeated_root_margin": 0.031141657051448595,
+      "roots_radians": [
+        0.20967551276188265
+      ],
+      "distance_from_reference": 0.007458295354963326
+    },
+    {
+      "factor": 0.84,
+      "clock": -8.0,
+      "first_harmonic_phase_radians": -1.6926592978931,
+      "normalized_aligned_harmonics": [
+        0.9420873061168947,
+        0.0,
+        0.3311186530917998,
+        -0.053216024166454504
+      ],
+      "relative_repeated_root_margin": 0.0311398844092615,
+      "roots_radians": [
+        0.20968623785073687
+      ],
+      "distance_from_reference": 0.007463569963470247
+    }
+  ]
+}

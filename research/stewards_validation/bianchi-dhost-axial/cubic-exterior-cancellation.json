@@ -1,0 +1,148 @@
+{
+  "split": [
+    {
+      "factor": 0.78,
+      "clock": -6.5,
+      "phase": 1.88,
+      "scalar_forcing": 76799981.60726361,
+      "direct_tensor_forcing": -76797299.89143986,
+      "sum": 2681.7158237546682,
+      "joint_inherited": 2681.7158240789686,
+      "relative_closure_error": 1.209301678756201e-10,
+      "cancellation_ratio": 28638.374329960145
+    },
+    {
+      "factor": 0.8,
+      "clock": -6.5,
+      "phase": 1.88,
+      "scalar_forcing": 51548943.09508862,
+      "direct_tensor_forcing": -51551370.97077971,
+      "sum": -2427.875691086054,
+      "joint_inherited": -2427.8756910925676,
+      "relative_closure_error": 2.682921979076465e-12,
+      "cancellation_ratio": 21233.117972246513
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "phase": 1.88,
+      "scalar_forcing": 17229316.016936168,
+      "direct_tensor_forcing": -17231033.054543898,
+      "sum": -1717.037607729435,
+      "joint_inherited": -1717.0376067643626,
+      "relative_closure_error": 5.620566070193158e-10,
+      "cancellation_ratio": 10035.326528071659
+    },
+    {
+      "factor": 0.78,
+      "clock": -8.0,
+      "phase": 1.88,
+      "scalar_forcing": 2614656159.237263,
+      "direct_tensor_forcing": -2614651159.398209,
+      "sum": 4999.839054107666,
+      "joint_inherited": 4999.839172369284,
+      "relative_closure_error": 2.3653084393785776e-08,
+      "cancellation_ratio": 522948.06511604955
+    },
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "phase": 1.88,
+      "scalar_forcing": 1753248475.9966183,
+      "direct_tensor_forcing": -1753260901.3280733,
+      "sum": -12425.331454992294,
+      "joint_inherited": -12425.331506847997,
+      "relative_closure_error": 4.173385844392276e-09,
+      "cancellation_ratio": 141103.75306114202
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "phase": 1.88,
+      "scalar_forcing": 582825707.6967919,
+      "direct_tensor_forcing": -582825916.3059136,
+      "sum": -208.6091216802597,
+      "joint_inherited": -208.60908835704504,
+      "relative_closure_error": 1.5973999468726793e-07,
+      "cancellation_ratio": 2793865.923078978
+    }
+  ],
+  "joint": [
+    {
+      "factor": 0.78,
+      "clock": -6.5,
+      "theta": 1.88,
+      "total": 1346.0162624437214,
+      "fresh": -1335.6995616352474
+    },
+    {
+      "factor": 0.82,
+      "clock": -6.5,
+      "theta": 1.88,
+      "total": 1694.8792910104287,
+      "fresh": 3411.9168977747913
+    },
+    {
+      "factor": 0.78,
+      "clock": -8.0,
+      "theta": 1.88,
+      "total": 3664.139610734037,
+      "fresh": -1335.6995616352474
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "theta": 1.88,
+      "total": 3203.3078094177463,
+      "fresh": 3411.9168977747913
+    },
+    {
+      "clock": -6.5,
+      "theta": 1.88,
+      "total": -7166.514036948668,
+      "fresh": -4738.6383458561,
+      "factor": 0.8
+    },
+    {
+      "clock": -8.0,
+      "theta": 1.88,
+      "total": -17163.969852704096,
+      "fresh": -4738.6383458561,
+      "factor": 0.8
+    }
+  ],
+  "compensated": [
+    {
+      "factor": 0.8,
+      "clock": -8.0,
+      "theta": 1.88,
+      "total": -17163.969838596935,
+      "matched_higher": [
+        22.34968649874121,
+        -1808493.0136282418,
+        -1886.8654824190914,
+        -203659.1214339727
+      ],
+      "joint_total": -17163.969852704096,
+      "absolute_error": 1.4107161405263469e-05,
+      "relative_total_error": 8.21905510573998e-10,
+      "relative_inherited_error": 1.1353549317769559e-09
+    },
+    {
+      "factor": 0.82,
+      "clock": -8.0,
+      "theta": 1.88,
+      "total": 3203.3078126121045,
+      "matched_higher": [
+        22.905556677500464,
+        -1947135.150678193,
+        -1982.1527363916152,
+        -219343.13392375977
+      ],
+      "joint_total": 3203.3078094177463,
+      "absolute_error": 3.194358214386739e-06,
+      "relative_total_error": 9.972061395396673e-10,
+      "relative_inherited_error": 1.5312651234635724e-08
+    }
+  ]
+}

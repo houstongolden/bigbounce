@@ -1,0 +1,88 @@
+{
+  "factor": 0.8,
+  "reference_clock": -6.5,
+  "results": [
+    {
+      "start": -6.5,
+      "full_mode_norm": 0.0155412329137124,
+      "scalar": {
+        "norm": 0.015541246182647038,
+        "phase": 1.5847609245771783,
+        "mode_amplitudes": [
+          0.01321764293633334,
+          -0.008174609967285197
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [
+          {
+            "phase": 2.595704053240982,
+            "relative_incompatibility": 0.8173466668785482
+          },
+          {
+            "phase": 2.6397670846048467,
+            "relative_incompatibility": 0.7967196898419582
+          }
+        ],
+        "stationary_points_and_endpoints_checked": 10
+      },
+      "tensor": {
+        "norm": 11.788885726816638,
+        "phase": 1.615111782895535,
+        "mode_amplitudes": [
+          -10.909960611790579,
+          -4.466607899639188
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      }
+    },
+    {
+      "start": -8.0,
+      "full_mode_norm": 0.015540427706864068,
+      "scalar": {
+        "norm": 0.015540440974912303,
+        "phase": 1.5847484744924478,
+        "mode_amplitudes": [
+          0.013217161489051601,
+          -0.008173857587887403
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [
+          {
+            "phase": 2.595704053240982,
+            "relative_incompatibility": 0.8173341541399916
+          },
+          {
+            "phase": 2.6397670846048467,
+            "relative_incompatibility": 0.7967077477766007
+          }
+        ],
+        "stationary_points_and_endpoints_checked": 10
+      },
+      "tensor": {
+        "norm": 11.788387978224524,
+        "phase": 1.6150925063119226,
+        "mode_amplitudes": [
+          -10.909241787678257,
+          -4.467049892616265
+        ],
+        "roots_at_99_and_101_percent": [
+          1,
+          3
+        ],
+        "rank_loss_phases": [],
+        "stationary_points_and_endpoints_checked": 10
+      }
+    }
+  ]
+}

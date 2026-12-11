@@ -1,0 +1,90 @@
+{
+  "DOP853": {
+    "start_phi": -5.5,
+    "end_phi": 0.0931431588607898,
+    "fixed_k": 8.906660565627987e-06,
+    "half_width": 0.02,
+    "results": [
+      {
+        "phase": "displacement",
+        "restart_phi": -5.1,
+        "direct": -124.01592063099815,
+        "carried_pair": [
+          -1.1050252241302527,
+          -87.11073927425136
+        ],
+        "local_phase": -2.6351243149961325,
+        "local_radius": 1.2636612979849604,
+        "outgoing": {
+          "full_carry": -124.01592079211423,
+          "clear_higher": 6131.182830521698,
+          "replace_linear": 852392.246646516,
+          "fresh": -877.0343327358519,
+          "unit_radius_carried_phase": 3038.450832343424,
+          "carried_radius_fresh_phase": -1769.7366650624253
+        },
+        "reset_interaction": -859524.4797305657
+      },
+      {
+        "phase": "displacement",
+        "restart_phi": -4.7,
+        "direct": -124.01592063099815,
+        "carried_pair": [
+          1.5586155772860146,
+          29.376345043794075
+        ],
+        "local_phase": 0.20790930706965285,
+        "local_radius": 1.59291973690839,
+        "outgoing": {
+          "full_carry": -124.01592067065303,
+          "clear_higher": 4095.2104352886304,
+          "replace_linear": 22776.59130808201,
+          "fresh": 392.5674208537781,
+          "unit_radius_carried_phase": 1013.1985114332019,
+          "carried_radius_fresh_phase": 1586.7040666696612
+        },
+        "reset_interaction": -26603.250243187515
+      },
+      {
+        "phase": "velocity",
+        "restart_phi": -5.1,
+        "direct": -19107.06159020763,
+        "carried_pair": [
+          0.6111265794971679,
+          -156.39516841777032
+        ],
+        "local_phase": -1.0638959648469715,
+        "local_radius": 1.2588356428626424,
+        "outgoing": {
+          "full_carry": -19107.061590363923,
+          "clear_higher": -8807.42287024937,
+          "replace_linear": 64945.05775368318,
+          "fresh": 8818.233522252538,
+          "unit_radius_carried_phase": -4415.112308343564,
+          "carried_radius_fresh_phase": 17590.925479295096
+        },
+        "reset_interaction": -66426.4629515452
+      },
+      {
+        "phase": "velocity",
+        "restart_phi": -4.7,
+        "direct": -19107.06159020763,
+        "carried_pair": [
+          -0.32202298564338044,
+          138.96719562032126
+        ],
+        "local_phase": 1.7749443651293517,
+        "local_radius": 1.588409599336811,
+        "outgoing": {
+          "full_carry": -19107.061590313384,
+          "clear_higher": -12643.131327646175,
+          "replace_linear": 61338.822801074224,
+          "fresh": -3420.6806774990164,
+          "unit_radius_carried_phase": -3154.7659161637357,
+          "carried_radius_fresh_phase": -13708.81903276145
+        },
+        "reset_interaction": -71223.43374124046
+      }
+    ]
+  }
+}

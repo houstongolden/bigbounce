@@ -1,0 +1,51 @@
+{
+  "factor": 0.82,
+  "maps": [
+    {
+      "clock": -6.5,
+      "basis": [
+        -319.54305338315436,
+        933.6486348187801,
+        -1003.2492691095282,
+        291.42919512968615
+      ],
+      "peak": 900.8130237492455,
+      "roots": [
+        1.1481460951339055
+      ],
+      "earlier_scalar_roots": [
+        0.03620182133333927
+      ],
+      "repeated_root_margin": 0.031046852523916292,
+      "held_out_phase": 1.35,
+      "held_out_rtol": 3e-09,
+      "held_out_direct": 101.87347742278628,
+      "held_out_fit": 101.87347741275013,
+      "held_out_abs_error": 1.0036146136371826e-08
+    },
+    {
+      "clock": -8.0,
+      "basis": [
+        -319.5416955751122,
+        933.6572117813799,
+        -1003.2582733275209,
+        291.42624174500696
+      ],
+      "peak": 900.817718229901,
+      "roots": [
+        1.1481580698475662
+      ],
+      "earlier_scalar_roots": [
+        0.029192348218891162
+      ],
+      "repeated_root_margin": 0.031046095784020022,
+      "held_out_phase": 1.35,
+      "held_out_rtol": 3e-09,
+      "held_out_direct": 101.86927222188052,
+      "held_out_fit": 101.86927220425295,
+      "held_out_abs_error": 1.762757051437802e-08
+    }
+  ],
+  "maximum_between_start_change": 0.004724924283651021,
+  "earlier_scalar_maximum_between_start_change": 205.61493330383954
+}

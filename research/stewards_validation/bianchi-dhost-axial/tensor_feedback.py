@@ -7,7 +7,7 @@ from scipy.integrate import quad, solve_ivp
 from scipy.optimize import brentq
 
 from axial_cubic import local_terms
-from axial_dhost import COEFFICIENTS, density, integrate, matter
+from axial_dhost import BETA, COEFFICIENTS, density, integrate, matter
 from homogeneous_metric_response import force
 from homogeneous_tensor_contact import coefficients
 from regular_axial import RATIOS, background
@@ -26,9 +26,9 @@ def tensor_sources(A,v,K,F,G,homogeneous,second):
             (v*kinetic2/2+shift2*A/4,-3*gradient2*K*K*A/2+3*shift2*v/4))
 
 
-def exact_fourier_derivative(A,v,K,X,homogeneous,second,r):
+def exact_fourier_derivative(A,v,K,X,homogeneous,second,r, *, curvature=COEFFICIENTS["x3"]):
     """Complex-step derivative of the exact fixed-metric tensor Hamilton equations."""
-    f2,f3=COEFFICIENTS["x3"]
+    f2,f3=curvature
     step=1e-19j
     z=np.arange(48)*(2*np.pi/48)
     w,e,lapse0=(value*step for value in homogeneous)
@@ -102,16 +102,24 @@ def retarded_split(terms, incoming, outgoing, target, left, right, bounce, *, va
 
 def feedback_equations(sol, axis, H0, momentum_unit, k):
     """Use one canonical normalization at every integration or restart slice."""
+    def material(phi):
+        h,y,_,_,mean=sol(phi)
+        return h,y,math.exp(3*mean),local_terms(sol,axis,phi,COEFFICIENTS["x3"]),coefficients(sol,phi),BETA
+
+    return feedback_equations_for_material(material, H0, momentum_unit, k)
+
+
+def feedback_equations_for_material(material, H0, momentum_unit, k):
+    """Use the same ADM vertices with locally evaluated material coefficients."""
     def local(phi,state):
-        H,y,_,_,mean=sol(phi)
-        volume=math.exp(3*mean)
-        D,C,B,delta,F,G,ai2,_=local_terms(sol,axis,phi,COEFFICIENTS["x3"])
+        H,y,volume,terms,homogeneous_point,beta=material(phi)
+        D,C,B,delta,F,G,ai2,_=terms
         K=k*math.sqrt(ai2)
         A,P,w,e,pw,pe,Z,Pz=state[:8]
         v=P*momentum_unit/volume
         T,Q=v*v/2,(K*A)**2/2
         q=4*K*K
-        flow0,alpha0=force(coefficients(sol,phi),H,(w,e,H0*pw,H0*pe),T,Q)
+        flow0,alpha0=force(homogeneous_point,H,(w,e,H0*pw,H0*pe),T,Q,beta=beta)
         flow2,dpz,alpha2,xi2,_=regular_scalar(
             Z,Pz*momentum_unit/volume,(D,C,B,delta,F,G,q),auxiliary_sources(A,v,K,F,G))
         return volume,y,K,F,G,A,v,(w,e,alpha0),(Z,alpha2,xi2),flow0,flow2,dpz

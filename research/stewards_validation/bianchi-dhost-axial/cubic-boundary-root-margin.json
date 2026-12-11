@@ -1,0 +1,549 @@
+{
+  "margins": [
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "name": "abrupt",
+      "roots": [
+        0.5535820186678753,
+        2.112974073345211,
+        2.6275794819892826
+      ],
+      "nearest_repeated_root_phase": 2.3624273529005615,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.1269624153120796,
+      "harmonic_coefficients": [
+        240.87470106527007,
+        -4701.1466246477485,
+        4010.5257825769454,
+        2637.5929566073964
+      ],
+      "nearest_perturbation": [
+        429.4420427160138,
+        -424.1218274064015,
+        -418.7357068314449,
+        -434.6955260397998
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "name": "ramp",
+      "roots": [
+        0.5685068268610771
+      ],
+      "nearest_repeated_root_phase": 0.32517630477885495,
+      "multiplicity": 3,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": [
+        1,
+        3
+      ],
+      "rms_coefficient_distance": 0.033202785096507294,
+      "harmonic_coefficients": [
+        1847.306687949278,
+        -5145.134567473474,
+        -1347.8082401944048,
+        1041.6781165431303
+      ],
+      "nearest_perturbation": [
+        -112.83114494085991,
+        0.5225188565011436,
+        -150.62871772643953,
+        -26.91932263627779
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "name": "prepared",
+      "roots": [
+        0.17901508709166603,
+        1.2291872558094328,
+        2.258594074982039
+      ],
+      "nearest_repeated_root_phase": 1.7445305438397536,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.6850487360830442,
+      "harmonic_coefficients": [
+        3080.9560281218583,
+        -5060.643920782386,
+        90216.22751123382,
+        -155681.5107441165
+      ],
+      "nearest_perturbation": [
+        15074.737737690552,
+        -85894.20134959453,
+        -43422.413330871714,
+        75627.74334771448
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.8,
+      "name": "resonant",
+      "roots": [
+        1.0112931348865386
+      ],
+      "nearest_repeated_root_phase": 1.9527698456394313,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        3
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.24986630630511245,
+      "harmonic_coefficients": [
+        626.6552671623369,
+        -166.06214411487002,
+        203.580557451073,
+        97.99262728924309
+      ],
+      "nearest_perturbation": [
+        -45.21386841433067,
+        112.55549836669859,
+        110.51274750492202,
+        -49.99966748367084
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "name": "abrupt",
+      "roots": [
+        2.5117267973790147
+      ],
+      "nearest_repeated_root_phase": 0.9207587481326134,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        3
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.0070996970398126795,
+      "harmonic_coefficients": [
+        2269.0097835664765,
+        3387.1717252297394,
+        3757.0837198230456,
+        -1410.1999380360107
+      ],
+      "nearest_perturbation": [
+        -17.381201226496135,
+        -22.862069179654156,
+        26.677585697099527,
+        -10.634227034681643
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "name": "ramp",
+      "roots": [
+        2.7618552080602115
+      ],
+      "nearest_repeated_root_phase": 2.5096661076874267,
+      "multiplicity": 3,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": [
+        1,
+        3
+      ],
+      "rms_coefficient_distance": 0.034394465484922455,
+      "harmonic_coefficients": [
+        3207.664229659137,
+        4580.032564951929,
+        -1614.039743023788,
+        667.4816980862013
+      ],
+      "nearest_perturbation": [
+        73.15822567229503,
+        -98.46077462509646,
+        -140.4263373313879,
+        -76.3508936849591
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "name": "prepared",
+      "roots": [
+        0.2799321634649905,
+        1.3052548834762412,
+        2.365661724417058
+      ],
+      "nearest_repeated_root_phase": 0.7928374715829096,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.6799964723216969,
+      "harmonic_coefficients": [
+        4381.5782567808055,
+        5694.251087037235,
+        137102.75503042276,
+        -130712.02953643727
+      ],
+      "nearest_perturbation": [
+        63970.09489600092,
+        64929.032923015984,
+        -65873.59766576739,
+        62996.99586400976
+      ]
+    },
+    {
+      "clock": -6.5,
+      "factor": 0.82,
+      "name": "resonant",
+      "roots": [
+        0.03620182133333927
+      ],
+      "nearest_repeated_root_phase": 1.1335829434410316,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        3
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.0409329715987808,
+      "harmonic_coefficients": [
+        -198.23930773155905,
+        347.56366116241884,
+        169.44498103191097,
+        157.6044976961823
+      ],
+      "nearest_perturbation": [
+        -5.6647105943658245,
+        -12.12011955753949,
+        12.931817523326274,
+        3.428460259411391
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "name": "abrupt",
+      "roots": [
+        0.24349055916297768,
+        1.642746500989011,
+        1.7920621200553857
+      ],
+      "nearest_repeated_root_phase": 1.717673896634749,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.010992681599726805,
+      "harmonic_coefficients": [
+        4002.5352895316246,
+        -8627.472291742284,
+        4791.538950506203,
+        -8053.526975293351
+      ],
+      "nearest_perturbation": [
+        15.18877370890123,
+        -102.6664162690371,
+        -44.26504819397279,
+        93.8706417613765
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "name": "ramp",
+      "roots": [
+        0.007605786764979952
+      ],
+      "nearest_repeated_root_phase": 0.30165781157912663,
+      "multiplicity": 3,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": [
+        1,
+        3
+      ],
+      "rms_coefficient_distance": 0.03428822754791767,
+      "harmonic_coefficients": [
+        3543.4896471322595,
+        -12468.587225430234,
+        -3502.9301577314186,
+        2343.317238332071
+      ],
+      "nearest_perturbation": [
+        296.0345689602204,
+        128.94578211752514,
+        115.29505810751061,
+        317.5943231371719
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "name": "prepared",
+      "roots": [
+        0.17878241970022168,
+        1.2245015717098582,
+        2.2656117842225125
+      ],
+      "nearest_repeated_root_phase": 1.745554425829762,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.6995904668386516,
+      "harmonic_coefficients": [
+        11120.069777233351,
+        -9067.432442656718,
+        519136.2869022973,
+        -891527.1872739481
+      ],
+      "nearest_perturbation": [
+        88742.59425003287,
+        -502622.41784359893,
+        -255496.76158636692,
+        441843.804722948
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.8,
+      "name": "resonant",
+      "roots": [
+        1.0449777040263193,
+        1.8245304910332383,
+        2.306673538703766
+      ],
+      "nearest_repeated_root_phase": 2.082351752598866,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.07348503089837669,
+      "harmonic_coefficients": [
+        357.52901118980617,
+        24.55469092479703,
+        201.36427443235743,
+        100.71867348336357
+      ],
+      "nearest_perturbation": [
+        10.765669252221,
+        -19.176379863416642,
+        -21.977309400086703,
+        0.7943869630907151
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "name": "abrupt",
+      "roots": [
+        1.0846864921149129,
+        1.5376331693105838,
+        2.6628693249147743
+      ],
+      "nearest_repeated_root_phase": 1.3056942097207447,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.09905671369280974,
+      "harmonic_coefficients": [
+        8408.428953223063,
+        6371.370363289054,
+        8969.105645673471,
+        5784.409669044195
+      ],
+      "nearest_perturbation": [
+        275.40235018865894,
+        1014.4024577712804,
+        -750.5836612086028,
+        -735.8552631792072
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "name": "ramp",
+      "roots": [
+        2.195962541646768
+      ],
+      "nearest_repeated_root_phase": 2.4863265203780696,
+      "multiplicity": 3,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": [
+        1,
+        3
+      ],
+      "rms_coefficient_distance": 0.03286322720595387,
+      "harmonic_coefficients": [
+        8329.652728480161,
+        10321.95825931766,
+        -4093.217454052214,
+        1365.7080838337852
+      ],
+      "nearest_perturbation": [
+        -270.70199432656887,
+        163.9936950807221,
+        24.329905410212973,
+        330.66917943510225
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "name": "prepared",
+      "roots": [
+        0.2761473246674475,
+        1.311234417031871,
+        2.365190252626062
+      ],
+      "nearest_repeated_root_phase": 0.7937675333095132,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        3,
+        1
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.6921747350795094,
+      "harmonic_coefficients": [
+        14816.951540786424,
+        17265.144389932742,
+        787287.4126258288,
+        -748004.2744220288
+      ],
+      "nearest_perturbation": [
+        372763.7648072093,
+        379056.17087693245,
+        -385242.37341742235,
+        366366.91820746864
+      ]
+    },
+    {
+      "clock": -8.0,
+      "factor": 0.82,
+      "name": "resonant",
+      "roots": [
+        0.029192348218891162
+      ],
+      "nearest_repeated_root_phase": 1.067850507140169,
+      "multiplicity": 2,
+      "root_counts_at_99_and_101_percent_of_perturbation": [
+        1,
+        3
+      ],
+      "root_counts_for_signed_slope_perturbations_at_triple_root": null,
+      "rms_coefficient_distance": 0.23086893060838184,
+      "harmonic_coefficients": [
+        -201.3253104288208,
+        554.0722384471692,
+        171.83927356922257,
+        158.76550035768372
+      ],
+      "nearest_perturbation": [
+        -49.90688372724909,
+        -90.71774329104102,
+        103.34071824068323,
+        6.411079837601158
+      ]
+    }
+  ],
+  "endpoint_coefficient_chords": [
+    {
+      "factor": 0.8,
+      "name": "abrupt",
+      "events": [
+        {
+          "weight": 0.10322346148041596,
+          "theta": 2.287855776195486,
+          "roots_before": 3,
+          "roots_after": 1
+        },
+        {
+          "weight": 0.9623401101242647,
+          "theta": 1.7253986993304928,
+          "roots_before": 1,
+          "roots_after": 3
+        }
+      ]
+    },
+    {
+      "factor": 0.8,
+      "name": "ramp",
+      "events": []
+    },
+    {
+      "factor": 0.8,
+      "name": "prepared",
+      "events": []
+    },
+    {
+      "factor": 0.8,
+      "name": "resonant",
+      "events": [
+        {
+          "weight": 0.8506959262288762,
+          "theta": 2.0681053140219348,
+          "roots_before": 1,
+          "roots_after": 3
+        }
+      ]
+    },
+    {
+      "factor": 0.82,
+      "name": "abrupt",
+      "events": [
+        {
+          "weight": 0.43177388306322306,
+          "theta": 1.1894242892284095,
+          "roots_before": 1,
+          "roots_after": 3
+        }
+      ]
+    },
+    {
+      "factor": 0.82,
+      "name": "ramp",
+      "events": []
+    },
+    {
+      "factor": 0.82,
+      "name": "prepared",
+      "events": []
+    },
+    {
+      "factor": 0.82,
+      "name": "resonant",
+      "events": []
+    }
+  ]
+}

@@ -13,20 +13,20 @@ from homogeneous_tensor_contact import coefficients, covector_pair, shape_impuls
 from axial_dhost import matter
 
 
-def scalar_terms(point):
+def scalar_terms(point, beta=BETA):
     p,l,b,x,g,V,F,G,C = point
     r = (-2*(p+l)+2*b/3,-2*p+b/3)
     W = (p-b/2,l-b/2)
-    pressure = (1-g)*x+BETA*x*x-V
+    pressure = (1-g)*x+beta*x*x-V
     # This is h0 - r · h0,r at the background point, equivalently -L0/V.
     m = p*p+2*p*l-b*(2*p+l)/3-pressure
     return r,W,m
 
 
-def force(point,H,state,T,Q):
+def force(point,H,state,T,Q, *, beta=BETA):
     w,e,a,d = state
     *_,F,G,C = point
-    r,W,m = scalar_terms(point)
+    r,W,m = scalar_terms(point, beta)
     j1,j2 = 2*a-r[0]*w,a+d-r[1]*w
     source = T+G*Q
     alpha = (W[0]*j1+W[1]*j2+source)/(2*C)
@@ -35,7 +35,7 @@ def force(point,H,state,T,Q):
             -3*H*d+2*F*Q), alpha
 
 
-def exact_direction_check(point,H,direction,kinetic,gradient):
+def exact_direction_check(point,H,direction,kinetic,gradient, *, beta=BETA, curvature=COEFFICIENTS["x3"]):
     """Differentiate the exact homogeneous constrained Hamilton equations."""
     with localcontext() as ctx:
         ctx.prec=85
@@ -44,8 +44,8 @@ def exact_direction_check(point,H,direction,kinetic,gradient):
         M = Decimal
         B = (2*b/3,b/3)
         r0 = (-2*(p+l)+B[0],-2*p+B[1])
-        f2,f3 = [M(str(v)) for v in COEFFICIENTS["x3"]]
-        beta = M(str(BETA))
+        f2,f3 = [M(str(v)) for v in curvature]
+        beta = M(str(beta))
         x2,x3 = f2*x*x,f3*x**3
         bb = covector_pair(B,B)
         a1,a2 = (1-g)*x,beta*x*x
