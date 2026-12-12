@@ -1,5 +1,7 @@
 # When can a cubic Ricci harmonic stay zero?
 
+[Fourth-order calculation](FOURTH.md) · At the rounded two-surface optimum, changing one incoming scalar momentum reverses the sign of the first correction. The cubic coefficient stays fixed. A physical prescription for the incoming state remains open.
+
 Research supplement for [Cubic Boundary Response at 7198aeb0](https://github.com/houstongolden/bigbounce/tree/7198aeb0a22228c76333c3e62c6cb852f2b0ba1c/papers/cubic-boundary-response). This extends a calculation in the specified axial x3 reconstruction. It changes no paper text or status.
 
 **Candidate result.** In the reduced equations, a nonzero linear tensor wave precludes identically vanishing transverse intrinsic Ricci difference at third harmonic and order ε³ on any open interval of the connected regular analytic branch through the bounce. This holds separately for constant scalar field φ and for any regular local patch of constant kinetic scalar X, allowing arbitrary finite second-harmonic scalar and cubic tensor initial pairs. The determinant test covers bounce shear seeds in [0,10⁻⁵] at comoving k = 8.906660565627987 × 10⁻⁶ ± 10⁻²⁰ in paper units. The validated time window below applies to narrower seed ranges.

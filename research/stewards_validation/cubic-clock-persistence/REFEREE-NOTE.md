@@ -1,5 +1,7 @@
 # Cubic boundary response · note for the manuscript writer
 
+[Fourth-order calculation](FOURTH.md) · At the rounded two-surface optimum, changing one incoming scalar momentum reverses the sign of the first correction. The cubic coefficient stays fixed. A physical prescription for the incoming state remains open.
+
 **Recommendation.** Keep the preparation-dependence result central. Add a brief conditional clock comparison only after independent reproduction. Put the two-surface calculation in a technical supplement with the error analysis beside it. Do not headline the tiny residual. The scope is the [pinned draft](https://github.com/houstongolden/bigbounce/tree/7198aeb0a22228c76333c3e62c6cb852f2b0ba1c/papers/cubic-boundary-response).
 
 ## Proposed text

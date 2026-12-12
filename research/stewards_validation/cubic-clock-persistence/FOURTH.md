@@ -1,0 +1,73 @@
+# Fourth-order constraints and a preparation-dependent correction
+
+**Numerical result within the axial expansion.** For the nominal [two-surface decimal witness](two-output.txt) and zero incoming fourth-order scalar coordinates and canonical momenta in the convention below, the estimate of the local derivative m′(0) is **+5.84 × 10⁻⁶**. The known clock geometry alone had given a partial value of −2.30 × 10⁻¹¹. The early fourth-harmonic lapse integral dominates. Changing just one incoming fourth-order scalar momentum changes the sign. No preferred physical fourth-order state has been derived.
+
+Here m is the retuned worst absolute third harmonic **after division by ε³**, differentiated with respect to σ = ε². The calculation uses the assumptions of the [conditional derivative](FIFTH.md), the original synchronized entry and the [clock graphs](CLOCK-GRAPHS.md). It evaluates the correction numerically at a rounded optimizer. It does not establish a finite-amplitude minimum, a crossing of that minimum through zero, or a detection threshold.
+
+## Reduced action and boundary convention
+
+Use the [scalar action](../cubic-lower-order-audit/README.md) and [tensor normalization](../cubic-forcing-audit/README.md) in uniform-field gauge. Let x be the comoving phase and primes its derivatives. Write P and L for the background transverse and axial rates, q for the squared background proper wavenumber, b = γ φ̇³ and X = φ̇²/2. Let z be the common transverse scalar warp, E the homogeneous axial warp, W = 2z + E, S the phase shift and N the lapse. Define
+
+    a = P + ż − S z′,    c = L + Ė − S′,    Y = X/N².
+
+With ε U the tensor half-canonical momentum per background volume and ε T the tensor spatial derivative, partially Legendre transform only the tensor. The resulting density per background volume is
+
+    R = exp(W) [ (−a²−2ac)/N + b(2a+c)/(3N³)
+                  + N((1−g)Y + 5Y² − V)
+                  − N(1+2000000 Y³) q exp(−2E)(2z″+3z′²+σ T²) ]
+        − σ [ N exp(−W) U² + 2 S U T ].
+
+This uses the axial restriction with spatially homogeneous E. For the scalar momentum remove the quadratic total derivative specified in the lower-order audit separately for each harmonic. Subtract no higher-order time boundary term. Thus the fourth-order momentum includes the nonlinear contribution to the raw canonical derivative. Starting with zero momentum in this convention does not generally mean zero velocity. For example, adding the time derivative of a term proportional to the fourth harmonic coordinate times the square of the second harmonic coordinate shifts the fourth harmonic momentum even when its coordinate vanishes.
+
+## Source extraction
+
+Insert the order-σ scalar, axial, lapse and shift solutions, and include both tensor orders ε and ε³ in U and T. Set unknown order-σ² fields to zero **only while computing the forcing**. For n = 2,4 let Cₙ = cos(nx), Sₙ = sin(nx). Take the order-σ² coefficient of each phase average
+
+    rN = ⟨ Cₙ R_N ⟩
+    rS = ⟨ Sₙ R_S / n + Cₙ R_(S′) ⟩
+    rM = ⟨ Cₙ R_ż ⟩
+    rZ = ⟨ 2 Cₙ R_W − n Sₙ R_(z′) − n² Cₙ R_(z″) ⟩.
+
+Subscripts denote partial derivatives at fixed independent slots. The fourth-order homogeneous sector does not enter either nonzero projection linearly. Products involving that sector would enter above this order. Both cubic fundamental components do enter the forcing. The [implementation](fourth_sources.py) differentiates symbolically before substituting the lower-order fields. A 16-point phase average resolves these products, whose largest frequency including the test harmonic is eight.
+
+Let Zₙ and Pₙ be the order-four scalar coordinate and dimensionless canonical momentum, u = Pₙ P_* / volume, βₙ the order-four lapse and ξₙ the shift divergence. Use the manuscript coefficients D,B,C,F,G,Δ and J = (B−D)Δ + G n²q. The shift and momentum equations give
+
+    Żₙ = Δ Zₙ + D βₙ − rS
+    ξₙ = u + Żₙ − B βₙ − rM.
+
+Insert these in the lapse stationarity equation B Żₙ + Σ βₙ − D ξₙ + G n²q Zₙ + rN = 0. Then
+
+    C βₙ = D u − J Zₙ + (B−D) rS − D rM − rN
+    Ṗₙ = (volume / P_*) [n²q(F Zₙ + G βₙ) − Δ ξₙ + rZ].
+
+There is no division by D. The numerical flow uses φ as independent variable, dividing proper-time rates by φ̇. It evolves both lapse integrals from zero at entry.
+
+## Six inputs and the sign test
+
+[Two solvers](fourth-results.txt) give the following estimates with zero incoming fourth-order pairs.
+
+| Quantity | Mode 2 | Mode 4 |
+| --- | ---: | ---: |
+| Entry to bounce integral | 0.08126576 | 0.07491115 |
+| Bounce to exit integral | 1.4390 × 10⁻⁶ | −1.8212 × 10⁻⁶ |
+| Exit lapse | 4.3594 × 10⁻⁵ | −5.5221 × 10⁻⁵ |
+
+The mode-2 homogeneous solution at order four is the same scalar freedom as an order-σ change to the incoming second-order pair. Its effect on the derivative vanishes after retuning by stationarity. The numerical residual slopes below 3 × 10⁻¹⁵ are consistent with this. For the independent n = 4 pair the estimated affine dependence is
+
+    m′(0) ≈ 5.84357 × 10⁻⁶ − 0.00398586 Z₄,in − 0.000543603 P₄,in.
+
+Here the subscript 4 means the fourth spatial harmonic of the fourth-order scalar. At Z₄,in = 0 the predicted sign change is near P₄,in = 0.01075. [Fresh integrations](fourth-shoot.txt) with P₄,in = 0.010 and 0.012 give opposite signs. These values are counterexamples to treating the sign as independent of arbitrary allowed formal data. They do not establish that any particular exterior preparation produces such data.
+
+## Checks and limits
+
+From the [paper replay environment](CLOCK-SPREAD.md), first regenerate clock-replay-output.txt as in the [clock calculation](CLOCK-GRAPHS.md), then run
+
+```sh
+python fourth_audit.py refined
+python fourth_controls.py refined
+python fourth_shoot.py refined
+```
+
+[The source audit](fourth_audit.py) varies the original velocity-form density at fixed tensor velocity. It extracts the linear variation and order-σ² term by two complex contours with 31 spatial points. [Six time samples](fourth-audit.txt) agree with the symbolic momentum-form projection within 3.0 × 10⁻¹⁷ absolute. Eight additional mixed probes agreed within 5.1 × 10⁻¹⁵ absolute. The audit also checks a 37-point grid, the order-σ tensor source and the paper's scalar rates. These numerical tests share the axial action and lower-order trajectory. The [basis transport](fourth_controls.py) and [direct re-shoot](fourth_shoot.py) share the [same constraint solver](fourth_flow.py).
+
+This is a formal, model-specific computation. It has no interval enclosure of the fourth-order dynamics. Independent reduction from the full field equations, physical boundary selection, control of omitted orders and the range of validity of the local optimizing branch remain open.

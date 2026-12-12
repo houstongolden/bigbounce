@@ -1,6 +1,8 @@
 # From the clock equations to six missing lapse quantities
 
-For the [conditional local derivative](FIFTH.md), the missing dynamics can be targeted more narrowly than a full fifth-order spacetime solution. With the axial gauge, prescribed clocks and even/odd family fixed, only the second and fourth harmonics of the fourth-order lapse enter the remaining clock differences. Their required inputs are four time integrals and two endpoint values. This is a reduction of the calculation. We have **not** determined those lapse harmonics or the sign of the complete derivative.
+[Fourth-order calculation](FOURTH.md) · At the rounded two-surface optimum, changing one incoming scalar momentum reverses the sign of the first correction. The cubic coefficient stays fixed. A physical prescription for the incoming state remains open.
+
+For the [conditional local derivative](FIFTH.md), the missing dynamics can be targeted more narrowly than a full fifth-order spacetime solution. With the axial gauge, prescribed clocks and even/odd family fixed, only the second and fourth harmonics of the fourth-order lapse enter the remaining clock differences. Their required inputs are four time integrals and two endpoint values. This step isolates the lapse contribution.
 
 ## 1. Choose the clock origins
 

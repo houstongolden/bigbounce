@@ -1,5 +1,7 @@
 # Which omitted terms can change the optimized result?
 
+[Fourth-order calculation](FOURTH.md) · At the rounded two-surface optimum, changing one incoming scalar momentum reverses the sign of the first correction. The cubic coefficient stays fixed. A physical prescription for the incoming state remains open.
+
 The [two-surface bound](TWO-SURFACE.md) concerns an ε³ coefficient. It does not yet give a reliable bound at finite wave amplitude. Here we identify what a higher-order calculation has to control. All equations below retain the axial symmetry, reflection origin, polarization labels and normalized proper phase of the manuscript. We assume the family respects transverse-axis exchange under ε → −ε, with odd tensor and even scalar expansions. More general incoming data require a separate ordering analysis.
 
 ## A term we can calculate now
