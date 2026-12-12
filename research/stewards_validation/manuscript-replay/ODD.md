@@ -38,3 +38,14 @@ For the cubic correction on the [calibrated seed box](ANGLE-CERTIFICATE.md), the
 [Arb implementation](odd_certificate.py) · [Interval output](odd-certificate.txt). Run `python -B odd_certificate.py` with python-flint 0.9.0 and assertions enabled. The 256-bit run encloses the rates on 1,312 incoming and 4,267 outgoing cells. Within each accepted Picard step the order-20 Taylor remainder is taken over the full tube. Subdivision encloses the state across each subinterval. The code unions the three slopes A, −3H and −3H + 3s, divides by the positive field speed and multiplies by the absolute field width. The incoming branch is computed backwards from the bounce but integrated in the increasing-field direction. Summing the intervals and exponentiating their endpoints gives the displayed bounds after rounding outward. The executable also asserts the looser half-to-two threshold.
 
 This is an internal interval result for the stated action, calibration and two surfaces. Independent reproduction and priority checks remain open.
+
+## Precedent and a second evolution
+
+The angular mass has a direct precedent. Compare [Gümrükçüoğlu, Contaldi and Peloso, Eq. B.23](https://arxiv.org/pdf/0707.4179#page=22). Only for this comparison take Einstein gravity with a canonical scalar and F = 1. Use their axial and transverse scale factors a and b, Hₐ = H + 2s, Hᵦ = H − s, T = φ̇²/(2Mₚ²), and z equal to the transverse fraction of squared physical momentum. Their conformal time satisfies dt = a dη. Setting the canonical amplitude proportional to bψ eliminates the first derivative. Its frequency squared divided by a² is
+
+    k² + M − Ḣᵦ − Hᵦ² − HₐHᵦ
+    = k² − Hₐ² − Hᵦ² + T + (Hₐ − Hᵦ)²(1−z)(1+3z).
+
+The equality uses Ḣ = −T − 3s² and ṡ = −3Hs. The right side is B.23 in physical momentum variables. Their B.24 also contains the coefficient −Hᵦ + (Hₐ − Hᵦ)z associated with the shifted derivative. We claim no priority for decoupling, the Einstein-scalar frequency or the appearance of this shift. This comparison does not show that their matter model implements the cubic correction. Priority of the particular interval application remains open.
+
+[Comparison code](odd_compare.py) · [Results](odd-compare.txt). Run `python -B odd_compare.py /path/to/bianchi-dhost-axial` using the [pinned solver](ADM-CHECK.md#comparison-with-the-transfer-code). The script checks the equation identity, then takes the odd block of the original probe matrix, solves the velocity and shift together and propagates unshifted canonical variables with RK45 in field time. Only the endpoint readout uses the shifted norm. The two singular values at each of 12 nonzero waves agree with the rounded proper-time results to 4.41 × 10⁻¹⁰ relative. This internal comparison tests the sampled evolution. It does not independently validate the interval arithmetic.
