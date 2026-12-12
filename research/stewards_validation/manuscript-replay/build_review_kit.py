@@ -52,6 +52,17 @@ for paper,ref,src in [
         for item in f:
             if item.isfile():
                 put(paper+'/packet/'+item.name.removeprefix(src+'/'),f.extractfile(item).read())
+ref='e97a5ee4ccb70d3f9ec96777b2852219bd77484f'
+for sub in ('code','data'):
+    path='papers/cubic-boundary-response/'+sub
+    assert subprocess.check_output(['git','rev-parse',ref+':'+path],cwd=repo)==subprocess.check_output(
+        ['git','rev-parse','190a13522684c3ae56db82bf087698e926ee631a:'+path],cwd=repo)
+for name in 'clock_graph.py clock_replay.py fourth_flow.py fourth_sources.py matched_curvature.py paper_check.py two-output.txt'.split():
+    put('cubic/contrast/'+name,subprocess.check_output(
+        ['git','show',ref+':research/stewards_validation/cubic-clock-persistence/'+name],cwd=repo))
+for name in 'quintic.py seventh.py sixth_modes.py exit_contrast.py exit-contrast.txt'.split():
+    put('cubic/contrast/'+name,(root/name).read_bytes())
+put('review_contrast.sh',(root/'review_contrast.sh').read_bytes())
 put('review_baseline.sh',(root/'review_baseline.sh').read_bytes())
 put('review_typeset.sh',(root/'review_typeset.sh').read_bytes())
 put('review_replay.sh',(root/'review_replay.sh').read_bytes())
