@@ -39,6 +39,7 @@ def check(state):
     assert abs(est-area)<1e-9
     return np.array([field,area,delay,A,v,Z,est-area])
 all_rows=[]
+states={}
 for method,rec in record['methods'].items():
     carry=np.array(rec['cuts'][-1]['carried_state'])
     reset=np.zeros(14)
@@ -55,9 +56,11 @@ for method,rec in record['methods'].items():
     assert abs(slope(matched)-slope(carry))<1e-13
     assert abs(ricci(matched)-ricci(carry))<1e-15
     rows=[]
+    states[method]=[]
     for label,start in [('carry',carry),('reset',reset),('matched',matched)]:
         run=solve_ivp(rhs,(ref,end),start,method=method,rtol=7e-13,atol=ATOL)
         assert run.success
+        states[method].append(run.y[:,-1])
         row=check(run.y[:,-1])
         if label!='matched': assert abs(row[0]-rec['curvature' if label=='carry' else 'reset_curvature'])<1e-11
         rows.append(row)
@@ -77,3 +80,6 @@ for a in all_rows:
     frac=(a[2,1]-a[0,1])/a[0,1]
     assert -.0884<frac<-.0883
     print('matched fractional area change',frac)
+if '--graphs' in sys.argv:
+    from clock_graph import compare
+    compare(globals())

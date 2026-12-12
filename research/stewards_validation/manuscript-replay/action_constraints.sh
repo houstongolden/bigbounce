@@ -6,4 +6,4 @@ code=papers/cubic-boundary-response/code
 ref=190a13522684c3ae56db82bf087698e926ee631a
 git -C "$(git rev-parse --show-toplevel)" archive "$ref" "$code" "${code%/*}/data" | tar -x -C "$out"
 python -B -W error action_constraints.py "$out/$code"
-python -B -W error area_clock.py "$out/$code"
+python -B -W error area_clock.py "$out/$code" "${@:2}"
