@@ -1,0 +1,14 @@
+Unrestricted symmetric expansion tensor: unit determinant transformation passed
+Auxiliary determinant -D^2/16, joint determinant -C/16 also at D=0
+Explicit inverse verified with no division by D
+entry angle 0 D zero 0.0020909622679
+entry angle 7 D zero 0.0020718663713
+entry angle 25 D zero 0.0018600095786
+entry angle 45 D zero 0.0014369368537
+entry angle 62 D zero 0.0010605695205
+entry angle 83 D zero 0.00077860999211
+entry angle 90 D zero 0.0007580568879
+140 cases, max errors: block, generator, auxiliaries, Hamiltonian symmetry
+2.53e-13 5.159e-14 1.103e-12 3.47e-18
+Numerical G zeros -0.00711657176795 0.0765396493162
+Numerical D band 0.000758056887905 0.00209096226788

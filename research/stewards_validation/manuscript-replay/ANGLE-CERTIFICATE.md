@@ -29,7 +29,7 @@ For a fixed nonzero comoving covector put z = sin²θ for its instantaneous phys
 
 Only the Arb run certifies this crossing count, and only from entry to exit. The MPFR run checks the speed bounds over its Picard tubes. Claude Sonnet 5.5 reviewed the supplied arithmetic and crossing logic, emphasizing this distinction. No extrapolation outside the field interval is implied.
 
-With γ = 0.003, b/2 = 0.0015 y³. Scaling is a congruence by diag(D,1), so the first diagonal entry gets two factors of D and the off-diagonal gets one. The original elimination divides by D. At the zero, the matrices used here give a continuous scaled limit. This result alone cannot identify the physical degrees of freedom at that event, establish a well-posed initial value problem there or bound finite-wavelength gain. Resolving the crossing requires the unreduced constraints or a regular canonical evolution. The bound also leaves the cutoff, perturbative control, exterior solution and observational interpretation open.
+With γ = 0.003, b/2 = 0.0015 y³. Scaling is a congruence by diag(D,1), so the first diagonal entry gets two factors of D and the off-diagonal gets one. The original elimination divides by D. At the zero, the matrices used here give a continuous scaled limit. This result alone cannot identify the physical degrees of freedom at that event, establish a well-posed initial value problem there or bound finite-wavelength gain. The [joint momentum and constraint proof](CANONICAL.md) addresses regular finite-mode evolution separately. The bound also leaves the cutoff, perturbative control, exterior solution and observational interpretation open.
 
 ## Replay
 
