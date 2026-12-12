@@ -1,6 +1,6 @@
 # Review packet · Directional bounds through constraint crossing
 
-[Read the seven-page manuscript](direction.pdf) · [Download LaTeX and figure](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
+[Read the nine-page manuscript](direction.pdf) · [Download LaTeX and figures](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
 
 **Decision proposed for the axial paper.** Use the two-direction reduction and the interval result as the main extension. Keep the clock comparison as a separate question about measurements. The finite-gain experiment explains why neither instantaneous speed nor a large singular value is a primordial spectrum. Resolve overlap before treating this as a separate publication. Both earlier frozen drafts remain unchanged.
 
@@ -30,12 +30,16 @@ From this directory with pdfLaTeX and Python/NumPy available, choose a fresh bui
     SOURCE_DATE_EPOCH=1797062400 FORCE_SOURCE_DATE=1 pdflatex -interaction=nonstopmode -halt-on-error direction.tex
     cmp direction.pdf ../direction.pdf
 
-The clean extraction reproduced the PDF byte for byte on the Pro. Other TeX environments may differ. The archive contains the two inputs required for typesetting. The linked reproduction archive in the manuscript pins the scientific programs and receipts separately. [Packaging](direction_package.py) and [table check](direction_verify.py) are included.
+The clean extraction reproduced the PDF byte for byte on the Pro. Other TeX environments may differ. The archive contains the three inputs required for typesetting. The linked reproduction archive in the manuscript pins the scientific programs and receipts separately. [Packaging](direction_package.py) and [table check](direction_verify.py) are included.
 
-**LaTeX audit passed.** Seven rendered pages reviewed, one figure and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All nine distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
+**LaTeX audit passed.** Nine rendered pages reviewed, two figures and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All eleven distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
 
 ## Response to the first model review
 
 Claude Code Sonnet 5.5 reviewed the draft before Appendix A. It checked the angular cancellation and joint determinant, and requested a derivation of the input matrices, the background equations, a definition of density and a precise lower frequency threshold. The revision supplies these, separates the fixed correction from shear calibration and labels the mixed example numerical. The [Euler–Lagrange check](direction_variation.py) differentiates the minisuperspace action at arbitrary H and gamma. Run it with Python and SymPy, assertions enabled.
 
 The review conflated the sign of the matter profile g with the sign of the curvature correction f. The source comparison on page 1 concerns g. The determinant factor is retained with the explicit half-Hessian convention. The two interval receipts remain in the pinned archive. This model critique did not verify the revision or independently reproduce either interval implementation. A fresh external assessment is still needed.
+
+## Response to the second model review
+
+Claude Code Sonnet 5.5 examined the seven-page draft. Its checks supported the angular cancellation, the homogeneous reduction, the leading energy cancellation and the convexity argument. It did not independently verify the interval code. Appendix B now gives the gauge conditions, frame terms, lapse contribution and odd polarization argument. The frequency threshold and fixed norm are explicit. Appendix C links a separate [coefficient study](REGION.md) with the corner tests, the negative witnesses and the failed exploratory bound. The two numerical implementations use the same inputs and equations. The new appendices still need independent scrutiny, including the derivation from the unreduced action. Neither model review counts as peer review.

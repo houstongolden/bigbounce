@@ -15,7 +15,7 @@
 \color{ink}
 \tagline{12 DECEMBER 2026}
 {\LARGE\bfseries Directional bounds through constraint crossing\\[3pt] in an axisymmetric bounce\par}
-\textbf{Abstract.} A numerical example exhibits positive axial and negative transverse squared speeds. We ask when a finite set of propagation directions suffices to test an entire angular continuum. For a specified quadratic system on an axisymmetric Bianchi~I background, the kinetically normalized even gradient matrix is affine in the squared sine of the physical angle. Its extreme squared speeds are therefore attained among two directions. For a fixed cubic curvature correction at one percent incoming shear, interval integration encloses the scaled squared speeds between $0.35$ and $13$ throughout the evolution between two field events. A joint momentum and constraint solve stays invertible through a directional zero. We construct a frequency-independent energy estimate in a constrained norm and identify a tensor cone wider than the metric light cone.
+\textbf{Abstract.} An axial stability test can miss a transverse instability. We ask when a finite set of propagation directions suffices to test an entire angular continuum. For a specified quadratic system on an axisymmetric Bianchi~I background, the kinetically normalized even gradient matrix is affine in the squared sine of the physical angle. Its extreme squared speeds are therefore attained among two directions. For a fixed cubic curvature correction at one percent incoming shear, interval integration encloses the scaled squared speeds between $0.35$ and $13$ throughout the evolution between two field events. A joint momentum and constraint solve stays invertible through a directional zero. We bound a constrained energy uniformly for $k(t)\ge k_0>0$ at fixed reference scale. A coefficient scan with interval bounds separates the two signs of the minimum squared speed.
 
 \head{1\quad The model and the question}
 Use reduced Planck units, proper time and directional expansion rates $H-s,H-s,H+2s$. Take the following uniform-field ADM action as the definition of the reconstruction, with lapse $N$, spatial metric of determinant $h_s$, extrinsic curvature $\mathcal K_{ij}$, trace $\mathcal K$ and $X=\dot\phi^2/(2N^2)$:
@@ -84,7 +84,7 @@ For the cubic correction, each accepted interval enclosure has $C>0$, $y>0$ and,
 \end{center}
 {\small\textbf{Figure 1.} Samples of the central trajectory illustrate the enclosure. The lower panel enlarges the entry region. The plotted samples do not establish the inequalities.}
 
-Arb at 256 bits used 2,441 cells with order-20 Taylor remainders. A separate directed MPFR implementation at 192 bits used 4,235 steps at order 16. Both use Picard inclusion on full step boxes. These implementations share equations and authorship. The mixed comparison is numerical only. At $\phi=-0.01518609$ its lower perpendicular squared speed is approximately $-0.00801$ even though the axial minimum is positive.
+Arb at 256 bits used 2,441 cells with order-20 Taylor remainders. A separate directed MPFR implementation at 192 bits used 4,235 steps at order 16. Both use Picard inclusion on full step boxes. These implementations share equations and authorship. Appendix C certifies the mixed sign failure. At $\phi=-0.01518609$ its numerically estimated lower perpendicular squared speed is approximately $-0.00801$ even though the axial minimum is positive.
 \newpage
 \tagline{CONSTRAINT CROSSING}
 \head{4\quad Regularity of the joint solve}
@@ -183,4 +183,37 @@ Writing the two transverse log factors as $\zeta\pm\chi$ gives spatial curvature
  -F+\partial_t(G/D)+\ell G/D,\qquad -G\delta/D,\qquad F .
 \]
 Indeed $2p-\ell+2\Delta=\ell$. Congruence gives $P_D$ and the frame drift enters $\dot D$. Only the joint solve on page 4 is used to evolve through $D=0$.
+\newpage
+\tagline{APPENDIX B}
+\head{Gauge and polarization checks}
+\textbf{Choice of coordinates.} For the covariant scalar and metric interpretation, consider one nonzero Fourier covector on the homogeneous solution. A time displacement changes the scalar perturbation by $-y$ times its amplitude. Since $y>0$, the uniform-field condition removes this freedom algebraically. In an orthonormal spatial frame aligned with the wave, residual displacements $\epsilon_\nu,\epsilon_e,\epsilon_j$ change the longitudinal metric components by
+\[
+ -ik(2\epsilon_\nu,\epsilon_e,\epsilon_j)
+\]
+up to the overall sign convention for displacements. Their vanishing therefore leaves no residual spatial gauge function. This is the completeness condition of \arx{1608.00071}{Motohashi, Suyama and Takahashi}. The lapse and shifts are varied. The argument excludes the homogeneous mode and presumes the underlying diffeomorphism symmetry. Our matrix results also stand as conditional statements about the specified reduced action.
+
+\textbf{Frame terms.} For the even sector, let $S$ denote the outer product of the shift divergence vector with $\nu$. The linear extrinsic-curvature numerator is
+\[
+ E_1=[H_0,Q]+\dot Q-(S+S^T)/2.
+\]
+In the quadratic numerator the terms involving $Q$ are $[[H_0,Q],Q]+[\dot Q,Q]-[S^T,Q]$, supplemented after spatial averaging by $\xi Q$. This last term is the shift advection in Appendix A. The projected time derivative includes $\dot e=m\nu$ and $\dot\nu=-me$. No such frame term contributes to the seven-variable block at zero positions. The two braiding contributions proportional to $\xi\,\mathrm{tr}Q$ are advection and the product of the perturbed volume with $-\xi$ in $\mathrm{tr}E_1$. They cancel. The expansion $n^{-3}=1-3\epsilon\alpha+6\epsilon^2\alpha^2+\cdots$ supplies $2b\theta\alpha^2$ from the unperturbed trace. This accounts for the second-order lapse term in the joint block.
+
+\textbf{Odd polarization.} Reflection $j\mapsto-j$ splits the sectors. For the odd amplitude $\psi$ put $Q=\psi(ej^T+je^T)$. Then $\mathrm{tr}Q=0$ and $\mathrm{tr}(Q^2)=2\psi^2$. The spatial term per volume is $Fk^2[(\mathrm{tr}Q)^2-\mathrm{tr}(Q^2)]/2=-Fk^2\psi^2$. Page 4 gives a unit coefficient of $\dot\psi^2$ and no cross term between its velocity and the odd shift. Eliminating that shift contributes only position terms. Frame rotation is independent of $k$ at fixed direction. Thus the odd principal equation is $\ddot\psi+Fk^2\psi=0$ up to bounded first-order terms. For $k\ge k_0$, differentiating $Fk^2\psi^2+\dot\psi^2$ cancels the leading terms. The remaining coefficients are bounded using $F>0$, $\dot k/k=-\ell$ and compactness.
+\newpage
+\tagline{APPENDIX C}
+\head{A region in curvature-coefficient space}
+Write $f=aX^2+cX^3$ with constant coefficients. Since the background is flat, changing $(a,c)$ leaves the homogeneous equations and the calibrated seed interval unchanged. At each time and angle, $F$, $G=1-3aX^2-5cX^3$ and $\dot G$ are affine in the coefficients. Hence so is $P_D$, while $K_D$ is fixed. Both strict matrix inequalities survive convex combination. Testing the four corners and the two angular endpoints therefore covers the entire rectangle and all physical directions, provided each test holds over the same time interval.
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{coefficient-region.png}
+\end{center}
+{\small\textbf{Figure 2.} The dark rectangle has $0.13<c^2_{\rm mode}<16$ for $-300\le a\le300$ and $1.5\times10^6\le c\le2.5\times10^6$. The lighter extension takes the convex hull with the additional vertex at $t=0.016$ below. Its floor is $10^{-5}$. Uncolored regions away from the path remain unclassified.}
+
+\textbf{Transition.} Interpolate from mixed to cubic along
+\[
+ (a,c)=(300(1-t),600000+1400000t),\qquad 0\le t\le1 .
+\]
+At $\phi=-0.015384$ the perpendicular minimum is below $-10^{-5}$ at $t=0$ and $0.0159$, while the axial minimum is positive. At $t=0.016$ all directions satisfy $10^{-5}<c^2_{\rm mode}<16$ throughout the field interval. Convexity with the cubic endpoint extends this to $t\ge0.016$. If any earlier $t<0.0159$ had a nonnegative perpendicular matrix at the witness field, interpolation to $0.016$ would contradict the negative witness at $0.0159$. Continuity and convexity give a unique transition to strict positivity between $1.59\%$ and $1.60\%$ along this path.
+
+The \href{https://github.com/houstongolden/bigbounce/blob/6dc8616cc2dccad4d8fceec14de30db1aee06b3d/research/stewards_validation/manuscript-replay/REGION.md}{interval records} include a failed exploratory floor of $0.15$. At the lower left corner and $\phi=0.093019$ the axial minimum is below $0.132$. The coefficient range and bounds were chosen after exploration. They do not vary the matter model or establish a common gain bound.
 \end{document}
