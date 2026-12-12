@@ -103,26 +103,54 @@ The \href{https://github.com/houstongolden/bigbounce/blob/355fbe23fe10cc305a5553
 give $10^{11}q_*\in(1.0,1.1)$ for the cubic correction
 and $10^{10}q_*\in(1.7,1.8)$ for the mixed correction
 on the calibrated shear interval. On the central trajectory
-the corresponding incoming ratios are approximately
+the ratios $K_{\rm in}/|H_{\rm in}|$ are approximately
 $0.181$ and $0.740$. This instantaneous zero is distinct
 from a two-event response zero. It does not extend to
 a finite wave at exact isotropy.
 
-A finite average separates these two zeros. Let $Q$
+Each mode accumulates
+\href{https://github.com/houstongolden/bigbounce/blob/868aa2d7aa2d4c7c86de03263fed343921e4f766/research/stewards_validation/manuscript-replay/AXIAL-PHASE.md}{principal acoustic phase}
+$\int c_{\parallel}\sqrt{q}\,dt<1.8\times10^{-5}$
+between internal slices, with $c_{\parallel}$ the axial
+scalar speed. This supplies no many-cycle preparation.
+
+A short average can separate the lapse and kinetic zeros. Let $Q$
 be the squared physical wave number at the original
-crossing. For a symmetric proper-time box of half-width
+crossing. For a symmetric box in background time of half-width
 $h$, average the lapse row acting on fixed initial data.
 At $h=0$ its Jacobian in $Q$ and center time has
 determinant $-G\dot D/C^2$ in the crossing basis.
-Thus each average has a unique nearby zero for small
+With $\dot D>0$, $C>0$ and $X>0$, each average has a unique nearby zero for small
 $h$ with continuous tuning of both parameters.
 Weighting by $X$ shifts the kinetic zero's center
 relative to the lapse zero by $-h^2\dot X/(3X)+O(h^4)$
 and leaves the order-$h^2$ wave shift unchanged
-(\href{https://github.com/houstongolden/bigbounce/blob/c7d98d8a7c82641eb2d9fdaea760b1f645388665/research/stewards_validation/manuscript-replay/WINDOW-FIXED.md}{derivation and checks}).
+(\href{https://github.com/houstongolden/bigbounce/blob/81c8f820c1eed77bf0c45a4e009bbd0b2fc8de5d/research/stewards_validation/manuscript-replay/WINDOW-FIXED.md}{derivation and checks}).
 For $\dot X\ne0$ the two averages therefore cannot
 vanish together for every state at one nearby setting
 for sufficiently small positive $h$.
+
+\subsection{What an elapsed clock retains}
+Synchronize the test clock of Sec.~V at field entry.
+Its displacement $T$ obeys $\dot T=-\alpha$ with
+zero initial value. For $x=(\zeta,u)^t$, $\dot x=Mx$
+and $\alpha=ax$, write $T=r x$ where $r=(R,U)$.
+Then $\dot r=-a-rM$. On an equal elapsed-time slice
+the transverse amplitude is $Z_\tau=\zeta+pT$.
+The longitudinal perturbation drops out of the intrinsic
+curvature, giving $\delta{}^{(3)}R_\tau=4qZ_\tau$.
+At the tuned crossing $\delta X_\tau=-2X\alpha+\dot X T
+=\dot X T$, so
+\[
+ \det\frac{\partial(Z_\tau,\delta X_\tau)}
+               {\partial(\zeta,u)}=\dot X U .
+\]
+An \href{https://github.com/houstongolden/bigbounce/blob/470ab8638d175559a5950e6350193d26dfe14e9d/research/stewards_validation/manuscript-replay/ELAPSED-SLICE.md}{interval calculation}
+bounds this determinant between $0.14$ and $0.36$
+for both corrections on the calibrated shear interval.
+Reset at crossing instead and $U=0$.
+For intrinsic curvature multiply the determinant by $4q$.
+
 
 \section{Methods (numerics)}''')
 patch('at the crossing. The calculation is internal, linear and axial.',
@@ -136,6 +164,17 @@ tex=tex[:start]+tex[stop:]
 anchor=r'\subsection{Regular transfer system}'
 patch(anchor,fig+anchor)
 tex=tex.replace('figure}[t]','figure}[!t]').replace('figure*}[t]','figure*}[!t]').replace('table*}[t]','table*}[!t]')
+patch(r'width=0.90\textwidth]{figures/control.pdf}',r'width=0.79\textwidth]{figures/control.pdf}')
+i=tex.index(' include the '+r'\texttt{code/}')
+j=tex.index(r'\begin{acknowledgments}',i)
+source='https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/'
+tex=tex[:i]+(r""" include figures.
+The \href{SOURCEresult.json}{principal-symbol screen}
+and \href{SOURCEregular-transfer-results.json}{transfer results}
+are pinned to commit 219f8ab7 of the
+\href{https://github.com/houstongolden/bigbounce}{project repository}.
+
+""").replace('SOURCE',source)+tex[j:]
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'axial-readout-source.tar.gz'
