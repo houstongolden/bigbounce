@@ -133,6 +133,36 @@ after amplitude extrapolation at three points. This checks the area
 coupling in general relativity. Neither background crosses a bounce.
 
 \paragraph{Numerical consistency.}''')
+patch('or 0.241 parts per million.',r'''or $+0.241$ parts per million relative to the carried value. Measuring the same two histories on exit slices with uniform transverse orbit area instead gives $-8.84\%$. The close agreement depends on which events are compared.''')
+patch(r'\section{Verification}',r'''\subsection{Changing the exit surface}
+Keep the initial matching on the field slice. At exit displace the surface
+along the background normal by $\varepsilon^2 T\cos(2u)$, keeping
+the homogeneous time label fixed. Here $u$ is the original proper phase.
+The transverse log-scale mode becomes $Z+pT$. Since the transverse
+expansion $p$ is nonzero at exit, $T=-Z/p$ removes the area modulation.
+The axial expansion $\ell$ changes the proper phase to
+$u+\varepsilon^2\ell T\sin(2u)/2$ at this order. The squared slope
+of the surface enters the induced metric only at fourth order.
+Evaluating the wave at the displaced time and inverting the phase
+map gives, with $v$ the proper-time derivative of $A$,
+\begin{equation}
+ \mathcal R_{3,\mathrm{area}}=9[a_3+T(v/2-\ell A/4)] .
+\end{equation}
+The \href{https://github.com/houstongolden/bigbounce/blob/642c022b1f6e8d4e0eb8fa9586a025def31740a6/research/stewards_validation/manuscript-replay/AREA-CLOCK.md}{two-solver comparison}
+gives $0.002142697$ for the carried history and $0.001953319$
+for the compensated one. Their respective displacement coefficients
+are $-2.30737$ and $-0.005184$. The compensated minus carried
+contrast is now $-1.89378\times10^{-4}$. In contrast the uncompensated
+carry/reset ratio moves only from 446.58 to 446.45. This test changes
+the events sampled on each history. It requires no global area clock.
+
+\section{Verification}
+A symbolic variation of the restricted axial action in the linked
+calculation reproduces the scalar momentum, lapse, shift and force
+equations. The Hessian in scalar velocity, lapse and shift divergence
+has determinant $-C$ in the mode normalization used there.''')
+patch('Matching the incoming harmonic and slope leaves the scalar pair free.',
+      r'''Matching the incoming harmonic and slope leaves the scalar pair free. The compensated example agrees closely on field slices yet differs by $8.84\%$ on slices with uniform transverse area through second order. The choice of clock matters even away from a zero of the carried coefficient.''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
