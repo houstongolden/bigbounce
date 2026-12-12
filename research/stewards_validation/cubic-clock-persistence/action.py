@@ -21,7 +21,7 @@ def curvature(metric,axes):
     R=sum(gi[i,j]*(dg(a,a,i,j)-dg(j,a,i,a)+sum(G[a,a,l]*G[l,i,j]-G[a,j,l]*G[l,i,a] for l in I))
           for i,j,a in product(I,repeat=3))
     return R,gi,G
-def trial(seed):
+def trial(seed,a2=0,a3=2000000):
     rng=Random(seed)
     def poly(c):
         return c+sum(s.Rational(rng.choice([-3,-2,-1,1,2,3]),7)*v for v in [t,z,t*t,t*z,z*z])
@@ -41,9 +41,9 @@ def trial(seed):
     L12=(inv*H*inv*H).trace()-box**2
     L43=(grad.T*inv*H*(inv*H*inv-box*inv)*grad)[0]
     gamma=s.Rational(3,1000)
-    def f(X):return 2000000*X**3
+    def f(X):return a2*X**2+a3*X**3
     J=-f(X)/(2*X)
-    A=(f(X)-2*X*6000000*X**2)/(2*X**2)
+    A=(f(X)-2*X*(2*a2*X+3*a3*X**2))/(2*X**2)
     cov=-(1+f(X))*R4/2+gamma*X*box+(J*L12+A*L43)/2
     # Unchanged K(phi,X) drops out on both sides.
     def normal(w):return (w.diff(t)-shift*w.diff(z))/N
@@ -60,6 +60,7 @@ def trial(seed):
     div=val((vol*jt).diff(t)+(vol*jz).diff(z))/val(vol)
     assert cov-adm-div==0,(seed,cov-adm-div)
     assert div!=0 and L43!=0 and R3!=0
+    assert cov-(J*L12+A*L43)/2-adm-div != 0
     return div
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Assertions required')

@@ -1,0 +1,3 @@
+PASS general symmetric K, spatial derivatives, both omissions and Q divergence
+PASS 300 600000 12 direct coordinate jets, boundary and bare-action negative controls
+PASS 0 2000000 12 direct coordinate jets, boundary and bare-action negative controls

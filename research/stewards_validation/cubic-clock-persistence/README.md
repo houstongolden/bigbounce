@@ -52,3 +52,11 @@ See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](rec
 [First omitted order](FIFTH.md) isolates three clock differences needed for the first change of the optimized value. [Manuscript note](REFEREE-NOTE.md) gives proposed text, literature comparisons and independent checks.
 
 [Clock corrections through fourth order](CLOCK-GRAPHS.md) identify what remains to be evolved before testing finite-amplitude significance. The current numerical contribution is partial.
+
+## What cancels in the full theory?
+
+The [source, Eqs. 2.3–2.5](https://arxiv.org/pdf/2002.08269#page=5) fixes **both** quadratic operators. [Eq. 3.1 and the reduction below 3.3](https://arxiv.org/pdf/2002.08269#page=6) give the braiding and ADM conventions. A bare nonminimal curvature coupling would leave derivatives of the lapse. Dropping the operators changes the action.
+
+Run [python bulk_identity.py](bulk_identity.py) with SymPy. It contracts the full symmetric Hessian with arbitrary off-diagonal extrinsic curvature and three independent spatial derivatives of B. The identity uses Gauss–Codazzi, X > 0, f = f(X) and constant γ. Omitting either quadratic operator breaks the generic identity. As a separate coordinate check, [action.py](action.py) evaluates twelve rational axial metric jets for **each** of the mixed and cubic polynomials. Removing the boundary divergence or the two quadratic operators gives nonzero residuals in every trial. [Replay](bulk-identity.txt).
+
+This establishes a bulk identity with the stated conventions. Equation 3.2 prints a negative g profile. The positive reconstruction is a separate choice in both manuscripts. No boundary preparation, matter coupling, unique physical clock or stability outside this sector follows from the identity. Clocks in the reference comparison treat the metric in this action as the one seen by ideal freely falling tests and neglect backreaction.
