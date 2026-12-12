@@ -25,7 +25,7 @@ for line in table.splitlines():
     count += 1
 assert count==4
 proofs = re.findall(r'\\texttt\{([A-Z-]+\.md)\}',source)
-assert len(proofs)==8 and all(Path(f).is_file() for f in proofs)
+assert len(set(proofs))==9 and all(Path(f).is_file() for f in proofs)
 assert '0.35 < scaled squared speeds < 13' in Path('angle-certificate.txt').read_text()
 assert '0.35 < scaled squared speeds < 13' in Path('angle-mpfr.txt').read_text()
 assert 'REGION.md' in source and Path('REGION.md').is_file()
@@ -36,4 +36,11 @@ lo,hi = map(float,re.findall(r'\[([0-9.]+) ',bounds))
 assert .5238 < lo < hi < 1.9082 and '0.5238' in source and '1.9082' in source
 assert 'PASS: 12 manuscript values' in Path('proper-replay.txt').read_text()
 assert float(Path('odd-compare.txt').read_text().split()[-1])<4.41e-10
-print("Three archived inputs, four gain rows, eight supplement links and five interval receipts passed")
+record=Path('odd-mpfr.txt').read_text()
+assert record.rstrip().endswith('PASS')
+def interval(key):
+    return list(map(float,record.split(key+' [')[1].split(']')[0].split(',')))
+lo,hi=interval('regular amplitude')
+assert .52<lo<hi<1.92 and interval('duration')[1]<1.204
+assert '0.52 < R_' in source and '< 1.92' in source
+print("Three archived inputs, four gain rows, nine supplement links and six interval receipts passed")

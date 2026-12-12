@@ -1,6 +1,6 @@
 # Review packet · Directional bounds through constraint crossing
 
-[Read the ten-page manuscript](direction.pdf) · [Download LaTeX and figures](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
+[Read the eleven-page manuscript](direction.pdf) · [Download LaTeX and figures](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
 
 **Decision proposed for the axial paper.** Use the two-direction reduction and the interval result as the main extension. Keep the clock comparison as a separate question about measurements. The finite-gain experiment explains why neither instantaneous speed nor a large singular value is a primordial spectrum. Resolve overlap before treating this as a separate publication. Both earlier frozen drafts remain unchanged.
 
@@ -32,7 +32,7 @@ From this directory with pdfLaTeX and Python/NumPy available, choose a fresh bui
 
 The clean extraction reproduced the PDF byte for byte on the Pro. Other TeX environments may differ. The archive contains the three inputs required for typesetting. The linked reproduction archive in the manuscript pins the scientific programs and receipts separately. [Packaging](direction_package.py) and [table check](direction_verify.py) are included.
 
-**LaTeX audit passed.** Ten rendered pages reviewed, two figures and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All twelve distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
+**LaTeX audit passed.** Eleven rendered pages reviewed, two figures and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All twelve distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
 
 ## Response to the first model review
 
@@ -55,3 +55,5 @@ Claude Code Sonnet 5.5 examined the seven-page draft. Its checks supported the a
 Appendix D compares the Einstein-scalar limit with [Eq. B.23](https://arxiv.org/pdf/0707.4179#page=22). The frequency and related shift have prior art. The interval application still needs a wider priority search and independent replication.
 
 [Second interval enclosure](ODD.md#second-enclosure-and-transient-growth) adds a transient-growth check on every forward subinterval. The PDF retains the conservative Arb endpoint bounds.
+
+Appendix E gives the [unshifted velocity estimate](ODD-METRIC.md) and the failure of uniform amplification control in a fixed metric-and-rate norm without gradients. The Claude text critique covered the argument and code excerpt. External replication remains open.

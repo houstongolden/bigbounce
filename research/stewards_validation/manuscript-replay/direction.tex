@@ -9,7 +9,7 @@
 \newcommand{\tagline}[1]{{\small\bfseries\sffamily\color{sea} BIGBOUNCE LAB\quad / \quad REVIEW DRAFT\quad / \quad #1}\par}
 \newcommand{\head}[1]{{\Large\bfseries #1}\par}
 \newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
-\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/940484c1d84c4f56143afe5a4ed1cf9bbf14b2bd/research/stewards_validation/manuscript-replay}{reproduction archive}}
+\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/9feb15bf22439166834b388b7c5ef46980120077/research/stewards_validation/manuscript-replay}{reproduction archive}}
 \newcommand{\diag}{\operatorname{diag}}
 \begin{document}
 \color{ink}
@@ -250,4 +250,31 @@ Enclose both bounds after dividing by $y$ on each field cell, integrate and expo
 This uses $\dot H=-T-3s^2$ and reproduces \arx{0707.4179}{G\"umr\"uk\c{c}\"uo\u{g}lu, Contaldi and Peloso}, Eq.~B.23. Their B.24 also contains $-H_b+r$. We claim no priority for this frequency or shift.
 
 \textbf{Checks.} In the \proofs{}, \texttt{ODD.md} gives the interval calculation and two numerical evolutions. Both singular values agree to $4.41\times10^{-10}$ relative at 12 sampled waves. See \texttt{ADM-CHECK.md} for the metric variations and \texttt{PROPER-REPLAY.md} for a proper-time reproduction of the even gains on page 6.
+\newpage
+\tagline{APPENDIX E}
+\head{What if one measures the metric directly?}
+The shifted norm in Appendix D loses control of $\psi$ at long wavelengths. For a fixed $\mu$ in $[10^{-6},10^{-2}]$ in model units, use the unshifted velocity and include a positive metric weight,
+\[
+ R_\mu^2=(\mu^2+Fk^2)|\psi|^2+|\dot\psi|^2 .
+\]
+For the cubic example on the same seed box, every nonzero odd state and wave satisfies
+\[
+ \boxed{\quad 0.52 < R_\mu(t_2)/R_\mu(t_1) < 1.92\quad}
+ \qquad t_{\rm entry}\le t_1\le t_2\le t_{\rm exit}.
+\]
+In particular $|\psi(t_2)|<1.92 R_\mu(t_1)/\mu$. The initial amplitude includes the gradient. The estimate does not bound the ratio of individual metric components near a zero.
+
+\textbf{Proof.} The exact equation gives
+\[
+ R_\mu\dot R_\mu=(B_F+r)Fk^2|\psi|^2-3H|\dot\psi|^2
+             +(\mu^2-M)\operatorname{Re}(\bar\psi\dot\psi).
+\]
+Divide by $R_\mu^2$. The first two terms give a convex combination of $B_F+r,-3H$ and zero. Use $2\mu|\psi\dot\psi|\le R_\mu^2$, $0\le r\le3s$ and $|M|\le9s^2$. Thus the logarithmic rate lies in the hull of $0,B_F,-3H,-3H+3s$ enlarged on both sides by
+\[
+ \epsilon=3s_{\max}+\tfrac12(\mu_{\max}+9s_{\max}^2/\mu_{\min})=0.005024,
+ \qquad s_{\max}=2\times10^{-6}.
+\]
+Extend the rate by zero outside $[t_1,t_2]$. A directed MPFR calculation encloses $s$ below $s_{\max}$ and the full proper duration below $1.204$. Integrate the hull in field time after dividing by $y$. Where its four entries are ordered throughout a step, integrate the extreme Taylor polynomials with interval remainders. Otherwise use the full range times the step width. Adding the symmetric error over the full duration and exponentiating gives the displayed estimate. See \texttt{ODD-METRIC.md} and \texttt{ODD.md} in the \proofs{}.
+
+\textbf{Failure without a gradient.} Fix $\mu>0$, $\psi(t_1)=1$, $\dot\psi(t_1)=0$ at entry and take $K=k(t_1)\to\infty$ in a fixed direction. On bounded intervals of $\tau=K(t-t_1)$, $k/K\to1$ uniformly, friction scales as $3H/K$ and the mass as $M/K^2$. Continuous dependence gives the limiting oscillator of squared frequency $F_1=F(t_1)$. At $\tau=\pi/(2\sqrt{F_1})$, $\dot\psi/K\to-\sqrt{F_1}$. Hence the gain in $(\mu^2|\psi|^2+|\dot\psi|^2)^{1/2}$ grows as $K\sqrt{F_1}/\mu$. This excludes a uniform estimate in any fixed norm of the metric and rate over all subintervals. The mathematical high-frequency limit makes no assertion about a physical ultraviolet completion.
 \end{document}
