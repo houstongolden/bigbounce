@@ -34,3 +34,17 @@ c++ -O3 -std=c++17 fixed_clocks.cpp -o "${SCRATCH:?}/fixed_clocks"
 "$SCRATCH/fixed_clocks"
 python wave_scan.py "$SCRATCH"
 ```
+
+## Second numerical review
+
+A Pro Claude Code Sonnet 5.5 text review challenged normalization, convergence, root selection and subtraction errors. The following checks respond to those questions. The review model did not execute the solver.
+
+**Entry row.** In the [MPFR program](../axial-expansion-bracket/mpfr_check.cpp), the entry lapse is (D p − L ζ)/C. With initial elapsed displacement zero, the measured row has momentum coefficient −(1 + factor D/C). The program encloses the opposite coefficient over the whole squared-wavenumber band and at each anchor and asserts strict positivity before dividing. Thus the entry row is nonzero and setting ζ = 1 selects a unique momentum in its kernel. The kinetic prescription changes the factor, so the check is repeated for each prescription. The cross-check now bisects 46 times. The displayed digits in the raw log diagnose numerical variation. Only six decimals are quoted in the proposal.
+
+**Phase convention.** The stored momentum is dimensionless. The velocity is that momentum times the fixed momentum unit divided by volume. Dividing the momentum by the code variable `scale` therefore gives velocity divided by instantaneous frequency. To check this conversion separately, the scan requests velocity, volume, F and physical wavenumber K from the archived equations and recomputes the initial energy proportional to volume times (v² + F K² A²). Constancy is tested across initial preparations only.
+
+**Root enumeration.** A second fit rotates the four fitting phases by π/8. A Cauchy root bound and derivative turning points partition each polynomial into monotone intervals. Ambiguous contacts fail the check. The scan brackets all real zeros of the fitted carried response at the reference restart and of the stationary polynomial at each restart. Nonzero leading coefficients exclude a missing vertical zero. Phases repeat up to sign after π. Full integrations at 32 additional phases per slice and the stationary angles test the shifted fit. This reuses the same underlying equations and integrators.
+
+The reference fit gives **three** carried zeros modulo π. At −1.043554, −0.881679 and +0.608995 radians the changes are +5.2474e−10, +5.7691e−10 and +1.2323e−10 respectively. The proposal illustrates the largest of these three changes. The relative spread of initial energy was 9.77e−16. The largest sampled discrepancies from the second fit were 6.50e−14 in the carried coefficient and 4.93e−18 in the directly propagated change.
+
+Full subtraction and direct difference evolution differed by at most 2.27e−14 in absolute value in the second scan. The maximum relative discrepancies by restart were 5.22e−6, 4.27e−5, 2.14e−4 and 3.86e−3, in table order. Small denominators degrade relative agreement. Use the difference evolution for the small response. These are measured discrepancies between numerical procedures, not certified error bounds. An independent high-precision integration in proper time remains open.

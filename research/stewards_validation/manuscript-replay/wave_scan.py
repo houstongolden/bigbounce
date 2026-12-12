@@ -21,7 +21,10 @@ if sys.argv[1]!='refined':
 sys.path.insert(0,os.getcwd())
 from matched_curvature import signal,match,flow,d,cut,end,sol,solve_ivp,np
 from matched_difference import ode
-from paper_check import axis
+from paper_check import axis,local
+from scipy.optimize import brentq
+errors=[]
+energies=[]
 
 early=d['early_phi']
 base=np.array([.8192279148168076,-.46656965309535636])
@@ -41,6 +44,9 @@ def solve(rhs,t,u,x,method,atol):
 def probe(t,angle,method='DOP853',test=False):
     pair=wave(angle)
     assert abs(np.hypot(pair[0],pair[1]/scale)-radius)<1e-14
+    initial=np.r_[pair,np.zeros(12)]
+    volume,y,k,f,_,amp,v,*_=local(early,initial)
+    energies.append(volume*(v*v+f*k*k*amp*amp)/2)
     ref=solve(flow,early,t,np.r_[pair,np.zeros(12)],method,2e-17)
     carried=signal(end,solve(flow,t,end,ref,method,2e-17))[0]
     state=np.array([ref[0],ref[1]*unit(t),-ref[6],-ref[7]*unit(t),0.,0.])
@@ -50,6 +56,7 @@ def probe(t,angle,method='DOP853',test=False):
         alt=ref.copy()
         alt[6:8]=0
         value=signal(end,solve(flow,t,end,match(t,ref,alt),method,2e-17))[0]
+        errors.append((abs(value-carried-delta),abs(delta)))
         np.testing.assert_allclose(value-carried,delta,rtol=1e-6,atol=2e-13)
     return np.array([carried,delta])
 
@@ -95,3 +102,48 @@ for offset in (-1e-5,1e-5):
     value,shift=probe(cut,zero+offset,'DOP853',True)
     assert abs(shift-delta)<abs(delta)*.01
     print('offset %g carried %.8g delta %.8g'%(offset,value,shift))
+
+def all_roots(coef):
+    # Split at real derivative zeros, including possible repeated roots.
+    from numpy.polynomial import Polynomial
+    p=Polynomial(coef)
+    assert p.degree()==3 and p.coef[3]!=0
+    bound=1+max(abs(p.coef[:-1]/p.coef[-1]))
+    a,b,c=p.deriv().coef
+    disc=b*b-4*a*c
+    assert abs(disc)>1e-10*(b*b+abs(4*a*c))
+    points=[-bound,bound]
+    if disc>0:
+        points+=sorted(x for x in ((-b-np.sqrt(disc))/(2*c),(-b+np.sqrt(disc))/(2*c))
+                       if abs(x)<bound)
+    points.sort()
+    # Reject numerically ambiguous tangencies instead of discarding roots.
+    assert min(abs(p(x)) for x in points)>1e-10*max(abs(p.coef))
+    return [np.arctan(brentq(p,x,y,xtol=1e-14))
+            for x,y in zip(points,points[1:]) if p(x)*p(y)<0]
+
+for t,coef in zip((-.08,-.04,cut,0.),data):
+    errors.clear()
+    angles=np.pi/8+np.arange(4)*np.pi/4
+    other=np.linalg.solve([basis(a) for a in angles],[probe(t,a,test=True) for a in angles])
+    a,b,c,e=other[:,1]
+    stationary=all_roots([b,2*c-3*a,3*e-2*b,-c])
+    peak=max(abs(basis(x)@other[:,1]) for x in [np.pi/2,*stationary])
+    residual=[]
+    for angle in np.r_[np.arange(32)*np.pi/32+.01,stationary]:
+        exact=probe(t,angle,test=True)
+        residual.append(abs(exact-basis(angle)@other))
+    worst=np.max(residual,axis=0)
+    assert worst[0]<1e-12 and worst[1]<1e-17
+    print('cut %.10g stationary %d peak %.10g max fit errors %.3g %.3g'%(
+        t,len(stationary),peak,*worst))
+    print('full subtraction max abs %.3g max relative %.3g'%(
+        max(x for x,y in errors),max(x/y for x,y in errors)),flush=True)
+    if t==cut:
+        for angle in all_roots(other[:,0]):
+            value,shift=probe(t,angle,test=True)
+            assert abs(value)<1e-13
+            print('carried zero mod pi %.13g delta %.10g'%(angle,shift))
+spread=np.ptp(energies)/energies[0]
+assert spread<1e-13
+print('relative spread of early quadratic energy %.3g'%spread)
