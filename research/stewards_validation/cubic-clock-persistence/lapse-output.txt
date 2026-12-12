@@ -1,0 +1,11 @@
+nominal dual weights [-0.358251533 +/- 4.55e-10] [0.141748467 +/- 4.55e-10] [-0.0473806954 +/- 6.19e-11]
+DOP853 partial -2.300559039e-11
+early 8.4916982e-13 7.8006955e-05
+late 1.1660229e-05 8.3056584e-05
+endpoint -3.845506e-07 -2.7391794e-06
+isolated late mode 4 scale 2.76987e-07
+Radau partial -2.300559039e-11
+early 8.4916982e-13 7.8006955e-05
+late 1.1660229e-05 8.3056584e-05
+endpoint -3.845506e-07 -2.7391794e-06
+isolated late mode 4 scale 2.76987e-07

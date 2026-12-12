@@ -48,3 +48,5 @@ See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](rec
 [Joint cancellation at two surfaces](TWO-SURFACE.md) tests how much survives freeing the scalar pair. All three exit clocks can vanish simultaneously, but adding the bounce prevents perfect cancellation for the fixed wave.
 
 [First omitted order](FIFTH.md) isolates three clock differences needed for the first change of the optimized value. [Manuscript note](REFEREE-NOTE.md) gives proposed text, literature comparisons and independent checks.
+
+[Clock corrections through fourth order](CLOCK-GRAPHS.md) identify what remains to be evolved before testing finite-amplitude significance. The current numerical contribution is partial.
