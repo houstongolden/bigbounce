@@ -40,3 +40,5 @@ See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](rec
 [Exceptional real directions](EXCEPTIONAL.md) attain orders 6, 6 and 7 between those points.
 
 [Entry synchronization](SYNCHRONIZATION.md) limits the order to at most four in the exceptional elapsed box.
+
+[Sharp synchronized orders](SYNCHRONIZATION.md) refine that upper bound. The maximum is four everywhere in the original box. With a different range of incoming directions at the same shears, five is attainable and cannot be exceeded there.

@@ -42,3 +42,24 @@ The [entry response](attain-output.txt) per unit λ lies between −22.880 and �
 This is a bound on a local coefficient when the preceding four coefficients vanish and A = 1. It supplies no lower bound on an observable at finite time or on a wave of arbitrary normalization.
 
 Run `python attain.py`. For a numerical comparison, `python attain_check.py` uses SciPy and replaces the fifth row with a directly integrated entry condition. [Two solvers](attain-check-output.txt) give c₄ ≈ 2.17503543 × 10⁻⁹ at the center. The small printed radii cover arithmetic on the numerical values only. They do not bound integration error. The two paths share the bounce equations.
+
+## Changing the incoming direction permits fifth order
+
+Keep the same shear interval, exact k, normalization A = 1 and synchronization surface. Change only the allowed range of the bounce wave velocity to
+
+    2.68 × 10⁻⁵ ≤ v ≤ 2.72 × 10⁻⁵.
+
+For each fixed shear in the interval there is at least one velocity strictly inside this second range at which the synchronized maximum is **exactly five**. No direction in this second range allows a higher order. This does not assert uniqueness of that velocity, a common velocity for every shear or coverage of the gap between the two ranges.
+
+The [certificate](direction.py) uses the same five-row fit r₀ as above. It encloses det H and the determinant D(5) of rows 0 through 5 including forcing on the entire second rectangle. The scaled direction variable v / 0.0005 has radius 0.0004 here. Both determinants exclude zero. Consequently r₀ is continuous in v and the next coefficient −D(5)/det H is nonzero. The minus sign comes from moving the forcing column across five response columns.
+
+For any fixed shear, propagate r₀ to the entry surface. Entry h depends continuously on v because the verified background is independent of v and the remaining equations are a triangular sequence of regular linear systems with continuous sources. [Endpoint enclosures](direction-output.txt) apply uniformly over shear.
+
+| Bounce velocity | Enclosed h at entry |
+| --- | --- |
+| 2.68 × 10⁻⁵ | (−0.1710, −0.1705) |
+| 2.72 × 10⁻⁵ | (0.1611, 0.1617) |
+
+By the intermediate value theorem the displacement vanishes somewhere in between. At such a velocity the first five coefficients vanish and the sixth, indexed 5, survives. Run `python direction.py`. The endpoint integrations use small extra velocity margins, while the determinant test covers the exact stated rectangle.
+
+For manuscript use, preserve the distinction between optimizing over freely chosen incoming response data and evaluating the paper's one fixed preparation. These are statements about possible local cancellations. They do not predict the selected wave, its exit amplitude or a measurable cosmological signature.
