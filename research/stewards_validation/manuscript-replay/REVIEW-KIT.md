@@ -1,6 +1,6 @@
 # BigBounce · two manuscripts for scientific review
 
-**December 12, 2026 · Drafts only.** Open the two PDFs in the papers folder. Each has a corresponding source archive and draft title, author and abstract. Keep this package separate from any submission. The manuscripts are frozen at [fa09508f](https://github.com/houstongolden/bigbounce/tree/fa09508f44d84add940f987c39e0a26b1daabf6a/research/stewards_validation/manuscript-replay).
+**December 12, 2026 · Drafts only.** Open the two PDFs in the papers folder. Each has a corresponding source archive and draft title, author and abstract. Keep this package separate from any submission. The manuscripts are frozen at [70e929bb](https://github.com/houstongolden/bigbounce/tree/70e929bb270c1d381cffb09f9f0bae346648eb75/research/stewards_validation/manuscript-replay).
 
 ## Questions for a referee
 
@@ -17,10 +17,11 @@ Use a fresh extraction for each run. No credentials, remote repositories, servic
     bash review_replay.sh
     bash review_shear.sh
     bash review_contrast.sh
+    bash review_histories.sh
 
 The first command requires pdfLaTeX, BibTeX, REVTeX 4.2 and the packages declared in main.tex. It rebuilds both papers in separate directories, checks logs and compares the bibliographies and PDF bytes. The reference compiler was pdfTeX 1.40.29 in TeX Live 2026.
 
-The second command regenerates the two axial baseline receipts and the cubic transport receipt. The third verifies SHA256SUMS and runs the selected extension tests. The fourth runs the new calibration and small-shear checks for Appendix A. The fifth tests Section V.B on two grids with two solvers. It compares the seventh-order difference against the recorded output and checks the sign under each specified physical matching rule. It does not bound either individual ratio at finite amplitude. The computational checks collectively require Bash, Python 3.12 with NumPy 2.5.5, SciPy 1.18.1 and SymPy 1.14.0, C++17, pkg-config, GMP and MPFR. Keep assertions enabled. Review any differences in run/ before inferring a scientific discrepancy. Exact text and PDF hashes can depend on library, compiler, font and platform versions.
+The second command regenerates the two axial baseline receipts and the cubic transport receipt. The third verifies SHA256SUMS and runs the selected extension tests. The fourth runs the new calibration and small-shear checks for Appendix A. The fifth tests Section V.B on two grids with two solvers. It compares the seventh-order difference against the recorded output and checks the sign under each specified physical matching rule. It does not bound either individual ratio at finite amplitude. The sixth command reproduces the individual histories in Section V.B and checks the interpolation inequality on freshly computed coefficients. The preceding contrast test uses separate pairwise constraints. The computational checks collectively require Bash, Python 3.12 with NumPy 2.5.5, SciPy 1.18.1 and SymPy 1.14.0, C++17, pkg-config, GMP and MPFR. Keep assertions enabled. Review any differences in run/ before inferring a scientific discrepancy. Exact text and PDF hashes can depend on library, compiler, font and platform versions.
 
 | Test | What to inspect |
 |---|---|

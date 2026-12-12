@@ -60,6 +60,9 @@ for sub in ('code','data'):
 for name in 'clock_graph.py clock_replay.py fourth_flow.py fourth_sources.py matched_curvature.py paper_check.py two-output.txt'.split():
     put('cubic/contrast/'+name,subprocess.check_output(
         ['git','show',ref+':research/stewards_validation/cubic-clock-persistence/'+name],cwd=repo))
+put('review_histories.sh',(root/'review_histories.sh').read_bytes())
+for name in 'volume_four.py tensor_five.py absolute_exit.py physical_exit.py absolute_sign.py exit_family.py absolute-exit.txt physical-exit.txt physical-cut.txt exit-budget.txt'.split():
+    put('cubic/contrast/'+name,(root/name).read_bytes())
 for name in 'quintic.py seventh.py sixth_modes.py exit_contrast.py exit-contrast.txt'.split():
     put('cubic/contrast/'+name,(root/name).read_bytes())
 put('review_contrast.sh',(root/'review_contrast.sh').read_bytes())
