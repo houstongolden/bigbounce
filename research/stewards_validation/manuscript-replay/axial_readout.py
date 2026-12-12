@@ -21,7 +21,7 @@ def patch(old,new):
 patch('December 11, 2026','December 12, 2026')
 patch('Sixteen sampled finite-wavenumber transfers remain regular.',
       r'''Sixteen sampled finite-wavenumber transfers remain regular.
-At the crossing, curvature and its proper-time rate miss a momentum datum. Pairing curvature with the perturbation of normal expansion on the same field slice recovers that datum. We bound the absolute determinant of this reconstruction between 0.99 and 1.01 on the isotropic trajectory and a calibrated shear interval.''')
+At the crossing, curvature and its proper-time rate miss a momentum datum. Pairing curvature with the perturbation of normal expansion on the same field slice recovers that datum. Using curvature and half the canonical momentum per background volume as input coordinates, we bound the absolute determinant of the map to curvature and expansion between 0.99 and 1.01 on the isotropic trajectory and a calibrated shear interval.''')
 patch(r'\section{Methods (numerics)}',r'''\subsection{Which data specify the state at crossing?}
 Fix a nonzero axial wave number. The readout
 $(\zeta,\dot\zeta)$ has Jacobian determinant $D^2/C$
@@ -175,6 +175,7 @@ are pinned to commit 219f8ab7 of the
 \href{https://github.com/houstongolden/bigbounce}{project repository}.
 
 """).replace('SOURCE',source)+tex[j:]
+patch('lists the seven checks in the verification receipt.', 'lists seven baseline checks and a separate comparison of the six clock roots.')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'axial-readout-source.tar.gz'
