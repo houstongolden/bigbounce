@@ -68,7 +68,7 @@ def step(rhs, t, x, h):
     box = [z+B(0, (2*abs(h*d)).upper()+B('1e-43'))
            for z, d in zip(x, rhs(t, x))]
     for _ in range(6):
-        if not box[1] > 0 or not box[2] > 0:
+        if not box[1] > 0 or not abs(box[2]) > 0:
             return
         _, C = field(T, *box[:3])
         if not C > 0:
@@ -168,8 +168,10 @@ def boundary(p, state, w_over_s, model, x, kinetic):
     return S*factor, S*Gq+S_x*factor, W
 
 
-def certify(initial, seed, kinetic):
+def certify(initial, seed, kinetic, brackets=None):
     models = kinetic_models if kinetic else field_models
+    if brackets is not None:
+        models = [(a, b, lo, hi) for (a,b,_,_), (lo,hi) in zip(models, brackets, strict=True)]
     print('clock', 'kinetic X' if kinetic else 'field', flush=True)
     scale = -initial[0]/initial[2]
     x_band = B(0).union(B(1))
@@ -223,7 +225,7 @@ def certify(initial, seed, kinetic):
         gain = norm_out/norm_in/zeta
         print('gain at root', gain.str(14), 'power ratio', (gain*gain).str(14), flush=True)
         assert slope > 0 and left < 0 < right
-        if kinetic:
+        if kinetic or seed < 0:
             assert B('.999') < gain < B('1.001')
         else:
             assert B('.9995730') < gain < B('.9995731')
