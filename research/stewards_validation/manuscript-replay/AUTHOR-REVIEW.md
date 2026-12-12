@@ -27,6 +27,8 @@ Section V now distinguishes the absolute separation between two scaled signals f
 
 **Why the distinction matters.** Symmetric averaging retains opposite absolute signs on both numerical interpolants through half-width 0.01. The earlier-only average crosses a boundary near width 0.004192. The direction of change therefore depends on when the signal is measured. [Numerical output](window-results.txt) · [Window replay](REFEREE.md#symmetric-and-earlier-only-windows) · [Sensitivity to the choice of norm](METRIC.md).
 
+**New challenge outside the PDF.** [Forward-only initial data and phase map](FORWARD.md) reproduce a sign contrast without targeting the later cut. The contrast occupies a minority of the fitted phase circle and depends on the early constraints. This test changes the matching event. It does not establish how nature prepares these waves.
+
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
 ## Evidence and remaining decisions
