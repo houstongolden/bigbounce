@@ -19,7 +19,7 @@ def start(slope=False, velocity='6.42510310594978e-6'):
     return [B(0),(2*X).sqrt(),seed,B(0),A,w,Z,u,h]
 
 
-def rhs(z,H,y,s,l,A,v,Z,u,h):
+def rhs(z,H,y,s,l,A,v,Z,u,h,*cubic):
     f,C = shoot.field(z,H,y,s)
     X = y*y/2
     b = B('.003')*y*y*y
@@ -30,7 +30,15 @@ def rhs(z,H,y,s,l,A,v,Z,u,h):
     zd = 3*s*Z+D*alpha+hx
     xi = u+zd-L*alpha
     ud = 4*q*(F*Z+G*alpha)-3*s*xi+(v*v+F*q*A*A)/2-3*H*u
-    return f+[r/y for r in (H+2*s,v,-3*H*v-F*q*A,zd,ud,-alpha)],C
+    rates = [H+2*s,v,-3*H*v-F*q*A,zd,ud,-alpha]
+    if cubic:
+        a,p,*gain = cubic
+        rates += [p+v*(alpha-2*Z)/2+xi*A/4,
+                  -3*H*p-9*F*q*a-3*(2*F*Z+G*alpha)*q*A/2+3*xi*v/4]
+        if gain:
+            U,W = gain
+            rates += [W,-3*H*W-9*F*q*U]
+    return f+[r/y for r in rates],C
 
 
 def jet(t,x,n):
