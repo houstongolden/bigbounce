@@ -123,6 +123,7 @@ if __name__=='__main__':
     print('endpoints',left,right,'calibrated',seed)
     ref=trial('constraint',seed,2e-13)
     log=Path(__file__).resolve().parent.parent/'axial-expansion-bracket'/'mpfr-output.txt'
+    if not log.is_file(): log=Path(__file__).resolve().with_name('mpfr-output.txt')
     bounds=np.array([(float(a),float(b)) for a,b in re.findall(r'^r \[([^,]+), ([^\]]+)\]',log.read_text(),re.M)])
     assert bounds.shape==(6,2) and np.all((bounds[:,0]<ref)&(ref<bounds[:,1]))
     for tol in [2e-8,2e-10,2e-12,2e-13]:

@@ -33,7 +33,8 @@ for paper in ('axial-readout','cubic-exterior'):
         assert abstract.isascii() and title.isascii() and len(abstract)<=1920
         print(paper,len(abstract),len(figures),flush=True)
         put('papers/'+paper+'-metadata.txt',('DRAFT FOR AUTHOR REVIEW\n\n'+title+'\n\nHouston Golden\n\n'+abstract+'\n').encode())
-for f in 'direction_adm.py expansion_readout.py expansion-readout.txt expansion-guard.txt'.split():
+put('review_shear.sh',(root/'review_shear.sh').read_bytes())
+for f in 'axial_calibration.py calibration_replay.py shear_limit.py axial-calibration.txt calibration-replay.txt shear-limit.txt direction_adm.py expansion_readout.py expansion-readout.txt expansion-guard.txt'.split():
     put('axial/'+f,(root/f).read_bytes())
 for f in 'mpfr_check.cpp mpfr-output.txt'.split():
     put('axial/'+f,(root.parent/'axial-expansion-bracket'/f).read_bytes())

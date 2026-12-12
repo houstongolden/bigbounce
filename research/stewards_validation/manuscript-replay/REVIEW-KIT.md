@@ -1,10 +1,10 @@
 # BigBounce · two manuscripts for scientific review
 
-**December 12, 2026 · Drafts only.** Open the two PDFs in the papers folder. Each has a corresponding source archive and draft title, author and abstract. Keep this package separate from any submission. The manuscripts are frozen at [436f8641](https://github.com/houstongolden/bigbounce/tree/436f8641bc7f2ad2771ad10dd6b9be587825b5bf/research/stewards_validation/manuscript-replay).
+**December 12, 2026 · Drafts only.** Open the two PDFs in the papers folder. Each has a corresponding source archive and draft title, author and abstract. Keep this package separate from any submission. The manuscripts are frozen at [de2a5e5d](https://github.com/houstongolden/bigbounce/tree/de2a5e5deefd798dd4924861bfcdac699f3d6c43/research/stewards_validation/manuscript-replay).
 
 ## Questions for a referee
 
-1. **Axial, Section II.D and Table I.** Does the expansion measurement really restore the missing momentum at the crossing? Check whether the synchronized elapsed-time, kinetic and field clocks compare physically defensible endpoints. The determinant bound and the six return roots use different calibrations. The mixed-model transverse instability limits the interpretation.
+1. **Axial, Section II.D and Table I.** Does the expansion measurement really restore the missing momentum at the crossing? Check whether the synchronized elapsed-time, kinetic and field clocks compare physically defensible endpoints. Appendix A gives the small-shear limit. The clock roots use a separately calibrated seed from the baseline transfer matrices. The mixed-model transverse instability limits the interpretation.
 2. **Cubic, Section V.D and Figures 4–5.** Is the reset a useful preparation? Can matching the same two incoming measurements constrain a unique exit? At equal background expansion the phase fractions are 15.05% and 83.19% on separate branches. Check the pole in the expansion clock and the regular late zero separately. The two angles for spatial position and initial data serve different purposes.
 3. **Both.** Identify the closest prior derivation, any dependence on the selected background or gauge, and what could falsify the result. Specify which claims to narrow or remove. These are model calculations with shared inputs. Neither manuscript establishes an observational detection or the viability of the cosmology.
 
@@ -15,10 +15,11 @@ Use a fresh extraction for each run. No credentials, remote repositories, servic
     bash review_typeset.sh
     bash review_baseline.sh
     bash review_replay.sh
+    bash review_shear.sh
 
 The first command requires pdfLaTeX, BibTeX, REVTeX 4.2 and the packages declared in main.tex. It rebuilds both papers in separate directories, checks logs and compares the bibliographies and PDF bytes. The reference compiler was pdfTeX 1.40.29 in TeX Live 2026.
 
-The second command regenerates the two axial baseline receipts and the cubic transport receipt. The third verifies SHA256SUMS and runs the selected extension tests. Both require Bash, Python 3.12 with NumPy 2.5.5, SciPy 1.18.1 and SymPy 1.14.0, C++17, pkg-config, GMP and MPFR. Keep assertions enabled. Review any differences in run/ before inferring a scientific discrepancy. Exact text and PDF hashes can depend on library, compiler, font and platform versions.
+The second command regenerates the two axial baseline receipts and the cubic transport receipt. The third verifies SHA256SUMS and runs the selected extension tests. The fourth runs the new calibration and small-shear checks for Appendix A. The computational checks collectively require Bash, Python 3.12 with NumPy 2.5.5, SciPy 1.18.1 and SymPy 1.14.0, C++17, pkg-config, GMP and MPFR. Keep assertions enabled. Review any differences in run/ before inferring a scientific discrepancy. Exact text and PDF hashes can depend on library, compiler, font and platform versions.
 
 | Test | What to inspect |
 |---|---|
