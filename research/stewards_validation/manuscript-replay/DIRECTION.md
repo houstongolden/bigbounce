@@ -53,3 +53,5 @@ Claude Code Sonnet 5.5 examined the seven-page draft. Its checks supported the a
 [Odd polarization](ODD.md) gives the full lower-order equation and a shifted energy estimate for all nonzero frequencies. The reported interval bound applies only to that norm and polarization.
 
 Appendix D compares the Einstein-scalar limit with [Eq. B.23](https://arxiv.org/pdf/0707.4179#page=22). The frequency and related shift have prior art. The interval application still needs a wider priority search and independent replication.
+
+[Second interval enclosure](ODD.md#second-enclosure-and-transient-growth) adds a transient-growth check on every forward subinterval. The PDF retains the conservative Arb endpoint bounds.
