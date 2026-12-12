@@ -36,3 +36,9 @@ If det H stays nonzero, the first d−1 rows fix all response data. Each remaini
 Run `python center_check.py` for a [direct solve](center_check.py) without either Fourier transform, using the same underlying evolution. The [rounded-center check](center-output.txt) solves the leading response equations then evolves again with those data. At the three centers the scalar amplitude Z is about −0.4243, +0.4648 and −0.0910 respectively in this normalization. The last case uses a displacement of about 3.47 × 10⁻⁷. These coefficients multiply perturbative powers. They do not determine a physical preparation probability or validity scale.
 
 For the field example, coefficients four and five at the rounded center are about 4.07 × 10⁻²⁶ and −1.73 × 10⁻²⁵. Both are nonzero. This illustrates the distinction between a small numerical residual and the existence proof within the box. The kinetic check reports coefficients of the multiplied numerator, so comparing amplitudes across its rows and the other clocks requires undoing that multiplier.
+
+## Does the elapsed example fit the entry prescription?
+
+The [numerical probe](entry_probe.py) integrates the rounded elapsed example backwards to the manuscript's φ = −0.16. Run `python entry_probe.py` with SciPy 1.18.1 in addition to the packages above. At the tighter tolerance DOP853 and Radau give h at entry of 49.76134583 and 49.76134582 in paper units. The [forward replay](entry-output.txt) sets that value to zero while retaining the other entry data. The resulting bounce h is about −49.76134547, far from the fitted +3.47 × 10⁻⁷. This is consistent with the offset being conserved since the lapse is independent of h.
+
+This is numerical evidence against interpreting the rounded example as entry synchronized. It does not rigorously propagate the existence box, exclude other roots, or reproduce the paper's specific incoming wave. Finding the maximum order under fixed entry synchronization remains open.
