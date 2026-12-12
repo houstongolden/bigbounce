@@ -1,0 +1,91 @@
+{
+  "axial-constraint-transfer": {
+    "archive": "26f87188602e560014aa2011193d339491605374eb16e49e9dcdcd56cab45359",
+    "pinned": "80416cf79804dacd88102308458893b3483510b1017f1512a9895205c2b2f94e",
+    "rebuilt": "30b8dff8e88ee650e62a70ac15a44f13f594a58f1c4e59955ca362b236ea8392",
+    "bblIdentical": true,
+    "pixelMatches": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "rendered": [
+      "b4f6a28686694b3b84429eedff3d02acbebd0ba1523cf75aea91b3b6ea768c50",
+      "6ed639fe8cb0a77b858c8852e3391156bf577b29d367968bef527efb50f32358",
+      "b468b7de0e0898978c8c47df5515fa83b2dbb6e95241ff6511b436295b8f7d35",
+      "7777cec1fbe9ab2b4d4324063e6a78312a024c31a09a2923eb9421ddcb69c204",
+      "1f1d5d4fe96e74d75fc32298adba5a903364bdd803047ee9ebfac6b18e8268e3"
+    ],
+    "textIdentical": true,
+    "overflow": [],
+    "sourceFlags": [
+      "The 16 cases were replayed from \\texttt{origin/codex/dhost-cubic-exterior-bridge} at commit",
+      "\\caption{Verification checks summarized from \\texttt{data/verification.json}.}\\label{tab:ver}",
+      "on-shell residual checks recorded in \\texttt{data/results.json}. The largest normalized transverse",
+      "The \\href{https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/axial-constraint-transfer}{companion code and data} include the \\texttt{code/},",
+      "\\texttt{data/} and \\texttt{figures/} directories. Source work is in the branch \\texttt{origin/codex/dhost-cubic-exterior-bridge}"
+    ],
+    "links": [
+      "https://arxiv.org/abs/1206.2382",
+      "https://arxiv.org/abs/1807.08361",
+      "https://arxiv.org/abs/2002.08269",
+      "https://doi.org/10.1088/1475-7516/2012/08/020",
+      "https://doi.org/10.1088/1475-7516/2018/10/050",
+      "https://doi.org/10.1088/1475-7516/2020/09/002",
+      "https://github.com/houstongolden/bigbounce",
+      "https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md",
+      "https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/axial-constraint-transfer"
+    ],
+    "normalizedEquivalent": true
+  },
+  "cubic-boundary-response": {
+    "archive": "b7e46ba7ee202b884e63d00c3763a4c9e01a5cc3c29698d393f79c48d2277c2e",
+    "pinned": "95cbbb58d3c4d673dc47aff0c094e06b806b496dc13e9102e6ee202f55990750",
+    "rebuilt": "170f19c967f4efae3f6e795c033e72cd1395fd5cf86ed270ee08f368b2b82d32",
+    "bblIdentical": true,
+    "pixelMatches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "rendered": [
+      "affbd5ec41f54167b75dc511f05f47b570d085b8aef8336b3304800130f45bf1",
+      "4c6dcdde5dffdc62f030dbaf7eeb1cbccc58b6f169a22a23c678e46dcd9a23a9",
+      "c4ca77c01acb49fcfe7421afe7b2e207689b79d4ceb1c3ea03fed5d562e7f71a",
+      "59ec681c8367338b37ae651bd70984682966ac8d272ff3e5f92e8db92a92a4a4"
+    ],
+    "textIdentical": true,
+    "overflow": [],
+    "sourceFlags": [
+      "The system is integrated in the scalar clock $\\phi$ (time rates divided by $\\dot\\phi>0$) with two integration algorithms, DOP853 and Radau, with baseline relative tolerance $7\\times10^{-13}$ and the componentwise absolute tolerances recorded in \\texttt{data/results.json}. Three controls are compared: (i) a direct run from $\\phi_\\mathrm{in}$; (ii) complete-state restarts, carrying all 14 entries at $\\phi=-0.08$ and at $\\phi_\\mathrm{ref}$; (iii) a reset control at $\\phi_\\mathrm{ref}$ that retains the first two carried entries and sets the remaining twelve to zero, with constraint fields reconstructed in all cases. The restarted terminal states are compared component by component to the direct result, using relative tolerance $10^{-8}$ and absolute tolerances $10^3$ times the baseline integration vector. The affine slope is obtained from a positive $10^{-4}$ displacement probe, and a separate check exponentiates the frozen two-component generator on a midpoint grid using the same background. A separate full-system evolution is initialised at the root estimated from the probe. The baseline transport is replayed against the committed receipt. Three tolerance levels are tested per solver.",
+      "Table~\\ref{tab:num} lists the baseline numerical results using \\texttt{FACTS.md} and \\texttt{data/results.json}.",
+      "Table~\\ref{tab:ver} summarizes \\texttt{data/verification.json} (field \\texttt{checks}). The relative change used in the refinement is $|{\\rm fine}-{\\rm coarse}|/|{\\rm fine}|$; the absolute-tolerance vector scales with the relative tolerance, and the background and input vector are held fixed. The replay compares every nested field of the original receipt; the fallback numeric criterion is $|{\\rm new}-{\\rm original}|\\le10^{-13}+10^{-9}|{\\rm original}|$. The entry-slice scan is an immutable upstream input.",
+      "\\caption{Verification checks, from \\texttt{data/verification.json}.}"
+    ],
+    "links": [
+      "https://arxiv.org/abs/1206.2382",
+      "https://arxiv.org/abs/2002.08269",
+      "https://doi.org/10.1088/1475-7516/2012/08/020",
+      "https://doi.org/10.1088/1475-7516/2020/09/002",
+      "https://github.com/houstongolden/bigbounce/tree/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial",
+      "https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/cubic-boundary-response"
+    ],
+    "normalizedEquivalent": true
+  },
+  "links": {
+    "https://arxiv.org/abs/1206.2382": "200 https://arxiv.org/abs/1206.2382",
+    "https://arxiv.org/abs/1807.08361": "200 https://arxiv.org/abs/1807.08361",
+    "https://arxiv.org/abs/2002.08269": "200 https://arxiv.org/abs/2002.08269",
+    "https://doi.org/10.1088/1475-7516/2012/08/020": "200 https://iopscience.iop.org/article/10.1088/1475-7516/2012/08/020",
+    "https://doi.org/10.1088/1475-7516/2018/10/050": "200 https://iopscience.iop.org/article/10.1088/1475-7516/2018/10/050",
+    "https://doi.org/10.1088/1475-7516/2020/09/002": "200 https://iopscience.iop.org/article/10.1088/1475-7516/2020/09/002",
+    "https://github.com/houstongolden/bigbounce": "200 https://github.com/houstongolden/bigbounce",
+    "https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md": "200 https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md",
+    "https://github.com/houstongolden/bigbounce/tree/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial": "200 https://github.com/houstongolden/bigbounce/tree/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial",
+    "https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/axial-constraint-transfer": "200 https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/axial-constraint-transfer",
+    "https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/cubic-boundary-response": "200 https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/cubic-boundary-response"
+  }
+}
