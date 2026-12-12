@@ -71,6 +71,43 @@ This simultaneous pair of measurements differs from
 asking what a single expansion measurement fixes at
 another event.
 
+\subsection{Sensitivity to the choice of datum}
+The metric amplitude $\zeta$ differs from the perturbation
+of the intrinsic Ricci scalar, $R=4q\zeta$ in this gauge.
+For a fixed background, fixed field slice and fixed $q>0$, put
+\begin{align}
+ A_0 &= \Delta[1+3b(D+\Delta)/(2C)],\qquad
+ A_1=3bG/(2C),\nonumber\\
+ L_\phi u&=(A_0/q+A_1)R/4-E_\phi .
+\end{align}
+For independent absolute error limits $e_R,e_E$ on these
+two real coefficients, the largest possible error in $u$ is
+\[
+ (|A_0/q+A_1| e_R/4+e_E)/|L_\phi| .
+\]
+Either sign of each error is allowed. At isotropy $A_0=0$.
+At a positive-shear crossing $A_0>0$, so a fixed error in $R$
+costs a factor proportional to $1/q$ at long wavelengths.
+The formula uses the half-momentum per volume. A timing
+error also affects the expansion through the displacement
+term in Sec.~V.
+
+Eliminating $u$ gives a second identity,
+\begin{equation}
+ C L_\phi \alpha=-(\Delta^2+Gq)\zeta-D E_\phi .
+\end{equation}
+At $D=0$, $G<0$ and nonzero shear, there is one
+$q_*=-\Delta^2/G$ for which $\alpha$ and hence
+$\delta X=-2X\alpha$ vanish for every axial scalar state.
+The \href{https://github.com/houstongolden/bigbounce/blob/355fbe23fe10cc305a5553d0cf6ac44ca603cd20/research/stewards_validation/manuscript-replay/LAPSE-RESPONSE.md}{response checks}
+give $10^{11}q_*\in(1.0,1.1)$ for the cubic correction
+and $10^{10}q_*\in(1.7,1.8)$ for the mixed correction
+on the calibrated shear interval. On the central trajectory
+the corresponding incoming ratios are approximately
+$0.181$ and $0.740$. This instantaneous zero is distinct
+from a two-event response zero. It does not extend to
+a finite wave at exact isotropy.
+
 \section{Methods (numerics)}''')
 patch('at the crossing. The calculation is internal, linear and axial.',
       r'''at the crossing. The missing momentum can be recovered from curvature and normal expansion on a common field slice.
