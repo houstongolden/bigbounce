@@ -88,12 +88,11 @@ def step(t,x,h):
 
 def constrain(t,x):
     H,y,s = x[:3]
-    g,_ = shoot.profile(t,B('2.2'),-B(200).sqrt(),B(50).sqrt())
-    V,_ = shoot.profile(t,B('-2e-8'),-B(20).sqrt(),100*B(20).sqrt())
+    g,_,V,_ = shoot.matter(t)
     c = V+3*s*s-3*H*H
     # With c negative the positive root is unique, even with y inside b.
     if c<0:
-        b = 1-g+B('.018')*H*y
+        b = 1-g+shoot.BRAID*H*y
         root = (b*b-60*c).sqrt()
         X = -2*c/(root+b) if b>0 else (root-b)/30
         x[1] = y.intersection((2*X).sqrt())

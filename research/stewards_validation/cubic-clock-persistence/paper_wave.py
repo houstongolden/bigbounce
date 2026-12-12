@@ -1,13 +1,14 @@
 """Validate the paper's fixed entry preparation on its nominal shear branch."""
-from sync_bound import B,step,constrain,shoot,N
+from sync_bound import B,step,constrain,shoot,K
 
 import sys
-assert sys.argv[1:] in ([],['calibrated'])
-seed = (B('1.772509936512713e-6','5e-21') if sys.argv[1:] else B('1.7725104203235656e-6'))
-print('seed',seed.str(18))
 entry = B('-.16')
-X = (B('.1')+(B('.01')-60*(3*seed*seed-B('1e-8'))).sqrt())/30
-x = [B(0),(2*X).sqrt(),seed]+[B(0)]*6
+
+
+def requested_seed():
+    if sys.argv[1:] not in ([],['calibrated']):
+        raise ValueError('optional argument: calibrated')
+    return bool(sys.argv[1:])
 
 
 def integrate(t,x,target,d):
@@ -39,7 +40,11 @@ def integrate(t,x,target,d):
     raise ArithmeticError('target not reached')
 
 
-def prepare():
+def prepare(calibrated=False):
+    seed = B('1.772509936512713e-6','5e-21') if calibrated else B('1.7725104203235656e-6')
+    print('seed',seed.str(18))
+    X = (B('.1')+(B('.01')-60*(3*seed*seed-B('1e-8'))).sqrt())/30
+    x = [B(0),(2*X).sqrt(),seed]+[B(0)]*6
     start = integrate(B(0),x,entry,-1)
     print('background',[a.str(12) for a in start[:4]],flush=True)
     v = -B('0.46656965309535636')*B('1.094606789093913e-5')*start[2]/seed
@@ -53,7 +58,7 @@ def coefficients(z,state):
     X = y*y/2
     b = B('.003')*y**3
     D,L = H-s-b/2,2*H+s-b
-    q = B('8.906660565627987e-6')**2*(-2*l).exp()
+    q = K.real**2*(-2*l).exp()
     G = 1-10000000*X**3
     alpha = (D*u-((L-D)*3*s+4*G*q)*Z+(v*v-G*q*A*A)/4+(L-D)*v*A/4)/C
     assert 0 not in dy
@@ -79,7 +84,7 @@ def signals(z,state):
 
 exit_phi = B('0.0931431588607898')
 if __name__ == '__main__':
-    initial,_ = prepare()
+    initial,_ = prepare(requested_seed())
     bounce = integrate(entry,initial,B(0),1)
     print('bounce',[a.str(10) for a in bounce])
     signals(B(0),bounce)

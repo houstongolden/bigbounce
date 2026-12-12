@@ -7,12 +7,16 @@ ctx.cap=N+2
 def profile(t,c,l,r):
     a,b=(t*l).exp(),(t*r).exp()
     return c/(a+b),-c*(a*l+b*r)/((a+b)*(a+b))
-def field(t,H,y,s):
+BRAID = B(".018")
+def matter(t):
     g,gp=profile(t,B('2.2'),-B(200).sqrt(),B(50).sqrt())
     V,Vp=profile(t,B('-2e-8'),-B(20).sqrt(),100*B(20).sqrt())
+    return g,gp,V,Vp
+def field(t,H,y,s):
+    g,gp,V,Vp=matter(t)
     X=y*y/2
     ray=(1-g)*X+5*X*X-V+3*(H*H+s*s)
-    den=1-g+H*y*B('.018')+30*X+X*X*B('.000054')
+    den=1-g+H*y*BRAID+30*X+X*X*B('.000054')
     field=3*H*y*(1-g+10*X+H*y*B('.009'))-gp*X+Vp
     dy=(X*ray*B('.009')-field)/den
     return [(B('.003')*X*dy-ray/2)/y,dy/y,-3*H*s/y],X*den
