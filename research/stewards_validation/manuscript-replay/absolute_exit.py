@@ -32,7 +32,7 @@ def build():
 sources=build()
 
 
-def evolve(t,x,count,audit=False):
+def evolve(t,x,count,audit=False,observables=False):
     f=fields(t,x[:28],count)
     def get(names):
         return [f[key] for key in names.split()]
@@ -52,6 +52,9 @@ def evolve(t,x,count,audit=False):
     H6=2*x[28:32:2]@ce
     gamma=rates[4:]@ce
     shift6=(div6/even)@se
+    if observables:
+        from physical_exit import local_fields
+        return local_fields(locals())
     R=h-2*E
     R4=H4-2*x[21]
     vel=(alpha-h)*U5+(beta-H4+h*h/2-alpha*h)*U3
