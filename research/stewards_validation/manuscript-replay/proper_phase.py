@@ -6,7 +6,7 @@ from pathlib import Path
 
 if not __debug__:
     raise RuntimeError('Assertions required')
-order, digits = map(int,sys.argv[1:])
+order, digits = map(int,sys.argv[1:3])
 assert 16 <= order <= 48 and 30 <= digits <= 100
 ctx.dps=digits
 ctx.cap=order+1
@@ -90,6 +90,12 @@ start=evolve([R(0),R(0),(2*z).sqrt(),R(0),R(0)],early)
 omega=k*(-start[4]).exp()*(1+2000000*(start[2]*start[2]/2)**3).sqrt()
 A=R('.8192279148168076')
 v=R('-.46656965309535636')*unit*(-start[3]).exp()
+if sys.argv[3:]==['pair']:
+    from exit_pair import check
+    check(R,A,v,omega,start,cut,end,evolve,signal,k)
+    sys.exit()
+if sys.argv[3:]:
+    raise SystemExit("Only optional argument is pair")
 rows=[line.split() for line in Path(__file__).with_name('wave-scan.txt').read_text().splitlines()
       if line.startswith('carried zero mod pi')]
 assert len(rows)==3
