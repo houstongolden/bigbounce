@@ -176,6 +176,83 @@ are pinned to commit 219f8ab7 of the
 
 """).replace('SOURCE',source)+tex[j:]
 patch('lists the seven checks in the verification receipt.', 'lists seven baseline checks and a separate comparison of the six clock roots.')
+patch(r'\section{Verification}',r'''\paragraph{Which shear calibration?}
+The \href{https://github.com/houstongolden/bigbounce/blob/d9cedae641b6a1b7a93b88802d4df1dcd70a25bc/research/stewards_validation/manuscript-replay/AXIAL-CALIBRATION.md}{baseline replay}
+uses $s_b\simeq1.7725104203\times10^{-6}$ for the transfer
+matrices. Reusing it for the clock calculation instead of the
+interval in Sec.~II.D changes the mixed and cubic field roots
+to $0.455999$ and $0.382335$ at six decimals. The ordering is
+unchanged. Solving the lapse constraint for positive field
+velocity at each background evaluation separates the seed
+effect (up to $1.25\times10^{-7}$ in $r$) from integration
+error. At the baseline seed the projected and refined evolved
+backgrounds give roots within $6.5\times10^{-11}$ of each other.
+
+\paragraph{Small shear.}
+Let $f_s=3s_{\rm in}^2/\rho_{\rm in}$ and
+$\sigma=\operatorname{sgn}(s_{\rm in})\sqrt{f_s}$.
+For a smooth family at fixed field endpoints, set
+$r^2=a\sigma^2+c\sigma^3+O(\sigma^4)$.
+In the entry kernel with unit curvature, the shifted momentum $u-\Delta\zeta$,
+lapse and elapsed displacement start at second order in $\sigma$.
+The leading exit response is affine in $a$. At third order $c$
+multiplies the same slope. The
+\href{https://github.com/houstongolden/bigbounce/blob/d9cedae641b6a1b7a93b88802d4df1dcd70a25bc/research/stewards_validation/manuscript-replay/SHEAR-LIMIT.md}{coefficient calculation}
+includes the integrated lapse for synchronized probes.
+In elapsed, kinetic and field order, the limiting ratios
+$r/\sqrt{f_s}$ are approximately $(4.119,4.353,4.583)$ for
+the mixed model and $(3.525,3.688,3.842)$ for the cubic model.
+The orientation split is $(c/\sqrt a)f_s+O(f_s^2)$.
+At $f_s=10^{-5}$ the six numerical splits agree with this
+leading prediction to within $1.1\times10^{-5}$ in relative
+terms. The local expansion does not imply a finite wave number
+at isotropy.
+
+\section{Verification}''')
+patch(r'\bibliography{references}',r'''\appendix
+\section{Small-shear coefficients for synchronized clocks}
+Write $P=u-\Delta\zeta$, distinct from the canonical variable
+$\mathsf P$. Substitution of $\dot\Delta=-3H\Delta$ gives
+\begin{align}
+ C\alpha&=DP-(\Delta^2+Gq)\zeta,\\
+ \dot P&=(Fq-3\Delta^2)\zeta+(\Delta^2+Gq)\alpha
+ -(3H+\Delta)P .
+\end{align}
+In the following coefficient equations all background quantities
+are isotropic. Define $w_i=|H_i|$, $\dot w=-3Hw$,
+$\dot I=w$, $I_i=0$ and $Q=w_i^2(w/w_i)^{2/3}$.
+The constraint gives $s_i/|H_i|=\sigma/\sqrt{1+\sigma^2}$.
+Mean background corrections start at order two. Thus
+$s=w\sigma+O(\sigma^3)$ and $D$ has first variation $-w$.
+For unit incoming curvature one has
+\begin{align}
+ \zeta &= 1+3I\sigma+O(\sigma^2),\\
+ q&=Q[a\sigma^2+(c-4Ia)\sigma^3]+O(\sigma^4).
+\end{align}
+The second equation integrates $\dot q=-2(H+2s)q$.
+Temporarily set $c=0$. Subscripts 2 and 3 denote coefficients
+of the corresponding powers of $\sigma$. Write
+$M=9w^2+GQa$ and $N=FQa-27w^2$. Then
+\begin{align}
+ C\alpha_2 &= DP_2-M,\\
+ C\alpha_3 &= DP_3-wP_2-3IM+4IGQa,\\
+ \dot P_2 &= N-3HP_2,\\
+ \dot P_3 &= 3IN-4IFQa-3wP_2-3HP_3 .
+\end{align}
+For elapsed time evolve $\dot T_j=-\alpha_j$ with zero
+entry displacement. Define $B_e=3b/2$ at each endpoint,
+subtracting $3\dot H y/\dot y$ for the kinetic clock alone.
+The product $qT$ starts at fourth order. The entry kernel fixes
+$P_2=B_eM/(C+B_eD)$ and $P_3=B_e wP_2/(C+B_eD)$ there.
+At exit take $R_j=-P_j-B_e\alpha_j$, adding $3\dot H T_j$
+for the elapsed clock only. Solve $R_2(a)=0$.
+Restoring $c$ adds $cR_2'(a)$ at third order, hence
+$c=-R_3(a)/R_2'(a)$. The computed slopes lie between
+$-7.66$ and $-4.85$ in units of $10^{-10}$. This local argument
+assumes regular endpoint factors and supplies no uniform
+remainder bound at finite shear.
+
+\bibliography{references}''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'axial-readout-source.tar.gz'
