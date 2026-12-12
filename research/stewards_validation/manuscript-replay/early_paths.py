@@ -35,6 +35,12 @@ def check(shoot,rhs,read,geometry,early,cut,end):
             Q=np.linalg.norm(D)/np.linalg.norm(C)
             slope=Q*(D@(V-U)/(D@D)-C@U/(C@C))
             slopes.append(slope)
+            dC=C@U/np.linalg.norm(C)
+            dM=M@V/np.linalg.norm(M)
+            dgap=D@(V-U)/np.linalg.norm(D)
+            np.testing.assert_allclose((dgap-Q*dC)/np.linalg.norm(C),slope,rtol=1e-11,atol=1e-13)
+            print('norms',name,'C M gap and derivatives',*(format(v,'.12g') for v in
+                  [np.linalg.norm(C),np.linalg.norm(M),np.linalg.norm(D),dC,dM,dgap]),flush=True)
             print(name,'roundtrip %.8g match %.8g Q %.12g slope %.12g'%(residual,mismatch,Q,slope))
             print('early Z Pz W4 P4 b P5',*(format(v,'.12g') for v in state[[6,7,16,17,18,19]]))
             print('early area kinetic expansion',*(format(v,'.12g') for v in geometry(early,state)),flush=True)
