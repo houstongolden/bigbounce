@@ -32,6 +32,10 @@ These intervals cover both corrections at their respective zeros. No equality of
 
 The plot shows the field slices only. It uses classical input covariances in curvature ζ and scaled expansion χ at entry. Their standard deviations are in the ratio 1 to 10⁻⁴, with correlations −0.8, 0 and 0.8. A common amplitude cancels. Lines join samples of the manuscript solver. The proof works with the linear transfer directly, independently of those three examples. The CSV response is the normalized bracket C₁ from the derivation. The vertical axis is a ratio of variances, with no observational data.
 
+## Robustness
+
+[Opposite shear and shifted exits](ORIENTATION.md) tests the initial assumptions. Reversing the shear preserves a unique zero in each case and moves it by roughly four to five parts per million. Moving the exit earlier by 0.001 in field time reverses the ordering of the two clock roots in both numerical examples. The original interval proof applies at the original endpoints. The separate robustness scripts have their own replay instructions.
+
 ## What changes for the paper
 
 The zero of a raw momentum entry depends on the canonical boundary convention. Here the endpoint quantities are the local expansion perturbations. The quantity that vanishes is their unequal-time Poisson bracket in the regular reduced Hamiltonian system. This gives a state-independent statement about response. The value of either individual variance continues to depend on the state. Changing the slicing or using other operators presents a different problem.
