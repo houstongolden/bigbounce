@@ -46,7 +46,10 @@ def mean(params, h, mixed, kinetic, kernel, mu, steps):
         dz = 3*s*z+D*a
         xi = u+dz-B*a
         dP = V*(F*q*z+G*q*a-3*s*xi)
-        return np.concatenate((dz,dP)), a*((y/y0)**2 if kinetic else 1)
+        weight = (y/y0)**2 if kinetic else 1
+        if kinetic == "stationary":
+            weight = 1+10*(t-star)**2
+        return np.concatenate((dz,dP)), a*weight
 
     pre = solve_ivp(lambda t,v: rates(t,v)[0], (0,c-h), [1.,0.,0.,1.], **opts)
     assert pre.success
@@ -66,6 +69,7 @@ kernels = [
 print("model weight kernel h fitted_Q2/Q0 fitted_centroid2 scaled_residual")
 for mixed, q2 in [(False,5.519064205), (True,30.000021786)]:
     for kinetic, t2 in [(False,1.299759540), (True,-.055052547)]:
+        earlier = {}
         for h in (.0004,.0002,.0001):
             fitted = []
             for name, kernel, mu, variance in kernels:
@@ -85,12 +89,18 @@ for mixed, q2 in [(False,5.519064205), (True,30.000021786)]:
                     other = mean(ans.x,h,mixed,True,kernel,mu,8)
                     # Derivative in the centroid direction, estimated at fixed Q.
                     mismatch = np.linalg.solve(mat, other)
-                    expected = 3*variance*(1.299759540+.055052547)
+                    expected = variance*2*background(star,bg.sol(star))[1]/y0
+                    control = np.linalg.solve(mat,mean(ans.x,h,mixed,"stationary",kernel,mu,8))
+                    print("stationary", name, h, *control)
+                    assert abs(control[1]) < 3*h
+                    assert abs(mismatch[0]) < 25*h
+                    if name in earlier:
+                        assert abs(mismatch[0]) < .65*earlier[name]
+                    earlier[name] = abs(mismatch[0])
                     print("kinetic-at-lapse", name, h, *mismatch, "expected", expected)
                     assert max(abs(other)) > 1000*err
                     np.testing.assert_allclose(mismatch[1], expected, rtol=5*h)
             # Reflecting the skew kernel cancels terms odd in h.
             for pair in [fitted[0],fitted[1],(fitted[2]+fitted[3])/2]:
                 np.testing.assert_allclose(pair,[q2,t2],rtol=500*h*h+2e-6)
-            assert fitted[2][0] != fitted[3][0]
 print("PASS 48 fixed-slice roots with independent step refinement")

@@ -1,4 +1,4 @@
-# Can one finite exposure cancel both responses?
+# Can one short background-time window cancel both responses for every state?
 
 **Locally no, if the background kinetic density is changing.** For a single axial mode the instantaneous zeros of lapse α and kinetic perturbation δX coincide on a uniform-field slice. Their proper-time averages generally require different settings even with perfect control of the wave and clock. Here “zero” means a vanishing linear map for **every** initial scalar state. An individual state can give different cancellations.
 
@@ -30,3 +30,9 @@ The 48 solutions cover both corrections, both weights, three half-widths and fou
 In 24 additional evaluations the script holds the lapse settings fixed and reads the kinetic row there. It expresses that residual in units of a fractional Q change and a centroid change, each scaled by h², using the local unweighted response matrix estimated by finite differences. For the box at h = 0.0001 the centroid component is +1.354812 for both models. This has the opposite sign to the center adjustment required to remove it. Every kinetic residual exceeded the corresponding refined lapse residual by over 1,000 times in the code's scaled maximum norm. The scaling factors on the two columns are 10⁷ and 10³. These are numerical checks, without rigorous error bounds.
 
 A Claude Code Sonnet 5.5 text review checked the earlier symmetric expansion conditional on the supplied equations. It did not run either implementation or review this generalization. The mixed fractional wave coefficient near 30 remains a numerical estimate. No integer identity, external replication or novelty claim follows.
+
+## Reviewer challenge and negative control
+
+A second Claude Code Sonnet 5.5 text review checked the generalization and asked for an explicit test of the wave component and a stationary weight. It did not execute the tests. The common kernel uses **background** proper time on the prescribed slices. A clock integrated along a perturbed worldline would require a separate calculation including the displacement of the sampling times. The result makes no claim for that clock.
+
+The revised script predicts the centroid residual directly from 2vẏ/y at the crossing, independently of fitted shifts. It requires the wave residual in the scaled parameter basis to decrease by at least 35% at each halving and stay below 25h in magnitude. It also replaces X/X₀ by the synthetic weight 1 + 10(t−t₀)², with time in model units. This changes the weighting while keeping its derivative zero at the crossing. For all 24 controls the absolute scaled centroid component stays below 3h. These are checks on the sampled widths with tolerances selected after inspecting the earlier results. The analytic Taylor expansion supplies the asymptotic claim. The control does not simulate a different background with stationary X.
