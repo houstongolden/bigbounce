@@ -54,7 +54,7 @@ The incoming ellipse makes g₂ a sinusoid. Solve for its zero modulo π using i
 | +0.000001 | +8.85 | −0.418 |
 | +0.000010 | +0.884 | −0.0417 |
 
-This is a failure of the specified matching procedure. The underlying evolution equations need not be singular. Large coefficients also make a fixed-amplitude interpretation unsafe. The separate node A = 0 near 2.17355411 radians removes the inference W₂ = 0 and requires its own treatment. The quoted locations are numerical estimates on the frozen background. No certified enclosures or robustness to background changes are claimed.
+This is a failure of the specified matching procedure. The underlying evolution equations need not be singular. Large coefficients also make a fixed-amplitude interpretation unsafe. The separate node A = 0 near 2.17355411 radians removes the inference W₂ = 0 and requires its own treatment. The quoted locations are numerical estimates on the frozen background. No certified enclosures are claimed. The [six-background check](PHASE-FAMILY.md) derives the compatibility criterion and shows that the failure occurs on the incoming slice alone. Keep this in the supplement.
 
 ## Reproduce
 
