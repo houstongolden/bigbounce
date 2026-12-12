@@ -103,3 +103,16 @@ for (_,t,_,carry,_,delta),(_,left,right) in zip(angles,edges):
     fields=[f'{D(t):+.6f}',*(f'{D(x)*10**10:+.5f}' for x in [left,right,delta])]
     assert ' & '.join('$'+x+'$' for x in fields) in cubic
 print('PASS: proper-time sign brackets and matched differences at both Taylor orders.')
+
+prep_revision="a9686f86b111e3b710379a1c01aa9a5e96083beb"
+prep=source(prep_revision,"manuscript-replay/preparation.txt").splitlines()
+assert len(prep)==8 and prep_revision in cubic
+for i,line in enumerate(prep):
+    row=line.split()
+    assert row[0]==("DOP853","Radau")[i%2]
+    assert D(row[1])==([D(0)]+[D(t[1]) for t in angles[:3]])[i//2]
+    assert D(row[3])<D("1e-12") and D(row[5])<D("9e-15")
+    assert abs(D(row[-3]))>D("0.001")
+    if i<2:
+        assert f"({D(row[-4]):.6f},{D(row[-3]):.6f})" in cubic
+print("PASS: early preparation contrast for both solvers and all four phases.")
