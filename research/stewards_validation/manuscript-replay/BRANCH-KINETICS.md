@@ -43,7 +43,7 @@ The factor H+2s combines d ln(Uq)/dt = H−4s with the shift contribution 6s. At
 | 1997/300000 | + | 1958.63 | 10.7692 | 35.5515 |
 | 1997/300000 | − | 1990.01 | −10.7330 | −34.0319 |
 
-The larger root with negative velocity fails the axial gradient test for both polynomials. The positive-velocity example passes these local axial signs. Its speeds exceed unity in the metric convention. No inference about causality, other directions, the whole evolution or the calibrated 1% trajectory follows.
+The larger root with negative velocity fails the axial gradient test for both polynomials. The positive-velocity example passes these local axial signs but [fails the perpendicular test](ANGLE.md). Its speeds exceed unity in the metric convention. No inference about causality, other directions, the whole evolution or the calibrated 1% trajectory follows.
 
 ## Replay and review status
 
