@@ -19,7 +19,15 @@ def patch(old,new):
     assert tex.count(old)==1
     tex=tex.replace(old,new)
 patch('December 11, 2026','December 12, 2026')
-patch('We make no observational prediction.',r'''On a modified exterior, the same interior signal can be erased in the truncated system by coordinated relative changes of about 16 parts per million in four early coefficients. The corresponding threshold at a later start is about 35 percent. We make no observational prediction.''')
+tex=tex.replace('How much of a cubic curvature signal is inherited?', 'How does preparation affect a cubic curvature harmonic?')
+i=tex.index(r'\begin{abstract}')
+j=tex.index(r'\end{abstract}',i)
+tex=tex[:i]+r'''\begin{abstract}
+We study the third harmonic of an intrinsic curvature difference on fixed scalar-field slices of a reconstructed Bianchi~I bounce. Two preparations share a linear tensor wave. Resetting the higher orders changes the exit coefficient by a factor of 446.6, but 99.9973\% of the resulting gap is already present at the reset. We instead match the harmonic and its field derivative there. These two conditions leave a scalar pair free. In one example removing the scalar second harmonic and compensating the tensor data changes the exit coefficient by $4.7071\times10^{-10}$, or 0.241 parts per million. A different choice reproduces the exit value while changing its derivative. A phase scan shows why relative changes alone can mislead near a zero. On a modified contracting background we quantify the sensitivity of this coefficient to coordinated errors in the reconstructed data. The numerical results concern a specified perturbative truncation. They do not select a cosmological state or predict an observation.
+'''+tex[j:]
+patch('The middle columns give the carried exit coefficient',r'''This finer test uses offsets one thousand times smaller than the example in the text. The middle columns give the carried exit coefficient''')
+patch('We selected it for a large relative response at the reference exit.',r'''We selected it for a large relative response at the reference exit. It lies about $0.0039$ radians from the carried zero near $0.608995$. The ratio here is sensitive to that nearby zero. We also compare absolute differences.''')
+patch(r'In the shifted phase scan, subtracting full solutions and evolving the difference directly agreed to within $2.3\times10^{-14}$ in absolute terms. Their largest relative discrepancy was $0.386\%$, at the zero-field restart.',r'''The shifted phase scan compares subtraction of full solutions with direct difference evolution. Its largest absolute discrepancy, $2.27\times10^{-14}$, occurs at the reference restart. The largest relative discrepancy, $0.386\%$, occurs in the zero-field restart scan, whose maximum absolute discrepancy is $1.96\times10^{-14}$. These are maxima over phases, distinct from the selected-wave response in Sec.~V.''')
 patch(r'\section{Verification}',r'''\subsection{How precisely must the exterior data be prepared?}
 
 We now change the contracting background. A
@@ -73,6 +81,14 @@ both signs test cancellation and doubling. The two
 boxes constrain different coordinates along the same
 history. They do not describe a common uncertainty
 transported in time or a probability distribution.
+A \href{https://github.com/houstongolden/bigbounce/blob/5e6de5f81d5c7fdf285bd86f3f92b07f42684e61/research/stewards_validation/manuscript-replay/BRIDGE-ADJOINT.md}{backward adjoint check}
+propagates the exit derivative and state with 128-bit
+arithmetic on the same double-precision background.
+After mesh refinement all eight gains agree with the
+forward calculation within $4.4\times10^{-9}$ relative.
+This tests the numerical gain only. The early state map
+has a coordinate-dependent condition number near
+$2.2\times10^8$ in the stated units.
 
 \section{Verification}''')
 patch('a matched exterior or cosmological state prescription','a uniquely selected exterior or cosmological state prescription')
