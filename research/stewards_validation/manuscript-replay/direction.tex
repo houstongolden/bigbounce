@@ -9,7 +9,7 @@
 \newcommand{\tagline}[1]{{\small\bfseries\sffamily\color{sea} BIGBOUNCE LAB\quad / \quad REVIEW DRAFT\quad / \quad #1}\par}
 \newcommand{\head}[1]{{\Large\bfseries #1}\par}
 \newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
-\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/9feb15bf22439166834b388b7c5ef46980120077/research/stewards_validation/manuscript-replay}{reproduction archive}}
+\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/4343ddc3c5d666466b71c3296999608a99061bc2/research/stewards_validation/manuscript-replay}{reproduction archive}}
 \newcommand{\diag}{\operatorname{diag}}
 \begin{document}
 \color{ink}
@@ -277,4 +277,28 @@ Divide by $R_\mu^2$. The first two terms give a convex combination of $B_F+r,-3H
 Extend the rate by zero outside $[t_1,t_2]$. A directed MPFR calculation encloses $s$ below $s_{\max}$ and the full proper duration below $1.204$. Integrate the hull in field time after dividing by $y$. Where its four entries are ordered throughout a step, integrate the extreme Taylor polynomials with interval remainders. Otherwise use the full range times the step width. Adding the symmetric error over the full duration and exponentiating gives the displayed estimate. See \texttt{ODD-METRIC.md} and \texttt{ODD.md} in the \proofs{}.
 
 \textbf{Failure without a gradient.} Fix $\mu>0$, $\psi(t_1)=1$, $\dot\psi(t_1)=0$ at entry and take $K=k(t_1)\to\infty$ in a fixed direction. On bounded intervals of $\tau=K(t-t_1)$, $k/K\to1$ uniformly, friction scales as $3H/K$ and the mass as $M/K^2$. Continuous dependence gives the limiting oscillator of squared frequency $F_1=F(t_1)$. At $\tau=\pi/(2\sqrt{F_1})$, $\dot\psi/K\to-\sqrt{F_1}$. Hence the gain in $(\mu^2|\psi|^2+|\dot\psi|^2)^{1/2}$ grows as $K\sqrt{F_1}/\mu$. This excludes a uniform estimate in any fixed norm of the metric and rate over all subintervals. The mathematical high-frequency limit makes no assertion about a physical ultraviolet completion.
+\newpage
+\tagline{APPENDIX F}
+\head{The missing datum in an even-mode snapshot}
+At fixed $q=(\zeta,\chi)$, page 5 gives the response of $\dot q$ to changes in $(u,w)$,
+\[
+ V=\frac1C\begin{pmatrix}D^2&D\delta\\D\delta&C+\delta^2\end{pmatrix},
+ \quad\det V=D^2/C,\qquad
+ \sigma_{\min}(V)\sim D^2/(C+\delta^2)\quad(D\to0).
+\]
+At crossing take $q=0$, $w=0$, $u=1$. Then $\dot q=0$, $\alpha=0$ but $\xi=1$. The metric, rate and lapse together miss a state. At that instant $\dot w=\delta$ and
+\[
+ \dot\alpha=(\dot D+\delta^2)/C>0,\qquad
+ \ddot\chi=\delta(1+\dot\alpha),\qquad
+ \ddot\zeta=0,\qquad
+ \dddot\zeta=2\dot D\dot\alpha-\delta\ddot\chi .
+\]
+These follow by differentiation since the position terms and their first derivatives vanish. Away from the axis $\chi$ returns at quadratic order. On axis $\zeta$ returns at cubic order, with an isotropic precedent in \arx{1807.08361}{Mironov et al.}, Eq.~16. The endpoint table on page 6 avoids the rank loss.
+
+\textbf{All nonzero waves.} Fix $\mu>0$ and set $\kappa=\sqrt{k^2+\mu^2}$. On the constraints in fixed model units use the Euclidean size of $(\kappa q,\dot q,\alpha,\xi/\kappa)$. The joint inverse gives $\xi=u+O(q,\alpha)$, so this size is equivalent to that of $(\kappa q,w,\alpha,u/\kappa)$. Put $c=\exp(T\sup|\ell|)$ for interval duration $T$. If $k_{\rm in}\ge c k_0$, then $k\ge k_0$ and page 5 applies by norm equivalence. Otherwise $k\le c^2k_0$. The joint generator in $(q,u,w)$ is bounded there since its entries are polynomial in $k^2$ with bounded coefficients. Since $\kappa\ge\mu$, the tuple size is then equivalent to the state size. The finite-time linear estimate thus holds uniformly over nonzero waves, with no uniformity asserted in $\mu$.
+
+\begin{center}
+\includegraphics[width=.82\linewidth]{augmented-gain.png}
+\end{center}
+{\small\textbf{Figure 3.} Incoming angle $45^\circ$. Lines connect samples. At incoming ratio $10^{-8}$ the left panel ranges from $7.32$ to about $191{,}589$ as the weight changes. Each point optimizes its own input. The \proofs{} includes \texttt{EVEN-CROSSING.md} and \texttt{AUGMENTED.md} with the proof and 162 comparisons. This gauge-dependent size is not a detector observable.}
 \end{document}

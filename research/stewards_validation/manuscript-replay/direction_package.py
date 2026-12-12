@@ -7,7 +7,7 @@ import tarfile
 with open('direction-source.tar.gz','wb') as target:
     with gzip.GzipFile(filename='',mode='wb',fileobj=target,mtime=0) as stream:
         with tarfile.open(mode='w',fileobj=stream,format=tarfile.USTAR_FORMAT) as tar:
-            for name in ('direction.tex','angle-envelope.png','coefficient-region.png'):
+            for name in ('direction.tex','angle-envelope.png','coefficient-region.png','augmented-gain.png'):
                 info = tarfile.TarInfo(name)
                 info.size = Path(name).stat().st_size
                 info.mode = 0o644

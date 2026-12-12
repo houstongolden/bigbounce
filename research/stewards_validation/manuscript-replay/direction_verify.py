@@ -7,7 +7,7 @@ import re
 if not __debug__:
     raise RuntimeError('Use assertions')
 with tarfile.open('direction-source.tar.gz') as t:
-    assert t.getnames()==['direction.tex','angle-envelope.png','coefficient-region.png']
+    assert t.getnames()==['direction.tex','angle-envelope.png','coefficient-region.png','augmented-gain.png']
     for f in t.getnames():
         assert t.extractfile(f).read()==Path(f).read_bytes()
 source = Path('direction.tex').read_text()
@@ -25,7 +25,7 @@ for line in table.splitlines():
     count += 1
 assert count==4
 proofs = re.findall(r'\\texttt\{([A-Z-]+\.md)\}',source)
-assert len(set(proofs))==9 and all(Path(f).is_file() for f in proofs)
+assert len(set(proofs))==11 and all(Path(f).is_file() for f in proofs)
 assert '0.35 < scaled squared speeds < 13' in Path('angle-certificate.txt').read_text()
 assert '0.35 < scaled squared speeds < 13' in Path('angle-mpfr.txt').read_text()
 assert 'REGION.md' in source and Path('REGION.md').is_file()
@@ -43,4 +43,12 @@ def interval(key):
 lo,hi=interval('regular amplitude')
 assert .52<lo<hi<1.92 and interval('duration')[1]<1.204
 assert '0.52 < R_' in source and '< 1.92' in source
-print("Three archived inputs, four gain rows, nine supplement links and six interval receipts passed")
+field=np.loadtxt('augmented-gain.txt',skiprows=1)
+proper=np.loadtxt('augmented-proper.txt',skiprows=6,max_rows=54)
+assert field.shape==(54,8) and proper.shape==(54,7)
+for row in field:
+    other,=proper[np.all(proper[:,:3]==row[:3],axis=1)]
+    np.testing.assert_allclose(row[3:6],other[3:6],rtol=1e-5,atol=0)
+sample=field[(field[:,0]==45)&(field[:,1]==1e-8),5]
+assert abs(max(sample)-191589)<.5 and abs(min(sample)-7.32)<.005
+print("Four archived inputs, four gain rows, eleven supplement links and six interval receipts passed")
