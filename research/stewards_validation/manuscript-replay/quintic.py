@@ -4,6 +4,10 @@ from pathlib import Path
 
 if not __debug__:
     raise RuntimeError("Assertions required")
+conditioning=sys.argv[2:]==['conditioning']
+compare=sys.argv[2:]==['compare']
+if compare or conditioning:
+    sys.argv.pop()
 if len(sys.argv)!=2:
     raise SystemExit("Supply an existing scratch parent")
 if sys.argv[1]!='refined':
@@ -15,7 +19,8 @@ if sys.argv[1]!='refined':
         data=subprocess.check_output(['git','archive',ref,*paths],cwd=here.parents[3])
         with tarfile.open(fileobj=io.BytesIO(data)) as archive:
             archive.extractall(tmp,filter='data')
-        subprocess.run([sys.executable,'-B',here,'refined'],cwd=Path(tmp)/paths[2],check=True)
+        sys_flags=['compare'] if compare else ['conditioning'] if conditioning else []
+        subprocess.run([sys.executable,'-B',here,'refined']+sys_flags,cwd=Path(tmp)/paths[2],check=True)
     sys.exit()
 
 sys.path.insert(0,os.getcwd())
@@ -81,7 +86,44 @@ def read(t,x):
     term=9*z[18]+2*product(z[6],z[8]+z[10])+2*product(z[0],z[14]-2*z[16])
     return np.r_[signal(t,x[:14])*[1,y/freq],term]
 
-def shoot(method,p4):
+def geometry(t,x):
+    args,params=stage(t,x)
+    P,L,X,g,V,b,q,w,E,a0,a2,xi,Z,zd,wd,ed,*_=args
+    D,B,C,delta,F,G,_,unit,y=params
+    src=project(args)
+    _,_,dz,_,_,beta=response(x[14:18],src,params)
+    div=unit*x[17]+dz-B*beta-src[1,2]
+    transverse=dz-P*beta-xi*Z/2-a2*(zd-P*a2)/2
+    axial=-div-L*beta+a2*(xi+L*a2)/2
+    return np.array([2*x[16]+Z**2,-2*beta+1.5*a2**2,2*transverse+axial])
+
+def slopes(t,x):
+    args,params=stage(t,x)
+    D,B,C,delta,F,G,q,unit,y=params
+    db=D*unit/C
+    # Check local inversion gain against a target perturbation in model units.
+    values=np.array([-2*db,-unit-1.5*args[5]*db])
+    assert np.isfinite(values).all() and np.all(1e-15/abs(values)<1e-9)
+    return values
+
+if conditioning:
+    for t in (d['early_phi'],cut):
+        x=np.zeros(20)
+        derivative=slopes(t,x)
+        shifted=x.copy()
+        shifted[17]=1.
+        np.testing.assert_allclose(geometry(t,shifted)[1:]-geometry(t,x)[1:],derivative,rtol=1e-10,atol=0)
+        print('phi',t,'slopes',*derivative,'P4 change for 1e-15 field error',*(1e-15/abs(derivative)))
+    sys.exit()
+
+def impose(t,x,target,rule):
+    i={'kinetic':1,'expansion':2}[rule]
+    x[16]+=(target[0]-geometry(t,x)[0])/2
+    slope=slopes(t,x)[i-1]
+    x[17]+=(target[i]-geometry(t,x)[i])/slope
+    np.testing.assert_allclose(geometry(t,x)[[0,i]],target[[0,i]],rtol=2e-9,atol=1e-17)
+
+def shoot(method,p4,rule='canonical'):
     def solve(lo,hi,x):
         ans=solve_ivp(rhs,(lo,hi),x,method=method,rtol=2e-10,atol=2e-19,dense_output=True)
         assert ans.success
@@ -92,14 +134,22 @@ def shoot(method,p4):
     scale=K*np.sqrt(F)*np.exp(3*sol(d['early_phi'])[4])/d['fixed_momentum_unit']
     c,s=np.cos(theta),np.sin(theta)
     initial=np.r_[amplitude*c-p*s/scale,p*c+amplitude*s*scale,np.zeros(18)]
-    initial[17]=p4
+    if isinstance(p4,str):
+        impose(d['early_phi'],initial,np.zeros(3),p4)
+    else:
+        initial[17]=p4
     ref=solve(d['early_phi'],cut,initial)(cut)
     alt=ref.copy()
     alt[6:8]=0
     alt[:14]=match(cut,ref[:14],alt[:14])
+    if rule!='canonical':
+        impose(cut,alt,geometry(cut,ref),rule)
+    if compare:
+        print('rule',rule,'early P4',initial[17],'restart shift',*(alt[16:18]-ref[16:18]),flush=True)
     target=read(cut,ref)
     alt[18]+=(target[2]-read(cut,alt)[2])/9
     _,params=stage(cut,ref)
+    np.testing.assert_array_equal(stage(cut,alt)[1],params)
     alt[19]+=(target[3]-read(cut,alt)[3])*np.sqrt(params[4]*params[6])/(3*params[7])
     np.testing.assert_allclose(read(cut,alt),target,atol=1e-13,rtol=1e-10)
     paths=[solve(cut,end+.01,x) for x in (ref,alt)]
@@ -125,6 +175,15 @@ def shoot(method,p4):
         print(*('%.10g'%a for a in row),flush=True)
         out.append(row)
     return np.array(out)
+if compare:
+    for rule in ('kinetic','expansion','canonical'):
+        for p in (0.,'kinetic','expansion',-.01,.01):
+            if rule=='canonical' and not isinstance(p,str):
+                continue
+            result=shoot('DOP853',p,rule)
+            control=shoot('Radau',p,rule)
+            np.testing.assert_allclose(result,control,rtol=3e-5,atol=1e-10)
+    sys.exit()
 a=shoot('DOP853',0.)
 b=shoot('Radau',0.)
 np.testing.assert_allclose(a,b,rtol=1e-5,atol=1e-12)
