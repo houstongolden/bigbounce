@@ -98,6 +98,14 @@ def experiment(initial,early,cut,end,rhs,read):
         from propagate import compare
         compare(initial,early,end,method,rhs,read,gains)
         return
+    if options==['full-rival']:
+        from rival import full_check
+        full_check(early,end,method,rhs,read)
+        return
+    if options==['rival']:
+        from rival import experiment as challenge
+        challenge(early,end,method)
+        return
     if options==['exceptional']:
         exceptional(initial,early)
         return

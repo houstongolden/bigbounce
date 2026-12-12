@@ -45,6 +45,8 @@ The [fixed 16-phase validation](HELDOUT.md) favors retaining the original measur
 
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
+The [competing scalar fit](RIVAL.md) reduces the central residual below 0.008% at fixed wave direction when incoming tensor data can change. The initial curvature match is then lost.
+
 ## Evidence and remaining decisions
 
 [Reproduction kit](bigbounce-review.zip) · [Numerical challenges](REFEREE.md) · [Metadata and hashes](review-sources.json)

@@ -10,7 +10,7 @@
 ## Evidence for a decision
 
 * [Review findings](REVIEW-FINDINGS.md) distinguish corrected ambiguities from open issues. The AI reviews used related source material. No external research group has supplied an independent replication in this packet.
-* The [geometric control](GEOMETRIC.md) and [background comparison](PHASE-FAMILY.md) locate a degeneracy in the incoming constraints. The [propagation experiment](PROPAGATION.md) shows why a single exit slope is inadequate. The [windowed comparison](TRANSPORT-WINDOW.md) tests a free tensor alternative and identifies strong directional sensitivity. Keep these outside the primary claims until independently reviewed.
+* The [geometric control](GEOMETRIC.md) and [background comparison](PHASE-FAMILY.md) locate a degeneracy in the incoming constraints. The [propagation experiment](PROPAGATION.md) shows why a single exit slope is inadequate. The [windowed comparison](TRANSPORT-WINDOW.md) tests a free tensor alternative and identifies strong directional sensitivity. The [competing scalar fit](RIVAL.md) reduces the central residual below 0.008% at fixed wave direction when incoming tensor data can change. The initial curvature match is then lost. Keep these outside the primary claims until independently reviewed.
 * Both PDF hashes, both source archive hashes and the reproduction kit matched [the manifest](review-sources.json) on December 11. The [author guide](AUTHOR-REVIEW.md) gives the rebuild procedure. These hashes identify review copies only.
 
 ## Proposed contribution disclosure for author verification

@@ -4,6 +4,8 @@ At a single field value, two free tensor coefficients can reproduce a curvature 
 
 ![Residuals at fixed direction cluster near 92%. Following the singular direction instead gives approximately 58% to 99%.](transport-window.png)
 
+The [competing scalar fit](RIVAL.md) reduces the central residual below 0.008% at fixed wave direction when incoming tensor data can change. The initial curvature match is then lost.
+
 ## How the comparison works
 
 Keep the [propagation experiment](PROPAGATION.md) unchanged through the choice of input. Use a symmetric field window about 0.0931431588607898 and normalize the background proper-time measure dφ/y to unit mass on that window. Stack each curvature and frequency-scaled slope pair with the square root of its quadrature weight. The Euclidean norm of the stack is the root mean square pair size. Both components have equal weight.
