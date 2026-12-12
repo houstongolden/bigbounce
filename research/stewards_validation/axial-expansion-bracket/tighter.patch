@@ -16,6 +16,6 @@
 +    return sqrt(brentq(residual,*limits,xtol=1e-14)*eps)
 --- a/common_check.py
 +++ b/common_check.py
-@@ -52 +52 @@
--    offset = brentq(gap, -.001, -1.e-6, xtol=1.e-13)
-+    offset = brentq(gap, -.001, -1.e-6, xtol=1.e-15)
+@@ -56 +56 @@
+-        offset = brentq(gap, -.001, -1.e-6, xtol=1.e-13)
++        offset = brentq(gap, -.001, -1.e-6, xtol=1.e-15)

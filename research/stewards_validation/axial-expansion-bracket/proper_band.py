@@ -7,12 +7,12 @@ CASES = [(300, 600000, B('.4098075656'), B('.4317123710'), B('-.0005582964')),
 EARLY = EXIT-B('.001')
 
 
-def system(scale):
+def system(scale, cases=CASES):
     def rhs(t, state):
         H, y, s, q = state[:4]
         rates, C = field(t, H, y, s)
         rates.append(-2*(H+2*s)*q/y)
-        for j, (a, c, r0, r1, _) in enumerate(CASES):
+        for j, (a, c, r0, r1, _) in enumerate(cases):
             D, d, w, _, F, G, _ = coefficients(state, scale, C, a, c)
             for k, x in enumerate((BAND, r0*r0, r1*r1)):
                 i = 4+12*j+3*k

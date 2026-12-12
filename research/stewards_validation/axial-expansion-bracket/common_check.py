@@ -7,7 +7,7 @@ seed = brentq(lambda u: fraction(u)-.01, 0, 1.e-5, xtol=1.e-23)
 sample = trajectory(seed)
 
 
-def columns(model, end, r):
+def columns(model, end, r, *, return_rows=False):
     """Propagate both canonical columns, constructing endpoint traces directly."""
     a2, a3 = (300, 600000) if model == 'mixed' else (0, 2000000)
 
@@ -33,6 +33,9 @@ def columns(model, end, r):
     U = sol.y[:, -1].reshape(2, 2)
     Lin = evaluate(entry, identity, True)
     Lout = evaluate(end, identity, True)
+    if return_rows:
+        assert abs(np.linalg.det(U)-1) < 1e-10
+        return Lin, Lout@U
     M = np.linalg.solve(Lin.T, (Lout@U).T).T
     leakage = max(abs(M[0, 1]), abs(M[1, 0]))
     print('condition', np.linalg.cond(Lin), 'gains', M.diagonal(),
@@ -42,15 +45,16 @@ def columns(model, end, r):
     assert abs(M[0, 0]*M[1, 1]-np.linalg.det(Lout)/np.linalg.det(Lin)) < 1e-8
 
 
-for model in ('mixed', 'x3'):
-    def pair(offset):
-        return [run(model, k, sample, seed, .01, 1, exit_field+offset)
-                for k in (False, True)]
-    def gap(offset):
+if __name__ == '__main__':
+    for model in ('mixed', 'x3'):
+        def pair(offset):
+            return [run(model, k, sample, seed, .01, 1, exit_field+offset)
+                    for k in (False, True)]
+        def gap(offset):
+            a, b = pair(offset)
+            return b-a
+        offset = brentq(gap, -.001, -1.e-6, xtol=1.e-13)
         a, b = pair(offset)
-        return b-a
-    offset = brentq(gap, -.001, -1.e-6, xtol=1.e-13)
-    a, b = pair(offset)
-    assert abs(a-b) < 1.e-9
-    print(model, 'offset', offset, 'r_phi', a, 'r_X', b, flush=True)
-    columns(model, exit_field+offset, a)
+        assert abs(a-b) < 1.e-9
+        print(model, 'offset', offset, 'r_phi', a, 'r_X', b, flush=True)
+        columns(model, exit_field+offset, a)
