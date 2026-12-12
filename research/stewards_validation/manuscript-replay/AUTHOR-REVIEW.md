@@ -31,6 +31,8 @@ Section V now distinguishes the absolute separation between two scaled signals f
 
 **Further limitation.** [Varying the previously fixed scalar pair](FREE.md) can erase the sign contrast. A common change preserves the difference of slopes. Independent choices can even match the full exit pair through fifth order. The companion tests a second measurement to expose this ambiguity.
 
+The [fixed 16-phase validation](HELDOUT.md) favors retaining the original measurement as a control. The proposed later time sometimes makes the preparations harder to distinguish. The exploratory three-time comparison depends strongly on the allowed input adjustment.
+
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
 ## Evidence and remaining decisions

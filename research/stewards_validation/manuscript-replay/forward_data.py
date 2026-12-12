@@ -45,6 +45,10 @@ def check(shoot, rhs, read, geometry, early, cut, end):
         return x
 
     import os
+    if os.environ['FORWARD_CONTROLS']=='heldout':
+        from heldout import validate
+        validate(initial,early,cut,end,rhs,read)
+        return
     if os.environ['FORWARD_CONTROLS'] in ('free','cancel','scan','refine'):
         from free_response import test, cancel
         if os.environ['FORWARD_CONTROLS'] in ('scan','refine'):
@@ -88,7 +92,11 @@ if __name__ == '__main__':
         shutil.copyfile(root/'quintic.py',runner)
         shutil.copyfile(__file__,runner.with_name('early_paths.py'))
         import os
-        mode = {(): '0', ('controls',): '1', ('free',): 'free', ('cancel',): 'cancel', ('scan',): 'scan', ('refine',): 'refine'}[tuple(sys.argv[3:])]
+        if sys.argv[3:4]==['heldout']:
+            shutil.copyfile(Path(__file__).with_name('heldout.py'),runner.with_name('heldout.py'))
+            os.environ['TEST_PHASE_IDS'] = ','.join(sys.argv[4:])
+            sys.argv[3:] = ['heldout']
+        mode = {(): '0', ('controls',): '1', ('free',): 'free', ('cancel',): 'cancel', ('scan',): 'scan', ('refine',): 'refine', ('heldout',): 'heldout'}[tuple(sys.argv[3:])]
         if mode in ('free','cancel','scan','refine'):
             shutil.copyfile(Path(__file__).with_name('free_response.py'),runner.with_name('free_response.py'))
         os.environ['FORWARD_CONTROLS'] = mode
