@@ -108,6 +108,22 @@ $0.181$ and $0.740$. This instantaneous zero is distinct
 from a two-event response zero. It does not extend to
 a finite wave at exact isotropy.
 
+A finite average separates these two zeros. Let $Q$
+be the squared physical wave number at the original
+crossing. For a symmetric proper-time box of half-width
+$h$, average the lapse row acting on fixed initial data.
+At $h=0$ its Jacobian in $Q$ and center time has
+determinant $-G\dot D/C^2$ in the crossing basis.
+Thus each average has a unique nearby zero for small
+$h$ with continuous tuning of both parameters.
+Weighting by $X$ shifts the kinetic zero's center
+relative to the lapse zero by $-h^2\dot X/(3X)+O(h^4)$
+and leaves the order-$h^2$ wave shift unchanged
+(\href{https://github.com/houstongolden/bigbounce/blob/c7d98d8a7c82641eb2d9fdaea760b1f645388665/research/stewards_validation/manuscript-replay/WINDOW-FIXED.md}{derivation and checks}).
+For $\dot X\ne0$ the two averages therefore cannot
+vanish together for every state at one nearby setting
+for sufficiently small positive $h$.
+
 \section{Methods (numerics)}''')
 patch('at the crossing. The calculation is internal, linear and axial.',
       r'''at the crossing. The missing momentum can be recovered from curvature and normal expansion on a common field slice.

@@ -10,6 +10,8 @@ The new abstract, Sections II.D and II.E and conclusion explain why a curvature 
 
 The isotropic cubic return is credited to earlier work. The proposed addition is the explicit simultaneous geometric reconstruction in this convention, with a tested nonvanishing determinant across the full internal interval. Establishing priority, verifying the action independently and assessing physical access to these quantities remain open.
 
+Section II.E also limits the instantaneous cancellation. For sufficiently short symmetric averages and changing X the lapse and kinetic perturbation require distinct center times to vanish for all initial states. The [fixed-slice check](WINDOW-FIXED.md) extends the argument to skew windows and evaluates the kinetic residual at all 24 lapse settings. No detector model is assumed.
+
 ## Overlap audit
 
 | Issue | Axial II.D and V | Cubic V and VII |
@@ -30,7 +32,7 @@ Use Python 3.12 with TeX Live 2026, REVTeX and BibTeX in this directory.
     cmp axial-readout.pdf new-readout-build/axial-readout.pdf
     cmp axial-readout-source.tar.gz new-readout-build/axial-readout-source.tar.gz
 
-The [builder](axial_readout.py) verifies the original PDFs and source archives against the [frozen manifest](review-sources.json) before deriving a separate source package. Only main.tex changes in the archive. The four figures and bibliography are inherited. Two fresh extractions reproduced identical PDF bytes on the Pro, and BibTeX reproduced the supplied bibliography. The first layout deferred a figure. The revised layout resolves that warning. Six rendered pages, four figures, one table and thirteen unique URL destinations checked. No overfull boxes or unresolved references remain. Some underfull lines and standard REVTeX package notices remain. The archive supplies typesetting inputs. Computational tests are linked separately.
+The [builder](axial_readout.py) verifies the original PDFs and source archives against the [frozen manifest](review-sources.json) before deriving a separate source package. Only main.tex changes in the archive. The four figures and bibliography are inherited. Two fresh extractions reproduced identical PDF bytes on the Pro, and BibTeX reproduced the supplied bibliography. The first layout deferred a figure. The revised layout resolves that warning. Six rendered pages, four figures, one table and fourteen unique URL destinations checked. No overfull boxes or unresolved references remain. Some underfull lines and standard REVTeX package notices remain. The archive supplies typesetting inputs. Computational tests are linked separately.
 
 ## December 12 sensitivity revision
 
