@@ -144,3 +144,22 @@ for i,row in enumerate(logs):
         checks.add((row.split()[1],logs[i+1].split()[0]))
 assert len(checks)==4
 print('PASS: uninterrupted states, area jump, interpolated zero and window sensitivity.')
+
+assert r'R=-{\cal D}/E_2' in axial and r'-E_2/w_{\rm in}>0' in axial
+norms=[s.split() for s in (base/'early_paths.txt').read_text().splitlines() if s.startswith('norms ')]
+assert [r[1] for r in norms]==['kinetic','expansion','midpoint']*2
+for row in norms:
+    c,m,g,dc,dm,dg=map(D,row[-6:])
+    assert dc>0 and dm>0
+    for value in (c,m,g):
+        assert format(value*10**5,'.3f') in cubic
+    if row[1]!='midpoint':
+        power=7 if row[1]=='kinetic' else 6
+        assert format(dg*10**power,'+.3f')+r'\times10^{-'+str(power)+'}' in cubic
+bg=[line.split() for line in (base/'background-check.txt').read_text().splitlines()]
+assert len(bg)==4
+for a,b in zip(bg[:2],bg[2:]):
+    assert a[0]=='baseline' and b[0]=='refined' and a[1]==b[1]
+    assert format((D(b[5])-D(a[5]))*10**12,'.1f')=='2.9'
+    assert all(format(D(row[7])*10**10,'.4f')=='4.7071' for row in (a,b))
+print('PASS: kernel normalization, norm derivatives and background sensitivity.')

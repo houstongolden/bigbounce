@@ -55,6 +55,9 @@ if active('cubic'):
     for a,b in zip(actual,expected):
         assert abs(float(a[4])-float(b[4]))<1e-8 and abs(float(a[6])-float(b[6]))<1e-17
 if active('preparation'):
+    wave=root/'frozen/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence'
+    for mode in ('baseline','refined'):
+        run('background-'+mode,python+[root/'background_check.py',mode],wave)
     cwd=root/'frozen/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence'
     result=run('preparation',python+[root/'preparation.py','refined'],cwd)
     records=result.splitlines()

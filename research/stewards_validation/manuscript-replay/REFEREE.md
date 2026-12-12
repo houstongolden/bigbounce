@@ -75,3 +75,7 @@ Read [the early-state test](EARLY.md) before interpreting the one-page supplemen
     python -B referee.py pullback ../early-check
 
 The two solver orders reconstruct both alternatives and their midpoint. Each forward integration merely samples the matching slice. The stage also tests a predicted zero of the correction along the interpolating line. Inspect early_paths.txt for the early fourth-harmonic difference and the lower-order area mismatch at a proposed splice.
+
+## Checks added after adversarial review
+
+The preparation stage repeats the matched difference with two background integrations. See background-check.txt for the baseline and refined values. The pullback stage records both signal norms and their absolute separation, followed by all three derivatives with respect to squared amplitude. The gap derivative changes sign even when the ratio denominator is removed. Use the background proper-time derivative at fixed normalized phase throughout.

@@ -1,6 +1,6 @@
 # BigBounce author review · December 11, 2026
 
-The PDFs and sources below are matched review copies. Both retain the proposal date and pending-review metadata. Do not submit these files as final manuscripts. The author branch [#44](https://github.com/houstongolden/bigbounce/pull/44) still has the earlier drafts at 7198aeb0. The scientific extensions and both review PDFs are frozen at [85db7d99](https://github.com/houstongolden/bigbounce/commit/85db7d99bb22dbfffc14be025daa7b9775352027).
+The PDFs and sources below are matched review copies. Both retain the proposal date and pending-review metadata. Do not submit these files as final manuscripts. The author branch [#44](https://github.com/houstongolden/bigbounce/pull/44) still has the earlier drafts at 7198aeb0. These copies supersede 85db7d99 after [adversarial review](REVIEW-FINDINGS.md). Use the source and PDF hashes in the metadata below to identify this pair.
 
 ## 1 · Axial transfer
 

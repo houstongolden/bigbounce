@@ -93,6 +93,8 @@ AI assistants helped derive, code, test, draft and critique the extension.
 The calculations share assumptions and a development workflow.
 Independent replication and author review remain open.
 \end{acknowledgments}""",text)
+    if linear:
+        text=text.replace('Evidence is bounded to the stated background, correction choices, time interval and four wavenumbers; the independent integration shares the source background integrator.', 'The baseline matrices cover four wavenumbers and share a background integrator in the replay. The separate clock calculation covers a continuous band for its own calibration.')
     if not linear:
         old='The first-order trajectory is held fixed in all transport and cubic displacement controls.'
         assert text.count(old)==1

@@ -35,11 +35,11 @@ for path in subprocess.check_output(['git','ls-tree','--full-tree','-r','--name-
         freeze(wave,path)
 freeze(wave,'papers/cubic-boundary-response/data/transport-replay.json')
 files['mpfr_check.cpp']=read(review,ax+'mpfr_check.cpp')
-for name in ['axial-review.pdf','fixed_clocks.cpp','wave_scan.py',
+for name in ['fixed_clocks.cpp','wave_scan.py',
              'proper_phase.py','wave-scan.txt','proper-phase.txt','fixed-clocks.txt',
-             'axial.tex.in','ROBUSTNESS.md']:
+             'ROBUSTNESS.md']:
     files[name]=read(review,packet+name)
-for name in ['cubic.tex.in','cubic-review.pdf','candidates.py','check_candidates.py','pinned_input.py','referee.py','REFEREE.md','restart-note.tex','restart-note.pdf','check_note.py']:
+for name in ['axial.tex.in','axial-review.pdf','background_check.py','background-check.txt','cubic.tex.in','cubic-review.pdf','candidates.py','check_candidates.py','pinned_input.py','referee.py','REFEREE.md','restart-note.tex','restart-note.pdf','check_note.py']:
     files[name]=(root/name).read_bytes()
 for name in ['preparation.py','preparation.txt','PRIOR-ART.md']:
     files[name]=read('a9686f86b111e3b710379a1c01aa9a5e96083beb',packet+name)

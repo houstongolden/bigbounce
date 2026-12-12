@@ -1,6 +1,6 @@
 {
   "status": "Author review only. No approval or submission.",
-  "kit_sha256": "6cf0fcc7caf6f48fa466e525f170552eadf8a39312a4b53d880b1f11ffbff085",
+  "kit_sha256": "1b2690fdd1b4749080cde20d7105a375067604f1f975977145b2e873dd29cc8c",
   "toolchain": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026/Homebrew)",
   "axial": {
     "title": "What survives a constraint crossing? Axial transfer and clock choice in a reconstructed DHOST bounce",
@@ -17,15 +17,15 @@
       "mironov2018bouncehorndeskigrasymptotics"
     ],
     "bbl_regenerated": true,
-    "source_sha256": "fa521c1e0e747792c3d7354f82f3449cd1ce3a48e13c1f8643913e4ecefa2a27",
-    "pdf_sha256": "dadd01a2fe1e4e6c46ae1a190cb0f23f41ca5ffea4ba07d19d463607f1f1ec32",
+    "source_sha256": "c7dea3a7d4a058cf1035de9195a96b599660ea8a4905132259297350af83c935",
+    "pdf_sha256": "c74ed89fbad239f12f58ed7e1304f7aa97c6756f5d921f9e477b4029bc29da4b",
     "members": {
       "figures/control.pdf": "235ff62b63930f2391f86ede17daf22541fa9acf421020cf961db924d5bf498f",
       "figures/fig1_crossing_histories.pdf": "7909b365e55cf734e8e0a68411e5f443de398ff80c04e4c03598d911fcf231b8",
       "figures/fig2_constraint_coefficients.pdf": "47d13084660c7e8d69ef76179e6e2f1e3650378ba7c48fcb909b5ed3388b7c0b",
       "figures/fig3_momentum_transfer.pdf": "55c7650759cd0302a68ea8e5f9d5194d65e2a1b1fd2aa0c8ee03a5be40883074",
       "main.bbl": "c5f7754f1ef4a0520d1ae9c1e4ae653d7ed5b28a9e9a0016b3cd0d142e18b151",
-      "main.tex": "4cb93d3fe15d9fe301c87dda20ff6111fdd8b1bba13cf734e7e305a6e167d091",
+      "main.tex": "49572f920ec2dea5a3a1e2b7307279a6a7017358659742dbde22bbb57c07d89f",
       "references.bib": "a43a0e65d49f525a54b322477ca4e85608bec4bce9fa4ab89c27f3ae6a66593d"
     },
     "float_warnings": []
@@ -44,14 +44,14 @@
       "ilyas2020dhostbounce"
     ],
     "bbl_regenerated": true,
-    "source_sha256": "0dca429c92ee55c136530c14e1ed8a1f9505beddb00e99cfaefbe80287ac6038",
-    "pdf_sha256": "a4afd2d33228704e474471e78d1721156c1009c19ce262d06c167bf5ae5aa67e",
+    "source_sha256": "8be99e915f839f2bb1d9a8474af73db8636fda9395ffa71899cf2f166cad6028",
+    "pdf_sha256": "46c5fa3cdb0712b243fae1bb218952b4ac96349702d3c1fd88c7ba981daf1fea",
     "members": {
       "figures/affine-boundary-cancellation.pdf": "bc3f0b7bffd162c587bf8fe06b258ea8ba0b0a3e664adc6e34c3bfcd21711812",
       "figures/control.pdf": "32a480ca3c1c5341b6ce81f626489165c80af6cb14dc87d611b92d8ec4d214ca",
       "figures/full-state-restarts.pdf": "e2d480aba7572dcdaafc6eba300b26f3d46af0fd02fb812216c5dff83a6a24ed",
       "main.bbl": "25b410f49cf75b99b0c2f1f558120f8f16c029c725a3f77f64fcfbe96774a21a",
-      "main.tex": "0256318862a855090441ad5df0f62563fac0b8a60a2e0923ab8c7fa0c4adf405",
+      "main.tex": "4cd90a5ee6540e44dce18e7a6d625011bd51f4028cb4226deb532b8d51334510",
       "references.bib": "50f448ea6b3dc6cf850c231ccfe2814f0e3be751ca15b51f03e44369bff51295"
     },
     "float_warnings": [

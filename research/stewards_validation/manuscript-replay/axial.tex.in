@@ -9,16 +9,20 @@ The ratio is lowest for minimally coupled elapsed-time probes synchronized on th
 These are zeros of a two-event response determinant. The mixed model has a reported perpendicular instability at this shear. Our result concerns only axial response.
 %%
 \section{What does one expansion measurement fix?}
-For one real axial mode, write the entry and exit perturbations of normal expansion as rows $E$ and $O$ acting on the same two initial amplitudes. A change of state at fixed incoming expansion is proportional to $(-E_2,E_1)$. Its outgoing response per unit displacement is
+For one real axial mode, write the entry and exit perturbations of normal expansion as rows $E$ and $O$ acting on the same entry vector $Y_{\rm in}$. At either event the measured perturbation is
+\[
+ \delta\mathcal K=2\dot\zeta-\xi-3H\alpha+(3\dot H-q)T .
+\]
+The field prescription sets $T=0$. A displacement $\lambda(-E_2,E_1)$ leaves the incoming measurement unchanged. The exit response per unit $\lambda$ is
 \begin{equation}
  {\cal D}=E_1 O_2-E_2 O_1.
 \end{equation}
-For $E\ne0$, a zero means that the exit row is proportional to the entry row. It does not force the exit row itself to vanish. Transforming both rows with an invertible change of initial coordinates preserves the zero.
+At a zero, $O$ is proportional to nonzero $E$ and need not vanish. This test is invariant under invertible changes of initial coordinates. For unit entry curvature the kernel vector is $(1,-E_1/E_2)$, so its exit response is $R=-{\cal D}/E_2$. The interval check $-E_2/w_{\rm in}>0$ throughout the band ensures equivalent zeros for all three matched prescriptions.
 
-We fix both background events at $g=1$ and write $r=K_{\rm in}/|H_{\rm in}|$. The positive shear is calibrated separately to $3s^2/\rho=0.01$ at entry. For a time displacement $T$ from a field surface the expansion perturbation changes by $(3\dot H-q)T$, including the tilt of the future normal. At a local kinetic surface $T=y\alpha/\dot y$ with lapse perturbation $\alpha$. Indeed $\delta X=-y^2\alpha$ and $\dot X=y\dot y$ give $T=-\delta X/\dot X$ locally. Equal elapsed time from the field entry gives $\dot T=-\alpha$ and $T_{\rm in}=0$ by linearizing the unit-gradient equation for the elapsed scalar $t-t_{\rm in}-T$ in the test limit.
+Both background events have $g=1$. All clocks use $r=K_{\rm in}/|H_{\rm in}|$ on the same background field entry slice, with positive shear separately calibrated to $3s^2/\rho=0.01$. The term $-qT$ accounts for the tilt of the future normal. At each kinetic endpoint $T=y\alpha/\dot y$ with lapse perturbation $\alpha$. Indeed $\delta X=-y^2\alpha$ and $\dot X=y\dot y$ give $T=-\delta X/\dot X$ locally. Equal elapsed time from the field entry gives $\dot T=-\alpha$ and $T_{\rm in}=0$ by linearizing the unit-gradient equation for the elapsed scalar $t-t_{\rm in}-T$ in the test limit.
 
 \begin{figure*}[t]
-\includegraphics[width=\textwidth]{figures/control.pdf}
+\centering\includegraphics[width=0.90\textwidth]{figures/control.pdf}
 \caption{Where the exit expansion becomes fixed by the incoming expansion. Each marker gives the ratio $r$ for one pair of prescriptions. Changing the entry surface changes which incoming states are compared. Crossed pairs isolate the effect of changing one endpoint. Labels round to four decimals.}\label{fig:clocks}
 \end{figure*}
 
