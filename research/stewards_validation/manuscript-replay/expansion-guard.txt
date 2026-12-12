@@ -1,0 +1,2 @@
+ steps 1108 steps 1886 PASS isotropic 0.99 < absolute determinant < 1.01
+ steps 1109 steps 1886 PASS shear box 0.99 < absolute determinant < 1.01
