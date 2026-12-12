@@ -42,7 +42,7 @@ For a separate [finite amplitude check](gowdy_projection.py), project the normal
 
 [Three slices](gowdy-projection.txt) at ε = 0.4, 0.2, 0.1 and 0.05 give agreement within 1e−10 in the scaled value between 8192 and 16384 intervals. After removing both terms the absolute remainder falls by a factor between 12 and 20 per halving, consistent with 16.
 
-This tests a specific slicing and spatial phase. Neither the 2AZ contribution nor feedback from nonzero Z is exercised. The fifth-order check concerns geometry alone. The two time orientations are separate solutions with p nonzero. No bounce, modified-gravity evolution or crossing is validated.
+This tests a specific slicing and spatial phase. This uniform case leaves Z zero. The [inhomogeneous clock test](GOWDY-CLOCK.md) exercises the 2AZ contribution and feedback from nonzero Z. The fifth-order check concerns geometry alone. The two time orientations are separate solutions with p nonzero. No bounce, modified-gravity evolution or crossing is validated.
 
 ## Reproduce
 

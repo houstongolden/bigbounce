@@ -11,7 +11,7 @@ from tensor_feedback import feedback_equations_for_material
 if not __debug__:
     raise RuntimeError("enable assertions")
 
-def case(n,k,b,sign):
+def case(n,k,b,sign,amp=0.):
     c=sign*sqrt(2*n+.5)
     def material(phi):
         t=exp(phi/c)
@@ -40,9 +40,20 @@ def case(n,k,b,sign):
         dW=scale*Wprime(t)
         L=t*A*At/2
         dL=scale*t*(At**2-(k*A)**2)/2
-        u=(1+2*n)*p*L-dL
-        return (np.array([A,V*v,W,W,-dW,dW,0,V*u,0,0,A*L/4,-V*v*L/4,
-                          -A*L/4,-3*V*v*L/4]),np.array([W,L,-dL]))
+        # Uniform scalar slice t_areal=t*(1+eps^2*d*cos(2kz)).
+        d=amp*jv(0,2*k*t)
+        dt=-amp*2*k*jv(1,2*k*t)
+        M=L+(n-c*c)*d
+        dM=dL+(n-c*c)*scale*dt
+        lapse=M+d+t*dt
+        shift=-dM+4*k*k*scale*t*d
+        u=shift-scale*dt/2+(1+2*n)*p*lapse
+        offset=t*At*d/2
+        tilt=sign*t*t*k*k*A*d/2
+        return (np.array([A,V*v,W,W,-dW,dW,d/2,V*u,0,0,
+                          offset+A*M/4,tilt-V*v*M/4,
+                          offset-A*M/4,-3*tilt-3*V*v*M/4]),
+                np.array([W,lapse,shift]))
     times=np.geomspace(.72,2.4,41)[::sign]
     fields=c*np.log(times)
     worst=np.zeros(3)
@@ -52,7 +63,13 @@ def case(n,k,b,sign):
     y0=material(fields[0])[1]
     omitted=derivative[12]-con[2]*x0[0]/(4*y0)
     v0=x0[1]/times[0]**(n+1)
-    true_rate=(-v0*con[1]+x0[0]*con[2])/(4*y0)
+    t=times[0]
+    d=2*x0[6]
+    dt=-amp*2*k*jv(1,2*k*t)
+    scale=sign*t**(-n)
+    M=con[1]-d-t*dt
+    dM=4*k*k*scale*t*d-con[2]
+    true_rate=((t*v0*dt-scale*t*k*k*x0[0]*d)/2-(v0*M+x0[0]*dM)/4)/y0
     assert abs(true_rate-derivative[12])<1e-12
     assert abs(omitted-true_rate)>1e-6
     for method in ('DOP853','Radau'):
@@ -63,12 +80,13 @@ def case(n,k,b,sign):
             expected,constraints=exact(t)
             *_,mean,second,_,_,_=local(phi,x)
             errors=[max(abs(x-expected)),max(abs(np.r_[mean[2],second[1:]]-constraints)),
-                    abs(9*x[12]+2*x[0]*x[6]-9*expected[12])]
+                    abs(9*x[12]+2*x[0]*x[6]-9*expected[12]-2*expected[0]*expected[6])]
             worst=np.maximum(worst,errors)
+    if amp: print("clock",amp,end=" ")
     print(n,k,b,sign,"max state, constraints, R3",*worst,flush=True)
     assert max(worst)<1e-8
 
 for n in (-.125,.5,1.25):
     for k,b in ((1.,0.),(3.,-.35)):
         for sign in (1,-1):
-            case(n,k,b,sign)
+            case(n,k,b,sign,float(sys.argv[2]) if len(sys.argv)>2 else 0.)
