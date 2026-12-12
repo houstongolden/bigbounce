@@ -1,14 +1,14 @@
 """Check proposed manuscript numbers against immutable calculation receipts."""
 from decimal import Decimal as D
 from pathlib import Path
-import subprocess
+from pinned_input import read
 import re
 
 if not __debug__:
     raise RuntimeError('Assertions required')
 base=Path(__file__).resolve().parent
 def source(ref,path):
-    return subprocess.check_output(['git','show',ref+':research/stewards_validation/'+path],cwd=base,text=True)
+    return read(ref,'research/stewards_validation/'+path).decode()
 
 axial=(base/'axial.tex.in').read_text()
 cubic=(base/'cubic.tex.in').read_text()

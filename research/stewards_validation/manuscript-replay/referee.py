@@ -1,0 +1,76 @@
+"""Offline checks. Each expensive stage is separately selectable."""
+import argparse,hashlib,os,re,shlex,subprocess,sys
+from pathlib import Path
+
+if not __debug__:
+    raise RuntimeError('Assertions required')
+root=Path(__file__).resolve().parent
+parser=argparse.ArgumentParser()
+parser.add_argument('stage',choices=['verify','axial','cubic','preparation','papers','all'])
+parser.add_argument('output',type=Path,help='fresh output directory')
+args=parser.parse_args()
+for line in (root/'SHA256SUMS').read_text().splitlines():
+    digest,name=line.split('  ',1)
+    if hashlib.sha256((root/name).read_bytes()).hexdigest()!=digest:
+        raise SystemExit('Checksum mismatch: '+name)
+out=args.output.resolve()
+out.mkdir()
+os.environ.update(PYTHONDONTWRITEBYTECODE='1',MPLCONFIGDIR=str(out/'mpl'))
+python=[sys.executable,'-B']
+
+def run(name,cmd,cwd=root):
+    print('Running',name,flush=True)
+    path=out/(name+'.txt')
+    with path.open('wb') as log:
+        subprocess.run(cmd,cwd=cwd,stdout=log,check=True)
+    return path.read_text()
+
+def active(stage):
+    return args.stage in (stage,'all')
+
+run('receipts',python+['check_candidates.py'])
+if active('axial'):
+    for source in ['fixed_clocks','mpfr_check']:
+        cmd=['c++','-O3','-std=c++17',source+'.cpp','-o',str(out/source)]
+        if source=='mpfr_check':
+            cmd+=shlex.split(subprocess.check_output(['pkg-config','--cflags','--libs','mpfr','gmp'],text=True))
+        run(source+'-compile',cmd)
+    fixed=run('fixed',[out/'fixed_clocks'])
+    mpfr=run('intervals',[out/'mpfr_check'])
+    bounds=re.findall(r'^r \[(.*?), (.*?)\]',mpfr,re.M)
+    xs=[float(x) for line in fixed.splitlines() if line.startswith('4096 ') for x in line.split()[2:]]
+    assert len(xs)==len(bounds)==6 and 'PASS: both models' in mpfr
+    for x,(lo,hi) in zip(xs,bounds):
+        assert float(lo)<=x<=float(hi) and f'{x:.6f}' in (root/'axial.tex.in').read_text()
+if active('cubic'):
+    for order,digits in [('28','45'),('36','65')]:
+        replay=run('proper-'+order,python+['proper_phase.py',order,digits])
+        assert replay in (root/'proper-phase.txt').read_text()
+    cwd=root/'frozen/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence'
+    scan=run('field',python+[root/'wave_scan.py','refined'],cwd)
+    def rows(text):
+        return [line.split() for line in text.splitlines() if line.startswith('carried zero mod pi')]
+    actual,expected=rows(scan),rows((root/'wave-scan.txt').read_text())
+    assert len(actual)==len(expected)==3
+    for a,b in zip(actual,expected):
+        assert abs(float(a[4])-float(b[4]))<1e-8 and abs(float(a[6])-float(b[6]))<1e-17
+if active('preparation'):
+    cwd=root/'frozen/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence'
+    result=run('preparation',python+[root/'preparation.py','refined'],cwd)
+    records=result.splitlines()
+    expected=(root/'preparation.txt').read_text().splitlines()
+    assert len(records)==len(expected)==8
+    for line,ref in zip(records,expected):
+        row=line.split()
+        assert row[:2]==ref.split()[:2]
+        assert float(row[3])<1e-12 and float(row[5])<1e-10
+        for value,target in zip(row[-4:],ref.split()[-4:]):
+            assert abs(float(value)-float(target))<1e-11
+if active('papers'):
+    run('build',python+['candidates.py',out/'papers'])
+    for kind,slug in [('axial','axial-constraint-transfer'),('cubic','cubic-boundary-response')]:
+        pdf=out/'papers'/slug/'main.pdf'
+        original=root/(kind+'-review.pdf')
+        if pdf.read_bytes()!=original.read_bytes():
+            raise SystemExit('PDF bytes differ. Inspect toolchain, timestamps and rendered pages for '+kind)
+print('PASS',args.stage)

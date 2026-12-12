@@ -3,6 +3,7 @@ import difflib
 import os
 import re
 import subprocess
+from pinned_input import read
 import sys
 import tarfile
 from pathlib import Path
@@ -27,7 +28,7 @@ src=Path(__file__).resolve().parent
 dest=Path(sys.argv[1]).resolve()
 dest.mkdir()
 def get(ref,name):
-    return subprocess.check_output(['git','show',ref+':research/stewards_validation/'+name],cwd=src).decode()
+    return read(ref,'research/stewards_validation/'+name).decode()
 
 def figure(path,linear):
     fig,ax=plt.subplots(figsize=(6.85,2.47 if linear else 2.06))
@@ -71,7 +72,7 @@ def figure(path,linear):
 for slug,linear in [('axial-constraint-transfer',True),('cubic-boundary-response',False)]:
     build=dest/slug
     build.mkdir()
-    archive=subprocess.check_output(['git','show',pin+':papers/'+slug+'/arxiv-submission.tar.gz'],cwd=src)
+    archive=read(pin,'papers/'+slug+'/arxiv-submission.tar.gz')
     import io
     with tarfile.open(fileobj=io.BytesIO(archive)) as tar:
         tar.extractall(build,filter='data')
