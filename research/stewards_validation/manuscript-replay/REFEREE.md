@@ -67,3 +67,11 @@ Try to falsify the sign change by reconstructing the order-four constraints inde
 - [Nishi et al., Eq. 32 and following](https://arxiv.org/pdf/1401.1045#page=5) derive junction conditions for linear perturbations in Horndeski theory. Equality of a projected harmonic in our comparison does not impose those junction conditions.
 
 The candidate contribution is the explicit sign contrast in the specified reduced model, with both curvature values and slopes rematched. This targeted comparison cannot establish priority. A prior equivalent response calculation or a constraint that excludes either preparation would weaken the claim.
+
+## Can these preparations arise without a reset?
+
+Read [the early-state test](EARLY.md) before interpreting the one-page supplement. Equal early data in the restart comparison describe the reference trajectory up to the cut. The two continued alternatives require different earlier data when evolved as uninterrupted trajectories.
+
+    python -B referee.py pullback ../early-check
+
+The two solver orders reconstruct both alternatives and their midpoint. Each forward integration merely samples the matching slice. The stage also tests a predicted zero of the correction along the interpolating line. Inspect early_paths.txt for the early fourth-harmonic difference and the lower-order area mismatch at a proposed splice.

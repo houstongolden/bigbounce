@@ -6,7 +6,7 @@ if not __debug__:
     raise RuntimeError('Assertions required')
 root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
-parser.add_argument('stage',choices=['verify','axial','cubic','preparation','restart','papers','all'])
+parser.add_argument('stage',choices=['verify','axial','cubic','preparation','restart','pullback','papers','all'])
 parser.add_argument('output',type=Path,help='fresh output directory')
 args=parser.parse_args()
 for line in (root/'SHA256SUMS').read_text().splitlines():
@@ -66,6 +66,15 @@ if active('preparation'):
         assert float(row[3])<1e-12 and float(row[5])<1e-10
         for value,target in zip(row[-4:],ref.split()[-4:]):
             assert abs(float(value)-float(target))<1e-11
+if active('pullback'):
+    cwd=root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'
+    fresh=run('early_paths',python+[root/'quintic.py','refined','pullback'],cwd)
+    roots=[row.split() for row in fresh.splitlines() if row.startswith('interpolated zero')]
+    assert len(roots)==2
+    for row in roots:
+        assert abs(float(row[2])-.19614112)<1e-6
+        assert abs(float(row[5])-6.9683074e-7)<1e-12
+        assert abs(float(row[-1]))<1e-6
 if active('restart'):
     import math,shutil
     cwd=root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'

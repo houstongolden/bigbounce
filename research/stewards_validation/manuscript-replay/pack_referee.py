@@ -53,7 +53,9 @@ for path in subprocess.check_output(['git','ls-tree','--full-tree','-r','--name-
     if path.endswith('.py'):
         freeze(higher,path)
 freeze(higher,'papers/cubic-boundary-response/data/transport-replay.json')
-for name in ('quintic.py','compare_rules.py','quintic.txt','restart.txt','QUINTIC.md',
+for name in ('quintic.py','early_paths.py','early_paths.txt','EARLY.md'):
+    files[name]=(root/name).read_bytes()
+for name in ('compare_rules.py','quintic.txt','restart.txt','QUINTIC.md',
              'RESTART.md','MARGIN.md','SLICE-PAIR.md','slice_pair.png','EXIT-PAIR.md',
              'slice_pair.txt','margin.txt','pair28.txt','pair36.txt','fieldpair.txt','windows.txt'):
     files[name]=read(restart,packet+name)
