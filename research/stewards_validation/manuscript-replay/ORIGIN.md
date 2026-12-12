@@ -1,4 +1,4 @@
-# Same shear, opposite crossings
+# An example of opposite crossings at equal shear
 
 The positive-profile reconstruction admits **two different expansion histories at the same shear** when the mean expansion and field both vanish. The scalar kinetic energy distinguishes them. Only the larger kinetic root is used to initialize the frozen axial solver. The following calculation classifies the local alternatives.
 
@@ -11,7 +11,7 @@ Positive scalar velocity, reduced Planck units, separate vertical scales. The [s
 | 1/100000 | 2017/2000000000 | −9.51104 × 10⁻⁹ | Turnaround |
 | 1997/300000 | 2017/2000000000 | +2.26731 × 10⁻⁴ | Bounce |
 
-**Physical limit.** Both are local solutions of the homogeneous equations. The smaller root here has negative acceleration determinant. An independent stability argument would be required to treat this example as two viable cosmologies. The calculation does not establish stability, cosmological preparation, observational relevance or literature priority.
+**Physical limit.** Both are local solutions of the homogeneous equations. The smaller root here has negative acceleration determinant. The [perturbation test](BRANCH-KINETICS.md) now excludes the smaller member of this pair through a negative kinetic direction. Some other pairs both bounce. The calculation does not establish stability, cosmological preparation, observational relevance or literature priority.
 
 ## Exact classification on this slice
 
