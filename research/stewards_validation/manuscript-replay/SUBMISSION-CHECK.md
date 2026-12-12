@@ -10,8 +10,17 @@
 ## Evidence for a decision
 
 * [Review findings](REVIEW-FINDINGS.md) distinguish corrected ambiguities from open issues. The AI reviews used related source material. No external research group has supplied an independent replication in this packet.
-* The [geometric control](GEOMETRIC.md) and [background comparison](PHASE-FAMILY.md) locate a degeneracy in the incoming constraints. The [propagation experiment](PROPAGATION.md) shows why a single exit slope is inadequate. The [windowed comparison](TRANSPORT-WINDOW.md) tests a free tensor alternative and identifies strong directional sensitivity. The [competing scalar fit](RIVAL.md) reduces the central residual below 0.008% at fixed wave direction when incoming tensor data can change. The initial curvature match is then lost. The [additional harmonics](FIFTH-CHANNEL.md) separate the original mode-two rival in the tested windows. The strength of this test depends on which higher modes may enter independently. Keep these outside the primary claims until independently reviewed.
+* Keep the later experiments supplemental. The strongest conclusion is that choices about initial data and measurement can change the inference.
 * Both PDF hashes, both source archive hashes and the reproduction kit matched [the manifest](review-sources.json) on December 11. The [author guide](AUTHOR-REVIEW.md) gives the rebuild procedure. These hashes identify review copies only.
+
+## Which conclusions survive the challenges?
+
+| Question | Supported answer |
+| --- | --- |
+| Is the singularity evidence for a bounce? | The [geometric test](GEOMETRIC.md) and [background comparison](PHASE-FAMILY.md) locate the failure in the incoming constraints alone. |
+| Can an exit slope identify the source? | Its sign depends on [wave preparation](PROPAGATION.md). The [full time window](TRANSPORT-WINDOW.md) also varies strongly with direction. |
+| Does failure of a free tensor fit identify the interaction? | A [competing scalar](RIVAL.md) fits the central window within 0.008% at the selected direction if the incoming tensor data can change. |
+| Can more harmonics help? | [Additional harmonics](FIFTH-CHANNEL.md) expose differences in the tested family. [Relative precision and initial constraints](CHANNEL-PRECISION.md) determine their usefulness. No telescope forecast follows. |
 
 ## Proposed contribution disclosure for author verification
 
