@@ -2,6 +2,8 @@
 
 The PDFs and sources below are matched review copies. Both retain the proposal date and pending-review metadata. Do not submit these files as final manuscripts. The author branch [#44](https://github.com/houstongolden/bigbounce/pull/44) still has the earlier drafts at 7198aeb0. The axial PDF is unchanged. The cubic revision supersedes ffd146cb after [adversarial review](REVIEW-FINDINGS.md). Use the source and PDF hashes in the metadata below to identify this pair.
 
+[Author decisions and proposed disclosure](SUBMISSION-CHECK.md)
+
 ## 1 · Axial transfer
 
 [Read five pages](axial-review.pdf) · [Source archive](axial-review-source.tar.gz)
