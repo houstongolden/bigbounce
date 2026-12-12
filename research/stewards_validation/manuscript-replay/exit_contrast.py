@@ -8,10 +8,11 @@ from seventh import evolve, measure, stage, count
 def check(shoot, rhs, read, cut, end):
     print('grid', count)
     results = []
+    physical = []
     for method in ('DOP853', 'Radau'):
         def solve(fun, x):
             ans = solve_ivp(fun, (cut, end), x, method=method,
-                            rtol=2e-10, atol=2e-19)
+                            rtol=2e-12, atol=2e-21)
             assert ans.success
             return ans.y[:, -1]
 
@@ -72,6 +73,38 @@ def check(shoot, rhs, read, cut, end):
         print(method, 'P6 null shift %.11g, residual %.3g'%(shift*x[17], residual))
         row = np.r_[x[17], diff, slopes, first, terms, terms.sum(), shift*x[17]]
         results.append(row)
+        from sixth_modes import transfer
+        matrix = transfer([end],cut,x,method)[0]
+        for rule in ('kinetic','expansion'):
+            candidate = x.copy()
+            def mismatch(h):
+                candidate[24:28] = h
+                return evolve(cut,candidate,matching=rule)
+            base = mismatch(np.zeros(4))
+            jac = np.column_stack([mismatch(e)-base for e in np.eye(4)])
+            h = np.linalg.solve(jac,-base)
+            # At this cut the area mismatch vanishes. Independent momentum-only solve.
+            unit = pars[7]
+            gain = pars[0]*unit/pars[2]
+            slope = -2*gain if rule == 'kinetic' else -unit-1.5*stage(cut,x)[0][5]*gain
+            np.testing.assert_array_equal(base[:2],0.)
+            np.testing.assert_allclose(h[1::2],-base[2:]/slope,rtol=2e-10,atol=0.)
+            sensitivity = q*(d@matrix[:,1::2])/(d@d)/slope
+            radius = abs(terms.sum()+q*radial(d,matrix@h))/norm(sensitivity)
+            print(method,rule,'momentum slope',slope,'zero-B distance',radius)
+            err = max(abs(mismatch(h)))
+            assert err < 1e-15
+            candidate[28] -= measure(cut,candidate)[2]/9
+            candidate[29] -= measure(cut,candidate)[3]*np.sqrt(pars[4]*pars[6])/(3*pars[7])
+            np.testing.assert_allclose(measure(cut,candidate),0.,atol=1e-14)
+            final = measure(end,solve(evolve,candidate))
+            np.testing.assert_allclose(final-diff,np.r_[0.,0.,matrix@h],atol=1e-15,rtol=0)
+            B = q*radial(d,final[2:])+sum(terms[1:])
+            delta = q*radial(d,matrix@h)
+            print(method,rule,'initial mismatch',*base,'final max',err,
+                  'condition',np.linalg.cond(jac),'scalar',*h,'delta',delta,'B',B,flush=True)
+            physical.append(np.r_[h,delta,B])
         print(method, 'P4 difference, D5 pair, D7 pair, slopes K E, linear, three quadratic terms, total, P6 shift')
         print(*('%.11g'%a for a in row), flush=True)
+    np.testing.assert_allclose(physical[:2],physical[2:],rtol=2e-6,atol=2e-14)
     np.testing.assert_allclose(*results, rtol=2e-6, atol=2e-14)

@@ -127,7 +127,8 @@ def impose(t,x,target,rule):
 
 def shoot(method,p4,rule='canonical'):
     def solve(lo,hi,x):
-        ans=solve_ivp(rhs,(lo,hi),x,method=method,rtol=2e-10,atol=2e-19,dense_output=True)
+        ans=solve_ivp(rhs,(lo,hi),x,method=method,rtol=2e-12 if contrast else 2e-10,
+                      atol=2e-21 if contrast else 2e-19,dense_output=True)
         assert ans.success
         return ans.sol
     amplitude=.8192279148168076

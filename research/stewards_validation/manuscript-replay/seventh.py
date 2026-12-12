@@ -60,15 +60,27 @@ def evolve(t,state,audit=False,matching=False):
     if matching:
         area = H6+(h-E)*H
         kinetic = -2*beta6+6*a*beta
+        theta0 = 2*P+L
+        theta2 = wd+(2*zd-xi)*ce[0]
+        theta4 = (2*rates4[:4:2]-div)@ce
+        theta6 = (2*rates6[:4:2]-div6)@ce+2*shift*((n*dz)@se)+4*S*Z*se[0]
+        expansion = theta6-a*theta4-beta*theta2+theta0*(2*a*beta-beta6)
         # Independent coefficient extraction from the unexpanded local quantities.
         u = .25*np.exp(2j*np.pi*np.arange(32)[:,None]/32)
         def observable(sign):
             lapse = 1+u*a+sign*u**2*(beta+u*beta6)
             assert np.max(abs(lapse-1))<.5
-            return np.array([np.exp(u*(h-E)+sign*u**2*(H+u*H6)),lapse**-2])
+            adv = u*shift+sign*u**2*(S+u*S6)
+            grad = -2*u*Z*se[0]-sign*u**2*((n*dz)@se+u*((n*state[24:28:2])@se))
+            perp = P+u*((wd-ed)/2+zd*ce[0])-adv*grad
+            perp += sign*u**2*(rates4[:4:2]@ce+u*(rates6[:4:2]@ce))
+            axial = L+u*(ed-xi*ce[0])-sign*u**2*(div@ce+u*(div6@ce))
+            return np.array([np.exp(u*(h-E)+sign*u**2*(H+u*H6)),lapse**-2,
+                             (2*perp+axial)/lapse])
         coeff = np.mean((observable(1)-observable(-1))/(2*u**3),axis=1)
-        np.testing.assert_allclose(coeff,[area,kinetic],rtol=1e-9,atol=5e-14)
-        return 2*np.r_[ce@area,ce@kinetic]/count
+        np.testing.assert_allclose(coeff,[area,kinetic,expansion],rtol=1e-9,atol=5e-14)
+        second = expansion if matching == 'expansion' else kinetic
+        return 2*np.r_[ce@area,ce@second]/count
     vel = (a-h)*U5+(beta-H)*U3+(beta6-H6+h*H-a*H-h*beta)*U+shift*T5+S*T3+S6*T
     flux = q*((F*r+G*a)*T5+(F*H+G*beta)*T3+
               (F*H6+G*beta6+F*r*H+G*(r*beta+a*H)+30*(F-1)*a*beta)*T)

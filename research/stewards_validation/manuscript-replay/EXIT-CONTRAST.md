@@ -31,3 +31,31 @@ From this directory with the repository history and the same dependencies as [th
     for n in 16 32; do DIFF_GRID=$n python quintic.py "$HOME/Code" contrast; done
 
 [Recorded outputs](exit-contrast.txt) · [Coefficient and cancellation tests](exit_contrast.py). DOP853 and Radau separately evolve the three fifth-order states and the seventh-order difference. Check the differential fifth-order pair against direct subtraction, the norm expansion against symmetric differences with two choices of common coefficients, and the predicted null by reintegration. These checks share a reduced model and background. They do not bound omitted orders or demonstrate a cosmological signal.
+
+## Matching physical coefficients instead
+
+Keep the original lower orders, including the distinct fourth-order rules. At the cut set the E minus K **sixth-order coefficients only** of area and a second field to zero in both modes two and four. These are new, pairwise conditions. They do not require equal full fields or extend each alternative's own fourth-order rule against the carried state.
+
+| Sixth-order quantities held equal | Change in B | B | Distance to B = 0 |
+| --- | ---: | ---: | ---: |
+| Canonical scalar pairs | 0 | +0.00130111 | — |
+| Area and kinetic ratio | −0.00146310 | −0.000161987 | 2.00 × 10⁻¹⁰ |
+| Area and expansion | −0.00173474 | −0.000433624 | 5.24 × 10⁻¹³ |
+
+Both choices reverse the correction, while preserving A. The reversal concerns the curvature of the contrast as a function of σ. It implies no reversal of the leading contrast at small positive σ.
+
+For the expansion check write the volume expansion as J/N, where J is the time derivative of log volume minus shift advection and shift divergence. With a the common second-order lapse, β and β₆ the fourth- and sixth-order lapse differences, and Δ denoting E minus K, the sixth-order expansion difference is
+
+    ΔJ₆ − a ΔJ₄ − β J₂ + (2aβ − β₆) J₀.
+
+The kinetic ratio difference at that order is −2β₆ + 6aβ. The code also extracts both coefficients from complex samples of the unexpanded local functions before projecting onto the two modes. Common higher-order fields cancel from these differences.
+
+At this cut the area difference already vanishes with zero sixth-order warp. Varying the two momenta changes the two remaining targets by a common scalar slope times the identity. We checked this direct solution against the full four-variable solve. The raw condition numbers are about 179 and 183,000 respectively and depend on units. A separate [linear transfer calculation](sixth_modes.py) predicts the change after tensor rematching and agrees with direct evolution of the exit pair to within 10⁻¹⁵ in absolute components.
+
+The last column gives the smallest Euclidean perturbation in the two second-field targets alone that would erase B at fixed area. For the row vector g mapping such perturbations to changes in B, this distance is |B|/‖g‖ by projection. Each row uses its own field units. These distances are neither measured uncertainties nor bounds on model error.
+
+## What survives a change of convention?
+
+A targeted Claude Code review (Sonnet 5.5, Pro, text only) flagged the conditioning and the dependence on variables. In fact, even holding the histories fixed, a relabeling τ = σ + κσ² changes B to B − κA. For a field difference starting at fourth order, Δf₄σ² + Δf₆σ³, the same relabeling changes Δf₆ to Δf₆ − 2κΔf₄. Thus a zero sixth-order difference generally does not survive a change of amplitude convention. The reported tests fix the manuscript amplitude, phase, field slice and exit metric. The sign of B is **undetermined by the lower-order histories alone**.
+
+The initial 16-point comparison at relative integration tolerance 2 × 10⁻¹⁰ failed the 2 × 10⁻⁶ relative solver-agreement check on the small kinetic residual (−0.00016198643 versus −0.00016198701). The recorded runs tighten the main integrations to 2 × 10⁻¹² and the absolute tolerance to 2 × 10⁻²¹ while retaining the same agreement criterion. This tests numerical stability within the equations used. It cannot certify their derivation.
