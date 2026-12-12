@@ -34,3 +34,5 @@ gauge.py projects directly with the shifted proper-distance measure. An arbitrar
 ## Proof and replay
 
 See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](receipt.txt). Use Python 3.12.12, python-flint 0.9.0, SymPy 1.14.0, NumPy 2.5.5 and SciPy 1.18.1. From this directory run `sh replay.sh` with PYTHON pointing to the environment interpreter. Use only the trusted manuscript checkout as compare.py evaluates selected source functions. Run with assertions enabled. No network or paid compute is needed. The exact algebra, interval enclosures and numerical endpoint estimate are separate checks.
+
+[Sharp local orders at four exact points](CONTACT.md) gives a separate finite-field check and tests attainability under tuning.
