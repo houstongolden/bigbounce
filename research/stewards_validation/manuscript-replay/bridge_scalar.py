@@ -126,9 +126,10 @@ def check(fixed,method):
         rows.append([*M.flat,phase,*needed])
     return np.array(rows)
 
-for fixed in (None,1.7725099365127051e-6,1.7725104203235656e-6):
-    main=check(fixed,"DOP853")
-    if fixed is not None:
-        alt=check(fixed,"Radau")
-        print("max background relative change",np.max(abs(alt/main-1)),flush=True)
-        np.testing.assert_allclose(main,alt,rtol=1e-5,atol=1e-11)
+if __name__=="__main__":
+    for fixed in (None,1.7725099365127051e-6,1.7725104203235656e-6):
+        main=check(fixed,"DOP853")
+        if fixed is not None:
+            alt=check(fixed,"Radau")
+            print("max background relative change",np.max(abs(alt/main-1)),flush=True)
+            np.testing.assert_allclose(main,alt,rtol=1e-5,atol=1e-11)

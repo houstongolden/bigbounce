@@ -49,3 +49,18 @@ Across 20 runs (four widths, one archived seed run and two background solver cho
 Switching DOP853 to Radau in the archived routines that accept a method changes the compared transfer entries, phase and required pair at −0.16 by less than 1.6 × 10⁻⁶ relative. This changes the exterior background and scale integration. The archived interior and the new perturbation solves still use DOP853. Both momentum implementations share background and constraints. All tolerances are numerical checks. There is no independent action reconstruction here, no continuous stability enclosure for the bridge, no mixed-correction bridge and no established vacuum or nonlinear completion.
 
 A Claude Code Sonnet 5.5 text review of the initial transfer calculation checked the canonical shift, derivative terms and normalization dependence. It emphasized the limits of inversion. The required pair is a different preparation on the modified background. No jump at −0.16 is applied to an evolving solution. The archived G derivative includes evolution of X even after the switch finishes. Only the derivative of the switch itself is confined to the transition.
+
+## Separate evolution by eliminating the lapse
+
+[Equation check](bridge_flux.py) · [Replay](bridge_flux.sh) · [Results](bridge-flux.txt)
+
+Use the axial paper's seed. Stop at the right edge of each switch, where D is still negative. Define the flux Π = V C(ζ̇−Δζ)/D² = V(u−Jζ/D), with J = Δ(D+Δ)+Gq. Differentiating, using Δ̇ = −3HΔ and q̇ = −2(H+2s)q, gives
+
+    ζ̇ = Δζ + D²Π/(VC),
+    Π̇ = −ΔΠ − V [m + q g/D²] ζ,
+    m = Δ² [3 + (2Δ−3H)/D − Ḋ/D²],
+    g = D(Ġ + (H+2s)G − FD) − GḊ.
+
+Here g denotes the principal gradient numerator only. Unlike the regular propagation, this evolution directly depends on the derivatives of the switched coefficients. Transform the input and output momenta by subtracting and restoring VJζ/D, respectively. The implementation divides Π by P* and converts proper-time derivatives to field derivatives by dividing by y.
+
+Run `bash bridge_flux.sh flux-build` with a new destination. The largest relative difference among 16 transfer entries is below 3.8 × 10⁻⁹. All four flux determinant errors are below 2 × 10⁻¹¹. This tests the exterior-to-interior leg only. Continuing this eliminated equation through D = 0 would invalidate the test. Both calculations share the same background, physical assumptions and DOP853 integrator. Agreement checks implementation consistency and derivative terms, without independently verifying the action.
