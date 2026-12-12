@@ -4,6 +4,8 @@ Candidate supplement to [the axial methods draft](../../../papers/axial-constrai
 
 Choose either uniform scalar field or local uniform kinetic scalar X to define the two endpoint surfaces. Consider two linear perturbations with the same incoming perturbation of the local expansion, but different incoming curvature. **At one wavenumber in the tested band they must have the same outgoing expansion.** At every other wavenumber in that band, changing the incoming curvature at fixed expansion changes the outgoing expansion. Changing which physical surfaces define the endpoints moves that wavenumber in both examples.
 
+**[Moving the exit](COMMON.md)** reveals one simultaneous zero of both clock brackets per correction in a restricted strip. The coincidences occur at distinct exits for the two corrections. The two input expansion functionals remain independent but poorly conditioned. The linked study has its own replay commands.
+
 ## Result to reproduce
 
 Take the positive-shear reconstruction, background times at the two roots of g=1, and the orthonormal real axial Fourier mode of the stated ADM action. Use the entry physical wavenumber in units of the absolute entry mean Hubble rate, r = k/(a∥ᵢ |Hᵢ|). The interval computation covers 0 < r ≤ 1. Calibrate 3sᵢ²/ρᵢ to 0.01 on the branch with bounce shear in 1.7725099365127051 × 10⁻⁶ ± 3 × 10⁻²². The point seeds give opposite signs about the target. The proof covers the entire seed interval. The archived paper's nominal shear seed is a distinct numerical preparation.

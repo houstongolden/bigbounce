@@ -63,7 +63,7 @@ def check_constraint(t, x):
     assert (3*H*H-density-3*s*s).contains(0)
 
 
-def step(rhs, t, x, h):
+def step(rhs, t, x, h, observer=None):
     T, dt = t.union(t+h), B(0).union(h)
     box = [z+B(0, (2*abs(h*d)).upper()+B('1e-43'))
            for z, d in zip(x, rhs(t, x))]
@@ -94,6 +94,8 @@ def step(rhs, t, x, h):
         (dH, dy, ds), _ = field(T, *box[:3])
         if not dH-ds-B('.0045')*box[1]**2*dy > 0:
             return
+    if observer is not None:
+        observer(T, box)
     return out, max(abs(v).upper() for v in tail), C.lower(), box[1].lower()
 
 
