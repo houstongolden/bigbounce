@@ -1,6 +1,6 @@
 # BigBounce author review · December 11, 2026
 
-The PDFs and sources below are matched review copies. Both retain the proposal date and pending-review metadata. Do not submit these files as final manuscripts. The author branch [#44](https://github.com/houstongolden/bigbounce/pull/44) still has the earlier drafts at 7198aeb0. These copies supersede 85db7d99 after [adversarial review](REVIEW-FINDINGS.md). Use the source and PDF hashes in the metadata below to identify this pair.
+The PDFs and sources below are matched review copies. Both retain the proposal date and pending-review metadata. Do not submit these files as final manuscripts. The author branch [#44](https://github.com/houstongolden/bigbounce/pull/44) still has the earlier drafts at 7198aeb0. The axial PDF is unchanged. The cubic revision supersedes ffd146cb after [adversarial review](REVIEW-FINDINGS.md). Use the source and PDF hashes in the metadata below to identify this pair.
 
 ## 1 · Axial transfer
 
@@ -12,7 +12,22 @@ The six matched roots are conditional on this reconstructed branch, axial sector
 
 [Read six pages](cubic-review.pdf) · [Source archive](cubic-review-source.tar.gz)
 
-Use this version for Section V and Table III. It supersedes the earlier review copy. Under the stated identification a literal reset fails the area continuity test. Separate histories give opposite correction signs at one selected exit. The result changes with the measurement window. Review the selection of the wave, the physical preparation question and the missing finite-amplitude bound before adopting that claim.
+Section V now distinguishes the absolute separation between two scaled signals from the separation divided by the carried signal. The earlier text left the averaging claim ambiguous. These derivatives are with respect to squared amplitude at zero for one selected wave. Widths are in field coordinates.
+
+![The absolute gap derivatives stay on opposite sides of zero. The expansion ratio derivative crosses zero near field half-width 0.0004905.](window-gap.png)
+
+[Regenerate the plot](plot_gap.py)
+
+| Measurement | Kinetic matching | Expansion matching |
+| --- | ---: | ---: |
+| Instantaneous absolute gap | −4.584 × 10⁻⁷ | +2.376 × 10⁻⁶ |
+| Absolute gap, centered half-width 0.001 | −7.637 × 10⁻⁷ | +3.015 × 10⁻⁶ |
+| Relative gap, same centered window | −0.08953 | −0.01925 |
+| Absolute gap, earlier-only width 0.005 | +8.902 × 10⁻⁹ | +8.898 × 10⁻⁷ |
+
+**Why the distinction matters.** Symmetric averaging retains opposite absolute signs on both numerical interpolants through half-width 0.01. The earlier-only average crosses a boundary near width 0.004192. The direction of change therefore depends on when the signal is measured. [Numerical output](window-results.txt) · [Window replay](REFEREE.md#symmetric-and-earlier-only-windows) · [Sensitivity to the choice of norm](METRIC.md).
+
+Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
 ## Evidence and remaining decisions
 

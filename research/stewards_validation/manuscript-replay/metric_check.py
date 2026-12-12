@@ -11,9 +11,9 @@ from numpy.polynomial import Polynomial
 
 def replay(out):
     archive = Path(__file__).with_name('bigbounce-review.zip')
-    expected = '1b2690fdd1b4749080cde20d7105a375067604f1f975977145b2e873dd29cc8c'
+    expected = '65263af6bac2060f865966e6cd4f2fa42e75f766019bc0a1920b7bfd0b095255'
     if hashlib.sha256(archive.read_bytes()).hexdigest() != expected:
-        raise ValueError('Use the ffd146cb review archive')
+        raise ValueError('Use the matching review archive')
     out.mkdir()
     with zipfile.ZipFile(archive) as pack:
         pack.extractall(out)

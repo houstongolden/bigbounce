@@ -163,3 +163,25 @@ for a,b in zip(bg[:2],bg[2:]):
     assert format((D(b[5])-D(a[5]))*10**12,'.1f')=='2.9'
     assert all(format(D(row[7])*10**10,'.4f')=='4.7071' for row in (a,b))
 print('PASS: kernel normalization, norm derivatives and background sensitivity.')
+
+windows=(base/'window-results.txt').read_text().splitlines()
+def matching(prefix):
+    rows=[line.split() for line in windows if line.startswith(prefix)]
+    assert len(rows)==2
+    return rows
+for row in matching('direct 0.001 '):
+    k,q,e,r=map(D,row[2:])
+    assert q<0 and r<0
+    assert format(k*10**7,'.3f')+r'\times10^{-7}' in cubic
+    assert format(e*10**6,'+.3f')+r'\times10^{-6}' in cubic
+for prefix,places in [('ratio zero ',8),('early gap root ',6),('density 4 left ',8)]:
+    for row in matching(prefix):
+        assert format(D(row[-1]),'.%df'%places) in cubic
+for row in matching('past 0.005 '):
+    assert D(row[2])>0 and D(row[4])>0
+for i,sign in [('4',-1),('6',1)]:
+    for row in matching('density '+i+' paired '):
+        assert row[-1]=='zeros' and all(sign*D(x)>0 for x in row[4:6])
+metrics=(base/'metric-results.txt').read_text().splitlines()
+assert len(metrics)==4 and all(D(row.split()[6])>10**9 and D(row.split()[7])>0 for row in metrics)
+print('PASS: absolute and relative derivatives, metric thresholds and window crossings.')

@@ -14,7 +14,7 @@ Two fresh Codex Astra contexts separately reviewed the axial and cubic manuscrip
 - **Verified ambiguities.** Higher orders vanish on the early slice in the rotated reference family. The slope uses background proper time at fixed normalized phase. The manuscript defines the averaging measure, tensor rematch and readout explicitly. A derivative along a perturbed normal would be a different test.
 - **Tested alternative explanation.** The sign reversal might have been produced solely by the denominator of Q. In the [two uninterrupted solver orders](early_paths.txt), the two individual norm derivatives are positive for either endpoint. The derivative of the absolute separation is −4.584 × 10⁻⁷ for kinetic matching and +2.376 × 10⁻⁶ for expansion matching. Division by the carried norm is unnecessary for the sign contrast. The result still depends on the phase, preparation, measurement window and scaling.
 
-- **Readout sensitivity after the draft freeze.** The [metric test](METRIC.md) makes both ratio derivatives positive with a 0.03 cross-term, or both negative with slope weight three. The absolute gap derivatives retain opposite signs for both changes. Lead with the absolute gap in the next revision and keep the instantaneous-exit qualification.
+- **Readout sensitivity after the draft freeze.** The [metric test](METRIC.md) makes both ratio derivatives positive with a 0.03 cross-term, or both negative with slope weight three. The absolute gap derivatives retain opposite signs for both changes. The [updated draft](AUTHOR-REVIEW.md) distinguishes the centered average from an earlier-only window. The latter reverses the kinetic gap derivative near width 0.004192.
 
 ## Remaining challenges
 

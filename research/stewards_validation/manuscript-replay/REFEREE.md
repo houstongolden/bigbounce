@@ -79,3 +79,11 @@ The two solver orders reconstruct both alternatives and their midpoint. Each for
 ## Checks added after adversarial review
 
 The preparation stage repeats the matched difference with two background integrations. See background-check.txt for the baseline and refined values. The pullback stage records both signal norms and their absolute separation, followed by all three derivatives with respect to squared amplitude. The gap derivative changes sign even when the ratio denominator is removed. Use the background proper-time derivative at fixed normalized phase throughout.
+
+## Symmetric and earlier-only windows
+
+    python -B referee.py windows ../window-check
+
+This stage evolves each reconstructed history from the early slice across the entire window without a restart. Each numerical row gives field half-width, kinetic gap and ratio derivatives, then expansion gap and ratio derivatives. The density rows report extrema on the sampled grid and roots of the cubic interpolant of gap derivative integrands (4 kinetic and 6 expansion). Left means earlier. The one-sided rows give width, earlier and later kinetic gap slopes. The past and direct rows use 24-node Gauss--Legendre quadrature on earlier-only and centered windows, respectively. Compare the two forward integrators and grid resolutions. A spline sign check does not bound integration or interpolation error. See window-results.txt for the reference run.
+
+In metric-results.txt each row gives backward solver, preparation, instantaneous Euclidean gap derivative, ratio derivative, critical cross-term, critical slope weight, critical metric eigenvalue ratio and ratio derivative at cross-term 0.03. The [metric derivation and separate replay](https://github.com/houstongolden/bigbounce/blob/109ef0b4b85d0cd78817077cf63cd3a14c7d4273/research/stewards_validation/manuscript-replay/METRIC.md) use identical evolution code.

@@ -6,7 +6,7 @@ if not __debug__:
     raise RuntimeError('Assertions required')
 root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
-parser.add_argument('stage',choices=['verify','axial','cubic','preparation','restart','pullback','papers','all'])
+parser.add_argument('stage',choices=['verify','axial','cubic','preparation','restart','pullback','windows','papers','all'])
 parser.add_argument('output',type=Path,help='fresh output directory')
 args=parser.parse_args()
 for line in (root/'SHA256SUMS').read_text().splitlines():
@@ -98,6 +98,20 @@ if active('restart'):
     shutil.copyfile(root/'compare_rules.py',out/'compare_rules.py')
     run('signs',python+[out/'compare_rules.py'],out)
     run('note',python+[root/'check_note.py',out])
+if active('windows'):
+    fresh=run('windows',python+['window_gap.py',root,out])
+    reference=(root/'window-results.txt').read_text()
+    import math
+    for line,stored in zip(fresh.splitlines(),reference.splitlines(),strict=True):
+        for value,expected in zip(line.split(),stored.split(),strict=True):
+            try:
+                target=float(expected)
+            except ValueError:
+                assert value==expected
+            else:
+                # The derivative evaluated at the fitted zero can round to either sign.
+                tol=1e-8 if line.startswith('direct 0.000') and expected==stored.split()[-1] else 1e-13
+                assert math.isclose(float(value),target,rel_tol=2e-4,abs_tol=tol),(value,target)
 if active('papers'):
     run('build',python+['candidates.py',out/'papers'])
     for kind,slug in [('axial','axial-constraint-transfer'),('cubic','cubic-boundary-response')]:

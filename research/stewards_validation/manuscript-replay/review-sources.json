@@ -1,6 +1,6 @@
 {
   "status": "Author review only. No approval or submission.",
-  "kit_sha256": "1b2690fdd1b4749080cde20d7105a375067604f1f975977145b2e873dd29cc8c",
+  "kit_sha256": "65263af6bac2060f865966e6cd4f2fa42e75f766019bc0a1920b7bfd0b095255",
   "toolchain": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026/Homebrew)",
   "axial": {
     "title": "What survives a constraint crossing? Axial transfer and clock choice in a reconstructed DHOST bounce",
@@ -32,7 +32,7 @@
   },
   "cubic": {
     "title": "How much of a cubic curvature signal is inherited? Matched initial data in an axial DHOST bounce",
-    "abstract": "On one reconstructed Bianchi I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973 percent of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by $4.7071\\times10^{-10}$ (0.241 parts per million). At the same initial wave energy the carried coefficient can pass through zero, making a relative comparison ill-conditioned. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. Backward evolution shows that the compensated reset requires nonzero higher-order initial data. The reset changes transverse area and cannot continuously join the two histories under our fixed identification. Separate uninterrupted histories reproduce opposite signs of the first correction to an exit norm ratio on the same field slice. We make no observational prediction.",
+    "abstract": "On one reconstructed Bianchi I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973 percent of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by $4.7071\\times10^{-10}$ (0.241 parts per million). At the same initial wave energy the carried coefficient can pass through zero, making a relative comparison ill-conditioned. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. Backward evolution shows that the compensated reset requires nonzero higher-order initial data. The reset changes transverse area and cannot continuously join the two histories under our fixed identification. For two uninterrupted preparations the first correction to the absolute separation of the scaled curvature pairs has opposite signs. Symmetric averaging preserves this contrast in our numerical test even where normalization by the carried signal erases it. We make no observational prediction.",
     "author": [
       "Houston Golden"
     ],
@@ -44,14 +44,14 @@
       "ilyas2020dhostbounce"
     ],
     "bbl_regenerated": true,
-    "source_sha256": "8be99e915f839f2bb1d9a8474af73db8636fda9395ffa71899cf2f166cad6028",
-    "pdf_sha256": "46c5fa3cdb0712b243fae1bb218952b4ac96349702d3c1fd88c7ba981daf1fea",
+    "source_sha256": "b4973d1ddb13afb54882db7f5db44479a2db762205abdc7d2ddef87946397173",
+    "pdf_sha256": "a6a7d09a8285384d6617e034578fb90109dc6066624d1e3f8c8dd4f1ef7d0eed",
     "members": {
       "figures/affine-boundary-cancellation.pdf": "bc3f0b7bffd162c587bf8fe06b258ea8ba0b0a3e664adc6e34c3bfcd21711812",
       "figures/control.pdf": "32a480ca3c1c5341b6ce81f626489165c80af6cb14dc87d611b92d8ec4d214ca",
       "figures/full-state-restarts.pdf": "e2d480aba7572dcdaafc6eba300b26f3d46af0fd02fb812216c5dff83a6a24ed",
       "main.bbl": "25b410f49cf75b99b0c2f1f558120f8f16c029c725a3f77f64fcfbe96774a21a",
-      "main.tex": "4cd90a5ee6540e44dce18e7a6d625011bd51f4028cb4226deb532b8d51334510",
+      "main.tex": "f1526c5f66e3213cea7ad2fe35751be8756ad873f3d3e1827ac149e0bf858349",
       "references.bib": "50f448ea6b3dc6cf850c231ccfe2814f0e3be751ca15b51f03e44369bff51295"
     },
     "float_warnings": [
