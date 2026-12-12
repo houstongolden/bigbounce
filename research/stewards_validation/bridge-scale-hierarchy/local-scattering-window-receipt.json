@@ -1,0 +1,796 @@
+[
+  {
+    "method": "DOP853",
+    "width": 0.01,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.020287048188894024,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.4980785780273769,
+          "fastest_principal_frequency_over_curvature_at_k": 0.02537839987148661,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.07613519961445984
+        },
+        "scan_min_speed_squared": 0.399440145121081,
+        "scan_max_frequency_over_curvature_at_3k": 0.3356213906744001,
+        "figure_track": [
+          {
+            "phi": -0.021287048188894025,
+            "field_offset": -0.0010000000000000009,
+            "least_speed_squared": 0.990882712647761,
+            "fastest_speed_squared": 1.0000000000957412,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03499061090845651,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10497183272536954
+          },
+          {
+            "phi": -0.021237048188894023,
+            "field_offset": -0.0009499999999999995,
+            "least_speed_squared": 0.9900851123735409,
+            "fastest_speed_squared": 1.0000000001135239,
+            "fastest_principal_frequency_over_curvature_at_k": 0.035001724874078766,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10500517462223631
+          },
+          {
+            "phi": -0.021187048188894025,
+            "field_offset": -0.0009000000000000015,
+            "least_speed_squared": 0.9891957542797855,
+            "fastest_speed_squared": 1.000000000135938,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0350161778838434,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.1050485336515302
+          },
+          {
+            "phi": -0.021137048188894024,
+            "field_offset": -0.0008500000000000001,
+            "least_speed_squared": 0.9882064711737266,
+            "fastest_speed_squared": 1.0000000001645768,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03503500795707363,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10510502387122088
+          },
+          {
+            "phi": -0.021087048188894026,
+            "field_offset": -0.0008000000000000021,
+            "least_speed_squared": 0.9871120479343244,
+            "fastest_speed_squared": 1.0000000002017342,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03505967583017162,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10517902749051486
+          },
+          {
+            "phi": -0.021037048188894025,
+            "field_offset": -0.0007500000000000007,
+            "least_speed_squared": 0.9859141529968151,
+            "fastest_speed_squared": 1.000000000250782,
+            "fastest_principal_frequency_over_curvature_at_k": 0.035092282836636214,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10527684850990862
+          },
+          {
+            "phi": -0.020987048188894023,
+            "field_offset": -0.0006999999999999992,
+            "least_speed_squared": 0.9846288601505802,
+            "fastest_speed_squared": 1.0000000003168057,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03513592786625056,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10540778359875168
+          },
+          {
+            "phi": -0.020937048188894025,
+            "field_offset": -0.0006500000000000013,
+            "least_speed_squared": 0.9833010635545776,
+            "fastest_speed_squared": 1.000000000407692,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03519531182447083,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10558593547341252
+          },
+          {
+            "phi": -0.020887048188894024,
+            "field_offset": -0.0005999999999999998,
+            "least_speed_squared": 0.9820323551978271,
+            "fastest_speed_squared": 1.000000000536073,
+            "fastest_principal_frequency_over_curvature_at_k": 0.035277800380541804,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10583340114162541
+          },
+          {
+            "phi": -0.020837048188894026,
+            "field_offset": -0.0005500000000000019,
+            "least_speed_squared": 0.9810356875438238,
+            "fastest_speed_squared": 1.0000000007229244,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03539537483181025,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10618612449543076
+          },
+          {
+            "phi": -0.020787048188894024,
+            "field_offset": -0.0005000000000000004,
+            "least_speed_squared": 0.9807442662409965,
+            "fastest_speed_squared": 1.00000000100456,
+            "fastest_principal_frequency_over_curvature_at_k": 0.035568397472614754,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10670519241784426
+          },
+          {
+            "phi": -0.020737048188894023,
+            "field_offset": -0.000449999999999999,
+            "least_speed_squared": 0.982031478707736,
+            "fastest_speed_squared": 1.0000000014469141,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03583332369899292,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10749997109697877
+          },
+          {
+            "phi": -0.020687048188894025,
+            "field_offset": -0.00040000000000000105,
+            "least_speed_squared": 0.9866568276463871,
+            "fastest_speed_squared": 1.0000000021763733,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03625968060636671,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10877904181910013
+          },
+          {
+            "phi": -0.020637048188894024,
+            "field_offset": -0.0003499999999999996,
+            "least_speed_squared": 0.9981493624159425,
+            "fastest_speed_squared": 1.0000000034504342,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03699104451127224,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.1109731335338167
+          },
+          {
+            "phi": -0.020587048188894026,
+            "field_offset": -0.00030000000000000165,
+            "least_speed_squared": 1.0000000058295302,
+            "fastest_speed_squared": 1.0236051436165994,
+            "fastest_principal_frequency_over_curvature_at_k": 0.03880734838224824,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.11642204514674473
+          },
+          {
+            "phi": -0.020537048188894024,
+            "field_offset": -0.0002500000000000002,
+            "least_speed_squared": 1.0000000106158546,
+            "fastest_speed_squared": 1.0750993876906343,
+            "fastest_principal_frequency_over_curvature_at_k": 0.042770264315046436,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.1283107929451393
+          },
+          {
+            "phi": -0.020487048188894023,
+            "field_offset": -0.0001999999999999988,
+            "least_speed_squared": 1.0000000209919742,
+            "fastest_speed_squared": 1.1693427716969447,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0529388430091564,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.15881652902746918
+          },
+          {
+            "phi": -0.020437048188894025,
+            "field_offset": -0.00015000000000000083,
+            "least_speed_squared": 1.0000000448010875,
+            "fastest_speed_squared": 1.3112611059331551,
+            "fastest_principal_frequency_over_curvature_at_k": 0.1118737968914667,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.3356213906744001
+          },
+          {
+            "phi": -0.020387048188894023,
+            "field_offset": -9.99999999999994e-05,
+            "least_speed_squared": 1.0000001000727805,
+            "fastest_speed_squared": 1.459662811350929,
+            "fastest_principal_frequency_over_curvature_at_k": 0.05810183344477626,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.1743055003343288
+          },
+          {
+            "phi": -0.020337048188894025,
+            "field_offset": -5.000000000000143e-05,
+            "least_speed_squared": 1.0000002220212927,
+            "fastest_speed_squared": 1.533965775503637,
+            "fastest_principal_frequency_over_curvature_at_k": 0.035117077846101505,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.10535123353830451
+          },
+          {
+            "phi": -0.020287048188894024,
+            "field_offset": 0.0,
+            "least_speed_squared": 1.0000004658890018,
+            "fastest_speed_squared": 1.4980785780273769,
+            "fastest_principal_frequency_over_curvature_at_k": 0.02537839987148661,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.07613519961445984
+          },
+          {
+            "phi": -0.020237048188894022,
+            "field_offset": 5.000000000000143e-05,
+            "least_speed_squared": 1.0000009024450518,
+            "fastest_speed_squared": 1.3874464477322173,
+            "fastest_principal_frequency_over_curvature_at_k": 0.019520025098495316,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.05856007529548596
+          },
+          {
+            "phi": -0.020187048188894025,
+            "field_offset": 9.99999999999994e-05,
+            "least_speed_squared": 1.000001610861179,
+            "fastest_speed_squared": 1.2519121208940898,
+            "fastest_principal_frequency_over_curvature_at_k": 0.01558178983212846,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04674536949638538
+          },
+          {
+            "phi": -0.020137048188894023,
+            "field_offset": 0.00015000000000000083,
+            "least_speed_squared": 1.0000026738125396,
+            "fastest_speed_squared": 1.1211691268847288,
+            "fastest_principal_frequency_over_curvature_at_k": 0.012792514934125832,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.03837754480237749
+          },
+          {
+            "phi": -0.020087048188894025,
+            "field_offset": 0.0001999999999999988,
+            "least_speed_squared": 0.9783656468359225,
+            "fastest_speed_squared": 1.0064952696669516,
+            "fastest_principal_frequency_over_curvature_at_k": 0.010746429767062669,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.03223928930118801
+          },
+          {
+            "phi": -0.020037048188894024,
+            "field_offset": 0.0002500000000000002,
+            "least_speed_squared": 0.8787823036191205,
+            "fastest_speed_squared": 1.0000061990802418,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00964765276521234,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.028942958295637016
+          },
+          {
+            "phi": -0.019987048188894022,
+            "field_offset": 0.00030000000000000165,
+            "least_speed_squared": 0.7959013198634758,
+            "fastest_speed_squared": 1.0000088296042569,
+            "fastest_principal_frequency_over_curvature_at_k": 0.008792998301801677,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.026378994905405028
+          },
+          {
+            "phi": -0.019937048188894024,
+            "field_offset": 0.0003499999999999996,
+            "least_speed_squared": 0.7271466077858633,
+            "fastest_speed_squared": 1.000012150583826,
+            "fastest_principal_frequency_over_curvature_at_k": 0.008088800095886757,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.02426640028766027
+          },
+          {
+            "phi": -0.019887048188894023,
+            "field_offset": 0.00040000000000000105,
+            "least_speed_squared": 0.6700012901305169,
+            "fastest_speed_squared": 1.0000162455786858,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00749682206065454,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.02249046618196362
+          },
+          {
+            "phi": -0.019837048188894025,
+            "field_offset": 0.000449999999999999,
+            "least_speed_squared": 0.6223059350950237,
+            "fastest_speed_squared": 1.0000211978413032,
+            "fastest_principal_frequency_over_curvature_at_k": 0.006991088528910029,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.020973265586730086
+          },
+          {
+            "phi": -0.019787048188894023,
+            "field_offset": 0.0005000000000000004,
+            "least_speed_squared": 0.5822984242047065,
+            "fastest_speed_squared": 1.0000270903044293,
+            "fastest_principal_frequency_over_curvature_at_k": 0.006553271614327599,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.019659814842982796
+          },
+          {
+            "phi": -0.019737048188894022,
+            "field_offset": 0.0005500000000000019,
+            "least_speed_squared": 0.548569162172208,
+            "fastest_speed_squared": 1.0000340055748278,
+            "fastest_principal_frequency_over_curvature_at_k": 0.006170028051914719,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.018510084155744157
+          },
+          {
+            "phi": -0.019687048188894024,
+            "field_offset": 0.0005999999999999998,
+            "least_speed_squared": 0.5199974163971678,
+            "fastest_speed_squared": 1.0000420259298826,
+            "fastest_principal_frequency_over_curvature_at_k": 0.005831385373652012,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.017494156120956037
+          },
+          {
+            "phi": -0.019637048188894023,
+            "field_offset": 0.0006500000000000013,
+            "least_speed_squared": 0.4956914739649689,
+            "fastest_speed_squared": 1.0000512333156482,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00552972288896307,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.01658916866688921
+          },
+          {
+            "phi": -0.019587048188894025,
+            "field_offset": 0.0006999999999999992,
+            "least_speed_squared": 0.47493883686703403,
+            "fastest_speed_squared": 1.000061709345654,
+            "fastest_principal_frequency_over_curvature_at_k": 0.005259105154656687,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.01577731546397006
+          },
+          {
+            "phi": -0.019537048188894023,
+            "field_offset": 0.0007500000000000007,
+            "least_speed_squared": 0.45716677885858387,
+            "fastest_speed_squared": 1.0000735353000996,
+            "fastest_principal_frequency_over_curvature_at_k": 0.005014832527863118,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.015044497583589356
+          },
+          {
+            "phi": -0.019487048188894022,
+            "field_offset": 0.0008000000000000021,
+            "least_speed_squared": 0.4419117724330069,
+            "fastest_speed_squared": 1.0000867921252812,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0047931299655776015,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.014379389896732804
+          },
+          {
+            "phi": -0.019437048188894024,
+            "field_offset": 0.0008500000000000001,
+            "least_speed_squared": 0.4287959848763912,
+            "fastest_speed_squared": 1.0001015604331764,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00459092648775341,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.013772779463260231
+          },
+          {
+            "phi": -0.019387048188894022,
+            "field_offset": 0.0009000000000000015,
+            "least_speed_squared": 0.41750923223290426,
+            "fastest_speed_squared": 1.0001179205010648,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0044056956577125375,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.013217086973137612
+          },
+          {
+            "phi": -0.019337048188894024,
+            "field_offset": 0.0009499999999999995,
+            "least_speed_squared": 0.4077950887270296,
+            "fastest_speed_squared": 1.0001359522712252,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00423533808102489,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.01270601424307467
+          },
+          {
+            "phi": -0.019287048188894023,
+            "field_offset": 0.0010000000000000009,
+            "least_speed_squared": 0.399440145121081,
+            "fastest_speed_squared": 1.0001557353507,
+            "fastest_principal_frequency_over_curvature_at_k": 0.00407809343835849,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.01223428031507547
+          }
+        ]
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638474,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000132278789693,
+          "fastest_speed_squared": 1.2288478521251345,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440744284,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223285
+        },
+        "scan_min_speed_squared": 0.5597422628871537,
+        "scan_max_frequency_over_curvature_at_3k": 0.0795344189422682,
+        "figure_track": [
+          {
+            "phi": 0.09172656789638474,
+            "field_offset": -0.0010000000000000009,
+            "least_speed_squared": 1.0001803172606718,
+            "fastest_speed_squared": 3.3759397186250832,
+            "fastest_principal_frequency_over_curvature_at_k": 0.012268093125505143,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.03680427937651543
+          },
+          {
+            "phi": 0.09177656789638473,
+            "field_offset": -0.0009500000000000064,
+            "least_speed_squared": 1.00016397829209,
+            "fastest_speed_squared": 3.287480559221675,
+            "fastest_principal_frequency_over_curvature_at_k": 0.012720428555664808,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.03816128566699442
+          },
+          {
+            "phi": 0.09182656789638474,
+            "field_offset": -0.000899999999999998,
+            "least_speed_squared": 1.0001487087213459,
+            "fastest_speed_squared": 3.196971931633865,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013217249833614806,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.039651749500844415
+          },
+          {
+            "phi": 0.09187656789638474,
+            "field_offset": -0.0008500000000000035,
+            "least_speed_squared": 1.0001344705548378,
+            "fastest_speed_squared": 3.104337282798638,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013766282218132763,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.041298846654398286
+          },
+          {
+            "phi": 0.09192656789638474,
+            "field_offset": -0.0007999999999999952,
+            "least_speed_squared": 1.0001212257337924,
+            "fastest_speed_squared": 3.0095030129074587,
+            "fastest_principal_frequency_over_curvature_at_k": 0.014377189964709053,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04313156989412716
+          },
+          {
+            "phi": 0.09197656789638474,
+            "field_offset": -0.0007500000000000007,
+            "least_speed_squared": 1.000108936138201,
+            "fastest_speed_squared": 2.9124008881615935,
+            "fastest_principal_frequency_over_curvature_at_k": 0.015062172765864596,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04518651829759379
+          },
+          {
+            "phi": 0.09202656789638473,
+            "field_offset": -0.0007000000000000062,
+            "least_speed_squared": 1.0000975635916618,
+            "fastest_speed_squared": 2.81297121252944,
+            "fastest_principal_frequency_over_curvature_at_k": 0.015836731362808457,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04751019408842536
+          },
+          {
+            "phi": 0.09207656789638474,
+            "field_offset": -0.0006499999999999978,
+            "least_speed_squared": 1.0000870698675188,
+            "fastest_speed_squared": 2.711166952185816,
+            "fastest_principal_frequency_over_curvature_at_k": 0.01672057311586411,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.05016171934759233
+          },
+          {
+            "phi": 0.09212656789638474,
+            "field_offset": -0.0006000000000000033,
+            "least_speed_squared": 1.0000774166964774,
+            "fastest_speed_squared": 2.6069590445189217,
+            "fastest_principal_frequency_over_curvature_at_k": 0.017738437630470005,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.05321531289141002
+          },
+          {
+            "phi": 0.09217656789638475,
+            "field_offset": -0.0005499999999999949,
+            "least_speed_squared": 1.0000685657762614,
+            "fastest_speed_squared": 2.5003431593599124,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0189200176499087,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.056760052949726095
+          },
+          {
+            "phi": 0.09222656789638474,
+            "field_offset": -0.0005000000000000004,
+            "least_speed_squared": 1.0000604787837728,
+            "fastest_speed_squared": 2.3913482116770695,
+            "fastest_principal_frequency_over_curvature_at_k": 0.020296336203051542,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.06088900860915462
+          },
+          {
+            "phi": 0.09227656789638473,
+            "field_offset": -0.00045000000000000595,
+            "least_speed_squared": 1.0000531173906138,
+            "fastest_speed_squared": 2.2800469384764237,
+            "fastest_principal_frequency_over_curvature_at_k": 0.02188482683283637,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.06565448049850911
+          },
+          {
+            "phi": 0.09232656789638474,
+            "field_offset": -0.0003999999999999976,
+            "least_speed_squared": 1.0000464432828062,
+            "fastest_speed_squared": 2.166568835280057,
+            "fastest_principal_frequency_over_curvature_at_k": 0.023643194580228795,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.07092958374068638
+          },
+          {
+            "phi": 0.09237656789638474,
+            "field_offset": -0.0003500000000000031,
+            "least_speed_squared": 1.0000404181859879,
+            "fastest_speed_squared": 2.051115670794492,
+            "fastest_principal_frequency_over_curvature_at_k": 0.02535891250273599,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.07607673750820798
+          },
+          {
+            "phi": 0.09242656789638475,
+            "field_offset": -0.0002999999999999947,
+            "least_speed_squared": 1.0000350038975225,
+            "fastest_speed_squared": 1.9339796291997755,
+            "fastest_principal_frequency_over_curvature_at_k": 0.026511472980756068,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.0795344189422682
+          },
+          {
+            "phi": 0.09247656789638474,
+            "field_offset": -0.0002500000000000002,
+            "least_speed_squared": 1.0000301623275518,
+            "fastest_speed_squared": 1.8155638181392728,
+            "fastest_principal_frequency_over_curvature_at_k": 0.02645844853557559,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.07937534560672677
+          },
+          {
+            "phi": 0.09252656789638473,
+            "field_offset": -0.00020000000000000573,
+            "least_speed_squared": 1.0000258555512174,
+            "fastest_speed_squared": 1.696404372823326,
+            "fastest_principal_frequency_over_curvature_at_k": 0.025140285772977923,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.07542085731893376
+          },
+          {
+            "phi": 0.09257656789638474,
+            "field_offset": -0.00014999999999999736,
+            "least_speed_squared": 1.000022045874886,
+            "fastest_speed_squared": 1.577192625294153,
+            "fastest_principal_frequency_over_curvature_at_k": 0.023172781741375825,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.06951834522412748
+          },
+          {
+            "phi": 0.09262656789638474,
+            "field_offset": -0.00010000000000000286,
+            "least_speed_squared": 1.0000186959195954,
+            "fastest_speed_squared": 1.458794764400748,
+            "fastest_principal_frequency_over_curvature_at_k": 0.02113201588083145,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.06339604764249435
+          },
+          {
+            "phi": 0.09267656789638475,
+            "field_offset": -4.999999999999449e-05,
+            "least_speed_squared": 1.000015768725241,
+            "fastest_speed_squared": 1.3422651222785265,
+            "fastest_principal_frequency_over_curvature_at_k": 0.01926930820886717,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.05780792462660151
+          },
+          {
+            "phi": 0.09272656789638474,
+            "field_offset": 0.0,
+            "least_speed_squared": 1.0000132278789693,
+            "fastest_speed_squared": 1.2288478521251345,
+            "fastest_principal_frequency_over_curvature_at_k": 0.017639024440744284,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223285
+          },
+          {
+            "phi": 0.09277656789638473,
+            "field_offset": 4.999999999999449e-05,
+            "least_speed_squared": 1.0000110376709697,
+            "fastest_speed_squared": 1.1199606795598065,
+            "fastest_principal_frequency_over_curvature_at_k": 0.016225790805758238,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04867737241727471
+          },
+          {
+            "phi": 0.09282656789638474,
+            "field_offset": 0.00010000000000000286,
+            "least_speed_squared": 1.0000091632779329,
+            "fastest_speed_squared": 1.017154216373739,
+            "fastest_principal_frequency_over_curvature_at_k": 0.015000015366580006,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04500004609974002
+          },
+          {
+            "phi": 0.09287656789638474,
+            "field_offset": 0.00014999999999999736,
+            "least_speed_squared": 0.9093926863155855,
+            "fastest_speed_squared": 1.0000075709853213,
+            "fastest_principal_frequency_over_curvature_at_k": 0.014513211079681605,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04353963323904482
+          },
+          {
+            "phi": 0.09292656789638475,
+            "field_offset": 0.00020000000000000573,
+            "least_speed_squared": 0.8249963086739313,
+            "fastest_speed_squared": 1.0000062284059987,
+            "fastest_principal_frequency_over_curvature_at_k": 0.014233891262800502,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04270167378840151
+          },
+          {
+            "phi": 0.09297656789638474,
+            "field_offset": 0.0002500000000000002,
+            "least_speed_squared": 0.7512180866309957,
+            "fastest_speed_squared": 1.0000051047572776,
+            "fastest_principal_frequency_over_curvature_at_k": 0.014019266925515122,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04205780077654537
+          },
+          {
+            "phi": 0.09302656789638473,
+            "field_offset": 0.0002999999999999947,
+            "least_speed_squared": 0.6891526996258895,
+            "fastest_speed_squared": 1.0000041711060652,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013856201792108088,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.041568605376324265
+          },
+          {
+            "phi": 0.09307656789638474,
+            "field_offset": 0.0003500000000000031,
+            "least_speed_squared": 0.6394699522820496,
+            "fastest_speed_squared": 1.000003400614494,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013733782889445732,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.0412013486683372
+          },
+          {
+            "phi": 0.09312656789638474,
+            "field_offset": 0.0003999999999999976,
+            "least_speed_squared": 0.602325155167484,
+            "fastest_speed_squared": 1.0000027687461783,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013642927161696369,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.040928781485089105
+          },
+          {
+            "phi": 0.09317656789638475,
+            "field_offset": 0.00045000000000000595,
+            "least_speed_squared": 0.5773266583745731,
+            "fastest_speed_squared": 1.0000022534156499,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013576102812803912,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.040728308438411735
+          },
+          {
+            "phi": 0.09322656789638474,
+            "field_offset": 0.0005000000000000004,
+            "least_speed_squared": 0.5635712191448772,
+            "fastest_speed_squared": 1.0000018350644482,
+            "fastest_principal_frequency_over_curvature_at_k": 0.01352713827508165,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.040581414825244945
+          },
+          {
+            "phi": 0.09327656789638474,
+            "field_offset": 0.0005499999999999949,
+            "least_speed_squared": 0.5597422628871537,
+            "fastest_speed_squared": 1.000001496655213,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013491078241050706,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04047323472315212
+          },
+          {
+            "phi": 0.09332656789638474,
+            "field_offset": 0.0006000000000000033,
+            "least_speed_squared": 0.564251359303147,
+            "fastest_speed_squared": 1.0000012235849418,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013464052857782741,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04039215857334822
+          },
+          {
+            "phi": 0.09337656789638474,
+            "field_offset": 0.0006499999999999978,
+            "least_speed_squared": 0.5753948453833514,
+            "fastest_speed_squared": 1.0000010035281095,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013443140595989484,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04032942178796845
+          },
+          {
+            "phi": 0.09342656789638475,
+            "field_offset": 0.0007000000000000062,
+            "least_speed_squared": 0.5914979825073037,
+            "fastest_speed_squared": 1.000000826227352,
+            "fastest_principal_frequency_over_curvature_at_k": 0.0134262201322686,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.040278660396805804
+          },
+          {
+            "phi": 0.09347656789638474,
+            "field_offset": 0.0007500000000000007,
+            "least_speed_squared": 0.6110268590102044,
+            "fastest_speed_squared": 1.0000006832526958,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013411817162444594,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04023545148733378
+          },
+          {
+            "phi": 0.09352656789638474,
+            "field_offset": 0.0007999999999999952,
+            "least_speed_squared": 0.6326593408517946,
+            "fastest_speed_squared": 1.0000005677497452,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013398956653848342,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04019686996154503
+          },
+          {
+            "phi": 0.09357656789638474,
+            "field_offset": 0.0008500000000000035,
+            "least_speed_squared": 0.6553164713710111,
+            "fastest_speed_squared": 1.000000474193864,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013387030453269869,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.040161091359809616
+          },
+          {
+            "phi": 0.09362656789638474,
+            "field_offset": 0.000899999999999998,
+            "least_speed_squared": 0.6781622541229496,
+            "fastest_speed_squared": 1.0000003981625234,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013375686621757818,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04012705986527345
+          },
+          {
+            "phi": 0.09367656789638475,
+            "field_offset": 0.0009500000000000064,
+            "least_speed_squared": 0.7005822552988489,
+            "fastest_speed_squared": 1.0000003361330385,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013364742639530802,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04009422791859241
+          },
+          {
+            "phi": 0.09372656789638474,
+            "field_offset": 0.0010000000000000009,
+            "least_speed_squared": 0.7221509011943351,
+            "fastest_speed_squared": 1.0000002853086603,
+            "fastest_principal_frequency_over_curvature_at_k": 0.013354121199759447,
+            "fastest_principal_frequency_over_curvature_at_3k": 0.04006236359927834
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "method": "DOP853",
+    "width": 0.02,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.02028704818889405,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.498078578027335,
+          "fastest_principal_frequency_over_curvature_at_k": 0.025378399871492444,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.07613519961447732
+        },
+        "scan_min_speed_squared": 0.39944014512108106,
+        "scan_max_frequency_over_curvature_at_3k": 0.3356213906739152,
+        "figure_track": null
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638473,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.000013227878969,
+          "fastest_speed_squared": 1.2288478521251438,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440745915,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223774
+        },
+        "scan_min_speed_squared": 0.5597422628871553,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894226732,
+        "figure_track": null
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.01,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.020287048188894024,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.4980785780273769,
+          "fastest_principal_frequency_over_curvature_at_k": 0.0253783998714881,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.0761351996144643
+        },
+        "scan_min_speed_squared": 0.399440145121081,
+        "scan_max_frequency_over_curvature_at_3k": 0.33562139067440194,
+        "figure_track": null
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638474,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000132278789693,
+          "fastest_speed_squared": 1.2288478521251345,
+          "fastest_principal_frequency_over_curvature_at_k": 0.01763902444074575,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.05291707332223724
+        },
+        "scan_min_speed_squared": 0.5597422628871537,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894227506,
+        "figure_track": null
+      }
+    ]
+  },
+  {
+    "method": "Radau",
+    "width": 0.02,
+    "angular_samples": 181,
+    "clock_samples_per_crossing": 41,
+    "crossings": [
+      {
+        "center": {
+          "phi": -0.02028704818889405,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.0000004658890018,
+          "fastest_speed_squared": 1.498078578027335,
+          "fastest_principal_frequency_over_curvature_at_k": 0.025378399871492405,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.0761351996144772
+        },
+        "scan_min_speed_squared": 0.39944014512108106,
+        "scan_max_frequency_over_curvature_at_3k": 0.33562139067391294,
+        "figure_track": null
+      },
+      {
+        "center": {
+          "phi": 0.09272656789638473,
+          "field_offset": 0.0,
+          "least_speed_squared": 1.000013227878969,
+          "fastest_speed_squared": 1.2288478521251438,
+          "fastest_principal_frequency_over_curvature_at_k": 0.017639024440745735,
+          "fastest_principal_frequency_over_curvature_at_3k": 0.052917073322237204
+        },
+        "scan_min_speed_squared": 0.5597422628871553,
+        "scan_max_frequency_over_curvature_at_3k": 0.07953441894227484,
+        "figure_track": null
+      }
+    ]
+  }
+]

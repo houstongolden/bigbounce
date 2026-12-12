@@ -1,0 +1,8 @@
+bounce h 3.4655294911822043e-07
+DOP853 1e-09 entry h 49.76134836763179
+DOP853 1e-11 entry h 49.761345826910286
+Radau 1e-09 entry h 49.76134444683806
+Radau 1e-11 entry h 49.76134581931439
+synchronized bounce h -49.76134547281819
+largest absolute return error excluding h 2.55351295663786e-15
+offset check -5.6748497670791096e-11

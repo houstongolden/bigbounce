@@ -1,0 +1,92 @@
+{
+  "scope": "proper-time Bianchi I background from the homogeneous ADM action",
+  "symbolic_identities": {
+    "constraint_propagation": true,
+    "shear_equation": true
+  },
+  "background": {
+    "proper_time_integrator": "RK45",
+    "area_of_comparison": [
+      -0.16,
+      0.0931431588607898
+    ],
+    "bounce_shear": 1.7725099327250598e-06,
+    "max_abs_constraint": 1.205632815803881e-16,
+    "max_abs_archived_state_delta": {
+      "H": 3.258027528318941e-17,
+      "field_velocity": 4.938656254782625e-12,
+      "shear": 6.257413546193781e-17,
+      "proper_time": 8.84931068867445e-07,
+      "log_mean_scale": 1.2035741327187655e-11
+    },
+    "max_abs_archived_axis_log_delta": 8.99010206556472e-12,
+    "max_relative_shear_charge_drift": 1.5543122344752192e-15,
+    "sampled_field_positions": 513,
+    "min_field_velocity": 0.000161187189057501,
+    "min_abs_velocity_hessian_determinant": 0.062048497402147865
+  },
+  "transport": {
+    "DOP853": {
+      "max_exit_state_scaled_delta": 24.112871782779635,
+      "max_exit_state_scaled_delta_index": 3,
+      "exit_state_absolute_delta": [
+        4.476197190683706e-12,
+        2.629507722673452e-12,
+        1.3115965019801223e-13,
+        8.220597270631525e-13,
+        4.236523566854278e-12,
+        2.282466750325174e-12,
+        1.1041048717658208e-13,
+        7.845947567856892e-11,
+        1.7476159950603753e-14,
+        1.85516495421938e-14,
+        4.1478818535271855e-13,
+        4.699262897214784e-14,
+        1.9727081567669918e-13,
+        9.200534214701128e-13
+      ],
+      "max_restart_curvature_delta": 5.507747036226363e-16,
+      "passes_archive_direct_absolute_gate": true,
+      "absolute_delta": {
+        "curvature": 1.950740350503688e-12,
+        "reset_curvature": 6.1424627049219e-16,
+        "gain_per_initial_a3": 1.7426060594516457e-12,
+        "cancelling_initial_a3": 2.1672952061485562e-13,
+        "cancelled_curvature": 1.3135109319661886e-15
+      },
+      "outgoing": 0.0019528922501195443,
+      "reset": 4.372992415386968e-06
+    },
+    "Radau": {
+      "max_exit_state_scaled_delta": 24.11305816047251,
+      "max_exit_state_scaled_delta_index": 3,
+      "exit_state_absolute_delta": [
+        4.476197190683706e-12,
+        2.6300073230345333e-12,
+        1.3120264559041486e-13,
+        8.220660810808063e-13,
+        4.237575242961589e-12,
+        2.2836168719897465e-12,
+        1.1064012119671451e-13,
+        7.846019949193928e-11,
+        1.7481481858611352e-14,
+        1.8557762578974134e-14,
+        4.148378147071641e-13,
+        4.701943587086255e-14,
+        1.973198893775313e-13,
+        9.201438981414067e-13
+      ],
+      "max_restart_curvature_delta": 3.903127820947816e-18,
+      "passes_archive_direct_absolute_gate": true,
+      "absolute_delta": {
+        "curvature": 1.951556537899135e-12,
+        "reset_curvature": 6.143233504903901e-16,
+        "gain_per_initial_a3": 2.1085355683680973e-12,
+        "cancelling_initial_a3": 2.1691307604265742e-13,
+        "cancelled_curvature": 1.485356976305141e-17
+      },
+      "outgoing": 0.0019528922501211368,
+      "reset": 4.372992415386264e-06
+    }
+  }
+}

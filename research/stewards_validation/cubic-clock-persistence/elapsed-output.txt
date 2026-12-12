@@ -1,0 +1,12 @@
+proper 2*A*H*T - 9*A*L*T/4 + 2*A*Z + 9*T*v/2 + 9*a
+coordinate 2*A*H*T - 2*A*L*T + 2*A*Z + A*r/2 + 9*T*v/2 + 9*a
+probe determinant 2
+PASS: closure and 108 coefficient comparisons
+outer [1.33604e+89 +/- 1.21e+82]
+radius [2.00000e-5 +/- 3e-15] error [2.062705e-90 +/- 3.48e-97]
+single box [+/- 1.66e-34]
+bounds [5.48681580201e-36 +/- 1.73e-48] [1.64965305347e-34 +/- 4.76e-46]
+radius [1.00000e-5 +/- 3e-15] error [2.672080e-167 +/- 2.41e-174]
+single box [+/- 1.67e-34]
+bounds [4.11981692874e-36 +/- 2.89e-48] [1.66332304081e-34 +/- 1.09e-46]
+PASS: uniform positive determinant at both sampling radii

@@ -1,0 +1,90 @@
+[
+  {
+    "solver": "DOP853",
+    "width": 0.01,
+    "crossings": [
+      {
+        "boundary": -0.02028549655963297,
+        "phi_spin_0": -0.020287048188894024,
+        "phi_spin_2": -0.020286699832851026,
+        "spin_0_distance_factor": 1.289507019494906,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.459044080387447,
+        "E0_over_curvature_at_phi_spin_2": 0.7978137440244802
+      },
+      {
+        "boundary": 0.09272218529227098,
+        "phi_spin_0": 0.09272656789638474,
+        "phi_spin_2": 0.09272556856360122,
+        "spin_0_distance_factor": 1.2953747086716907,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4706444913763055,
+        "E0_over_curvature_at_phi_spin_2": 0.7970816270818327
+      }
+    ]
+  },
+  {
+    "solver": "DOP853",
+    "width": 0.02,
+    "crossings": [
+      {
+        "boundary": -0.020285496559630543,
+        "phi_spin_0": -0.02028704818889405,
+        "phi_spin_2": -0.020286699832851036,
+        "spin_0_distance_factor": 1.28950701892333,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4590440803864273,
+        "E0_over_curvature_at_phi_spin_2": 0.7978137440471342
+      },
+      {
+        "boundary": 0.09272218529227247,
+        "phi_spin_0": 0.09272656789638473,
+        "phi_spin_2": 0.09272556856360123,
+        "spin_0_distance_factor": 1.2953747087919156,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4706444913763064,
+        "E0_over_curvature_at_phi_spin_2": 0.7970816270817608
+      }
+    ]
+  },
+  {
+    "solver": "Radau",
+    "width": 0.01,
+    "crossings": [
+      {
+        "boundary": -0.02028549655963297,
+        "phi_spin_0": -0.020287048188894024,
+        "phi_spin_2": -0.020286699832851026,
+        "spin_0_distance_factor": 1.289507019494906,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.459044080387447,
+        "E0_over_curvature_at_phi_spin_2": 0.7978137440244802
+      },
+      {
+        "boundary": 0.09272218529227098,
+        "phi_spin_0": 0.09272656789638474,
+        "phi_spin_2": 0.09272556856360122,
+        "spin_0_distance_factor": 1.2953747086716907,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4706444913763055,
+        "E0_over_curvature_at_phi_spin_2": 0.7970816270818327
+      }
+    ]
+  },
+  {
+    "solver": "Radau",
+    "width": 0.02,
+    "crossings": [
+      {
+        "boundary": -0.020285496559630543,
+        "phi_spin_0": -0.02028704818889405,
+        "phi_spin_2": -0.020286699832851036,
+        "spin_0_distance_factor": 1.28950701892333,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4590440803864273,
+        "E0_over_curvature_at_phi_spin_2": 0.7978137440471342
+      },
+      {
+        "boundary": 0.09272218529227247,
+        "phi_spin_0": 0.09272656789638473,
+        "phi_spin_2": 0.09272556856360123,
+        "spin_0_distance_factor": 1.2953747087919156,
+        "absolute_a0_over_a2_at_phi_spin_0": 2.4706444913763064,
+        "E0_over_curvature_at_phi_spin_2": 0.7970816270817608
+      }
+    ]
+  }
+]

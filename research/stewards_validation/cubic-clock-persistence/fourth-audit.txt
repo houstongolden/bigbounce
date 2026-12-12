@@ -1,0 +1,7 @@
+phi -0.16 absolute source difference 6.197863738561292e-18
+phi -0.04 absolute source difference 1.4078666965211734e-17
+phi -0.02039 absolute source difference 8.58664642120808e-18
+phi 0.0 absolute source difference 2.0456952650646102e-17
+phi 0.05 absolute source difference 2.98378142105515e-17
+phi 0.0931431588607898 absolute source difference 1.821620898296307e-17
+eight mixed probes 5.001858302544626e-15
