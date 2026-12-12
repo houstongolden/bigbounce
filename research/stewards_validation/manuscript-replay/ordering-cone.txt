@@ -1,0 +1,9 @@
+DOP853 16 minimum endpoint radius 0.7071052537918519 max relative correction 0.0004575367458257453
+DOP853 32 minimum endpoint radius 0.7071052537918519 max relative correction 0.0004575367458257453
+Radau 16 minimum endpoint radius 0.7071052537918531 max relative correction 0.0004575367458257453
+Radau 32 minimum endpoint radius 0.7071052537918531 max relative correction 0.0004575367458257453
+Uniform sufficient relative radius 0.70709
+DOP853 s 0.01 common shift from zero mean seventh term 2.319130399869012 scaled momentum 2.3191303998690124e-06
+DOP853 s 0.04 common shift from zero mean seventh term 0.14504686425482252 scaled momentum 9.282999312308642e-06
+Radau s 0.01 common shift from zero mean seventh term 2.3191303998962574 scaled momentum 2.3191303998962572e-06
+Radau s 0.04 common shift from zero mean seventh term 0.1450468642565256 scaled momentum 9.282999312417638e-06
