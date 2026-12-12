@@ -1,0 +1,2 @@
+ steps 1108 steps 1886 PASS isotropic, q*=0, absolute curvature coefficient below .05 throughout, both G negative and Ddot positive at all axial D zeros
+ steps 1109 steps 1920 PASS positive shear, cubic q* in (1,1.1)e-11, mixed in (1.7,1.8)e-10, absolute curvature coefficient below .05 throughout, both G negative and Ddot positive at all axial D zeros
