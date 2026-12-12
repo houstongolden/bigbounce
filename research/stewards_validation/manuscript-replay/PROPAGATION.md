@@ -4,6 +4,8 @@
 
 ![The moving direction gives a slope ratio from about −19% to +5%. With fixed direction the eight sampled ratios lie between −0.76% and −0.39%.](propagation.png)
 
+The [windowed control](TRANSPORT-WINDOW.md) tests both components against the best free tensor history.
+
 ## What was changed
 
 At field −0.16 keep the early tensor strain and normal shear equal through fifth order. Set the fourth-order scalar warp and mode-two momentum differences to zero. The two fourth-order prescriptions give a mode-four momentum difference r₄. Remove the fifth-order tensor retuning from both states. They now have equal incoming curvature and a generally unequal slope. This bypasses the singular division in the earlier preparation. No data are reset during propagation.

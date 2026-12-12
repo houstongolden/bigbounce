@@ -31,6 +31,10 @@ def compare(initial,early,end,method,rhs,read,gains):
         return np.r_[v,-F*q*A/u,dz,(16*q*(F*z+G*lapse)-delta*div)/u,dh,dk]/y
 
     start = np.r_[1.,0.,0.,1.,0.,1.,0.,0.,1.,0.,0.,0.,0.,1.]
+    if os.environ['SEVENTH_MODE'].endswith(',window'):
+        from transport_window import evaluate
+        evaluate(initial,early,end,method,rhs,read,gains,params,flow,start,factor)
+        return
     result = solve_ivp(flow,(early,times[-1]),start,method=method,t_eval=times,
                        rtol=2e-11,atol=2e-15)
     assert result.success

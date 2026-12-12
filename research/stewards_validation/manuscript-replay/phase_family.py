@@ -56,7 +56,7 @@ if __name__=='__main__':
         sample(sys.argv[2],float(sys.argv[3]),sys.argv[4])
     else:
         mode = sys.argv[3] if len(sys.argv)>3 else 'exceptional'
-        assert mode in ('exceptional','propagate')
+        assert mode in ('exceptional','propagate','window')
         root = Path(sys.argv[1]).resolve()
         cwd = root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'
         with tempfile.TemporaryDirectory(dir=sys.argv[2]) as tmp:
@@ -64,11 +64,13 @@ if __name__=='__main__':
             shutil.copyfile(root/'quintic.py',folder/'quintic.py')
             for src,dst in [('forward_data','early_paths'),('phase_family','phase_family'),('seventh','seventh')]:
                 shutil.copyfile(Path(__file__).with_name(src+'.py'),folder/(dst+'.py'))
-            if mode=='propagate':
+            if mode in ('propagate','window'):
                 shutil.copyfile(Path(__file__).with_name('propagate.py'),folder/'propagate.py')
+            if mode=='window':
+                shutil.copyfile(Path(__file__).with_name('transport_window.py'),folder/'transport_window.py')
             for method in ('DOP853','Radau'):
                 factors = (1.,0.,-1.,.5,1.5,2.)
-                if mode=='propagate':
+                if mode in ('propagate','window'):
                     factors += (1.05,1.1)
                 for factor in factors:
                     subprocess.run([sys.executable,'-B',folder/'phase_family.py','sample',method,str(factor),mode],

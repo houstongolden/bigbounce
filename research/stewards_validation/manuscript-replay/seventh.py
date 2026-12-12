@@ -94,7 +94,7 @@ def measure(t,state):
 def experiment(initial,early,cut,end,rhs,read):
     method,*options = os.environ['SEVENTH_MODE'].split(',')
     assert method in ('DOP853','Radau')
-    if options==['propagate']:
+    if options in (['propagate'],['window']):
         from propagate import compare
         compare(initial,early,end,method,rhs,read,gains)
         return
