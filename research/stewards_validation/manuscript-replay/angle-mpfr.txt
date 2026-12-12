@@ -1,0 +1,4 @@
+ steps 2270 calibration [-1.097472936956e-25, -1.097472936868e-25]
+ steps 2270 calibration [1.050750421944e-25, 1.050750422032e-25]
+ steps 2270 calibration [-1.098590749494e-25, 1.051868234570e-25]
+ steps 1965 PASS: 0.35 < scaled squared speeds < 13

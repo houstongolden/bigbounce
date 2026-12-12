@@ -1,6 +1,6 @@
 # Two directions bound all instantaneous squared speeds
 
-**At a fixed background time with C > 0, the lowest and highest squared speeds of the scaled axisymmetric principal system occur among the parallel and perpendicular values.** This reduces the angular stability test to two evaluations per time. Time dependence still requires separate control. The statement concerns the [directional matrices at 219f8ab](https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md).
+**At a fixed background time with C > 0, the lowest and highest squared speeds of the scaled axisymmetric principal system occur among the parallel and perpendicular values.** This reduces the angular stability test to two evaluations per time. The [continuous interval calculation](ANGLE-CERTIFICATE.md) supplies separate time control for the calibrated cubic trajectory. The statement concerns the [directional matrices at 219f8ab](https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md).
 
 ![For both corrections the positive velocity fails near perpendicular propagation and negative velocity fails near parallel propagation.](angle.png)
 

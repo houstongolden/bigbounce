@@ -9,6 +9,8 @@
 
 ## Evidence for a decision
 
+**Axial paper** · The [continuous angular certificate](ANGLE-CERTIFICATE.md) bounds every scaled squared speed strictly between 0.35 and 13 on the calibrated cubic path from entry to exit. Each nonzero comoving covector has one transverse D zero in this interval. Keep the singular change of variables explicit and assess the physical crossing separately.
+
 **Both papers** · [Review the one-page sign proof](profile-note.pdf), [two-shear derivation](COVARIANT.md) and [source audit](REFERENCES-CHECK.md). The proposed argument extends the single-slice test to all regular zeros of mean expansion in the negative-profile reconstruction. [Suggested wording and limitations](PROFILE.md). [Positive-profile branch classification](ORIGIN.md) separately checks which root the solver selects. The [kinetic test](BRANCH-KINETICS.md) excludes the equal-shear turnaround example as a healthy alternative. The [angular bound](ANGLE.md) also rules out both velocity signs of the larger example through directional instability. Neither frozen PDF has changed.
 
 * [Review findings](REVIEW-FINDINGS.md) distinguish corrected ambiguities from open issues. The AI reviews used related source material. No external research group has supplied an independent replication in this packet.
