@@ -243,6 +243,50 @@ fraction ranges from $62.89\%$ to $95.39\%$. These lengths describe
 the chosen phase parameterization. We assume no population distribution.
 
 \section{Verification}''')
+epoch_pdf=(root/'clock-epoch.pdf').read_bytes()
+assert hashlib.sha256(epoch_pdf).hexdigest()=='cbefa7087fd9221257d84e6f49209b87a5ffc29011d98bef8dc1edea57eba7a7'
+files['figures/clock-epoch.pdf']=epoch_pdf
+patch('of the equal-energy phase circle at the reference wavenumber.',
+      r'''of the equal-energy phase circle at the reference exit. At the same background expansion on its rising branch the fraction is $15.05\%$. The perturbative expansion clock fails at the intervening maximum.''')
+patch(r'\section{Verification}',r'''\begin{figure*}[!t]
+\centering
+\includegraphics[width=.97\textwidth]{figures/clock-epoch.pdf}
+\caption{Both marked epochs have positive and equal $H$. Left,
+the rise and fall around the maximum. Right, the phase fraction
+for which the two reset measurements have opposite signs. The
+dotted line marks the failure of the linear clock displacement.
+No value is assigned there.}
+\label{fig:epoch}
+\end{figure*}
+
+\paragraph{Which branch of the clock?}
+Figure~\ref{fig:epoch} distinguishes two epochs with the same
+background expansion. At $\phi=0.09167623$ the opposite-sign
+fraction is $15.05\%$. The reference exit at $\phi=0.09314316$
+lies on the falling branch. To understand the difference, write
+\begin{equation}
+ 3\dot H\,\mathcal R_{3,\Theta}=3\dot H\,\mathcal R_3-Sq,
+ \qquad q=2\dot Z-\xi_2-3H\alpha_2 .
+\end{equation}
+At the intervening maximum $\phi\simeq0.09234024$ the right
+side is $8.63\times10^{-11}$ for the reference wave. The
+displacement has a pole. This accounts for complementary
+one-sided phase fractions of $16.31\%$ and $83.69\%$ in the
+cubic limit. The pole gives no evidence for an instability of
+the evolution. A separate zero at $\phi\simeq0.159756$ for the
+reference wave occurs with $\dot H$ nonzero.
+
+A \href{https://github.com/houstongolden/bigbounce/blob/4b6f3b6da72329dbb5f834074499f1498464174f/research/stewards_validation/manuscript-replay/CLOCK-EPOCH.md}{two-branch check}
+solves $3[H(t)-H_{\rm exit}]+\varepsilon^2q(t)\cos(2u)=0$
+without linearizing the time shift. The projected coefficients
+divided by $\varepsilon^3$ differ from their cubic limits by
+$0.73\%$ and $0.10\%$ at $\varepsilon=0.01$ on the rising and
+falling branches. At $0.1$ the differences reach $81\%$ and
+$13\%$. This diagnostic retains the clock's second harmonic
+and omits homogeneous shifts and higher dynamical orders.
+It supplies no physical amplitude bound.
+
+\section{Verification}''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
