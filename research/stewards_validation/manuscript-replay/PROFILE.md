@@ -1,6 +1,6 @@
 # A background consistency test for both papers
 
-[One-page proof](profile-note.pdf) · [LaTeX source](profile-note.tex) · [Source audit](REFERENCES-CHECK.md) · [Symbolic and numerical check](profile_obstruction.py)
+[Two-shear derivation](COVARIANT.md) · [One-page proof](profile-note.pdf) · [LaTeX source](profile-note.tex) · [Source audit](REFERENCES-CHECK.md) · [Symbolic and numerical check](profile_obstruction.py)
 
 The [axial draft](axial-review.pdf) and [cubic draft](cubic-review.pdf) compare the two signs on the isotropic origin slice. The proposed replacement argument applies at **every regular zero of the mean expansion rate at finite field**, for the stated parameters and flat homogeneous action. The negative profile gives a strictly negative derivative there, excluding a smooth bounce of the mean scale factor. The positive sign used in the drafts evades this bound. Existence of a local upward crossing alone cannot establish global regularity or perturbative stability.
 

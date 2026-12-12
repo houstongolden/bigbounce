@@ -9,7 +9,7 @@
 
 ## Evidence for a decision
 
-**Both papers** · [Review the one-page sign proof](profile-note.pdf) and [source audit](REFERENCES-CHECK.md). The proposed argument extends the single-slice test to all regular zeros of mean expansion in the negative-profile reconstruction. [Suggested wording and limitations](PROFILE.md). Neither frozen PDF has changed.
+**Both papers** · [Review the one-page sign proof](profile-note.pdf), [two-shear derivation](COVARIANT.md) and [source audit](REFERENCES-CHECK.md). The proposed argument extends the single-slice test to all regular zeros of mean expansion in the negative-profile reconstruction. [Suggested wording and limitations](PROFILE.md). Neither frozen PDF has changed.
 
 * [Review findings](REVIEW-FINDINGS.md) distinguish corrected ambiguities from open issues. The AI reviews used related source material. No external research group has supplied an independent replication in this packet.
 * Keep the later experiments supplemental. The strongest conclusion is that choices about initial data and measurement can change the inference.

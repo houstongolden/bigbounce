@@ -1,0 +1,9 @@
+Metric contraction and scalar Hessian trace passed
+Triaxial action identity passed with arbitrary lapse and regular X=0 coefficients
+Euler-Lagrange identity passed for N(t)
+Euler-Lagrange identity passed for a(t)
+Euler-Lagrange identity passed for b(t)
+Euler-Lagrange identity passed for c(t)
+Euler-Lagrange identity passed for phi(t)
+Axial integrand matches profile_obstruction.py
+Two independent shear rates enter through 3*(s**2+r**2)/N
