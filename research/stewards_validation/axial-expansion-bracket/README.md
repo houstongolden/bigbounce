@@ -8,7 +8,9 @@ Choose either uniform scalar field or local uniform kinetic scalar X to define t
 
 **[Which clocks preserve the coincidence?](CLOCKS.md)** A simple monotonic third clock breaks it. The endpoint gradients specify exactly when a mixed clock retains it. Allowing a clock to be chosen after solving even lets one tune the gain. This limits the physical interpretation.
 
-**[Freely falling observers](PROPER.md)** synchronized at entry give a nonzero response throughout both coincidence rectangles. This elapsed-time measurement depends on the full trajectory.
+**[Freely falling observers](PROPER.md)** synchronized at entry give a nonzero response throughout both coincidence rectangles. The [full-band test](PROPER-BAND.md) shows where the zero moves. It stays unique and moves to lower wavenumbers throughout the tested exit window.
+
+![Proper-time response zeros decrease as the exit moves later in both examples](proper-band.png)
 
 ## Result to reproduce
 
