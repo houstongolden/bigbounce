@@ -19,7 +19,7 @@ def check(shoot, rhs, read, geometry, early, cut, end):
         P,L,_,_,_,_,_,_,_,_,alpha,xi,Z,zd = args[:14]
         return np.array([-2*alpha,2*(zd-P*alpha)-xi-L*alpha])
 
-    def initial(theta,second,fourth):
+    def initial(theta,second,fourth,warp=0.,fraction=0.):
         c,s = np.cos(theta),np.sin(theta)
         a,p = .8192279148168076,-.46656965309535636
         ref = np.r_[a*c-p*s/scale,p*c+a*s*scale,np.zeros(18)]
@@ -35,6 +35,8 @@ def check(shoot, rhs, read, geometry, early, cut, end):
             x[:14] = match(early,ref[:14],x[:14])
         if fourth:
             impose(early,x,np.zeros(3),fourth)
+            x[14] = warp
+            x[15] = fraction*x[7]
             x[18] += (read(early,ref)[2]-read(early,x)[2])/9
             _,params = stage(early,x)
             x[19] += (read(early,ref)[3]-read(early,x)[3])*np.sqrt(params[4]*params[6])/(3*params[7])
@@ -43,6 +45,16 @@ def check(shoot, rhs, read, geometry, early, cut, end):
         return x
 
     import os
+    if os.environ['FORWARD_CONTROLS'] in ('free','cancel','scan','refine'):
+        from free_response import test, cancel
+        if os.environ['FORWARD_CONTROLS'] in ('scan','refine'):
+            from free_response import scan
+            scan(initial,early,cut,end,rhs,read,os.environ['FORWARD_CONTROLS']=='refine')
+        elif os.environ['FORWARD_CONTROLS']=='cancel':
+            cancel(initial, early, cut, end, rhs, read)
+        else:
+            test(initial,early,end,rhs,read)
+        return
     controls = os.environ['FORWARD_CONTROLS']=='1'
     for method in ['DOP853','Radau']:
         nodes = np.arange(6)*np.pi/6
@@ -76,5 +88,8 @@ if __name__ == '__main__':
         shutil.copyfile(root/'quintic.py',runner)
         shutil.copyfile(__file__,runner.with_name('early_paths.py'))
         import os
-        os.environ['FORWARD_CONTROLS'] = '1' if sys.argv[3:]==['controls'] else '0'
+        mode = {(): '0', ('controls',): '1', ('free',): 'free', ('cancel',): 'cancel', ('scan',): 'scan', ('refine',): 'refine'}[tuple(sys.argv[3:])]
+        if mode in ('free','cancel','scan','refine'):
+            shutil.copyfile(Path(__file__).with_name('free_response.py'),runner.with_name('free_response.py'))
+        os.environ['FORWARD_CONTROLS'] = mode
         subprocess.run([sys.executable,'-B',runner,'refined','pullback'],cwd=cwd,check=True)

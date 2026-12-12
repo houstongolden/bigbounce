@@ -2,6 +2,8 @@
 
 **Yes, for some incoming waves in the reduced equations.** Choose the scalar and tensor data at field −0.16, evolve once to the exit and compare against the same reference wave. At phase 2.3 radians, switching the fourth-order prescription from kinetic to expansion changes the absolute gap derivative from positive to negative under either second-order prescription. At phase zero all four derivatives are positive. The sign contrast needs neither a splice nor initial data obtained by integrating back from the cut.
 
+**Important limitation.** The angular fractions below assume zero fourth-order data at harmonic two. [Releasing this pair](FREE.md) can remove the sign contrast while preserving the stated matching conditions. The difference of slopes survives a shared adjustment.
+
 This is a separate test of the [cubic draft](cubic-review.pdf). We move the matching conditions to the early slice. We no longer require the alternatives to agree with the reference at the later cut. The earlier [uninterrupted histories](EARLY.md) solve that different problem.
 
 ![The fourth-order choice gives opposite signs over 11.4 or 13.7 percent of a half-turn. Changing both gives 18.1 percent.](forward.png)
