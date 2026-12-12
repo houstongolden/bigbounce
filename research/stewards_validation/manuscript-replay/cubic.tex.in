@@ -1,0 +1,22 @@
+How much of a cubic curvature signal is inherited?\\ Matched initial data in an axial DHOST bounce
+%%
+On one reconstructed Bianchi~I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973\% of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by only 0.241 parts per million. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. These single-mode calculations make no observational prediction.
+%%
+\section{Matching the incoming measurement}
+The direct and reset solutions differ before the bounce. At the reference cut the carried $\mathcal R_3$ is 0.00194846636 and the reset value is zero. The gap is already 0.999973 of the exit gap. The ratio 446.6 does not measure growth through the bounce.
+
+Hold the linear pair and all unrelated data fixed on that same cut. For a chosen second harmonic pair, solve for the incoming cubic coordinate from the desired $\mathcal R_3$ using $a_3=(\mathcal R_3-2AZ)/9$. With the coordinate fixed, the derivative $d\mathcal R_3/d\phi$ varies linearly with dimensionless cubic momentum with slope $9P_*/(\mathcal V\dot\phi)$. This is nonzero here. Matching the two measurements uniquely fixes that tensor pair for each scalar choice. The slope holds normalized proper phase fixed.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/control.pdf}
+\caption{Decomposition of the outgoing harmonic. Clearing the scalar pair and compensating the tensor pair (last row) nearly preserves the total while redistributing its two terms. Units are $10^{-3}$.}\label{fig:match}
+\end{figure*}
+
+Clearing the second harmonic pair with this compensation changes the exit coefficient by $4.7071\times10^{-10}$, or $+0.241$ parts per million of the carried result (Fig.~\ref{fig:match}). To avoid relying on subtraction of nearby values, we also propagate their difference. With $\Delta$ denoting a difference between preparations and $v$ the common linear tensor velocity, the product rule gives
+\begin{align}
+\Delta\dot{\mathcal R}_3
+&=9\Delta\dot a_3+2v\Delta Z+2A\Delta\dot Z .
+\end{align}
+Substituting $\Delta a_3=(\Delta\mathcal R_3-2A\Delta Z)/9$ in the momentum equation closes the difference system with the linear scalar difference.
+
+To match the exit value by construction, set the incoming scalar coordinate to zero and increase its momentum by approximately 31.51\%, compensating the tensor data as above. With the unrounded adjustment, both solvers give an absolute exit discrepancy below $7\times10^{-15}$ but a field derivative difference of about $-3.5264\times10^{-8}$. This is about $-139$ parts per million of the carried exit slope $2.53762\times10^{-4}$. The residual slope tests information beyond the fitted value. The \href{https://github.com/houstongolden/bigbounce/blob/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence/MATCHED.md}{matched-data supplement} gives the difference equations, full integrations and numerical controls. The peak-selected wave and field slices are fixed. This comparison gives no general conservation law.

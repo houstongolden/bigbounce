@@ -1,0 +1,25 @@
+What survives a constraint crossing?\\ Axial transfer and clock choice in a reconstructed DHOST bounce
+%%
+A divergent coefficient in a reduced perturbation action need not imply singular evolution.
+On a reconstructed axisymmetric Bianchi~I background we evolve curvature and normalized momentum through a zero of the shift-reduction denominator.
+Sixteen sampled finite-wavenumber transfers remain regular.
+We then ask a different question. When does knowing the incoming expansion fix the outgoing expansion for every linear state?
+For a separately calibrated positive-shear trajectory, each of two correction polynomials gives one such wavenumber ratio in $(0,1]$ for each of three clock prescriptions.
+The ratio is lowest for minimally coupled elapsed-time probes synchronized on the field entry slice, intermediate for local kinetic surfaces and highest for field surfaces.
+These are zeros of a two-event response determinant. The mixed model has a reported perpendicular instability at this shear. Our result concerns only axial response.
+%%
+\section{What does one expansion measurement fix?}
+For one real axial mode, write the entry and exit perturbations of normal expansion as rows $E$ and $O$ acting on the same two initial amplitudes. A change of state at fixed incoming expansion is proportional to $(-E_2,E_1)$. Its outgoing response per unit displacement is
+\begin{equation}
+ {\cal D}=E_1 O_2-E_2 O_1.
+\end{equation}
+For $E\ne0$, a zero means that the exit row is proportional to the entry row. It does not force the exit row itself to vanish. Transforming both rows with an invertible change of initial coordinates preserves the zero.
+
+We fix both background events at $g=1$ and write $r=K_{\rm in}/|H_{\rm in}|$. The positive shear is calibrated separately to $3s^2/\rho=0.01$ at entry. For a time displacement $T$ from a field surface the expansion perturbation changes by $(3\dot H-q)T$, including the tilt of the future normal. At a local kinetic surface $T=y\alpha/\dot y$ with lapse perturbation $\alpha$. Indeed $\delta X=-y^2\alpha$ and $\dot X=y\dot y$ give $T=-\delta X/\dot X$ locally. Equal elapsed time from the field entry gives $\dot T=-\alpha$ and $T_{\rm in}=0$ by linearizing the unit-gradient equation for the elapsed scalar $t-t_{\rm in}-T$ in the test limit.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/control.pdf}
+\caption{Where the exit expansion becomes fixed by the incoming expansion. Each marker gives the ratio $r$ for one pair of prescriptions. Changing the entry surface changes which incoming states are compared. Crossed pairs isolate the effect of changing one endpoint. Labels round to four decimals.}\label{fig:clocks}
+\end{figure*}
+
+For the three reference choices in Fig.~\ref{fig:clocks}, interval integration encloses the derivative of the exit response along the entry kernel over $0\le r^2\le1$. With unit entry curvature in the expansion kernel and $x=r^2$, the six MPFR bounds for the exit derivative with respect to $x$ lie within $[-7.66,-4.85]\times10^{-10}$. For each anchor $c$ at the quoted squared ratio, $c-R(c)/R^\prime([0,1])$ lies inside $(0,1)$ for the exit response $R$. The mean value theorem then gives opposite endpoint signs and a unique crossing. The zero-mode endpoint is an algebraic limit only. Separate implementations using Arb and MPFR agree to six decimals. For elapsed, kinetic and field measurements respectively the mixed roots are 0.409808, 0.433156 and 0.455998. The cubic roots are 0.350791, 0.366931 and 0.382334. Both implementations share the reduced equations. The \href{https://github.com/houstongolden/bigbounce/tree/8a2f8f25c8fc4d68ac7bdcfdccf071020a7d0d60/research/stewards_validation/axial-expansion-bracket}{clock supplement} gives the calibration, interval bounds, crossed controls and alternative probe couplings. The ordering is conditional on the stated measurements.
