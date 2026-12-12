@@ -93,6 +93,9 @@ The calculations share assumptions and a development workflow.
 Independent replication and author review remain open.
 \end{acknowledgments}""",text)
     if not linear:
+        old='The first-order trajectory is held fixed in all transport and cubic displacement controls.'
+        assert text.count(old)==1
+        text=text.replace(old,'Each comparison uses the same first-order trajectory for both preparations. Only the phase scan in Sec.~V varies this trajectory between comparisons.')
         i=text.index(r'\section{Conclusions}')
         j=text.index(r'\begin{acknowledgments}',i)
         text=text[:i]+r"""\section{Conclusions}

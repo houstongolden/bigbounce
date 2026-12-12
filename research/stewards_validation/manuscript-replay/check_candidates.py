@@ -41,3 +41,51 @@ for i,method in enumerate(('DOP853','Radau')):
     assert abs(D(result[-2]))<D('7e-15')
     assert f'{D(result[-1])*10**8:.4f}'=='-3.5264' in cubic
 print('PASS: six matched roots, both solver receipts, gap, ratios and slope.')
+
+revision='a47440c28b36d6cd55ebd9dbc6025a19ba80098a'
+for manuscript in (axial,cubic):
+    assert revision+'/research/stewards_validation/manuscript-replay/ROBUSTNESS.md' in manuscript
+fixed=source(revision,'manuscript-replay/fixed-clocks.txt')
+intervals=source(revision,'axial-expansion-bracket/mpfr-output.txt')
+bounds=re.findall(r'^r \[(.*?), (.*?)\]',intervals,re.M)
+roots=[D(x) for line in fixed.splitlines() if line.startswith('4096 ') for x in line.split()[2:]]
+assert '4096' in axial and len(roots)==len(bounds)==6
+for x,(lo,hi) in zip(roots,bounds):
+    assert D(lo)<=x<=D(hi) and f'{x:.6f}' in axial
+scan=source(revision,'manuscript-replay/wave-scan.txt').splitlines()
+cuts=[line.split() for line in scan if line.startswith('cut ')]
+assert len(cuts)==4 and [D(row[1]) for row in cuts]==list(map(D,['-.08','-.04','-.020392528009','0']))
+def printed(value):
+    mantissa,exponent=f'{D(value):.4e}'.split('e')
+    assert mantissa+r'\times10^{'+str(int(exponent))+'}' in cubic
+for row in cuts:
+    printed(row[5])
+printed(cuts[2][9])
+zero=next(line.split() for line in scan if line.startswith('near carried zero'))
+assert f'{D(zero[4]):.6f}' in cubic
+offsets=[line.split() for line in scan if line.startswith('offset ')]
+assert [D(row[1]) for row in offsets]==[D('-1e-5'),D('1e-5')]
+assert D(offsets[0][3])<0<D(offsets[1][3])
+for row in offsets:
+    printed(row[5])
+print('PASS: six fixed-step enclosures, four restarts, phase maximum and sign reversal.')
+
+# Independent grid check. A homogeneous cubic on the unit circle has
+# frequencies 1 and 3. Bound interpolation error at a stationary maximum
+# by half the second derivative bound times the squared half-grid spacing.
+import math
+vectors=[[float(x) for x in line.split()[2:]] for line in scan if line.startswith('delta coefficients ')]
+assert len(vectors)==len(cuts)
+n=65536
+for row,(a,b,c,d) in zip(cuts,vectors):
+    def response(t):
+        x,y=math.cos(t),math.sin(t)
+        return ((a*x+b*y)*x+c*y*y)*x+d*y**3
+    grid=max(abs(response(i*math.pi/n)) for i in range(n))
+    # Each product has three factors with derivatives bounded by one.
+    curvature=9*sum(map(abs,(a,b,c,d)))
+    slack=2e-9*grid  # includes decimal rounding in the archived output
+    peak=float(row[9])
+    assert grid-slack <= peak <= grid+curvature*(math.pi/n)**2/8+slack
+    assert abs(abs(response(float(row[11])))-peak)<slack
+print('PASS: all four rounded extrema agree with a dense angular grid.')
