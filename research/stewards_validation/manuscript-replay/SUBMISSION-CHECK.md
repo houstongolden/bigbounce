@@ -1,5 +1,7 @@
 # Author decision sheet · December 12, 2026
 
+**[Current paper pair and publication audit](CURRENT-REVIEW.md)** · [Offline review kit](review-kit.zip). The five- and six-page originals below are retained for comparison.
+
 **Axial revision awaiting review** · [Read Section II.D](axial-readout.pdf#page=2) · [Comparison with the frozen cubic paper](AXIAL-REVISION.md) · [Source archive](axial-readout-source.tar.gz). The two originals remain available below.
 
 **New review material** · [Directional bounds through constraint crossing](DIRECTION.md) consolidates a proposed extension to the axial paper. [Read the twelve-page PDF](direction.pdf). Both original submission candidates remain frozen.
