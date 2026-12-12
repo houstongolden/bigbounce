@@ -30,3 +30,5 @@ Targeted full-text checks on December 11, 2026. These comparisons cover specific
 4. The manuscript writer retains control of the text. No submission or authorship decision follows from this note.
 
 [Publication decision and exact vacuum control](NOVELTY.md) · A third harmonic can occur without a bounce.
+
+[Matched control](MATCHED.md) · The incoming gap already accounts numerically for 99.9973% of the exit gap. Match both R and its field slope before interpreting transport.
