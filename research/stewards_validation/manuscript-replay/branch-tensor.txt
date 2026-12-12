@@ -1,0 +1,8 @@
+All three shifts match local divergence. Missing advection detected.
+Joint determinant -C/16, auxiliary determinant -D^2/16, crossing and odd kinetic checks passed.
+Ricci contraction including odd gradient passed. Missing lapse dependence of F detected.
+Local lapse variation matches off shell, including the volume term.
+All three pure spatial gauge directions cancel. Frozen physical direction detected.
+Proper endpoints -0.3187267546162429 0.8814118437475716 fields -0.020392528009166164 0.09314315886078983
+DOP853 duration 540.6101035684395 A P 0.8164908778797517 -0.4697987591298152 loss 0.002737036937055848 variation bound 0.0027465284534170064 LI 2.3081139510932163e-05 principal phase 0.00480322478657024
+Radau duration 540.6101037412268 A P 0.8164908778788843 -0.46979875913085034 loss 0.002737036937923265 variation bound 0.0027465284542903946 LI 2.308113952562911e-05 principal phase 0.004803224788099752

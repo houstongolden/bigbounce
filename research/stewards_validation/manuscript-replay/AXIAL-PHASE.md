@@ -30,3 +30,5 @@ Run `bash axial_phase.sh phase-build` with a fresh output directory and the [int
 The code verifies |ℓ| < 0.001 throughout. Thus √q everywhere lies in √Q times exp([−1,1] × 0.001 × total duration). Multiplying that enclosure by acoustic length bounds the phase without assuming statistical independence. An exploratory pass used wider Q bounds. Requiring the previously established Q brackets gave 1,170 backward and 1,920 forward accepted steps. The displayed bounds round the output outward.
 
 The second calculation differentiates the momentum substitution symbolically, detects omission of Ġ and integrates with actual longitudinal redshift on the central background. Both checks use the same underlying model. Neither demonstrates external matching, a physical preparation mechanism or a detector response.
+
+[Full branch and tensor zero-count bounds](BRANCH-PHASE.md) extend the diagnostic across the earlier turnaround and compare both manuscripts.
