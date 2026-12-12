@@ -28,3 +28,5 @@ Targeted full-text checks on December 11, 2026. These comparisons cover specific
 2. An independent implementer should start from the action and clock definitions, reproduce both endpoint maps and challenge the allowed incoming scalar data. Verify the normalization and observer origins without using our response columns.
 3. Before claiming novelty, pursue citations in both directions for intrinsic curvature on anisotropic slices, nonlinear standing waves and cancellation by homogeneous solutions. The precise comparison sought is the same admissible input class, three clocks and two surfaces. No absence claim follows from this screen.
 4. The manuscript writer retains control of the text. No submission or authorship decision follows from this note.
+
+[Publication decision and exact vacuum control](NOVELTY.md) · A third harmonic can occur without a bounce.
