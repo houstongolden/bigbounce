@@ -56,7 +56,7 @@ if __name__=='__main__':
         sample(sys.argv[2],float(sys.argv[3]),sys.argv[4])
     else:
         mode = sys.argv[3] if len(sys.argv)>3 else 'exceptional'
-        assert mode in ('exceptional','propagate','window','rival','full-rival')
+        assert mode in ('exceptional','propagate','window','rival','full-rival','fifth')
         root = Path(sys.argv[1]).resolve()
         cwd = root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'
         with tempfile.TemporaryDirectory(dir=sys.argv[2]) as tmp:
@@ -68,6 +68,9 @@ if __name__=='__main__':
                 shutil.copyfile(Path(__file__).with_name('propagate.py'),folder/'propagate.py')
             if mode=='window':
                 shutil.copyfile(Path(__file__).with_name('transport_window.py'),folder/'transport_window.py')
+            if mode=='fifth':
+                for name in ('fifth_channel.py','transport-window.txt'):
+                    shutil.copyfile(Path(__file__).with_name(name),folder/name)
             if mode=='rival':
                 for name in ('rival.py','transport-window.txt'):
                     shutil.copyfile(Path(__file__).with_name(name),folder/name)
@@ -76,7 +79,7 @@ if __name__=='__main__':
                     shutil.copyfile(Path(__file__).with_name(name),folder/name)
             for method in ('DOP853','Radau'):
                 factors = (1.,0.,-1.,.5,1.5,2.)
-                if mode in ('propagate','window','rival'):
+                if mode in ('propagate','window','rival','fifth'):
                     factors += (1.05,1.1)
                 if mode=='full-rival':
                     factors = (1.,)

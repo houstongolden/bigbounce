@@ -26,6 +26,8 @@ An observation of the late pair alone would need to distinguish extremely simila
 
 Freeze the DOP853 direction minimizing the absolute residual in the earlier experiment for each background. Integrate that wave directly with tighter tolerances, projecting the velocity and flux products on a spatial grid. At reference shear the predicted free-fit residual 2.0983515e−7 becomes 2.0983507e−7. This is about 0.001% of the corresponding target norm. Weak-direction results are separate from the fixed-direction table. Finding a small absolute response does not optimize its fractional size.
 
+The [additional harmonics](FIFTH-CHANNEL.md) separate the original mode-two rival in the tested windows. The strength of this test depends on which higher modes may enter independently.
+
 ## Reproduction
 
 Use the [existing setup](SEVENTH.md). The solver comparison covers 160 fits. The largest relative difference in recorded signal and residual norms is below 9.45e−8. A second path subtracts full fifth-order histories with the frozen DOP853 coefficients at reference shear for three cases in each solver. It includes the fixed-direction momentum and incoming-pair fits and the weak-direction free fit. These share equations and background conventions.

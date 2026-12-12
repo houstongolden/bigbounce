@@ -47,6 +47,8 @@ Review whether the measurement and initial states are physically motivated. A li
 
 The [competing scalar fit](RIVAL.md) reduces the central residual below 0.008% at fixed wave direction when incoming tensor data can change. The initial curvature match is then lost.
 
+The [additional harmonics](FIFTH-CHANNEL.md) separate the original mode-two rival in the tested windows. The strength of this test depends on which higher modes may enter independently.
+
 ## Evidence and remaining decisions
 
 [Reproduction kit](bigbounce-review.zip) · [Numerical challenges](REFEREE.md) · [Metadata and hashes](review-sources.json)

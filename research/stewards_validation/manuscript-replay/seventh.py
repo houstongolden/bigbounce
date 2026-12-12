@@ -102,6 +102,10 @@ def experiment(initial,early,cut,end,rhs,read):
         from rival import full_check
         full_check(early,end,method,rhs,read)
         return
+    if options==['fifth']:
+        from fifth_channel import experiment as fifth
+        fifth(early,end,method)
+        return
     if options==['rival']:
         from rival import experiment as challenge
         challenge(early,end,method)
