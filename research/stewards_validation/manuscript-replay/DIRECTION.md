@@ -1,6 +1,6 @@
 # Review packet · Directional bounds through constraint crossing
 
-[Read the six-page manuscript](direction.pdf) · [Download LaTeX and figure](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
+[Read the seven-page manuscript](direction.pdf) · [Download LaTeX and figure](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
 
 **Decision proposed for the axial paper.** Use the two-direction reduction and the interval result as the main extension. Keep the clock comparison as a separate question about measurements. The finite-gain experiment explains why neither instantaneous speed nor a large singular value is a primordial spectrum. Resolve overlap before treating this as a separate publication. Both earlier frozen drafts remain unchanged.
 
@@ -32,4 +32,10 @@ From this directory with pdfLaTeX and Python/NumPy available, choose a fresh bui
 
 The clean extraction reproduced the PDF byte for byte on the Pro. Other TeX environments may differ. The archive contains the two inputs required for typesetting. The linked reproduction archive in the manuscript pins the scientific programs and receipts separately. [Packaging](direction_package.py) and [table check](direction_verify.py) are included.
 
-**LaTeX audit passed.** Six rendered pages reviewed, one figure and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All nine distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
+**LaTeX audit passed.** Seven rendered pages reviewed, one figure and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All nine distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
+
+## Response to the first model review
+
+Claude Code Sonnet 5.5 reviewed the draft before Appendix A. It checked the angular cancellation and joint determinant, and requested a derivation of the input matrices, the background equations, a definition of density and a precise lower frequency threshold. The revision supplies these, separates the fixed correction from shear calibration and labels the mixed example numerical. The [Euler–Lagrange check](direction_variation.py) differentiates the minisuperspace action at arbitrary H and gamma. Run it with Python and SymPy, assertions enabled.
+
+The review conflated the sign of the matter profile g with the sign of the curvature correction f. The source comparison on page 1 concerns g. The determinant factor is retained with the explicit half-Hessian convention. The two interval receipts remain in the pinned archive. This model critique did not verify the revision or independently reproduce either interval implementation. A fresh external assessment is still needed.
