@@ -38,13 +38,13 @@ Each invocation requires a fresh output directory. To isolate a failure run the 
 
 ## Provenance and review response
 
-Review sources and PDF targets come from BigBounce commit c4a410aff9401e4f140d9ecc8b38147fc5eae8b6. The frozen directory groups inputs by full source commit. The builder and receipt checker use a local input reader for this distribution. To regenerate the archive from the repository with all pinned objects, run `python -B pack_referee.py /path/to/new-review.zip` beside the builder. The review kit includes the tests for the added results. It does not rederive the underlying theory or rerun every baseline verification experiment.
+Review sources and PDF targets come from BigBounce commit 6d7a840083b6d0d78c4e2b57a60f217c1af64614. The frozen directory groups inputs by full source commit. The builder and receipt checker use a local input reader for this distribution. To regenerate the archive from the repository with all pinned objects, run `python -B pack_referee.py /path/to/new-review.zip` beside the builder. The review kit includes the tests for the added results. It does not rederive the underlying theory or rerun every baseline verification experiment.
 
 For each challenge record the archive SHA-256, execution environment, command, first failing input or equation, measured result, tolerance and whether the proposed correction changes the claim. Report disagreements separately for model assumptions, numerical results, and interpretation. Include failures and negative results.
 
 ## Backward preparation test
 
-The kit includes a later [prior-art comparison and physical interpretation](PRIOR-ART.md) from a9686f86b111e3b710379a1c01aa9a5e96083beb. The PDFs predate this test. To check it alone, run the following from the extracted folder. The full run also includes it.
+The kit includes a later [prior-art comparison and physical interpretation](PRIOR-ART.md) from a9686f86b111e3b710379a1c01aa9a5e96083beb. The cubic review reports this test in Section V. To check it alone, run the following from the extracted folder. The full run also includes it.
 
     python -B referee.py preparation ../preparation-check
 

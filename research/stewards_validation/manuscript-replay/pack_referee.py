@@ -8,7 +8,7 @@ clock='8a2f8f25c8fc4d68ac7bdcfdccf071020a7d0d60'
 wave='190a13522684c3ae56db82bf087698e926ee631a'
 fixed='a47440c28b36d6cd55ebd9dbc6025a19ba80098a'
 proper='b2835515082150ff1b8546bbc555f2256f09948d'
-review='c4a410aff9401e4f140d9ecc8b38147fc5eae8b6'
+review='6d7a840083b6d0d78c4e2b57a60f217c1af64614'
 prefix='research/stewards_validation/'
 packet=prefix+'manuscript-replay/'
 ax=prefix+'axial-expansion-bracket/'
@@ -25,6 +25,7 @@ freeze(fixed,ax+'mpfr-output.txt')
 for name in ['fixed-clocks.txt','wave-scan.txt']:
     freeze(fixed,packet+name)
 freeze(proper,packet+'proper-phase.txt')
+freeze("a9686f86b111e3b710379a1c01aa9a5e96083beb",packet+"preparation.txt")
 for name in ['matched-curvature.txt','matched-difference.txt','matched_curvature.py',
              'matched_difference.py','paper_check.py']:
     freeze(wave,cu+name)
