@@ -10,7 +10,7 @@ Section V.C asks how precisely the early data must be prepared on a modified ext
 
 ## Verification
 
-Run `python -B cubic_exterior.py new-output-directory` with the TeX environment used for the axial candidate. The builder checks both original packets against the frozen manifest, patches the cubic source in memory, creates a separate archive and typesets two clean extractions. BibTeX reproduced the packaged bibliography. Both PDFs matched byte for byte. Nine pages, five figures and five tables were inspected. Earlier figure placement warnings were resolved by queuing the figures and verification table earlier. No overflows or unresolved references were reported. All 28 distinct PDF destinations returned HTTP 200. The archive contains typesetting inputs. Computation is linked separately.
+Run `python -B cubic_exterior.py new-output-directory` with the TeX environment used for the axial candidate. The builder checks both original packets against the frozen manifest, patches the cubic source in memory, creates a separate archive and typesets two clean extractions. BibTeX reproduced the packaged bibliography. Both PDFs matched byte for byte. Nine pages, five figures and five tables were inspected. Earlier figure placement warnings were resolved by queuing the figures and verification table earlier. No overflows or unresolved references were reported. All 29 distinct PDF destinations returned HTTP 200. The archive contains typesetting inputs. Computation is linked separately.
 
 This is a draft pending author review. Full external replication, novelty assessment, author and contribution confirmation, submission authorization and public identifiers remain open.
 
@@ -31,3 +31,7 @@ Section V.D holds the preparations fixed and [changes the exit surface](AREA-CLO
 [Figure 5](CLOCK-EPOCH.md) distinguishes equal expansion values on rising and falling branches. The abstract gives both fractions. A focused Sonnet 5.5 critique identified the clock pole and requested a finite-amplitude level-set test. The revision distinguishes a singular clock from a regular late zero and reports the limits of nonlinear sampling of the truncated fields.
 
 Open review issues include the covariant reduction, independent replication of the new comparison, validity at finite amplitude, the assumptions of the modified ADM exterior and whether the correction examples should move to a supplement. No external referee decision has been received.
+
+### Section V.B · page 5
+
+The [seventh-order comparison](EXIT-CONTRAST.md) now follows Table III. The leading difference between preparations survives the specified amplitude relabeling. Its next coefficient depends on how the two histories are extended and labeled. The new conditions match sixth-order differences between alternatives only. The paper makes no finite-amplitude sign prediction.

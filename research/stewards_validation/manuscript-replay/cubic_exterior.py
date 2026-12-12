@@ -287,6 +287,24 @@ and omits homogeneous shifts and higher dynamical orders.
 It supplies no physical amplitude bound.
 
 \section{Verification}''')
+anchor = 'The contrast survives removing the denominator.'
+patch(anchor,r'''How much of this difference is fixed? At the reference exit write
+$Q_{\rm exp}-Q_{\rm kin}=a\sigma+b_*\sigma^2+\cdots$.
+Table~\ref{tab:histories} fixes $a\simeq0.143458$.
+In a \href{https://github.com/houstongolden/bigbounce/blob/bd4c84de55a30f08a8e2ba050b2318b9eb852734/research/stewards_validation/manuscript-replay/EXIT-CONTRAST.md}{seventh-order difference calculation}
+we rematch the curvature pair at the cut and set the fifth-order tensor differences in modes one and five to zero.
+Equating the sixth-order scalar pairs in modes two and four gives $b_*\simeq0.001301$.
+Equating instead the sixth-order coefficients of area and either kinetic ratio or expansion between the two alternatives gives $-0.000162$ or $-0.000434$, respectively.
+These extra conditions apply only at that order. Even for fixed histories, relabeling the amplitude by $\tau=\sigma+\kappa\sigma^2$ changes the quadratic coefficient to $b_*-\kappa a$. The leading difference survives this relabeling. We have no remainder bound for either ratio at finite amplitude.
+
+'''+anchor)
+# Queue the first clock plot before the single-column clock table.
+start = tex.index(r'\begin{figure*}',tex.index(r'\subsection{Changing the exit surface}'))
+stop = tex.index(r'\end{figure*}',start)+len(r'\end{figure*}')
+plot = tex[start:stop]
+tex = tex[:start]+tex[stop:]
+target = tex.index(r'\begin{table}',tex.index(r'\subsection{Changing the exit surface}'))
+tex = tex[:target]+plot+'\n'+tex[target:]
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
