@@ -23,7 +23,7 @@ tex=tex.replace('How much of a cubic curvature signal is inherited?', 'How does 
 i=tex.index(r'\begin{abstract}')
 j=tex.index(r'\end{abstract}',i)
 tex=tex[:i]+r'''\begin{abstract}
-We study the third harmonic of an intrinsic curvature difference on fixed scalar-field slices of a reconstructed Bianchi~I bounce. Two preparations share a linear tensor wave. Resetting the higher orders changes the exit coefficient by a factor of 446.6, but 99.9973\% of the resulting gap is already present at the reset. We instead match the harmonic and its field derivative there. These two conditions leave a scalar pair free. In one example removing the scalar second harmonic and compensating the tensor data changes the exit coefficient by $4.7071\times10^{-10}$, or 0.241 parts per million. A different choice reproduces the exit value while changing its derivative. A phase scan shows why relative changes alone can mislead near a zero. On a modified contracting background we quantify the sensitivity of this coefficient to coordinated errors in the reconstructed data. The numerical results concern a specified perturbative truncation. They do not select a cosmological state or predict an observation.
+We compare the third harmonic of an intrinsic curvature difference in a reconstructed Bianchi~I bounce. Two histories share the same linear tensor wave, incoming harmonic and field derivative. These conditions leave a scalar pair free. In one example removing the scalar second harmonic and compensating the tensor data changes the exit coefficient by $4.7071\times10^{-10}$, or 0.241 parts per million. For the selected wave, resetting all higher orders changes the field-slice exit coefficient by a factor of 446.6, but 99.9973\% of the gap is present at the reset. A phase scan shows why relative changes alone can mislead near a zero. On a modified contracting background we quantify the sensitivity of this coefficient to coordinated errors in the reconstructed data. The numerical results concern a specified perturbative truncation. They do not select a cosmological state or predict an observation.
 '''+tex[j:]
 patch('The middle columns give the carried exit coefficient',r'''This finer test uses offsets one thousand times smaller than the example in the text. The middle columns give the carried exit coefficient''')
 patch('We selected it for a large relative response at the reference exit.',r'''We selected it for a large relative response at the reference exit. It lies about $0.0039$ radians from the carried zero near $0.608995$. The ratio here is sensitive to that nearby zero. We also compare absolute differences.''')
@@ -212,7 +212,7 @@ phase_pdf=(root/'clock-phase.pdf').read_bytes()
 assert hashlib.sha256(phase_pdf).hexdigest()=='442d8d36a337ef13a7ca61715b1a32e706e189d59135626248a84ce9c0b36bf4'
 files['figures/clock-phase.pdf']=phase_pdf
 patch('On slices of uniform scalar-flow expansion even the uncompensated reset coefficient changes sign.',
-      r'''The reset coefficient has opposite signs on uniform field and uniform scalar-flow expansion slices over $83.19\%$ of the equal-energy phase circle at the reference wavenumber.''')
+      r'''If we instead reset all higher orders, the exit coefficient has opposite signs on uniform field and uniform scalar-flow expansion slices over $83.19\%$ of the equal-energy phase circle at the reference wavenumber.''')
 patch(r'\section{Verification}',r'''\begin{figure*}[!t]
 \centering
 \includegraphics[width=0.88\textwidth]{figures/clock-phase.pdf}
