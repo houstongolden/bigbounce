@@ -38,3 +38,5 @@ See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](rec
 [Sharp local orders at four exact points](CONTACT.md) gives a separate finite-field check and tests attainability under tuning.
 
 [Exceptional real directions](EXCEPTIONAL.md) attain orders 6, 6 and 7 between those points.
+
+[Entry synchronization](SYNCHRONIZATION.md) limits the order to at most four in the exceptional elapsed box.
