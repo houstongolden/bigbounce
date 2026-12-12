@@ -1,0 +1,6 @@
+At phi -0.015384, t 0 perpendicular min < -1e-5, axial min > 0
+At phi -0.015384, t [0.0159000 +/- 3e-12] perpendicular min < -1e-5, axial min > 0
+direction -1 rectangle and chord endpoint cells 704 13001
+At phi 0.093019, lower corner axial min < 0.132
+direction 1 rectangle and chord endpoint cells 1763 1428
+PASS: rectangle vertices 0.13 < c^2 < 16, chord t=0.016 vertex 1e-5 < c^2 < 16
