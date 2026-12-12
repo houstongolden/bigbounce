@@ -64,7 +64,7 @@ def rhs(t,state,n,subtract=True):
     return np.r_[W,E,rw.mean()/H0-3*H*pw,re.mean()/H0-3*H*pe,zd,dp,dh,dk]/y
 
 
-def check(shoot,read,cut,end):
+def check(shoot,read,cut,end,experiment=None):
     initial,ref,k=shoot('DOP853',0.,'kinetic')
     _,_,e=shoot('DOP853',0.,'expansion')
     ans=solve_ivp(lambda t,x:evolve(t,x,16),(d['early_phi'],end),np.r_[initial,np.zeros(14)],
@@ -89,7 +89,7 @@ def check(shoot,read,cut,end):
             err=abs(actual-expected)*y/H0
             print(label,eps,*map(float,err[[2,3,8,9,16,17,18]]),flush=True)
             assert max(err[[2,3,8,9,16,17,18]])<2e-9
-    run(cases,end)
+    (experiment or run)(cases,end)
 
 
 def pair(t,a,n,subtract=True):
