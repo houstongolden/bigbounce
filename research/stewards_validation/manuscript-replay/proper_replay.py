@@ -47,7 +47,7 @@ print('Proper endpoints',start,end,'fields',left(start)[0],right(end)[0],flush=T
 Z,T,U,W=np.eye(4)
 J=np.block([[np.zeros((2,2)),np.eye(2)],[-np.eye(2),np.zeros((2,2))]])
 
-def replay(angle,ratio,tol):
+def replay(angle,ratio,tol,*,return_flow=False):
     transverse=sin(radians(angle)) if angle else 0.
     axial=cos(radians(angle)) if angle!=90 else 0.
     def flow(t,frames=False):
@@ -76,6 +76,8 @@ def replay(angle,ratio,tol):
         rates=np.linalg.solve(A[2:,2:],B)
         force=A[:2]@np.vstack((Z,T,rates))
         M=np.vstack((rates[:2],force/scale-3*H*np.array([U,W])))
+        if frames=="augmented":
+            return p-b/2,k,rates
         if not frames:
             return M
         _,dy,dh,_,_=background(t,state)
@@ -90,6 +92,8 @@ def replay(angle,ratio,tol):
             a=(scale*(D*U+d*W)-G*k*k*Z)/sqrt(C)
             out.append(np.vstack((np.linalg.cholesky(P).T@np.array([x,k*T]),a,scale*W)))
         return out
+    if return_flow:
+        return flow
     ans=solve_ivp(lambda t,f:(flow(t)@f.reshape(4,4)).ravel(),(start,end),
                   np.eye(4).ravel(),method='LSODA',rtol=tol,atol=tol*1e-5)
     assert ans.success

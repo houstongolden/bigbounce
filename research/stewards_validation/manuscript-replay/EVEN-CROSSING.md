@@ -45,3 +45,5 @@ The argument covers arbitrarily small positive wave number. It says nothing abou
 ## Reproduction
 
 [Program](even_crossing.py) · [Numerical output](even-crossing.txt). Run `python -B even_crossing.py /path/to/bianchi-dhost-axial` with the [pinned dependencies](ADM-CHECK.md#comparison-with-the-transfer-code). The script solves for the crossing on the central seed, initializes the hidden state, checks the original probe solver's lapse and shift, integrates in both directions and compares symmetric differences at proper-time offsets 0.004 and 0.002 with the formulas above using Richardson extrapolation. The first finer offsets 0.0004 and 0.0002 suffered cancellation in the third derivative. The larger offsets reduced that discrepancy. These nine selected checks are internal numerical tests, not a proof of the all-direction claim.
+
+[Augmented readout stress test](AUGMENTED.md) compares 162 gains across the two implementations.
