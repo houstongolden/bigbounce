@@ -63,3 +63,22 @@ for f,k,e in maps:
 assert lower <= upper < F('8.93e-14')
 print('PASS exact comparisons: 8.90e-14 < optimum < 8.93e-14')
 print('rounded bounds',float(lower),float(upper))
+
+# For independent absolute input errors |dx_i| <= r, the worst absolute
+# value in a single output row grows by r times the row's one-norm.
+def magnitude(a):
+    lo,hi = a
+    return (F(0) if lo<=0<=hi else min(abs(lo),abs(hi)),max(abs(lo),abs(hi)))
+
+
+norms = []
+for f,k,e in maps:
+    for row in [f]+[[plus(x,y) for x,y in zip(f,r,strict=True)] for r in (k,e)]:
+        norms.append(plus(*(magnitude(c) for c in row[1:])))
+small = min(x[0] for x in norms)
+large = max(x[1] for x in norms)
+assert F('10.72') < small <= large < F('10.74')
+print('row norm bounds',float(small),float(large))
+print('radius equal to ideal error scale',float(lower/large),float(upper/small))
+for r in map(F,['1e-15','1e-14','1e-12','1e-9']):
+    print('input radius',float(r),'robust lower and upper',float(lower+r*small),float(upper+r*large))

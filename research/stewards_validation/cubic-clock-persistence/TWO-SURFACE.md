@@ -60,3 +60,24 @@ Two additional checks help distinguish a small physical coefficient in the model
 - `python test_rational.py` runs both exported maps and checks rejection of a zero input candidate, a spurious tensor contribution to a clock difference and a duplicated difference row.
 
 The exact rational lower bound applies to all four real input parameters in the retained equations. The decimal witness uses substantially more digits than a physical model would ordinarily justify. Rounding those inputs can destroy near cancellation. An observational application would require separate controls on the omitted physics and preparation uncertainties.
+
+## Sensitivity to the four incoming controls
+
+The direct inputs are normalized perturbation coefficients, not fractional uncertainties on measured quantities. As a stress test, choose the intended four-vector first and then allow an adversary to change each of its entries by up to an absolute radius r. Keep the linear wave and background fixed. For each of the six affine output rows with slope vector m, the worst absolute output is
+
+    |nominal output| + r ‖m‖₁.
+
+The triangle inequality is attainable by choosing the four signs to reinforce that row's nominal output. Maximizing over the six rows commutes with maximizing over perturbations. Therefore even after reoptimizing the intended preparation, the robust optimum lies between the ideal optimum plus r times the smallest row norm and the ideal optimum plus r times the largest row norm. The rational verifier encloses every row norm between 10.72 and 10.74 on both maps.
+
+| Absolute radius r in each control | Worst-case optimum, rounded |
+| ---: | ---: |
+| 0 | 8.91 × 10⁻¹⁴ |
+| 10⁻¹⁴ | 1.96 × 10⁻¹³ |
+| 10⁻¹² | 1.08 × 10⁻¹¹ |
+| 10⁻⁹ | 1.07 × 10⁻⁸ |
+
+At roughly 8.3 × 10⁻¹⁵ per input, the worst-case increase alone is comparable to the ideal optimum. This conditioning depends on the chosen coordinates and norm. No physical uncertainty distribution is implied. The same-order conclusion under two shear choices is a limited check. It does not quantify errors in the incoming wave, k, the gravity model or the perturbative truncation.
+
+Claude Sonnet 5.5 inspected the optimization and supplied code without executing it. The review raised sensitivity, the role of the truncation and the risk of inconsistent constants. The stepper and constraint now share the background profiles and braiding coefficient, and the evolution and endpoint shift use the same k. The scalar and tensor hierarchy is affine exactly within the stated perturbation orders. A nonlinear completion could change it. The review is not external reproduction.
+
+[Exact comparison outcomes and rounded sensitivities for nominal and calibrated maps](robust-output.txt)
