@@ -57,3 +57,5 @@ Appendix D compares the Einstein-scalar limit with [Eq. B.23](https://arxiv.org/
 [Second interval enclosure](ODD.md#second-enclosure-and-transient-growth) adds a transient-growth check on every forward subinterval. The PDF retains the conservative Arb endpoint bounds.
 
 Appendix E gives the [unshifted velocity estimate](ODD-METRIC.md) and the failure of uniform amplification control in a fixed metric-and-rate norm without gradients. The Claude text critique covered the argument and code excerpt. External replication remains open.
+
+[Even-sector crossing](EVEN-CROSSING.md) identifies data lost by a metric snapshot at D = 0 and proposes an all-frequency constrained estimate. The paper currently states the high-frequency estimate only. Claude Code Sonnet 5.5 checked the proposed extension by hand from the supplied equations. Its review led to explicit frequency thresholds, a constraint-surface qualification and a direct account of spatial derivatives.

@@ -40,3 +40,7 @@ Verify the attribution against the actual history of each paper. Add the author'
 2. Confirm the intended category, endorsement eligibility and distribution license per paper. Account access alone establishes none of these. Leave unrelated incomplete submissions untouched.
 3. Reconcile the selected sources into the author branch. Remove review labels only after scientific adoption. Rebuild each source archive in isolation, inspect the PDF and record final hashes and metadata.
 4. Obtain explicit authorization for each exact upload. Record submission receipt, public identifier, announcement and journal status separately.
+
+## Placement of the coupled crossing result
+
+Keep the [even-sector extension](EVEN-CROSSING.md) with the axial paper. It uses the same calibrated trajectory and clarifies when the endpoint comparison is meaningful. It does not supply a second independent cosmological prediction. The cubic response paper asks about incoming preparation and measurement and should cross-reference this limitation only where its chosen readout requires it. Keep priority and external verification open.
