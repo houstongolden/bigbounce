@@ -41,3 +41,5 @@ The cubic ratio lies between two samples. The mixed ratio exceeds the largest of
 A Claude Code Sonnet 5.5 text critique checked the initial error formula, requested an explicit coefficient bound, highlighted slicing errors and asked where the two sensitivity terms balance. It did not review the subsequent cancellation proof or run the code. The present calculation shares project equations and authorship. Independent replication and novelty assessment remain open.
 
 [Alignment and finite-window test](LAPSE-WINDOW.md) gives the angular obstruction, timing response and conditional continuation of the zero for short symmetric averages.
+
+[Acoustic preparation check](AXIAL-PHASE.md) bounds how little principal phase the tuned waves accumulate inside the calculated interval.
