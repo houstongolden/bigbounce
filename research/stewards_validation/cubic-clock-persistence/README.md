@@ -8,6 +8,8 @@ Research supplement for [Cubic Boundary Response at 7198aeb0](https://github.com
 
 Instantaneous zeros can differ between clocks. At the reference exit, tuning the paper's φ coefficient to zero leaves an estimated X coefficient of −5.98 × 10⁻⁹. This small difference is a floating-point diagnostic. The proof gives no lower limit on detectability. A scalar-only disturbance with both tensor pairs zero is an exception to any claim about arbitrary disturbances. No vacuum, EFT cutoff, exterior evolution, survey prediction or priority is inferred.
 
+**[Actual paper wave and three-clock comparison](CLOCK-SPREAD.md)** gives a separate, conditional lower bound on the maximum across three clocks at exit with the lower-order data fixed.
+
 ## From covariant action to the bulk equations
 
 Use [Ilyas et al.](https://arxiv.org/pdf/2002.08269), equations (2.3)–(2.5) and the ADM form after (3.3), with +−−−, positive spatial metric, unit normal n, acceleration a, B = nφ, W = nB, X = B²/2, expansion K and U = Kij K^ij − K². Write D for the spatial derivative and F = 1+f(X). In an orthonormal frame aligned with n the Hessian blocks are W, D_i B and −B Kij. Hence
