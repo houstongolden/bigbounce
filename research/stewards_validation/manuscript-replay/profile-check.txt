@@ -1,0 +1,4 @@
+Variation and elimination passed. Exact fractional loss bound 9/156250000
+Negative-profile checks against the frozen RHS 2568
+Isotropic origin -1 9.75900056351594e-05 -9.999999901806536e-09
+Isotropic origin 1 0.11547091984709153 0.0002274038903762467

@@ -4,6 +4,8 @@ The PDFs and sources below are matched review copies. Both retain the proposal d
 
 [Author decisions and proposed disclosure](SUBMISSION-CHECK.md)
 
+[Shared background proof proposed for review](PROFILE.md) · [Reference verification](REFERENCES-CHECK.md)
+
 ## 1 · Axial transfer
 
 [Read five pages](axial-review.pdf) · [Source archive](axial-review-source.tar.gz)
