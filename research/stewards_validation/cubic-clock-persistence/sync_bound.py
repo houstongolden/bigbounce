@@ -36,8 +36,21 @@ def rhs(z,H,y,s,l,A,v,Z,u,h,*cubic):
         rates += [p+v*(alpha-2*Z)/2+xi*A/4,
                   -3*H*p-9*F*q*a-3*(2*F*Z+G*alpha)*q*A/2+3*xi*v/4]
         if gain:
-            U,W = gain
+            U,W,*extra = gain
             rates += [W,-3*H*W-9*F*q*U]
+            if extra:
+                # Unit incoming cubic momentum and two scalar response columns.
+                U2,W2,*pairs = extra
+                rates += [W2,-3*H*W2-9*F*q*U2]
+                assert len(pairs)==10
+                for i in (0,5):
+                    z1,u1,h1,a1,p1 = pairs[i:i+5]
+                    al = (D*u1-((L-D)*3*s+4*G*q)*z1)/C
+                    dz = 3*s*z1+D*al
+                    shift = u1+dz-L*al
+                    rates += [dz,4*q*(F*z1+G*al)-3*s*shift-3*H*u1,-al,
+                              p1+v*(al-2*z1)/2+shift*A/4,
+                              -3*H*p1-9*F*q*a1-3*(2*F*z1+G*al)*q*A/2+3*shift*v/4]
     return f+[r/y for r in rates],C
 
 

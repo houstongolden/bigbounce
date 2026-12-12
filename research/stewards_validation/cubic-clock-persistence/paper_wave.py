@@ -39,15 +39,15 @@ def integrate(t,x,target,d):
     raise ArithmeticError('target not reached')
 
 
-start = integrate(B(0),x,entry,-1)
-print('background',[a.str(12) for a in start[:4]],flush=True)
-v = -B('0.46656965309535636')*B('1.094606789093913e-5')*start[2]/seed
-initial = start[:4]+[B('0.8192279148168076'),v]+[B(0)]*5+[B(1),B(0)]
-bounce = integrate(entry,initial,B(0),1)
-print('bounce',[a.str(10) for a in bounce])
+def prepare():
+    start = integrate(B(0),x,entry,-1)
+    print('background',[a.str(12) for a in start[:4]],flush=True)
+    v = -B('0.46656965309535636')*B('1.094606789093913e-5')*start[2]/seed
+    initial = start[:4]+[B('0.8192279148168076'),v]+[B(0)]*5+[B(1),B(0)]
+    return initial, start[2]/seed
 
 
-def signals(z,state):
+def coefficients(z,state):
     H,y,s,l,A,v,Z,u,h,a,p,U,W = state
     (_,dy,_),C = shoot.field(z,H,y,s)
     X = y*y/2
@@ -61,6 +61,12 @@ def signals(z,state):
     tilt = 9*v/2+(2*(H-s)-9*(H+2*s)/4)*A
     delta_k = alpha*tilt/dy  # dy is dy/dphi
     delta_e = h*tilt
+    return field,delta_k,delta_e,tilt,dy,C,D,L,q,G
+
+
+def signals(z,state):
+    A,v,U = state[4],state[5],state[11]
+    field,delta_k,delta_e,*_ = coefficients(z,state)
     assert U > 0
     optimum = -(2*field+delta_k+delta_e)/(18*U)
     for label,value in [('gain',9*U),('optimal displacement',optimum),('v/A',v/A),('field',field),('kinetic',field+delta_k),
@@ -71,7 +77,11 @@ def signals(z,state):
     assert v/A < 0 and field+delta_k > 0 and delta_k < 0 < delta_e
 
 
-signals(B(0),bounce)
 exit_phi = B('0.0931431588607898')
-end = integrate(B(0),bounce,exit_phi,1)
-signals(exit_phi,end)
+if __name__ == '__main__':
+    initial,_ = prepare()
+    bounce = integrate(entry,initial,B(0),1)
+    print('bounce',[a.str(10) for a in bounce])
+    signals(B(0),bounce)
+    end = integrate(B(0),bounce,exit_phi,1)
+    signals(exit_phi,end)
