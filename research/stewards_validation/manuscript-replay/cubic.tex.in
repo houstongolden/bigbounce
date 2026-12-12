@@ -27,3 +27,18 @@ For the same early wave, restarting at $\phi=-0.08,-0.04$ and $0$ instead gives 
 At the reference restart we also vary the early wave. Rotate $(A,v/\omega)$ at the initial slice by an angle $\theta$ from the selected wave, with $\omega^2=F K^2$ evaluated there. The initial quadratic energy is proportional to $v^2+\omega^2 A^2$ at fixed volume, so the rotation preserves it. Higher orders initially vanish. The scalar forcing is quadratic in the pair and the third harmonic and its compensation are cubic. Four phases separated by $\pi/4$ determine each homogeneous cubic in $\cos\theta,\sin\theta$. We check two further phases by direct integration with Radau.
 
 The \href{https://github.com/houstongolden/bigbounce/blob/a47440c28b36d6cd55ebd9dbc6025a19ba80098a/research/stewards_validation/manuscript-replay/ROBUSTNESS.md}{phase scan} gives a maximum absolute change of $6.2326\times10^{-10}$ at this restart. At $\theta\simeq-0.881679$ radians the carried coefficient crosses zero. At offsets of $\pm10^{-5}$ radians about the fitted root it has opposite signs, while the change remains approximately $+5.7691\times10^{-10}$ on both sides. Thus a large fractional change can result from cancellation in the denominator. The reported 0.241 parts per million applies to the selected wave alone.
+
+\begin{table}[t]
+\caption{Carried zeros modulo $\pi$ at the reference restart. The middle columns give the carried exit coefficient at offsets of $-10^{-8}$ and $+10^{-8}$ radians from the fit angles recorded in the supplement. The last column gives the matched change at the fit. All three coefficients are in units of $10^{-10}$.}\label{tab:phase}
+\begin{tabular}{rrrr}
+\toprule
+$\theta$ (rad) & Left & Right & Change \\
+\midrule
+$-1.043554$ & $+0.08218$ & $-0.08225$ & $+5.24738$ \\
+$-0.881679$ & $-0.08228$ & $+0.08217$ & $+5.76912$ \\
+$+0.608995$ & $+0.50844$ & $-0.50853$ & $+1.23232$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A second fit shifted by $\pi/8$ gives three distinct zeros modulo $\pi$ (Table~\ref{tab:phase}). A homogeneous cubic has at most three such zeros unless it vanishes identically. A separate \href{https://github.com/houstongolden/bigbounce/blob/b2835515082150ff1b8546bbc555f2256f09948d/research/stewards_validation/manuscript-replay/ROBUSTNESS.md}{proper-time calculation} evolves the background and the closed six-variable sector together, locating the same field events by Taylor expansion. At orders 28 and 36 the carried exit coefficient changes sign across all three brackets and its magnitude at each fitted angle is below $6\times10^{-15}$. These are numerical checks on the truncated equations.

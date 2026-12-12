@@ -89,3 +89,17 @@ for row,(a,b,c,d) in zip(cuts,vectors):
     assert grid-slack <= peak <= grid+curvature*(math.pi/n)**2/8+slack
     assert abs(abs(response(float(row[11])))-peak)<slack
 print('PASS: all four rounded extrema agree with a dense angular grid.')
+proper_revision='b2835515082150ff1b8546bbc555f2256f09948d'
+assert proper_revision in cubic
+runs=source(proper_revision,'manuscript-replay/proper-phase.txt').splitlines()
+assert [x.split()[3:] for x in runs if x.startswith('python-flint')]==[
+    ['28','digits','45'],['36','digits','65']]
+angles=[line.split() for line in runs if line.startswith('angle ')]
+edges=[line.split() for line in runs if line.startswith('bracket ')]
+assert len(angles)==len(edges)==6
+assert angles[:3]==angles[3:] and edges[:3]==edges[3:]
+for (_,t,_,carry,_,delta),(_,left,right) in zip(angles,edges):
+    assert D(left)*D(right)<0 and abs(D(carry))<D('6e-15')
+    fields=[f'{D(t):+.6f}',*(f'{D(x)*10**10:+.5f}' for x in [left,right,delta])]
+    assert ' & '.join('$'+x+'$' for x in fields) in cubic
+print('PASS: proper-time sign brackets and matched differences at both Taylor orders.')

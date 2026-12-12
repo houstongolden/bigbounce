@@ -101,6 +101,9 @@ Independent replication and author review remain open.
         text=text[:i]+r"""\section{Conclusions}
 Matching the incoming harmonic and slope leaves the scalar pair free.
 Two preparations can then agree in exit value while differing in exit slope.
+The three phase crossings illustrate a different ambiguity. A small absolute change in the third harmonic can dominate a nearly vanishing carried signal. For comparisons across initial waves we therefore report both coefficients before forming a ratio.
+
+In the shifted phase scan, subtracting full solutions and evolving the difference directly agreed to within $2.3\times10^{-14}$ in absolute terms. Their largest relative discrepancy was $0.386\%$, at the zero-field restart. This is a comparison of numerical methods, not a bound on the physical effect.
 
 \section*{Data and code availability}
 The \href{https://github.com/houstongolden/bigbounce/tree/7a283bbc921a310ec049198cfea70a91931e6537/papers/cubic-boundary-response}{baseline code and data} include the verification scripts and figures.
