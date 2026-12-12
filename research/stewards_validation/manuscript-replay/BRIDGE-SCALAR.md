@@ -64,3 +64,7 @@ Use the axial paper's seed. Stop at the right edge of each switch, where D is st
 Here g denotes the principal gradient numerator only. Unlike the regular propagation, this evolution directly depends on the derivatives of the switched coefficients. Transform the input and output momenta by subtracting and restoring VJζ/D, respectively. The implementation divides Π by P* and converts proper-time derivatives to field derivatives by dividing by y.
 
 Run `bash bridge_flux.sh flux-build` with a new destination. The largest relative difference among 16 transfer entries is below 3.8 × 10⁻⁹. All four flux determinant errors are below 2 × 10⁻¹¹. This tests the exterior-to-interior leg only. Continuing this eliminated equation through D = 0 would invalidate the test. Both calculations share the same background, physical assumptions and DOP853 integrator. Agreement checks implementation consistency and derivative terms, without independently verifying the action.
+
+[Symbolic sign test](bridge_identity.py) uses SymPy. A negative sign in an initial reviewer prompt was wrong. The manuscript's momentum and shift equations imply u̇ = (Fq−Δ²)ζ − (Δ+3H)u **+ Jα**. Run `python -B bridge_identity.py`. Replacing the plus by a minus leaves a residual −2Jα in Π̇/V. The transfer implementations already used the positive sign.
+
+[Full cubic comparison](BRIDGE-FULL.md) tests what the matched tensor pair leaves undetermined.
