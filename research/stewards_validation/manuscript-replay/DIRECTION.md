@@ -43,3 +43,7 @@ The review conflated the sign of the matter profile g with the sign of the curva
 ## Response to the second model review
 
 Claude Code Sonnet 5.5 examined the seven-page draft. Its checks supported the angular cancellation, the homogeneous reduction, the leading energy cancellation and the convexity argument. It did not independently verify the interval code. Appendix B now gives the gauge conditions, frame terms, lapse contribution and odd polarization argument. The frequency threshold and fixed norm are explicit. Appendix C links a separate [coefficient study](REGION.md) with the corner tests, the negative witnesses and the failed exploratory bound. The two numerical implementations use the same inputs and equations. The new appendices still need independent scrutiny, including the derivation from the unreduced action. Neither model review counts as peer review.
+
+## Constraint replay after the second review
+
+[Four constraints from the spatial metric](ADM-CHECK.md) compares the quadratic action variations with the local equations, including the odd mode and pure spatial displacements. This supplement leaves the nine-page PDF and its archive unchanged.
