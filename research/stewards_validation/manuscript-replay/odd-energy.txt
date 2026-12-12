@@ -1,0 +1,24 @@
+All three shifts match local divergence. Missing advection detected.
+Joint determinant -C/16, auxiliary determinant -D^2/16, crossing and odd kinetic checks passed.
+Ricci contraction including odd gradient passed. Missing lapse dependence of F detected.
+Local lapse variation matches off shell, including the volume term.
+All three pure spatial gauge directions cancel. Frozen physical direction detected.
+Exact mass, first-order factorization and energy identity passed.
+Proper endpoints -0.3187267546162429 0.8814118437475716 fields -0.020392528009166164 0.09314315886078983
+Numerical amplitude envelope 0.525607969758428 1.901463997029664
+incoming z, ratio, smaller and larger amplitude singular values
+0.0 0.0 0.9995681887 0.9998530357
+0.0 0.05 0.9995681881 0.9998530364
+0.0 50.0 0.9992663945 1.000155007
+0.0 5000.0 0.9585466957 1.042642255
+0.0 100000.0 0.5789805073 1.726174328
+0.5 0.0 0.9995713778 0.9998530357
+0.5 0.05 0.9995713772 0.9998530364
+0.5 50.0 0.9992684963 1.000156094
+0.5 5000.0 0.9585481568 1.042643992
+0.5 100000.0 0.5789813319 1.726177377
+1.0 0.0 0.999574567 0.9998530357
+1.0 0.05 0.9995745663 0.9998530364
+1.0 50.0 0.9992705929 1.000157187
+1.0 5000.0 0.9585496179 1.042645729
+1.0 100000.0 0.5789821565 1.726180425

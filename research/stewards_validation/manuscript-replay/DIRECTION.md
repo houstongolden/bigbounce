@@ -49,3 +49,5 @@ Claude Code Sonnet 5.5 examined the seven-page draft. Its checks supported the a
 [Four constraints from the spatial metric](ADM-CHECK.md) compares the quadratic action variations with the local equations, including the odd mode and pure spatial displacements. This supplement leaves the nine-page PDF and its archive unchanged.
 
 [Proper-time reproduction](PROPER-REPLAY.md) checks all 12 displayed gains and the 84 underlying comparisons.
+
+[Odd polarization](ODD.md) gives the full lower-order equation and a shifted energy estimate for all nonzero frequencies. The reported interval bound applies only to that norm and polarization.
