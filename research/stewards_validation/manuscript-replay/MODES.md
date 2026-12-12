@@ -23,7 +23,7 @@ The AC matrices have numerical rank four and condition numbers about 27 million 
 
 Freeze the DOP853 coefficients and replay with Radau on twice the spatial resolution. Across both fits and all eight times, the largest absolute solver difference per D₇ component was 2.23e−14 or less. The smallest D₇ norm over the five additional times exceeded 1.06e−10. Solver agreement does not bound common errors. These times were chosen after inspecting the earlier fit. A new fit including them could move the residual again.
 
-This calculation asks what is possible when both scalar pairs are free. Physical matching conditions at sixth order could restrict them. It cannot establish finite-amplitude separation, an astronomical observable or uniqueness. Next derive the allowed initial subspace from the matching conditions and repeat the fit on that subspace.
+This calculation asks what is possible when both scalar pairs are free. Physical matching conditions at sixth order could restrict them. It cannot establish finite-amplitude separation, an astronomical observable or uniqueness. The [constrained follow-up](MATCHING.md) derives one such subspace and tests the remaining tensor freedom.
 
 ## Reproduce
 

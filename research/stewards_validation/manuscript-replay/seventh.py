@@ -17,7 +17,7 @@ ce,se = c[1::2],s[1::2]
 co,so = c[::2],s[::2]
 
 
-def evolve(t,state,audit=False):
+def evolve(t,state,audit=False,matching=False):
     args,params = stage(t,state)
     D,B,C,delta,F,G,q,unit,y = params
     P,L,X,g,V,b,_,w,E,a0,a2,xi,Z,zd,wd,ed,v,p1,p3,A,t1,t3 = args
@@ -57,6 +57,18 @@ def evolve(t,state,audit=False):
     beta6 = rates6[4:]@ce
     div6 = unit*state[25:28:2]+rates6[:4:2]-B*rates6[4:]-sources[:,2]
     S6 = (div6/n)@se
+    if matching:
+        area = H6+(h-E)*H
+        kinetic = -2*beta6+6*a*beta
+        # Independent coefficient extraction from the unexpanded local quantities.
+        u = .25*np.exp(2j*np.pi*np.arange(32)[:,None]/32)
+        def observable(sign):
+            lapse = 1+u*a+sign*u**2*(beta+u*beta6)
+            assert np.max(abs(lapse-1))<.5
+            return np.array([np.exp(u*(h-E)+sign*u**2*(H+u*H6)),lapse**-2])
+        coeff = np.mean((observable(1)-observable(-1))/(2*u**3),axis=1)
+        np.testing.assert_allclose(coeff,[area,kinetic],rtol=1e-9,atol=5e-14)
+        return 2*np.r_[ce@area,ce@kinetic]/count
     vel = (a-h)*U5+(beta-H)*U3+(beta6-H6+h*H-a*H-h*beta)*U+shift*T5+S*T3+S6*T
     flux = q*((F*r+G*a)*T5+(F*H+G*beta)*T3+
               (F*H6+G*beta6+F*r*H+G*(r*beta+a*H)+30*(F-1)*a*beta)*T)
@@ -84,7 +96,8 @@ def experiment(initial,early,cut,end,rhs,read):
     assert method in ('DOP853','Radau')
     adjust = options==['retune']
     hold = options==['hold']
-    extra = hold or options==['extra']
+    physical = options==['physical']
+    extra = physical or hold or options==['extra']
     assert not options or adjust or extra
     cache = {}
     for row in Path(__file__).with_name('cancellation.txt').read_text().splitlines():
@@ -117,6 +130,11 @@ def experiment(initial,early,cut,end,rhs,read):
                     output.append(measure(t,z))
                 return np.array(output)
             values = integrate(state)
+            if physical:
+                from sixth_match import test
+                test(method,count,theta,second,state,integrate,values,
+                     lambda data: evolve(early,data,matching=True))
+                continue
             if hold:
                 from sixth_modes import replay
                 replay(theta,second,state,method,times,integrate,values)

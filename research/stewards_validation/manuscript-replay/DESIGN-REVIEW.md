@@ -45,7 +45,7 @@ On December 11 Pro Claude Code Sonnet 5.5 reviewed the public notes and code at 
 
 A stronger test would compute scaled differences at multiple decreasing amplitudes using an independent higher-order or nonlinear evolution. Freeze the fitted data before that evolution and check whether the projected residual converges faster than the differences used to rank the designs. Evaluating the same fifth-order polynomial at smaller amplitudes cannot answer that question.
 
-**New [seventh-order challenge](SEVENTH.md).** The frozen exit cancellation fails at the next order in four tests. Two additional free initial coefficients restore it at one time. The two-time seventh-order residual depends on holding the initial sixth-order fourth harmonic fixed. [Releasing it](MODES.md) nearly cancels that coefficient at both times. The fifth-order mismatch survives. This is a differential series calculation. The nonlinear remainder and physical preparation remain open.
+**New [seventh-order challenge](SEVENTH.md).** The frozen exit cancellation fails at the next order in four tests. Two additional free initial coefficients restore it at one time. The two-time seventh-order residual depends on holding the initial sixth-order fourth harmonic fixed. [Releasing it](MODES.md) nearly cancels that coefficient at both times. The fifth-order mismatch survives. [Matching area and kinetic ratio](MATCHING.md) fixes the free scalar pairs. Controlling the incoming fundamental then matters in all four tests. This is a differential series calculation. The nonlinear remainder and physical preparation remain open.
 
 ## Reproduce
 
