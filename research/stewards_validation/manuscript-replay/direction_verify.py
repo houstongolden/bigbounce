@@ -25,10 +25,15 @@ for line in table.splitlines():
     count += 1
 assert count==4
 proofs = re.findall(r'\\texttt\{([A-Z-]+\.md)\}',source)
-assert len(proofs)==5 and all(Path(f).is_file() for f in proofs)
+assert len(proofs)==8 and all(Path(f).is_file() for f in proofs)
 assert '0.35 < scaled squared speeds < 13' in Path('angle-certificate.txt').read_text()
 assert '0.35 < scaled squared speeds < 13' in Path('angle-mpfr.txt').read_text()
 assert 'REGION.md' in source and Path('REGION.md').is_file()
 assert 'PASS: rectangle vertices 0.13 < c^2 < 16, chord t=0.016 vertex 1e-5 < c^2 < 16' in Path('coefficient-region.txt').read_text()
 assert 'PASS: rectangle, t=0.016, both negative witnesses' in Path('region-mpfr.txt').read_text()
-print("Three archived inputs, four gain rows, five supplement links and four interval receipts passed")
+bounds = Path('odd-certificate.txt').read_text().split('amplitude bounds ')[1].splitlines()[0]
+lo,hi = map(float,re.findall(r'\[([0-9.]+) ',bounds))
+assert .5238 < lo < hi < 1.9082 and '0.5238' in source and '1.9082' in source
+assert 'PASS: 12 manuscript values' in Path('proper-replay.txt').read_text()
+assert float(Path('odd-compare.txt').read_text().split()[-1])<4.41e-10
+print("Three archived inputs, four gain rows, eight supplement links and five interval receipts passed")

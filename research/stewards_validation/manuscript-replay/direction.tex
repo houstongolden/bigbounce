@@ -9,13 +9,13 @@
 \newcommand{\tagline}[1]{{\small\bfseries\sffamily\color{sea} BIGBOUNCE LAB\quad / \quad REVIEW DRAFT\quad / \quad #1}\par}
 \newcommand{\head}[1]{{\Large\bfseries #1}\par}
 \newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
-\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/3f4b0fcca8240853abb9573d190f5f25576cf9df/research/stewards_validation/manuscript-replay}{reproduction archive}}
+\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/940484c1d84c4f56143afe5a4ed1cf9bbf14b2bd/research/stewards_validation/manuscript-replay}{reproduction archive}}
 \newcommand{\diag}{\operatorname{diag}}
 \begin{document}
 \color{ink}
 \tagline{12 DECEMBER 2026}
 {\LARGE\bfseries Directional bounds through constraint crossing\\[3pt] in an axisymmetric bounce\par}
-\textbf{Abstract.} An axial stability test can miss a transverse instability. We ask when a finite set of propagation directions suffices to test an entire angular continuum. For a specified quadratic system on an axisymmetric Bianchi~I background, the kinetically normalized even gradient matrix is affine in the squared sine of the physical angle. Its extreme squared speeds are therefore attained among two directions. For a fixed cubic curvature correction at one percent incoming shear, interval integration encloses the scaled squared speeds between $0.35$ and $13$ throughout the evolution between two field events. A joint momentum and constraint solve stays invertible through a directional zero. We bound a constrained energy uniformly for $k(t)\ge k_0>0$ at fixed reference scale. A coefficient scan with interval bounds separates the two signs of the minimum squared speed.
+\textbf{Abstract.} An axial stability test can miss a transverse instability. We ask when a finite set of propagation directions suffices to test an entire angular continuum. For a specified quadratic system on an axisymmetric Bianchi~I background, the kinetically normalized even gradient matrix is affine in the squared sine of the physical angle. Its extreme squared speeds are therefore attained among two directions. For a fixed cubic curvature correction at one percent incoming shear, interval integration encloses the scaled squared speeds between $0.35$ and $13$ throughout the evolution between two field events. A joint momentum and constraint solve stays invertible through a directional zero. We bound a constrained energy uniformly for $k(t)\ge k_0>0$ at fixed reference scale. For the odd polarization a shifted amplitude changes by less than a factor of two for every nonzero wave on the cubic trajectory. A coefficient scan with interval bounds separates the two signs of the minimum squared speed.
 
 \head{1\quad The model and the question}
 Use reduced Planck units, proper time and directional expansion rates $H-s,H-s,H+2s$. Take the following uniform-field ADM action as the definition of the reconstruction, with lapse $N$, spatial metric of determinant $h_s$, extrinsic curvature $\mathcal K_{ij}$, trace $\mathcal K$ and $X=\dot\phi^2/(2N^2)$:
@@ -216,4 +216,38 @@ Write $f=aX^2+cX^3$ with constant coefficients. Since the background is flat, ch
 At $\phi=-0.015384$ the perpendicular minimum is below $-10^{-5}$ at $t=0$ and $0.0159$, while the axial minimum is positive. At $t=0.016$ all directions satisfy $10^{-5}<c^2_{\rm mode}<16$ throughout the field interval. Convexity with the cubic endpoint extends this to $t\ge0.016$. If any earlier $t<0.0159$ had a nonnegative perpendicular matrix at the witness field, interpolation to $0.016$ would contradict the negative witness at $0.0159$. Continuity and convexity give a unique transition to strict positivity between $1.59\%$ and $1.60\%$ along this path.
 
 The \href{https://github.com/houstongolden/bigbounce/blob/6dc8616cc2dccad4d8fceec14de30db1aee06b3d/research/stewards_validation/manuscript-replay/REGION.md}{interval records} include a failed exploratory floor of $0.15$. At the lower left corner and $\phi=0.093019$ the axial minimum is below $0.132$. The coefficient range and bounds were chosen after exploration. They do not vary the matter model or establish a common gain bound.
+\newpage
+\tagline{APPENDIX D}
+\head{A finite bound for the odd polarization}
+For the cubic example between the two $g=1$ surfaces, the ratio of final to initial amplitude in the norm defined below lies between $0.5238$ and $1.9082$ for every nonzero wave and nonzero odd state. No positive frequency cutoff enters this estimate.
+
+\textbf{Reduction.} The odd shift terms per volume are $\eta_s^2/4-2m\psi\eta_s$. Before their elimination the position term is $(4\delta^2+2m^2-Fk^2)\psi^2$. Substitution of $\eta_s=4m\psi$ gives
+\[
+ L_{\rm odd}/\mathcal V=\dot\psi^2-(Fk^2+M)\psi^2,\qquad
+ M=2m^2-4\delta^2=9s^2z(2-3z).
+\]
+The negative value of $M$ at $z=1$ alone cannot determine the gain. With $r=3sz$, the shear and angular equations give $M=\dot r+3Hr-r^2$. Thus the time operator factors as $(\partial_t+3H-r)(\partial_t+r)$. Set
+\[
+ U=\sqrt F k\psi,\quad W=\dot\psi+r\psi,\quad
+ B_F=\dot F/(2F)-H-2s,\quad E_o=|U|^2+|W|^2 .
+\]
+The identity $\ell+r=H+2s$ yields
+\[
+ \dot U=B_F U+\sqrt F k W,\qquad
+ \dot W=-\sqrt F k U+(-3H+r)W.
+\]
+The frequency terms cancel in $\dot E_o$. Since $s>0$, the logarithmic amplitude rate obeys
+\[
+ \min(B_F,-3H)\le\partial_t\log\sqrt{E_o}\le\max(B_F,-3H+3s).
+\]
+Enclose both bounds after dividing by $y$ on each field cell, integrate and exponentiate. The 256-bit Arb calculation uses 1,312 incoming and 4,267 outgoing cells over the seed box of page 3. The estimate controls $\sqrt{E_o}$. As $k\to0$ it need not control $\psi$ uniformly. It does not include the homogeneous mode.
+
+\textbf{Prior limit.} For Einstein gravity with a canonical scalar and $F=1$, let $a,b$ here denote the axial and transverse scale factors. Set $H_a=H+2s$, $H_b=H-s$ and $T=\dot\phi^2/2$. In time $dt=a\,d\eta$, the frequency squared of $b\psi$ divided by $a^2$ is
+\begin{align*}
+ & k^2+M-\dot H_b-H_b^2-H_aH_b\\
+ &= k^2-H_a^2-H_b^2+T+(H_a-H_b)^2(1-z)(1+3z).
+\end{align*}
+This uses $\dot H=-T-3s^2$ and reproduces \arx{0707.4179}{G\"umr\"uk\c{c}\"uo\u{g}lu, Contaldi and Peloso}, Eq.~B.23. Their B.24 also contains $-H_b+r$. We claim no priority for this frequency or shift.
+
+\textbf{Checks.} In the \proofs{}, \texttt{ODD.md} gives the interval calculation and two numerical evolutions. Both singular values agree to $4.41\times10^{-10}$ relative at 12 sampled waves. See \texttt{ADM-CHECK.md} for the metric variations and \texttt{PROPER-REPLAY.md} for a proper-time reproduction of the even gains on page 6.
 \end{document}
