@@ -10,7 +10,7 @@ Section V.C asks how precisely the early data must be prepared on a modified ext
 
 ## Verification
 
-Run `python -B cubic_exterior.py new-output-directory` with the TeX environment used for the axial candidate. The builder checks both original packets against the frozen manifest, patches the cubic source in memory, creates a separate archive and typesets two clean extractions. BibTeX reproduced the packaged bibliography. Both PDFs matched byte for byte. Seven pages, three figures and four tables were inspected. Earlier figure placement warnings were resolved by queuing the figures and verification table earlier. No overflows or unresolved references were reported. All 19 distinct PDF destinations returned HTTP 200. The archive contains typesetting inputs. Computation is linked separately.
+Run `python -B cubic_exterior.py new-output-directory` with the TeX environment used for the axial candidate. The builder checks both original packets against the frozen manifest, patches the cubic source in memory, creates a separate archive and typesets two clean extractions. BibTeX reproduced the packaged bibliography. Both PDFs matched byte for byte. Seven pages, three figures and four tables were inspected. Earlier figure placement warnings were resolved by queuing the figures and verification table earlier. No overflows or unresolved references were reported. All 21 distinct PDF destinations returned HTTP 200. The archive contains typesetting inputs. Computation is linked separately.
 
 This is a draft pending author review. Full external replication, novelty assessment, author and contribution confirmation, submission authorization and public identifiers remain open.
 
@@ -20,4 +20,6 @@ Claude Code Sonnet 5.5 recommended major revision in a text-only critique. The u
 
 The [scan record](wave-scan.txt) distinguishes two tests. The example in the text uses ±10⁻⁵ radian offsets, while Table II uses the [finer check](ROBUSTNESS.md) at ±10⁻⁸. The 2.27 × 10⁻¹⁴ absolute discrepancy and 0.386% relative discrepancy are maxima at different restarts. Neither relative maximum can be assigned to the selected wave without checking its phase. The revised conclusion makes this separation explicit.
 
-Open review issues include a matched limiting-case control, independent verification of the equations, sensitivity to slicing, validity at finite amplitude, the assumptions of the modified ADM exterior and whether the correction examples should move to a supplement. No external referee decision has been received.
+Section VI now compares the GR limit with a [standing wave](GOWDY-GR.md) and an [inhomogeneous scalar clock](GOWDY-CLOCK.md). The second test exercises the nonzero area term. Across both tests 1,968 sampled states include analytic initial values. A separate projection checks each curvature term at three slices. The GR controls do not traverse a bounce.
+
+Open review issues include independent verification of the modified-gravity equations, sensitivity to slicing, validity at finite amplitude, the assumptions of the modified ADM exterior and whether the correction examples should move to a supplement. No external referee decision has been received.

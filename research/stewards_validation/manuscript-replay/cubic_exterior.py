@@ -108,6 +108,31 @@ figures=tex[i:j]
 tex=tex[:i]+tex[j:]
 anchor=r'\section{Methods (numerics)}'
 patch(anchor,figures+anchor)
+patch(r'\section{Verification}',r'''\section{Verification}
+
+\paragraph{A standing wave in general relativity.}
+We adapt the \href{https://arxiv.org/abs/gr-qc/9701019}{polarized Gowdy benchmark}
+by adding a massless scalar. In areal time $\tau$ the tensor is
+$\varepsilon A\cos(kz)$ with $A=J_0(k\tau)+bY_0(k\tau)$.
+Even this single mode acquires a third harmonic at equal proper distances.
+Take $\phi=c[\log\tau-\varepsilon^2 d\cos(2kz)]$ with
+$d=0$ or $0.23J_0(2k\tau)$. Let $n=c^2/2-1/4$ be the background
+axial exponent. At the background time of each scalar slice, primes
+denote areal derivatives. The normalized axial length density has
+second harmonic $M=\tau AA'/2+(n-c^2)d$. The time displacement
+and spatial relabeling then give
+\begin{equation}
+ Z=d/2,\qquad a_3=\tau A'd/2-AM/4 .
+\end{equation}
+Across both clocks, twelve expanding or contracting cases each,
+the evolved $\mathcal R_3$ agrees with $9a_3+Ad$ to within
+$8.6\times10^{-12}$ in absolute units. A separate
+\href{https://github.com/houstongolden/bigbounce/blob/6163cee51c7b350b3cb99d03627e419f57ef936c/research/stewards_validation/manuscript-replay/GOWDY-CLOCK.md}{projection on the exact slices}
+recovers the two terms individually within $3.5\times10^{-8}$
+after amplitude extrapolation at three points. This checks the area
+coupling in general relativity. Neither background crosses a bounce.
+
+\paragraph{Numerical consistency.}''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
