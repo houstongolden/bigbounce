@@ -42,3 +42,5 @@ python modular.py
 python contact.py
 python contact_sign.py
 ```
+
+**Scope correction.** [Exceptional real directions](EXCEPTIONAL.md) disprove extension of these four-point maxima to the full shear band.
