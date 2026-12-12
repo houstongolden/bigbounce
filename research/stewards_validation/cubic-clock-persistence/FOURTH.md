@@ -112,3 +112,28 @@ The [extension](contraction.py) integrates the background anew from the original
 Run `python contraction.py refined` for the [seven-slice replay](contraction.txt). DOP853 and Radau agree within the scripted tolerances. On 501 samples the maximum absolute Friedmann residual divided by 3H² + |ρ| + 3s² was below 4.9 × 10⁻⁸. As a sensitivity check, solving the constraint for the entry field velocity shifted it by −6.82 × 10⁻¹⁵ on the extension only, reducing the sampled residual below 4.8 × 10⁻¹³ and preserving the signs. The original interior calculation stays fixed in this check.
 
 This is a conditional continuation of the same profiles beyond the manuscript domain. It tests a fixed lower-order trajectory with different fourth-order preparations. It neither generates that trajectory from an independent past state nor establishes stability, a physical exterior, a vacuum prescription or a sign theorem between the sampled slices.
+
+## Axial stability and the incoming tensor basis
+
+On the added segment, the sampled principal coefficients pass the axial sign test. The fundamental tensor fails a separate test for slowly varying frequency. A positive squared speed alone cannot justify a preferred incoming oscillatory state here.
+
+### Scalar principal part
+
+Use the unsourced scalar equations with physical squared wavenumber Q, so Q̇ = −2LQ, and u the momentum per volume. Eliminating the lapse gives
+
+    u = (C/D²)(Ż − ΔZ) + [(B−D)Δ + GQ] Z/D.
+
+In u̇ + 3Hu = Q(FZ + Gβ) − Δξ, substitute β = (Ż − ΔZ)/D and ξ = u + Ż − Bβ. The terms in QŻ cancel. Using 3H − 2L + 2Δ = L gives kinetic coefficient K = C/D² and gradient coefficient Bₛ = d(G/D)/dt + LG/D − F. This calculation requires D ≠ 0. On 1,001 samples D remains negative, both coefficients exceed 65 and Bₛ/K is approximately one. As a cross-check, the code computes the acceleration at fixed Z = 1 and Ż = 0 directly from the canonical system with and without Q. The finite difference in Q reproduces the speed squared at 25 interior points. This sector does not test oblique propagation or the entire bounce.
+
+### Tensor oscillator
+
+Write a∥ for the axial scale and a⊥ for the transverse scale. The paper's linear equation is Ä + 3HȦ + F(k/a∥)²A = 0. With dη = dt/a∥ and U = a⊥A, primes now denoting η derivatives,
+
+    U″ + Ω² U = 0
+    Ω² = F k² − a⊥″/a⊥ = F k² − a∥² [Ṗ + P(P+L)].
+
+F is positive. The negative pump a⊥″/a⊥ adds to Ω², with magnitude about 52–127 times the gradient term. Including it raises the integrated frequency from 0.01491 to 0.13369 radians. On 999 interior samples |Ω′|/Ω² ranges from 3.17 to 3.57, far from the small parameter required by the leading slowly varying approximation. The replay also reports max(sampled Ω) times the conformal duration as a scale estimate.
+
+To check this without a phase approximation, propagate the two columns of the exact linear transfer matrix numerically. The raw (A,Ȧ) and canonical (U,U′) systems agree after transforming the endpoints. The canonical determinant is one to numerical tolerance. Starting with the instantaneous vector (1,−iΩ)/√(2Ω) at turnaround and projecting onto the conjugate instantaneous vector at entry gives |β| ≈ 0.22024. This basis test uses a separate complex probe. It does not replace the real manuscript wave or measure physical particle production. The result depends on the canonical convention and endpoint bases.
+
+Run `python axial_screen.py refined` in the same replay environment. [Code](axial_screen.py) and [output](axial-screen.txt) include DOP853, Radau and a constraint-corrected sensitivity run. The solvers share the same background equations. These are sampled diagnostics, without interval certification or independent replication. A proposed past preparation still needs its own physical justification.
