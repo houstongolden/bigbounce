@@ -12,7 +12,7 @@ K = R('8.906660565627987e-6')
 V = R('0.0005')
 
 
-def forms(bg, clock, outer=False):
+def response_rows(bg, clock):
     d = 6 if clock == 'elapsed' else 5
     if d == 6:
         data = [elapsed.column(bg, x) for x in elapsed.points]
@@ -26,10 +26,21 @@ def forms(bg, clock, outer=False):
         if delay:
             row.append([delay[0]-a, delay[1]-b])
         rows.append([[x*V**n for n,x in enumerate(col)] for col in row])
+    return rows
+
+
+def forms(bg, clock, outer=False, fit=False):
+    rows = response_rows(bg, clock)
+    d = len(rows)-2
     result = []
     first = rows[:d-1]
-    for block in [first+[row] for row in rows[d-1:]] + [[r[1:] for r in first]]:
-        degree = d if len(block)==d else d-3
+    blocks = [first+[row] for row in rows[d-1:]] + [[r[1:] for r in first]]
+    if fit:
+        # Cramer numerators, replacing each response column by minus the forcing.
+        blocks = blocks[-1:] + [[r[1:i]+[[-x for x in r[0]]]+r[i+1:] for r in first]
+                               for i in range(1,d)]
+    for block in blocks:
+        degree = sum(len(p)-1 for p in block[0])
         if outer:
             bound = arb(1)
             for col in zip(*block, strict=True):
@@ -44,13 +55,13 @@ def forms(bg, clock, outer=False):
     return result
 
 
-def enclose(clock, center, t0, N):
+def enclose(clock, center, t0, N, fit=False):
     box = center + acb(arb(0,'1.0001e-4'),arb(0,'1.0001e-4'))
     for coord in ((box-center).real,(box-center).imag):
         assert coord.lower() < -arb('1e-4') and coord.upper() > arb('1e-4')
-    bounds = forms(jet.background(box,K),clock,True)
+    bounds = forms(jet.background(box,K),clock,True,fit)
     roots = [(R(2*j)/N).exp_pi_i() for j in range(N)]
-    samples = [forms(jet.background(center+R('1e-8')*x,K),clock) for x in roots]
+    samples = [forms(jet.background(center+R('1e-8')*x,K),clock,False,fit) for x in roots]
     q, rho = arb('1e-3'), arb('1e-4')
     error = rho**N/(1-rho**N)/(1-q)+(q*rho)**N/(1-q*rho)
     out = []
@@ -75,6 +86,7 @@ def certify(clock,s,t,N=24):
     center = R('5e-6')*(1+R(s))
     t0 = arb(t)
     bg = jet.background(center+R(arb(0,'1.0001e-11')),K)
+    assert bg[-2][0].real > 0
     assert bg[-1][0].real > 0 or bg[-1][0].real < 0
     a,b,c,h = enclose(clock,center,t0,N)
     keys = [(1,0),(0,1)]
