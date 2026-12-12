@@ -64,7 +64,7 @@ is uniformly equivalent to |Y|². Apply the same argument to real and imaginary 
 
 with M independent of frequency and angle. The proper-time interval is finite since the field speed is bounded away from zero. For the odd mode use F times the square of k times its position plus the square of its momentum per volume. The same cancellation holds. Compact time and finite positive scale factors ensure a sufficiently large comoving magnitude meets the assumed physical threshold throughout.
 
-**Limit of the claim.** No useful size for M is established here. A frequency-independent bound can still allow enormous finite amplification. The transformation mixes derivative orders. This argument gives neither general nonlinear well-posedness nor a gauge-independent energy estimate in conventional metric data. It does not choose a physical cutoff or resolve the superluminal tensor cone.
+**Limit of the claim.** No useful size for M is established here. See the [finite-gain comparison](FINITE-GAIN.md) for numerical endpoint ratios. A frequency-independent bound can still allow enormous finite amplification. The transformation mixes derivative orders. This argument gives neither general nonlinear well-posedness nor a gauge-independent energy estimate in conventional metric data. It does not choose a physical cutoff or resolve the superluminal tensor cone.
 
 ## 4. A numerical failure worth retaining
 
