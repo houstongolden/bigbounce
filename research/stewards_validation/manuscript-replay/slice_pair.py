@@ -4,6 +4,9 @@ from pathlib import Path
 
 if not __debug__:
     raise RuntimeError("Assertions required")
+margin_mode=sys.argv[2:]==['margin']
+if margin_mode:
+    sys.argv.pop()  # paper_check expects exactly one argument
 if len(sys.argv)!=2:
     raise SystemExit("Supply an existing scratch parent")
 if sys.argv[1]!='refined':
@@ -15,7 +18,7 @@ if sys.argv[1]!='refined':
         data=subprocess.check_output(['git','archive',ref,*paths],cwd=here.parents[3])
         with tarfile.open(fileobj=io.BytesIO(data)) as archive:
             archive.extractall(tmp,filter='data')
-        subprocess.run([sys.executable,'-B',here,'refined'],cwd=Path(tmp)/paths[2],check=True)
+        subprocess.run([sys.executable,'-B',here,'refined']+(['margin'] if margin_mode else []),cwd=Path(tmp)/paths[2],check=True)
     sys.exit()
 
 sys.path.insert(0,os.getcwd())
@@ -63,6 +66,11 @@ def pair(paths,t,scale_at):
 
 def ratio(row):
     return np.linalg.norm(row[2:])/np.linalg.norm(row[:2])
+
+if margin_mode:
+    from correction_margin import check
+    check(trace,fixed,end,sol,freq,flow,signal)
+    sys.exit()
 
 def basis(a):
     c,s=np.cos(a),np.sin(a)
