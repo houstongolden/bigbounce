@@ -71,3 +71,27 @@ python fourth_shoot.py refined
 [The source audit](fourth_audit.py) varies the original velocity-form density at fixed tensor velocity. It extracts the linear variation and order-σ² term by two complex contours with 31 spatial points. [Six time samples](fourth-audit.txt) agree with the symbolic momentum-form projection within 3.0 × 10⁻¹⁷ absolute. Eight additional mixed probes agreed within 5.1 × 10⁻¹⁵ absolute. The audit also checks a 37-point grid, the order-σ tensor source and the paper's scalar rates. These numerical tests share the axial action and lower-order trajectory. The [basis transport](fourth_controls.py) and [direct re-shoot](fourth_shoot.py) share the [same constraint solver](fourth_flow.py).
 
 This is a formal, model-specific computation. It has no interval enclosure of the fourth-order dynamics. Independent reduction from the full field equations, physical boundary selection, control of omitted orders and the range of validity of the local optimizing branch remain open.
+
+## Can entry measurements select the sign?
+
+Yes for each of two specified preparations, but they disagree. Hold fixed the field slice, proper axial phase (homogeneous axial metric), transverse symmetry generators, lower-order witness and order-four second harmonic. Prescribe zero cos(4x) coefficient at order σ² of the transverse orbit area relative to background. Since the area ratio is exp(2z), the condition is 2 Z₄ + Z² = 0, where Z is the order-σ second harmonic. This fixes Z₄ = −0.00063911946 in both trials. It leaves the normal evolution unspecified.
+
+Choose one additional zero fourth harmonic on the same slice. The first trial uses the scalar kinetic ratio Y/X, the second uses the volume expansion Θ of the future normal. These are conditions on local fields, so changing the canonical boundary term requires translating the quoted momenta to preserve the same trial.
+
+| Additional condition | Incoming P₄ in this convention | Local m′(0) |
+|---|---:|---:|
+| Kinetic ratio | 0.01727570 | −1.00011 × 10⁻⁶ |
+| Volume expansion | 0.00761135 | +4.25346 × 10⁻⁶ |
+
+For reproduction, write α for the second harmonic lapse at order σ and ξ for the corresponding shift divergence. Use β₄ and ξ₄ at the next order. Taking the indicated harmonic of Y/X = N⁻², transverse mean expansion a/N and axial expansion c/N gives
+
+    (Y/X)₄ = −2β₄ + 3α²/2
+    T₄ = Ż₄ − Pβ₄ − ξZ/2 − α(Ż − Pα)/2
+    L₄ = −ξ₄ − Lβ₄ + α(ξ + Lα)/2
+    Θ₄ = 2T₄ + L₄.
+
+In particular the shift advection contributes −ξZ/2. For h = P_* / volume and j = D h/C, the slopes with respect to P₄ at fixed Z₄ are −2j for the kinetic ratio, −h − 3bj/2 for Θ₄ and −bj/2 for T₄. The first two are nonzero here, so each condition fixes one unique momentum within this expansion. The last slope is only about 8.27 × 10⁻¹⁷ in these units and vanishes for b = 0. Transverse expansion alone would be a poorly conditioned choice.
+
+Run `python entry_geometry.py` in the same environment. The [test](entry_geometry.py) extracts the harmonics directly on a 41-point spatial grid and a 24-point complex σ contour, tests the slopes, and compares direct DOP853 integrations against Radau basis transport. [Replay output](entry-geometry.txt). Both methods share the reduced equations.
+
+The two trials show why the area condition alone is insufficient even when the remaining input is specified by a local scalar. Neither condition is derived from a contracting exterior. An exterior matching calculation could select different data or exclude both trials. The opposite signs concern a correction to the normalized optimum, with no inference about the sign of a finite-amplitude observable.
