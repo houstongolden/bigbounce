@@ -4,16 +4,19 @@ import shoot
 from shoot import B, Series
 from conservation import C as residual  # run symbolic check before integrating
 
-def start():
+def start(slope=False, velocity='6.42510310594978e-6'):
     s = R('9.39740978684667e-6')
-    v = R('6.42510310594978e-6')
-    polys = enclose('elapsed',s,(v/V).real,24,fit=True)
+    v = R(velocity)
+    polys = enclose('elapsed',s,(v/V).real,24,fit="slope" if slope else True)
     vals = [p[0,0]+B(0,sum(abs(x).upper() for k,x in p.items() if k!=(0,0)).upper()) for p in polys]
     assert 0 not in vals[0]
+    if slope:
+        vals[1:] = [(-1)**i * B('1e-9') * a for i,a in enumerate(vals[1:])]
     Z,u,a,p,h = [x/vals[0] for x in vals[1:]]
     seed = s.real+B(0,'1e-11')
     X = (B('.1')+(B('.01')-60*(3*seed*seed-B('1e-8'))).sqrt())/30
-    return [B(0),(2*X).sqrt(),seed,B(0),B(1),v.real+B(0,'5e-11'),Z,u,h]
+    A,w = (B(0),B(0)) if slope else (B(1),v.real+B(0,'5e-11'))
+    return [B(0),(2*X).sqrt(),seed,B(0),A,w,Z,u,h]
 
 
 def rhs(z,H,y,s,l,A,v,Z,u,h):
@@ -77,37 +80,44 @@ def constrain(t,x):
 
 N=14
 assert shoot.ctx.cap > N
-x=start()
-print('start',[a.str(6) for a in x],flush=True)
-t=B(0)
-h=-B(1)/1024
-low_y=low_C=B(1)
-steps=0
-for count in range(3000):
-    end = t+h < B('-.16')
-    trial = B('-.16')-t if end else h
-    result = step(t,x,trial)
-    if result is None:
-        h/=2
-        if abs(h)<B('1e-10'):
-            raise ArithmeticError(t,x)
-        continue
-    x,c,y,e=result
-    steps+=1
-    low_y=min(low_y,y)
-    low_C=min(low_C,c)
-    t+=trial
-    constrain(t,x)
-    if count%100==0 or end:
-        print(count,t.str(7),h.str(4),x[1].str(7),x[-1].str(7),flush=True)
-    if end:
-        assert t.contains(B('-.16'))
-        assert low_y > 0 and low_C > 0
-        assert B('49.75') < x[-1] < B('49.77')
-        print('PASS steps',steps,'min y',low_y.str(8),'min C',low_C.str(8))
-        print('entry h',x[-1].lower().str(12),x[-1].upper().str(12))
-        break
-    if e<B('1e-23'):
-        h*=2
-else:
-    raise ArithmeticError('entry not reached')
+
+
+def propagate(x):
+    print('start',[a.str(6) for a in x],flush=True)
+    t=B(0)
+    h=-B(1)/1024
+    low_y=low_C=B(1)
+    steps=0
+    for count in range(3000):
+        end = t+h < B('-.16')
+        trial = B('-.16')-t if end else h
+        result = step(t,x,trial)
+        if result is None:
+            h/=2
+            if abs(h)<B('1e-10'):
+                raise ArithmeticError(t,x)
+            continue
+        x,c,y,e=result
+        steps+=1
+        low_y=min(low_y,y)
+        low_C=min(low_C,c)
+        t+=trial
+        constrain(t,x)
+        if count%100==0 or end:
+            print(count,t.str(7),h.str(4),x[1].str(7),x[-1].str(7),flush=True)
+        if end:
+            assert t.contains(B('-.16'))
+            assert low_y > 0 and low_C > 0
+            assert 0 not in x[-1]
+            print('PASS steps',steps,'min y',low_y.str(8),'min C',low_C.str(8))
+            print('entry h',x[-1].lower().str(12),x[-1].upper().str(12))
+            return x[-1]
+        if e<B('1e-23'):
+            h*=2
+    else:
+        raise ArithmeticError('entry not reached')
+
+
+if __name__ == '__main__':
+    offset = propagate(start())
+    assert B('49.75') < offset < B('49.77')

@@ -45,18 +45,19 @@ def rhs(z,state):
 
 
 data = [0,float(bg[-2][0].real),float(s0.real),0,1,float(v0.real),Z0,u0,h0]
-print('bounce h',h0)
-for method in ('DOP853','Radau'):
-    for tol in (1e-9,1e-11):
-        sol = solve_ivp(rhs,(0,-.16),data,method=method,rtol=tol,atol=tol*1e-8)
-        assert sol.success and sol.t[-1]==-.16
-        print(method,tol,'entry h',sol.y[-1,-1])
+if __name__ == '__main__':
+    print('bounce h',h0)
+    for method in ('DOP853','Radau'):
+        for tol in (1e-9,1e-11):
+            sol = solve_ivp(rhs,(0,-.16),data,method=method,rtol=tol,atol=tol*1e-8)
+            assert sol.success and sol.t[-1]==-.16
+            print(method,tol,'entry h',sol.y[-1,-1])
 
-# A constant offset of h is conserved. Check a forward replay with h(entry)=0.
-start = sol.y[:,-1].copy()
-start[-1] = 0
-back = solve_ivp(rhs,(-.16,0),start,method='DOP853',rtol=1e-12,atol=1e-20)
-assert back.success and back.t[-1]==0
-print('synchronized bounce h',back.y[-1,-1])
-print('largest absolute return error excluding h',max(abs(back.y[:-1,-1]-data[:-1])))
-print('offset check',back.y[-1,-1]+sol.y[-1,-1]-h0)
+    # A constant offset of h is conserved. Check a forward replay with h(entry)=0.
+    start = sol.y[:,-1].copy()
+    start[-1] = 0
+    back = solve_ivp(rhs,(-.16,0),start,method='DOP853',rtol=1e-12,atol=1e-20)
+    assert back.success and back.t[-1]==0
+    print('synchronized bounce h',back.y[-1,-1])
+    print('largest absolute return error excluding h',max(abs(back.y[:-1,-1]-data[:-1])))
+    print('offset check',back.y[-1,-1]+sol.y[-1,-1]-h0)

@@ -1,6 +1,6 @@
-# Synchronization limits the order to at most four in the elapsed box
+# Synchronization gives a sharp maximum of four in the elapsed box
 
-The [exceptional elapsed example](EXCEPTIONAL.md) permits a free clock displacement. If observers instead start with equal readings on the paper's contracting field surface φ = −0.16, **no solution in this box can cancel even the first five consecutive coefficients** of the same cubic Ricci signal. The signal therefore has a nonzero coefficient at or before order four. We do not establish attainment of order four.
+The [exceptional elapsed example](EXCEPTIONAL.md) permits a free clock displacement. If observers instead start with equal readings on the paper's contracting field surface φ = −0.16, **no solution in this box can cancel even the first five consecutive coefficients** of the same cubic Ricci signal. The signal therefore has a nonzero coefficient at or before order four. At every point in the box a unique choice of the five response data attains order four under synchronization.
 
 This is a local exclusion in the reduced equations, at exact k = 8.906660565627987 × 10⁻⁶, A = 1 and
 
@@ -27,3 +27,18 @@ sed "s/N=14/N=16/;s/,24,fit=True/,32,fit=True/;s/1e-17/1e-20/g;s/1e-23/1e-27/g" 
 ```
 
 This varies numerical settings within a single implementation. Outside reproduction remains open.
+
+
+## Why fourth order is attainable everywhere in this box
+
+Use H for the five-by-five response matrix of orders 0 through 4. Let r₀ be the unique five-row fit above. Set r₁ = 10⁻⁹ H⁻¹ e₅, where e₅ selects the last row. Then r₀ + λ r₁ gives every fit of the first four rows, with fourth Taylor coefficient 10⁻⁹ λ. This follows directly by multiplying through by H.
+
+At fixed background and fixed linear wave, entry displacement is affine in these five data. Subtracting two trajectories removes the quadratic wave sources from the scalar and displacement equations. Thus the **difference** trajectory uses zero A and v during propagation, while the calculation of H still uses the physical wave. Cubic tensor data never drive the clock. The [slope calculation](attain.py) obtains r₁ using signed minors of the first four rows, then propagates its scalar and clock components. All interval enclosures include the full original box.
+
+The [entry response](attain-output.txt) per unit λ lies between −22.880 and −22.877. Write this response as S and the original entry displacement as B. The unique synchronized fit has λ = −B/S. For every point in the box the resulting fourth Taylor coefficient satisfies
+
+    2.17484 × 10⁻⁹ < c₄ < 2.17523 × 10⁻⁹.
+
+This is a bound on a local coefficient when the preceding four coefficients vanish and A = 1. It supplies no lower bound on an observable at finite time or on a wave of arbitrary normalization.
+
+Run `python attain.py`. For a numerical comparison, `python attain_check.py` uses SciPy and replaces the fifth row with a directly integrated entry condition. [Two solvers](attain-check-output.txt) give c₄ ≈ 2.17503543 × 10⁻⁹ at the center. The small printed radii cover arithmetic on the numerical values only. They do not bound integration error. The two paths share the bounce equations.

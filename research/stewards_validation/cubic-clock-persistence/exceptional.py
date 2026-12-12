@@ -39,6 +39,10 @@ def forms(bg, clock, outer=False, fit=False):
         # Cramer numerators, replacing each response column by minus the forcing.
         blocks = blocks[-1:] + [[r[1:i]+[[-x for x in r[0]]]+r[i+1:] for r in first]
                                for i in range(1,d)]
+    if fit == 'slope':
+        # Last column of inverse H by cofactors (zero-based row 4).
+        assert d == 6
+        blocks = blocks[:1]+[[r[1:i]+r[i+1:] for r in first[:-1]] for i in range(1,d)]
     for block in blocks:
         degree = sum(len(p)-1 for p in block[0])
         if outer:
@@ -55,7 +59,7 @@ def forms(bg, clock, outer=False, fit=False):
     return result
 
 
-def enclose(clock, center, t0, N, fit=False):
+def enclose(clock, center, t0, N, fit=False, radius="1e-7"):
     box = center + acb(arb(0,'1.0001e-4'),arb(0,'1.0001e-4'))
     for coord in ((box-center).real,(box-center).imag):
         assert coord.lower() < -arb('1e-4') and coord.upper() > arb('1e-4')
@@ -77,7 +81,7 @@ def enclose(clock, center, t0, N, fit=False):
                 if n==0:
                     a += arb(0,(error*bound).upper())
                 for h in range(j+1):
-                    coeff[n,h] = coeff.get((n,h),arb(0))+a*comb(j,h)*t0**(j-h)*arb('1e-7')**h
+                    coeff[n,h] = coeff.get((n,h),arb(0))+a*comb(j,h)*t0**(j-h)*arb(radius)**h
         out.append(coeff)
     return out
 
