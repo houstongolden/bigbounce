@@ -72,23 +72,23 @@ def compute(p, z, observe=None):
     return rates if observe is None else rows
 
 
-def series(p, z, n):
+def series(p, z, n, rhs):
     data = [[u] for u in z]
     for k in range(n):
-        f = compute(Poly([p, 1]), [Poly(row) for row in data])
+        f = rhs(Poly([p, 1]), [Poly(row) for row in data])
         for row, v in zip(data, f, strict=True):
             row.append(v[k]/(k+1))
     return data
 
 
-def trial(p, z, h):
+def trial(p, z, h, rhs=compute):
     T = p.union(p+h)
     span = A(0).union(h)
     box = [u+A(0, 3*abs(h*v).upper()+A('1e-33'))
-           for u, v in zip(z, compute(p, z), strict=True)]
+           for u, v in zip(z, rhs(p, z), strict=True)]
     for _ in range(5):
         try:
-            rates = compute(T, box)
+            rates = rhs(T, box)
         except AssertionError:
             return
         image = [u+span*v for u, v in zip(z, rates, strict=True)]
@@ -97,11 +97,11 @@ def trial(p, z, h):
         box = [a.union(b)+A(0, a.rad()/2) for a, b in zip(image, box)]
     else:
         return
-    rem = [row[-1]*h**N for row in series(T, box, N)]
+    rem = [row[-1]*h**N for row in series(T, box, N, rhs)]
     if not all(abs(v) < A('1e-24') for v in rem):
         return
     out = []
-    for row, error in zip(series(p, z, N-1), rem, strict=True):
+    for row, error in zip(series(p, z, N-1, rhs), rem, strict=True):
         val = A(0)
         for coef in reversed(row):
             val = val*h+coef
@@ -109,14 +109,14 @@ def trial(p, z, h):
     return out, all(abs(v) < A('1e-30') for v in rem)
 
 
-def walk(p, z, end, direction):
+def walk(p, z, end, direction, rhs=compute):
     step = A(direction)/2048
     count = 0
     while True:
         last = direction*(p+step-end) > 0
         h = end-p if last else step
         assert direction*h > A('1e-14')
-        result = trial(p, z, h)
+        result = trial(p, z, h, rhs)
         if result is None:
             step = h/2
             continue

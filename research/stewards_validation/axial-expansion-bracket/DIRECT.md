@@ -40,3 +40,5 @@ Both endpoint determinants exclude zero. Both same-clock entry/exit row determin
 ## Manuscript assessment
 
 Use as a scoped example of endpoint dependence if the underlying reduction survives referee review. Keep the interval details in a supplement. The existence of bounce solutions, gauge-sensitive propagation and anisotropic perturbation theory have substantial prior work. Compare [DHOST Bounce](https://arxiv.org/abs/2002.08269), [Allen and Wands on propagation through a bounce](https://arxiv.org/abs/astro-ph/0404441), [anisotropic Horndeski perturbations](https://arxiv.org/abs/2305.19171) and [Hamiltonian perturbations in Bianchi I](https://arxiv.org/abs/2003.08428). These papers set context for the calculation. This limited search establishes no priority. No measured signal or preferred physical clock follows.
+
+A subsequent [two-variable contraction test](CROSSING.md) establishes local existence and uniqueness separately from shooting. The wider strip still uses the shooting proof.
