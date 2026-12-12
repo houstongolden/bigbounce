@@ -34,6 +34,8 @@ The last two columns reuse the central joint coefficients. In the final row the 
 
 The comparison assumes access to both components of each channel over the window. It does not establish a detection threshold, specify an instrument, or prove unique reconstruction. Allowing still higher independent scalar harmonics could move the ambiguity to additional channels. Requiring equal incoming strain and shear would further restrict the free tensor data.
 
+The [precision test](CHANNEL-PRECISION.md) relaxes equal weights and derives the separation criterion for additive errors.
+
 ## Reproduction
 
 Use the [existing extracted kit](SEVENTH.md) and the stored weak directions from the [window test](TRANSPORT-WINDOW.md).

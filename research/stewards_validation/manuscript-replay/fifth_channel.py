@@ -77,6 +77,10 @@ def experiment(early,end,method):
             obs,y = zip(*(sample(t,ans.sol(t)) for t in center+offsets),strict=True)
             weights = np.tile(w,8)/np.array(y)
             return (np.sqrt(weights/weights.sum())[:,None,None]*np.array(obs)).reshape(-1,7)
+        if os.environ['SEVENTH_MODE'].endswith(',precision'):
+            from channel_precision import evaluate
+            evaluate(method,factor,label,window(end),sample(early,start)[0])
+            continue
         all_windows = [window(end+d) for d in (0.,-.004,.004)]
         train,left,right = [M.reshape(-1,4,7)[:,:2,[0,1,2,3,6]].reshape(-1,5) for M in all_windows]
         for cols in (2,3,4):

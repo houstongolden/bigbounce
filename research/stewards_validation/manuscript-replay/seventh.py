@@ -102,7 +102,7 @@ def experiment(initial,early,cut,end,rhs,read):
         from rival import full_check
         full_check(early,end,method,rhs,read)
         return
-    if options==['fifth']:
+    if options in (['fifth'],['precision']):
         from fifth_channel import experiment as fifth
         fifth(early,end,method)
         return
