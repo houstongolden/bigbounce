@@ -4,7 +4,8 @@ from pathlib import Path
 
 if not __debug__:
     raise RuntimeError("Assertions required")
-budget=sys.argv[2:]==['budget']
+hom4=sys.argv[2:]==['hom4']
+budget=hom4 or sys.argv[2:]==['budget']
 contrast=budget or sys.argv[2:]==['contrast']
 pullback=contrast or sys.argv[2:]==['pullback']
 conditioning=sys.argv[2:]==['conditioning']
@@ -22,7 +23,7 @@ if sys.argv[1]!='refined':
         data=subprocess.check_output(['git','archive',ref,*paths],cwd=here.parents[3])
         with tarfile.open(fileobj=io.BytesIO(data)) as archive:
             archive.extractall(tmp,filter='data')
-        sys_flags=['budget'] if budget else ['contrast'] if contrast else ['pullback'] if pullback else ['compare'] if compare else ['conditioning'] if conditioning else []
+        sys_flags=['hom4'] if hom4 else ['budget'] if budget else ['contrast'] if contrast else ['pullback'] if pullback else ['compare'] if compare else ['conditioning'] if conditioning else []
         subprocess.run([sys.executable,'-B',here,'refined']+sys_flags,cwd=Path(tmp)/paths[2],check=True)
     sys.exit()
 
@@ -181,6 +182,10 @@ def shoot(method,p4,rule='canonical'):
         print(*('%.10g'%a for a in row),flush=True)
         out.append(row)
     return np.array(out)
+if hom4:
+    from volume_four import check
+    check(shoot,cut,end)
+    sys.exit()
 if budget:
     from exit_budget import check
     check(shoot,rhs,read,cut,end)
