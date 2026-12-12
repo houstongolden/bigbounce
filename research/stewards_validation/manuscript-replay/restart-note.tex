@@ -1,0 +1,42 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.94in]{geometry}
+\usepackage{amsmath,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\definecolor{ink}{HTML}{194A68}
+\begin{document}
+{\color{ink}\sffamily\bfseries BIGBOUNCE\quad /\quad CUBIC RESPONSE\hfill REFEREE SUPPLEMENT}
+\par\bigskip
+{\LARGE\bfseries What does matching the curvature leave free?\par}
+The sign of the first correction depends on which fourth harmonic is held fixed. We find opposite signs at the same field time for two preparations that agree in the third curvature harmonic and its first derivative at restart through fifth order.
+
+\textbf{Controlled comparison.} Fix the incoming phase at $0.6128801228754006$ radians on the equal-energy circle, chosen for a large cubic response at the reference exit. Set the early higher-order data to zero in the specified canonical convention. At $\phi=-0.020392528009241486$, clear the order-two scalar pair on one branch and rematch the tensor pair at orders three and five. Carry the order-four mode-two pair. For mode four either carry its canonical pair or preserve the order-four harmonics of transverse area and one further local field, as indicated below.
+
+\textbf{Readout.} Write $C,M$ for the carried and matched pairs of third-harmonic curvature and proper-time slope divided by the instantaneous third-mode frequency, after division by $\epsilon^3$. Set $\sigma=\epsilon^2$. The norms are instantaneous or root mean square in background proper time over a symmetric field window about $\phi=0.0931431588607898$. For $D=M-C$ and $Q=\|D\|/\|C\|$,
+\[
+ Q'(0)=Q(0)\left(\frac{\langle D,D'\rangle}{\|D\|^2}
+                  -\frac{\langle C,C'\rangle}{\|C\|^2}\right)_{\sigma=0}.
+\]
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{$Q'(0)$ by restart prescription}\\
+Field half-width & $Q(0)$ & Canonical & Area + kinetic ratio & Area + expansion\\
+\midrule
+Instant & 2.0844 & $-0.42167$ & $-0.02814$ & $+0.11532$\\
+0.0001 & 1.9788 & $-0.41693$ & $-0.04287$ & $+0.09349$\\
+0.0005 & 1.2440 & $-0.32791$ & $-0.08815$ & $-0.00075$\\
+0.001 & 0.9798 & $-0.28232$ & $-0.08953$ & $-0.01925$\\
+0.005 & 0.8361 & $-0.27560$ & $-0.10698$ & $-0.04551$\\
+0.01 & 0.7988 & $-0.26861$ & $-0.10711$ & $-0.04824$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{A sensitivity check.} At half-width $0.0005$, replacing the early canonical prescription with zero fourth harmonics of area and kinetic ratio changes the expansion column to $+0.00426$. The three widest windows retain negative slopes across the nine tested canonical-zero and local combinations.
+
+\textbf{Limits.} These are different preparations on a fixed field slice. No transition law is derived. The calculation neither selects a physical preparation nor controls the remainder at finite amplitude. The matched quantity is a single harmonic, not the complete induced metric and its evolution.
+
+{\small\color{ink}\sffamily Review draft $\cdot$ See RESTART.md for constraints and REFEREE.md for offline replay.}
+\end{document}

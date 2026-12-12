@@ -6,7 +6,7 @@ if not __debug__:
     raise RuntimeError('Assertions required')
 root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
-parser.add_argument('stage',choices=['verify','axial','cubic','preparation','papers','all'])
+parser.add_argument('stage',choices=['verify','axial','cubic','preparation','restart','papers','all'])
 parser.add_argument('output',type=Path,help='fresh output directory')
 args=parser.parse_args()
 for line in (root/'SHA256SUMS').read_text().splitlines():
@@ -66,6 +66,26 @@ if active('preparation'):
         assert float(row[3])<1e-12 and float(row[5])<1e-10
         for value,target in zip(row[-4:],ref.split()[-4:]):
             assert abs(float(value)-float(target))<1e-11
+if active('restart'):
+    import math,shutil
+    cwd=root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'
+    command=python+[root/'quintic.py','refined']
+    run('conditioning',command+['conditioning'],cwd)
+    for name,flags in [('quintic',[]),('restart',['compare'])]:
+        actual=run(name,command+flags,cwd).splitlines()
+        expected=(root/(name+'.txt')).read_text().splitlines()
+        for line,reference in zip(actual,expected,strict=True):
+            for token,target in zip(line.split(),reference.split(),strict=True):
+                try:
+                    value=float(target)
+                except ValueError:
+                    assert token==target,(name,token,target)
+                else:
+                    assert math.isclose(float(token),value,rel_tol=3e-5,abs_tol=1e-12),(name,token,target)
+    # The comparison script reads its siblings. Use fresh runs, never the frozen examples.
+    shutil.copyfile(root/'compare_rules.py',out/'compare_rules.py')
+    run('signs',python+[out/'compare_rules.py'],out)
+    run('note',python+[root/'check_note.py',out])
 if active('papers'):
     run('build',python+['candidates.py',out/'papers'])
     for kind,slug in [('axial','axial-constraint-transfer'),('cubic','cubic-boundary-response')]:

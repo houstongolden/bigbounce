@@ -39,10 +39,24 @@ for name in ['axial-review.pdf','cubic-review.pdf','fixed_clocks.cpp','wave_scan
              'proper_phase.py','wave-scan.txt','proper-phase.txt','fixed-clocks.txt',
              'axial.tex.in','cubic.tex.in','ROBUSTNESS.md']:
     files[name]=read(review,packet+name)
-for name in ['candidates.py','check_candidates.py','pinned_input.py','referee.py','REFEREE.md']:
+for name in ['candidates.py','check_candidates.py','pinned_input.py','referee.py','REFEREE.md','restart-note.tex','restart-note.pdf','check_note.py']:
     files[name]=(root/name).read_bytes()
 for name in ['preparation.py','preparation.txt','PRIOR-ART.md']:
     files[name]=read('a9686f86b111e3b710379a1c01aa9a5e96083beb',packet+name)
+higher='e97a5ee4ccb70d3f9ec96777b2852219bd77484f'
+restart='c20c70ba6385c7c29e7de2fa321cfe50bac0fcc8'
+for name in ('fourth_flow.py','fourth_sources.py','clock_replay.py','clock_graph.py',
+             'two-output.txt','matched_curvature.py','paper_check.py','FOURTH.md','FIFTH.md'):
+    freeze(higher,cu+name)
+for path in subprocess.check_output(['git','ls-tree','--full-tree','-r','--name-only',higher,
+        'papers/cubic-boundary-response/code'],cwd=root,text=True).splitlines():
+    if path.endswith('.py'):
+        freeze(higher,path)
+freeze(higher,'papers/cubic-boundary-response/data/transport-replay.json')
+for name in ('quintic.py','compare_rules.py','quintic.txt','restart.txt','QUINTIC.md',
+             'RESTART.md','MARGIN.md','SLICE-PAIR.md','slice_pair.png','EXIT-PAIR.md',
+             'slice_pair.txt','margin.txt','pair28.txt','pair36.txt','fieldpair.txt','windows.txt'):
+    files[name]=read(restart,packet+name)
 files['SHA256SUMS']=''.join(hashlib.sha256(data).hexdigest()+'  '+name+'\n'
                             for name,data in sorted(files.items())).encode()
 with zipfile.ZipFile(sys.argv[1],'x') as out:

@@ -22,7 +22,7 @@ For the full test, install a C++17 compiler, pkg-config with MPFR and GMP, pdfLa
 
     python3.12 -m venv ../review-env
     . ../review-env/bin/activate
-    python -m pip install numpy==2.5.5 scipy==1.18.1 matplotlib==3.11.2 python-flint==0.9.0
+    python -m pip install numpy==2.5.5 scipy==1.18.1 matplotlib==3.11.2 python-flint==0.9.0 sympy==1.14.0
     python -B referee.py all ../full-check
 
 Each invocation requires a fresh output directory. To isolate a failure run the stages separately.
@@ -49,3 +49,21 @@ The kit includes a later [prior-art comparison and physical interpretation](PRIO
     python -B referee.py preparation ../preparation-check
 
 This compares the early data recovered by two backward integrations with the signed values in preparation.txt. A reproducible difference in the early data would confirm that the matched reset compares different preparations, even though two measured quantities coincide at the restart.
+
+## Fifth-order restart supplement
+
+Read the [one-page note](restart-note.pdf) alongside the cubic draft. It is proposed additional material and does not change either manuscript. See [restart prescriptions](RESTART.md), [tensor evolution](QUINTIC.md) and the frozen [scalar constraints](frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence/FOURTH.md). The additional replay requires SymPy, NumPy and SciPy.
+
+    python -B referee.py restart ../restart-check
+
+This stage uses only bundled sources and also runs under all. It recomputes both solver blocks, compares each numeric field to the frozen logs, and checks the signs, sensitivity exception and every row in the note source against fresh output. The note PDF is supplied separately from the two manuscript builds. To typeset it, run pdfLaTeX twice on restart-note.tex.
+
+Try to falsify the sign change by reconstructing the order-four constraints independently, checking how the early data transform under a boundary term and carrying the same lower-order state through the rematch. Establish whether a physical preparation mechanism allows both sets of data before inferring anything about an actual cosmological transition.
+
+### Scope against related work
+
+- [Xue et al., Eq. 70 and Fig. 9](https://arxiv.org/pdf/1308.3044#page=22) already decompose a simulated bounce into Fourier modes of integrated expansion. Higher harmonics through a bounce alone do not establish novelty.
+- [Arroja et al., Sections IV and V](https://arxiv.org/pdf/0907.3618) study second-order tensor matching at a transition, including how the chosen hypersurface matters. Here the field slice stays fixed while the preparations differ.
+- [Nishi et al., Eq. 32 and following](https://arxiv.org/pdf/1401.1045#page=5) derive junction conditions for linear perturbations in Horndeski theory. Equality of a projected harmonic in our comparison does not impose those junction conditions.
+
+The candidate contribution is the explicit sign contrast in the specified reduced model, with both curvature values and slopes rematched. This targeted comparison cannot establish priority. A prior equivalent response calculation or a constraint that excludes either preparation would weaken the claim.
