@@ -2,3 +2,4 @@ PASS second variation, boundary term, shift and half momentum
 PASS lapse, expansion, symplectic flow, ratio and sensitivity equations
 PASS two-time symmetrized covariance determinant
 PASS background Euler equations, on-shell identities and constraint propagation
+PASS kinetic-slice lapse, shift, trace, local time offset and endpoint sensitivity

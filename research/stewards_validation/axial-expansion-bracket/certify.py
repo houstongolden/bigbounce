@@ -4,8 +4,10 @@ from flint import arb as B, arb_series as Series, ctx
 ctx.prec = 256
 ORDER = 20
 ctx.cap = ORDER + 2
-models = [(300, 600000, '0.45599845', '0.45599847'),
+field_models = [(300, 600000, '0.45599845', '0.45599847'),
           (0, 2000000, '0.38233439', '0.38233441')]
+kinetic_models = [(300, 600000, '0.43315585', '0.43315588'),
+                  (0, 2000000, '0.36693068', '0.36693071')]
 
 
 def profile(t, amplitude, left, right):
@@ -148,15 +150,27 @@ def coefficients(state, w_over_s, C, a2, a3):
     return D, delta, w, C, F*q0, G*q0, 3*b/(2*C)
 
 
-def boundary(p, state, w_over_s, a2, a3):
-    _, C = field(p, *state[:3])
-    D, delta, w, C, _, Gq, tau = coefficients(state, w_over_s, C, a2, a3)
+def boundary(p, state, w_over_s, model, x, kinetic):
+    rates, C = field(p, *state[:3])
+    D, delta, w, C, _, Gq, tau = coefficients(state, w_over_s, C, *model[:2])
+    tau_x = B(0)
+    if kinetic:
+        # Each X surface is a local graph over the corresponding field slice.
+        # rates are phi derivatives. y / ydot = 1 / (dy/dphi).
+        assert abs(rates[1]) > 0
+        tau_x = state[3]/(rates[1]*C)
+        tau = tau - 3*rates[0]*state[1]/(rates[1]*C) + tau_x*x
     assert 1+tau*D > 0 and w > 0
-    S = tau/(w*(1+tau*D))
-    return S*delta**2, S*Gq, w*(1+tau*D)
+    W = w*(1+tau*D)
+    S = tau/W
+    S_x = tau_x/(W*(1+tau*D))
+    factor = delta**2+Gq*x
+    return S*factor, S*Gq+S_x*factor, W
 
 
-def certify(initial, seed):
+def certify(initial, seed, kinetic):
+    models = kinetic_models if kinetic else field_models
+    print('clock', 'kinetic X' if kinetic else 'field', flush=True)
     scale = -initial[0]/initial[2]
     x_band = B(0).union(B(1))
     def samples(model):
@@ -164,8 +178,8 @@ def certify(initial, seed):
     assert D_value(initial) < 0
     init = list(initial)
     for model in models:
-        u, v, _ = boundary(ENTRY, initial, scale, *model[:2])
-        init.extend([u+v*x for x in samples(model)]+[v, B(0)])
+        data = [boundary(ENTRY, initial, scale, model, x, kinetic) for x in samples(model)]
+        init.extend([row[0] for row in data]+[data[0][1], B(0)])
 
     def rhs(p, state):
         H, y, s, q0 = state[:4]
@@ -195,11 +209,12 @@ def certify(initial, seed):
     assert D_value(out) > 0
     print('PASS: D crosses once with positive derivative; constraint enclosures contain zero')
     for j, model in enumerate(models):
-        norm_in = boundary(ENTRY, initial, scale, *model[:2])[2]
-        u, v, norm_out = boundary(EXIT, out, scale, *model[:2])
+        norm_in = boundary(ENTRY, initial, scale, model, x_band, kinetic)[2]
+        data = [boundary(EXIT, out, scale, model, x, kinetic) for x in samples(model)]
+        _, derivative, norm_out = data[0]
         i = 4+5*j
-        _, left, right = [out[i+k]-u-v*x for k,x in enumerate(samples(model))]
-        slope = out[i+3]-v
+        _, left, right = [out[i+k]-row[0] for k,row in enumerate(data)]
+        slope = out[i+3]-derivative
         print('model', model, 'slope', slope.str(12), 'left', left.str(12),
               'right', right.str(12), flush=True)
         zeta = out[i+4].exp()
@@ -208,8 +223,11 @@ def certify(initial, seed):
         gain = norm_out/norm_in/zeta
         print('gain at root', gain.str(14), 'power ratio', (gain*gain).str(14), flush=True)
         assert slope > 0 and left < 0 < right
-        assert B('.9995730') < gain < B('.9995731')
-        assert B('.9991461') < gain*gain < B('.9991463')
+        if kinetic:
+            assert B('.999') < gain < B('1.001')
+        else:
+            assert B('.9995730') < gain < B('.9995731')
+            assert B('.9991461') < gain*gain < B('.9991463')
 
 
 if __name__ == '__main__':
@@ -220,5 +238,6 @@ if __name__ == '__main__':
         assert sign*(entry(center+sign*radius)[1]-B('.01')) > 0
     initial, frac = entry(center+B(0, radius))
     assert frac.contains(B('.01'))
-    certify(initial, center+B(0, radius))
+    for kinetic in (True, False):
+        certify(initial, center+B(0, radius), kinetic)
     print('PASS: one simple expansion bracket zero per model for 0 < r <= 1')

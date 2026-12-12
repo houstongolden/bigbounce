@@ -102,3 +102,26 @@ assert cancel(euler(LP.subs(at_bg))-2*hom)==0
 assert cancel(dot(constraint)+3*H*constraint)==0
 assert 3*R(3,1000)==R(9,1000) and 6*R(3,1000)**2==R(54,10**6)
 print('PASS background Euler equations, on-shell identities and constraint propagation')
+
+# Tilt the two endpoint surfaces locally. In -+++ convention at fixed new
+# coordinates, old t = new t + e T cos(kz). Pull back the t,z metric block.
+T0, Td, k, az, shift, pd, ld, yd = symbols('T Td k az shift pd ld yd',nonzero=True)
+base = Matrix([[-1-2*e*a*co, az**2*e*shift*si/k],
+               [az**2*e*shift*si/k, az**2*(1+2*e*l*T0*co)]])
+jac = Matrix([[1+e*Td*co, -e*k*T0*si],[0,1]])
+tilt = jac.T*base*jac
+alpha_new = simplify(-diff(tilt[0,0],e).subs(e,0)/(2*co))
+xi_new = simplify(diff(tilt[0,1],e).subs(e,0)*k/(si*az**2))
+# Since the spatial field gradient is first order, it enters X only at O(e²).
+X_new = (y+e*(y*Td+yd*T0)*co)**2/(2*(1+e*alpha_new*co)**2)
+Tkin = y*a/yd
+assert simplify(diff(X_new,e).subs({e:0,T0:Tkin})) == 0
+K_new = 2*(j+pd*T0+p*Td)+ld*T0+l*Td-xi_new-(2*p+l)*alpha_new
+K_old = 2*j-shift-(2*p+l)*a
+assert simplify(K_new-K_old-(2*pd+ld-k**2/az**2)*T0) == 0
+tau0, tx = symbols('tau0 tx')
+tau_tilt = tau0+tx*x
+S = tau_tilt/(w*(1+tau_tilt*D))
+assert simplify(diff(S,x)-tx/(w*(1+tau_tilt*D)**2)) == 0
+assert simplify((K_new-K_old).subs(T0,Tkin).diff(Td)) == 0
+print('PASS kinetic-slice lapse, shift, trace, local time offset and endpoint sensitivity')

@@ -66,3 +66,27 @@ Two point seeds on opposite sides of the 1% target are tested at entry. A third 
 Each step uses ball arithmetic at 256 bits. For clock hull T, signed step b and candidate box U require the initial enclosure plus hull(0,b) f(T,U) strictly inside U. On the positive y,s,C domain the system is analytic, so the first-exit argument encloses each trajectory. The endpoint uses the degree-19 Taylor polynomial and an interval for the order-20 coefficient throughout that box times b²⁰. Coefficients are generated recursively from the ODE, dividing coefficient j of the rate by j+1. Step rejection only controls enclosure size. At the return to φ=0, reuse the prescribed bounce background enclosure for H,y,s. Keep all transported quantities including q₀. This removes interval widening without changing the exact solution. On any accepted box containing a possible D zero the derivative dD/dφ is strictly positive. Opposite endpoint signs then imply exactly one crossing.
 
 An initial direct round trip lost enclosure near exit. A wider seed interval subsequently left the narrow sign tests unresolved. The final calculation tightens the seed calibration and explicitly bounds ζ and the gain. A failed enclosure has no physical interpretation. Reproduction with another validated integrator would test the implementation independently.
+
+## A physical change of slicing
+
+Use the two local constant-X surfaces passing through the same background entry and exit events, separately. X=y²/2 on the background. On field slices δX=−y²α. Let T be the displacement in proper time to the local kinetic surface. The uniform-X condition is
+
+    −y²α + y ẏ T = 0,     T = yα/ẏ.
+
+The interval test excludes ẏ=0 at each endpoint. It does not require a globally monotonic X. In fact the direct check gives opposite signs of ẏ at the endpoints. Propagation continues in the regular field coordinate, and the new endpoint functionals are evaluated on the original solution.
+
+For the coordinate pullback t_old = t_new + T cos(kz) to first order, the lapse amplitude changes by Ṫ and the shift divergence by +qT. The transverse metric exponent changes by pT and the longitudinal one by ℓT. In the trace, the terms proportional to Ṫ cancel. Thus the trace of the extrinsic curvature **normal to the new surface** has perturbation
+
+    δK_X = δK_φ + (3 Ḣ − q) T.
+
+The term −qT matters. Simply evaluating the old scalar at the displaced time would omit the tilt of the normal. [action.py](action.py) checks the lapse, shift and trace by pulling back the metric and transforming X. No extra spatial gauge condition is needed for the trace because its background is homogeneous.
+
+For the kinetic test alone replace the endpoint τ by
+
+    τ_X = [3b/2 − (3 Ḣ − q₀ x)y/ẏ]/C,
+    ∂ₓτ_X = q₀ y/(C ẏ),
+    ∂ₓS_X = (∂ₓτ_X)/[w(1+τ_X D)²].
+
+Use this S at both endpoints and differentiate the whole product S(Δ²+Gq₀ x) when initializing the sensitivity and subtracting the final term in R′. The bulk rates and the unit determinant are unchanged. The normalization W must be evaluated for the selected clock. These are distinct physical questions about the same background. Their respective roots can differ even though each is invariant under reparameterization of the canonical momentum.
+
+The direct check [compare.py](compare.py) instead adds the changes of all three expansion rates and the shift and lapse to the bare ADM trace. It checks the opposite clock at each candidate zero, and tests an intentionally inconsistent relabeling of the momentum as a negative control.
