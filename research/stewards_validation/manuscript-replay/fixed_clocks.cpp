@@ -109,7 +109,7 @@ int main(){
                 R l=.25L,h=.55L;
                 R fl=determinant(a,l,clock),fh=determinant(a,h,clock);
                 assert(fl*fh<0);
-                for(int k=0;k<36;k++){
+                for(int k=0;k<46;k++){
                     R mid=(l+h)/2, fm=determinant(a,mid,clock);
                     assert(isfinite(fm));
                     if(fm*fl<=0)h=mid;
