@@ -1,6 +1,6 @@
 // Integrate Taylor polynomials exactly when their ordering is fixed.
 // Use the pointwise hull on any unresolved crossover cell.
-I total,partial;
+I total,partial,duration;
 array<I,3> area;
 I logInterval(I a){
     assert(a.pos());
@@ -19,9 +19,11 @@ void checkIntegral(const V &initial,const V &end){
     area={};
 }
 int exactCells=0,mixedCells=0;
-void accumulate_rates(I h,array<I,3> tail){
+void accumulate_rates(I h,array<I,3> tail,const V& box){
     I width=h.pos()?h:0-h;
     assert(width.pos());
+    assert(box[1].pos()&&box[2].inside(hull(0,I(".000002"))));
+    duration=duration+width/box[1];
     I dt=hull(0,h);
     array<I,3> range,mean;
     for(int i=0;i<3;i++){
@@ -71,5 +73,12 @@ int main(){
     I any=ex(partial);
     cout<<"subinterval ";any.show();cout<<endl;
     assert(any.inside(hull(I(".5"),I("2"))));
+    cout<<"duration ";duration.show();cout<<endl;
+    assert(duration.inside(hull(0,I("1.3"))));
+    I smax(".000002"), muMin(".000001"), muMax(".01");
+    I penalty=3*smax+(muMax+9*smax*smax/muMin)/2;
+    I regular=ex(partial+hull(-1,1)*duration*penalty);
+    cout<<"regular amplitude ";regular.show();cout<<endl;
+    assert(regular.inside(hull(I(".52"),I("1.92"))));
     cout<<"PASS"<<endl;
 }

@@ -82,3 +82,5 @@ Each output branch lists the shear and tensor residual intervals in that order. 
 * [DHOST Bounce](https://arxiv.org/pdf/2002.08269#page=8) treats tensor perturbations of its bounce background. The present calculation depends on the explicit profile sign, action and shear calibration in the review draft.
 
 The question for priority review is whether an equivalent uniform finite-interval estimate already exists for this action, norm and calibration. A targeted comparison cannot settle that question. Directional amplification, tensor propagation through a bounce and the Einstein-scalar mode equation all have precedents.
+
+[Unshifted velocity and metric control](ODD-METRIC.md) gives the regular estimate and a counterexample if the gradient is removed.
