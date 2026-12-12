@@ -1,6 +1,6 @@
 # Crossing the directional constraint zero at finite wavelength
 
-**Result for the specified quadratic action.** On the [calibrated cubic interval](ANGLE-CERTIFICATE.md), each fixed finite nonzero Fourier covector has a unique regular linear evolution through its D zero. In transverse spatial gauge the three position and three momentum amplitudes propagate symplectically. The lapse and shift can be recovered there. This is a statement about finite-dimensional modes, with no uniform estimate as frequency tends to infinity.
+**Result for the specified quadratic action.** On the [calibrated cubic interval](ANGLE-CERTIFICATE.md), each fixed finite nonzero Fourier covector has a unique regular linear evolution through its D zero. In transverse spatial gauge the three position and three momentum amplitudes propagate symplectically. The lapse and shift can be recovered there. This argument applies mode by mode. A [separate estimate](UNIFORM.md) treats high frequencies in a constrained norm.
 
 [Symbolic derivation and solver comparison](canonical_block.py) · [Results](canonical-check.txt) · [Interval signs](crossing-order.txt) · [Sign check](crossing_order.py)
 

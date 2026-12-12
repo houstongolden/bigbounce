@@ -1,0 +1,29 @@
+Shift identity, exact inverse, characteristic determinant and energy cancellation passed
+X residual exponents of physical k [-1, 0]
+h residual exponents of physical k [-1, 0]
+a residual exponents of physical k [0]
+w residual exponents of physical k [0]
+PASS: no positive powers in residual, Ddot term essential at D=0
+Exact momentum and shift rows: all k² and longitudinal momentum coefficients passed
+binary64 direct
+30 locations per k, maximum infinity norm of normalized generator mismatch
+k 1.0 error 406.98
+k 10.0 error 4.83893
+k 100.0 error 0.457059
+k 1000.0 error 0.0485947
+k 10000.0 error 0.477664
+65-digit solve, rounded zero-gradient matrix
+30 locations per k, maximum infinity norm of normalized generator mismatch
+k 1.0 error 406.98
+k 10.0 error 4.83893
+k 100.0 error 0.457059
+k 1000.0 error 0.0485946
+k 10000.0 error 0.293729
+65-digit solve, exact longitudinal shift zero
+30 locations per k, maximum infinity norm of normalized generator mismatch
+k 1.0 error 406.98
+k 10.0 error 4.83893
+k 100.0 error 0.457032
+k 1000.0 error 0.0457032
+k 10000.0 error 0.00457032
+Max spurious shift square 1.11e-16
