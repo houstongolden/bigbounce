@@ -37,7 +37,7 @@ The [fixed 16-phase validation](HELDOUT.md) favors retaining the original measur
 
 [Internal critique and fixed-radius test](DESIGN-REVIEW.md) support keeping the design comparison in the supplement. A large unrestricted ratio does not establish physical distinguishability.
 
-**New [seventh-order challenge](SEVENTH.md).** The frozen exit cancellation fails at the next order in four tests. Two additional free initial coefficients restore it at one time. The two-time fit retains a residual. This is a differential series calculation. The nonlinear remainder and physical preparation remain open.
+**New [seventh-order challenge](SEVENTH.md).** The frozen exit cancellation fails at the next order in four tests. Two additional free initial coefficients restore it at one time. The two-time seventh-order residual depends on holding the initial sixth-order fourth harmonic fixed. [Releasing it](MODES.md) nearly cancels that coefficient at both times. The fifth-order mismatch survives. This is a differential series calculation. The nonlinear remainder and physical preparation remain open.
 
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 

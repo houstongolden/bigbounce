@@ -1,6 +1,6 @@
 # Does the exit cancellation survive the next order?
 
-**Only if we allow another adjustment in these four tests.** The [earlier fit](FREE.md) used two free scalar data to match a curvature harmonic and its slope at the exit through fifth order. Holding those fitted data fixed, we find a nonzero seventh-order coefficient in every exit comparison. Two additional initial scalar coefficients can absorb it numerically at that one event. A fit to the original cut and the exit retains a nonzero seventh-order residual.
+**Only if we allow another adjustment in these four tests.** The [earlier fit](FREE.md) used two free scalar data to match a curvature harmonic and its slope at the exit through fifth order. Holding those fitted data fixed, we find a nonzero seventh-order coefficient in every exit comparison. Two additional initial scalar coefficients can absorb it numerically at that one event. The two-time seventh-order residual depends on holding the initial sixth-order fourth harmonic fixed. [Releasing it](MODES.md) nearly cancels that coefficient at both times. The fifth-order mismatch survives.
 
 These are new internal calculations in the same axial reduction. We evolved differences through seventh order, without a full nonlinear solver. There is no claimed error bound at finite amplitude. The calculation covers two selected phases and both lower-order prescriptions in the early-only study. It does not validate the full phase maps, the additional measurement time or the paper's separate restart construction.
 

@@ -99,6 +99,10 @@ if __name__ == '__main__':
         if sys.argv[3:4]==['seventh']:
             shutil.copyfile(Path(__file__).with_name('seventh.py'),runner.with_name('seventh.py'))
             shutil.copyfile(Path(__file__).with_name('cancellation.txt'),runner.with_name('cancellation.txt'))
+            if 'hold' in sys.argv[4:]:
+                shutil.copyfile(Path(__file__).with_name('modes-fits.txt'),runner.with_name('modes-fits.txt'))
+            if set(sys.argv[4:]) & {'extra','hold'}:
+                shutil.copyfile(Path(__file__).with_name('sixth_modes.py'),runner.with_name('sixth_modes.py'))
             os.environ['SEVENTH_MODE'] = ','.join(sys.argv[4:])
             sys.argv[3:] = ['seventh']
         if sys.argv[3:4]==['heldout']:

@@ -83,7 +83,9 @@ def experiment(initial,early,cut,end,rhs,read):
     method,*options = os.environ['SEVENTH_MODE'].split(',')
     assert method in ('DOP853','Radau')
     adjust = options==['retune']
-    assert not options or adjust
+    hold = options==['hold']
+    extra = hold or options==['extra']
+    assert not options or adjust or extra
     cache = {}
     for row in Path(__file__).with_name('cancellation.txt').read_text().splitlines():
         solver,angle,second,fit,_,_,warp,p,*_ = row.split()
@@ -91,7 +93,7 @@ def experiment(initial,early,cut,end,rhs,read):
             continue
         theta = float(angle)
         for kind in (['base','exit'] if fit=='exit' else ['joint']):
-            if adjust and kind=='base':
+            if (adjust and kind=='base') or (extra and kind!='joint'):
                 continue
             a = initial(theta,second,'kinetic')
             if kind!='base':
@@ -99,7 +101,7 @@ def experiment(initial,early,cut,end,rhs,read):
             b = initial(theta,second,'expansion')
             np.testing.assert_array_equal(a[:14],b[:14])
             state = np.r_[a[:14],a[14:18]-b[14:18],0.,0.,a[18:]-b[18:],np.zeros(8)]
-            times = [cut,-.0159,end]
+            times = [-.10,-.05,cut,-.0159,0.,.03,.06,end] if hold else [cut,-.0159,end]
             def integrate(data):
                 state = data.copy()
                 state[28] -= measure(early,state)[2]/9
@@ -115,6 +117,14 @@ def experiment(initial,early,cut,end,rhs,read):
                     output.append(measure(t,z))
                 return np.array(output)
             values = integrate(state)
+            if hold:
+                from sixth_modes import replay
+                replay(theta,second,state,method,times,integrate,values)
+                continue
+            if extra:
+                from sixth_modes import challenge
+                challenge(theta,second,state,method,early,times,integrate,values,cache)
+                continue
             if not adjust:
                 for t,z in zip(times,values):
                     print(method,count,theta,second,kind,t,*z,flush=True)
