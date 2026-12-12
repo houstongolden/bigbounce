@@ -33,13 +33,14 @@ def evaluate(phi,state,step):
         m = local(t,y14+offset*rates)
         return np.array([m[7][2],m[8][1],rhs(t,*sol(t)[:3])[1]])
 
-    da0,da2,ydd = (at(-2*step)-8*at(-step)+8*at(step)-at(2*step))/(12*step)
+    # rhs returns proper-time rates. d(ydot)/dphi = yddot/y already.
+    da0,da2,ydd_over_y = (at(-2*step)-8*at(-step)+8*at(step)-at(2*step))/(12*step)
     p = SimpleNamespace(A=A,v=v,acc=-3*H*v-F*K*K*A,eta=eta,etad=dt[3],
                         L=H+2*s,Ld=Hd+2*sd,H=H-s,Hd=Hd-sd,
                         z=(w-eta)/2+Z*c2,zd=(dt[2]-dt[3])/2+dt[6]*c2,
                         a=(state[8]+state[10])*c1+state[12]*c3,
                         da=(dt[8]+dt[10])*c1+dt[12]*c3,alpha=a0+a2*c2,
-                        adot=y*(da0+da2*c2),beta=0,r=yd/y,ydd=ydd,q=K*K,
+                        adot=y*(da0+da2*c2),beta=0,r=yd/y,ydd=ydd_over_y,q=K*K,
                         shift=xi*np.sin(2*x)/2,h=state[14]+state[15]*c2,
                         j=state[16]*(1-c4))
     L2 = 4.5*v+(2*p.H-2.25*p.L)*A

@@ -12,6 +12,8 @@ def weights():
     mat = arb_mat([[-eb[i],ee[i],ee[i]-ke[i]] for i in (1,2)]+[[1,1,1]])
     d = mat.solve(arb_mat([[0],[0],[1]]))
     assert all(d[i,0]>0 for i in range(3))
+    assert 1 in sum(d[i,0] for i in range(3))
+    # The range is twice the maximum centered magnitude.
     return -d[0,0]/2,(d[1,0]+d[2,0])/2,-d[2,0]/2
 
 

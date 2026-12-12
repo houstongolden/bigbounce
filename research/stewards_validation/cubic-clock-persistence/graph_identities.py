@@ -33,3 +33,21 @@ J2 = eta+L*T
 J4 = etad*T+L*D+Ld*T**2/2+J2**2/2+B*Tx-q*Tx**2/2
 check((1+z*J2+z*z*J4)**2-(1+2*l+2*l**2)*(1+z*z*B*Tx)**2+q*N**2*z*z*Tx**2)
 print('PASS elapsed eikonal and inverse, kinetic inverse, induced axial length')
+
+# Independent trajectory: y(t)=phi'(t), and the paper rhs returns dy/dt.
+time,y0,v0,w0 = s.symbols('time y0 v0 w0',positive=True)
+phi = y0*time+v0*time**2/2+w0*time**3/6
+speed = phi.diff(time)
+rate = speed.diff(time)
+ratio = (rate/speed).subs(time,0)
+Yfield = (rate.diff(time)/speed).subs(time,0)
+assert s.simplify(Yfield-w0/y0)==0
+u = a/ratio
+v = (b+u*ad-Yfield*u**2/2)/ratio
+shift = z*u+z*z*v
+kinetic_residual = (speed.subs(time,shift)**2-
+                    y0**2*(1+z*(a+ad*shift)+z*z*b)**2)
+check(kinetic_residual)
+assert s.simplify(kinetic_residual.subs(a,0).diff(z,2).subs(z,0))==0
+assert s.simplify((speed.subs(time,-z*u)**2-y0**2*N**2).diff(z).subs(z,0))==-4*a*y0**2
+print('PASS nonconstant field speed: positive kinetic sign, Y = d(ydot)/dphi')

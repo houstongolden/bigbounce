@@ -79,3 +79,11 @@ python lapse_weights.py
 Next derive the fourth-order constraints and sources in the same lapse convention. Propagate admissible fourth-order data before assigning physical meaning to any one contribution. A finite wave also needs a controlled remainder and a physically motivated input class.
 
 The synthetic suite also checks 96 incremental fourth-order displacements on top of nonuniform graphs. Uniform and mode-6 changes give zero third-harmonic response. Modes 2 and 4 agree with the analytic displacement factors to absolute tolerance 10⁻¹¹. The shift convention follows the [tensor action audit](../cubic-forcing-audit/README.md).
+
+## Normalization audit
+
+Claude Sonnet 5.5 questioned time units and the factor of two by inspection. The following checks distinguish the conventions.
+
+- The clock displacement is in background proper time. The paper's axial_dhost.rhs returns Ḣ, ẏ and ṡ. Its field integrator divides those by y. Thus the finite-difference derivative of the second rhs component with respect to φ is already ÿ/y. By contrast dα/dφ must be multiplied by y to get α̇. The replay uses both conversions. The kinetic relation y(graph)/N(graph) = y(t) is equivalent to y(graph)/y(t) = N(graph). The symbolic test also expands the squared kinetic relation directly for a cubic polynomial φ(t) with nonconstant speed and checks that reversing the leading shift fails.
+- The cosine Fourier factor 2 mean(...) extracts a coefficient because the mean of cos²(3u) is 1/2. Separately, the three positive difference weights sum to one and act on a range. Minimizing the largest absolute signal by centering divides that range by two. The resulting signed contrast weights need not sum to one. The five-output signed calculation in [the preceding check](clock_budget.py) reaches the same weights without using the range reduction.
+- The six missing values are functionals of a common lapse history. The partial replay prints two clock contrasts and four local response factors at each surface. Only after time integration and combination with the active weights do the four integrals and two endpoint values appear. The direct projection test shares the graph inputs and does not independently derive them.
