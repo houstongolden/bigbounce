@@ -34,4 +34,4 @@ Open review issues include the covariant reduction, independent replication of t
 
 ### Section V.B · page 5
 
-The [seventh-order comparison](EXIT-CONTRAST.md) now follows Table III. The leading difference between preparations survives the specified amplitude relabeling. Its next coefficient depends on how the two histories are extended and labeled. The new conditions match sixth-order differences between alternatives only. The paper makes no finite-amplitude sign prediction.
+The [individual exit calculation](ABSOLUTE-EXIT.md) and [uninterrupted replay](PHYSICAL-EXIT.md) replace the earlier pairwise example after Table III. The quadratic contrast changes sign when each history is matched to its own carried targets. The ordering of the truncated ratios holds across both interpolation segments for the recorded coefficients. Higher-order errors remain unbounded. The selected phase, amplitude convention and initial conditions limit the interpretation.

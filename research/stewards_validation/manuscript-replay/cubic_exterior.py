@@ -291,11 +291,20 @@ anchor = 'The contrast survives removing the denominator.'
 patch(anchor,r'''How much of this difference is fixed? At the reference exit write
 $Q_{\rm exp}-Q_{\rm kin}=a\sigma+b_*\sigma^2+\cdots$.
 Table~\ref{tab:histories} fixes $a\simeq0.143458$.
-In a \href{https://github.com/houstongolden/bigbounce/blob/bd4c84de55a30f08a8e2ba050b2318b9eb852734/research/stewards_validation/manuscript-replay/EXIT-CONTRAST.md}{seventh-order difference calculation}
-we rematch the curvature pair at the cut and set the fifth-order tensor differences in modes one and five to zero.
-Equating the sixth-order scalar pairs in modes two and four gives $b_*\simeq0.001301$.
-Equating instead the sixth-order coefficients of area and either kinetic ratio or expansion between the two alternatives gives $-0.000162$ or $-0.000434$, respectively.
-These extra conditions apply only at that order. Even for fixed histories, relabeling the amplitude by $\tau=\sigma+\kappa\sigma^2$ changes the quadratic coefficient to $b_*-\kappa a$. The leading difference survives this relabeling. We have no remainder bound for either ratio at finite amplitude.
+At the cut we retain the carried fourth-order means and fifth-order tensor pairs in modes one and five, then rematch the third curvature pair through seventh order.
+Copying the carried sixth-order scalar pairs in modes two and four gives $b_*\simeq0.001301$.
+Instead, in those modes we match the sixth-order area and kinetic coefficients to the carried values for one alternative and the area and expansion coefficients for the other.
+Reconstructing both early states and evolving forward without a reset gives $b_*\simeq-0.023314$.
+Even for fixed histories, $\tau=\sigma+\kappa\sigma^2$ replaces $b_*$ by $b_*-\kappa a$.
+
+For the recorded seventh-order exit pairs,
+$Q_{\rm kin}<Q(0)<Q_{\rm exp}$ throughout $0<\varepsilon\le0.2$.
+This holds along the entire segment between the two sixth-order prescriptions.
+Indeed the seventh-order rows depend affinely on the cut data.
+In the \href{https://github.com/houstongolden/bigbounce/blob/c848ea6bf27cdc1a15ae24c3dcd267a0ef9469b4/research/stewards_validation/manuscript-replay/PHYSICAL-EXIT.md}{interpolation check}, the seventh-order contribution changes
+$(\|\mathbf m-\mathbf c\|^2-Q(0)^2\|\mathbf c\|^2)/\sigma$
+by at most $2.85\times10^{-11}$ in magnitude, below the smaller quintic margin $4.57\times10^{-11}$.
+This checks the truncated pairs at the selected phase. We have no nonlinear remainder bound.
 
 '''+anchor)
 # Queue the first clock plot before the single-column clock table.
