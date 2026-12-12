@@ -44,3 +44,5 @@ See [certificate details](PROOF.md), [domain check](DOMAIN.md) and [receipt](rec
 [Entry synchronization](SYNCHRONIZATION.md) limits the order to at most four in the exceptional elapsed box.
 
 [Sharp synchronized orders](SYNCHRONIZATION.md) refine that upper bound. The maximum is four everywhere in the original box. With a different range of incoming directions at the same shears, five is attainable and cannot be exceeded there.
+
+[Joint cancellation at two surfaces](TWO-SURFACE.md) tests how much survives freeing the scalar pair. All three exit clocks can vanish simultaneously, but adding the bounce prevents perfect cancellation for the fixed wave.
