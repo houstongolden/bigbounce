@@ -55,3 +55,5 @@ Replace the integrand by W(t) a(t) P(t,c) for a smooth scalar weight nonzero nea
 A smooth nonzero normalization of the whole row cannot affect its zeros. This is a local statement at second order. It does not establish invariance of higher coefficients or allow independent weights for each state component.
 
 For the proper-time average of δX the weight is proportional to X. On the central trajectory the predicted center coefficient changes from +1.299760 to −0.055053. Four additional solves, both models at half-widths 0.0001 and 0.0002, reproduce the sign change and the two leading fractional Q shifts to within 10⁻⁴ relative. The script normalizes the kinetic weight to X(t)/X(t₀). Thus the instantaneous equivalence of the two zero conditions does not extend to the clock center of their finite averages.
+
+[Fixed initial time and general kernels](WINDOW-FIXED.md) gives the local obstruction to cancelling both averages at one setting and tests the residual directly.
