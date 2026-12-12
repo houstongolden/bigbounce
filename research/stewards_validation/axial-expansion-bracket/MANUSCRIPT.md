@@ -31,3 +31,7 @@ The [spacetime divergence check](NORMAL.md) derives the negative Fourier tilt fr
 - Keep the caveats about calibrated versus nominal shear, positive-profile sign, oblique instability, exterior matching, ultraviolet validity, and the absence of a state or data comparison. This branch is a proposed research supplement. External replication and scientific priority remain open.
 
 [MPFR replication](MPFR.md) checks the six matched clock values with a separate interval backend. It shares the underlying equations and author.
+
+## Clock assumption for the writer
+
+The elapsed-time calculation assumes freely falling probes minimally coupled to the reconstructed metric with negligible stress energy. The determinant compares two specified expansion measurements. Changing the entry prescription changes the set of inputs at equal measured expansion. Changing the exit prescription changes the measurement itself. A zero says that the exit row is proportional to the entry row on this linear solution space. The [test-clock sensitivity calculation](COUPLING.md) varies only the history of an elapsed probe while keeping the endpoint units and entry measurement fixed. Restrict the ordering claim to the reference prescriptions.
