@@ -1,0 +1,161 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.88in,footskip=.42in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\definecolor{ink}{HTML}{162F43}
+\definecolor{sea}{HTML}{00675F}
+\usepackage[colorlinks=true,urlcolor=sea,pdftitle={Directional bounds through constraint crossing in an axisymmetric bounce}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\tagline}[1]{{\small\bfseries\sffamily\color{sea} BIGBOUNCE LAB\quad / \quad REVIEW DRAFT\quad / \quad #1}\par}
+\newcommand{\head}[1]{{\Large\bfseries #1}\par}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\proofs}{\href{https://github.com/houstongolden/bigbounce/tree/3f4b0fcca8240853abb9573d190f5f25576cf9df/research/stewards_validation/manuscript-replay}{reproduction archive}}
+\newcommand{\diag}{\operatorname{diag}}
+\begin{document}
+\color{ink}
+\tagline{12 DECEMBER 2026}
+{\LARGE\bfseries Directional bounds through constraint crossing\\[3pt] in an axisymmetric bounce\par}
+\textbf{Abstract.} A positive axial sound speed can conceal a transverse instability. We ask when a finite set of propagation directions suffices to test an entire angular continuum. For a specified quadratic system on an axisymmetric Bianchi~I background, the kinetically normalized even gradient matrix is affine in the squared sine of the physical angle. Its extreme squared speeds are therefore attained among two directions. For a calibrated cubic curvature correction, interval integration encloses the scaled squared speeds between $0.35$ and $13$ throughout the evolution between two field events. A joint momentum and constraint solve stays invertible through a directional zero. We construct a frequency-independent energy estimate in a constrained norm and identify a tensor cone wider than the metric light cone.
+
+\head{1\quad The model and the question}
+Use reduced Planck units, proper time and directional expansion rates $H-s,H-s,H+2s$. Take the following uniform-field ADM action as the definition of the reconstruction, with lapse $N$, spatial metric $h$, extrinsic curvature $\mathcal K_{ij}$, trace $\mathcal K$ and $X=\dot\phi^2/(2N^2)$:
+\[
+\frac{\mathcal L}{N\sqrt h}=
+\frac{\mathcal K_{ij}\mathcal K^{ij}-\mathcal K^2+F\,{}^{(3)}R}{2}
++P+\frac{\gamma}{3}(\dot\phi/N)^3\mathcal K .
+\]
+Here $P=(1-g)X+5X^2-V$, $\gamma=0.003$, $F=1+f(X)$ and
+\[
+ g=\frac{2.2}{e^{-\sqrt{200}\phi}+e^{\sqrt{50}\phi}},\qquad
+ V=\frac{-2\times10^{-8}}{e^{-\sqrt{20}\phi}+e^{100\sqrt{20}\phi}}.
+\]
+We adopt the positive sign of \arx{1206.2382}{Cai, Easson and Brandenberger}, Eq.~15. The profile printed in \arx{2002.08269v2}{Ilyas et al.}, Eq.~3.2, has the opposite sign. Our choice does not identify their numerical convention. We compare $f=2\times10^6X^3$ with $f=300X^2+6\times10^5X^3$. The correction to the action vanishes on flat homogeneous slices. Our conclusions apply on the interval between the two $g=1$ events. They do not assume an exterior match to standard cosmology.
+
+\textbf{Prior work.} Shear coupling and Hamiltonian evolution are established in Bianchi~I perturbation theory (\arx{0707.0736}{Pereira, Pitrou and Uzan}, Sec.~IV, and \arx{2003.08428}{Agullo, Olmedo and Sreenath}, p.~11). \arx{2305.19171}{Mironov and Shtennikova} exhibit sensitivity to anisotropy in a Horndeski solution (Fig.~3). Our question concerns the angular extrema and constrained evolution of the particular matrices below. We make no claim of generality across scalar--tensor theories.
+\newpage
+\tagline{ANGULAR REDUCTION}
+\head{2\quad Why two directions suffice}
+Fix a nonzero comoving wave covector. Write $k$ for its physical magnitude and $\vartheta$ for the instantaneous angle to the axis. Put $z=\sin^2\vartheta$. With $y=\dot\phi$ at $N=1$, set $b=\gamma y^3$, $G=F-2X f_X$ and
+\begin{align*}
+ \ell&=H+(2-3z)s, & \delta&=3sz/2, & p&=H-s+\delta,\\
+ D&=p-b/2, & \dot k&=-\ell k, &\dot z&=6sz(1-z).
+\end{align*}
+Thus $\dot D=\dot H-(1-3z/2)\dot s+9s^2z(1-z)-\dot b/2$. Holding the physical angle fixed during differentiation would lose the quadratic drift term.
+
+\textbf{Quadratic input.} In the orthonormal frame aligned with the wave, the transverse log metric amplitudes are $\zeta\pm\chi$ and the off-diagonal amplitude is the odd tensor. For the even sector the shift constraint reads $\dot\zeta=(\ell-p)\zeta-\delta\chi+D\alpha$ with lapse perturbation $\alpha$. The gradient terms per volume are $k^2[F(\zeta^2-\chi^2)+2G\alpha\zeta]$. For $D\ne0$, substitute the constraint and integrate the $\zeta\dot\zeta$ term by parts using $d\log(\mathcal V k^2)/dt=2p-\ell$, where $\mathcal V$ is the background volume. With
+\[
+ C=XP_X+2X^2P_{XX}+3Hb+3b^2/4,\quad
+ A=(\ell G+\dot G)D-G\dot D-FD^2,
+\]
+the kinetic and gradient matrices after congruence by $\diag(D,1)$ are
+\[
+ K_D=\begin{pmatrix} C+\delta^2&-\delta\\-\delta&1\end{pmatrix},\qquad
+ P_D=\begin{pmatrix} A&-G\delta\\-G\delta&F\end{pmatrix}.
+\]
+We use the continuous scaled matrices at $D=0$. Their derivation assumes the
+\href{https://github.com/houstongolden/bigbounce/blob/219f8ab74431bd48f064563f0faeb42e515a1984/research/stewards_validation/bianchi-dhost-axial/OBLIQUE-STABILITY.md}{project's quadratic action} including rotation of the physical frame.
+
+\textbf{Proposition.} At fixed time with $C>0$, the smallest and largest squared speeds over all directions occur among $z=0,1$.
+
+\textit{Proof.} The triangular substitution with columns $(1,\delta)^T/\sqrt C$ and $(0,1)^T$ takes $K_D$ to the identity and $P_D$ to
+\[
+ M(z)=\begin{pmatrix}
+ [A+(F-2G)\delta^2]/C &(F-G)\delta/\sqrt C\\
+ (F-G)\delta/\sqrt C & F
+ \end{pmatrix}.
+\]
+The $z^2$ coefficient of $A$ is $9s^2(2G-F)/4$. It cancels identically in $M$. Hence $M(z)=(1-z)M(0)+zM(1)$. Each unit-vector quadratic form lies between the extreme endpoint eigenvalues. Taking extrema proves the claim. The odd speed squared $F$ is already a diagonal entry. The proof also covers coincident eigenvalues. $\square$
+
+\textbf{Diagnostic.} The coefficient of $z^2$ in $\det(P_D-\lambda K_D)$ is $-9s^2(F-G)^2/4$ for every $\lambda$. If $F>0$ and $C>0$, the directions with positive definite scaled gradient matrix therefore form an interval in $z$, possibly empty. This conclusion concerns instantaneous speeds. Finite-time transfer can depend on the whole directional history.
+\newpage
+\tagline{INTERVAL CALCULATION}
+\head{3\quad A continuous test of the cubic trajectory}
+The constraint is $3H^2=(1-g)X+15X^2+3Hb+V+3s^2$. At $H=\phi=0$ choose the larger root in $X$ and $y>0$. The central shear is $1.7725099365127051\times10^{-6}$ with radius $3\times10^{-22}$. Evolve to the two $g=1$ surfaces at $\phi\simeq-0.02039253$ and $0.09314316$. The endpoint seeds bracket $101s^2-H^2=0$ on the contracting surface, giving a solution with $3s^2/\rho=0.01$ there by continuity. Bounds cover the whole seed interval.
+
+Using $\dot s=-3Hs$, evolve in $\phi$ by dividing proper-time rates by $y$. Define $R=(1-g)X+5X^2-V+3(H^2+s^2)$. The other rates satisfy
+\begin{align*}
+ \dot H &=\gamma X\dot y-R/2,\\
+ (C/X)\dot y &=3\gamma XR+g'X-V'-3Hy(1-g+10X+3\gamma Hy).
+\end{align*}
+For the cubic correction, each accepted interval enclosure has $C>0$, $y>0$ and, at both endpoint angles, $P_D-0.35K_D$ and $13K_D-P_D$ positive definite. The preceding proposition gives \textbf{$0.35<c^2<13$ for every angle throughout this interval}.
+
+\begin{center}
+\includegraphics[width=.88\linewidth]{angle-envelope.png}
+\end{center}
+{\small\textbf{Figure 1.} Samples of the central trajectory illustrate the enclosure. The lower panel enlarges the entry region. The plotted samples do not establish the inequalities.}
+
+Arb at 256 bits used 2,441 cells with order-20 Taylor remainders. A separate directed MPFR implementation at 192 bits used 4,235 steps at order 16. Both use Picard inclusion on full step boxes. These implementations share equations and authorship. The mixed correction fails the comparison. At $\phi=-0.01518609$ its lower perpendicular squared speed is approximately $-0.00801$ even though the axial minimum is positive.
+\newpage
+\tagline{CONSTRAINT CROSSING}
+\head{4\quad Regularity of the joint solve}
+The interval calculation also gives a directional ordering. Whenever the angular range of $D$ can contain zero, the Arb run checks $\dot D>0$ at both endpoint angles. The interior derivative is their linear interpolation plus $9s^2 z(1-z)$. Since $D$ starts negative and ends positive for all angles, each fixed comoving direction crosses once. Scaling by $D$ is singular there. We return to the unreduced quadratic system. For $y>0$ the field supplies a time slicing. Nonzero physical wavenumber allows the three spatial gauge conditions setting the longitudinal metric components to zero.
+
+In a physical wave frame let the expansion tensor and the first-order rate increment at zero positions be
+\[
+ H_0=\begin{pmatrix}\ell&m&0\\m&p+\delta&0\\0&0&p-\delta\end{pmatrix},
+ \qquad E=\begin{pmatrix}-\xi&-\sigma/2&-\rho_s/2\\
+ -\sigma/2&u_0+v_0&w_0\\-\rho_s/2&w_0&u_0-v_0\end{pmatrix}.
+\]
+Here $u_0,v_0,w_0$ are metric velocities and the three shifts include one factor of physical wavenumber. Frame derivatives multiply positions. Set $n=1+\epsilon\alpha$, $J=H_0+\epsilon E$, $U=XP_X+2X^2P_{XX}$. The velocity and auxiliary block is the coefficient of $\epsilon^2$ in
+\[
+ \frac{\mathrm{tr}(J^2)-(\mathrm{tr}J)^2}{2n}
+ +\frac{b\,\mathrm{tr}J}{3n^3}+\epsilon^2 U\alpha^2 .
+\]
+Define $B=p+\ell-b$. With $\tilde u=u_0-D\alpha$, $\tilde v=v_0-\delta\alpha$,
+$\tilde\xi=\xi+(B-D)\alpha$ and $\tilde\sigma=\sigma+2m\alpha$, this block becomes
+\[
+ -\tilde u^2+\tilde v^2+w_0^2+2\tilde u\tilde\xi
+ +(\tilde\sigma^2+\rho_s^2)/4+C\alpha^2 .
+\]
+The triangular substitution has determinant one. The four auxiliary variables alone give determinant $-D^2/16$. The three momentum definitions and four constraints together give \textbf{$-C/16$} in the coefficient matrix convention. Thus for every finite nonzero wave the velocities, lapse and shifts are smooth functions of positions and momenta. Specifically, for quadratic Lagrangian $L_2$ define $\pi=\partial_{\dot q}L_2/2$ and substitute the joint solution in $\pi^T\dot q-L_2/2$. Stationarity in velocities and auxiliaries gives Hamilton's equations for three canonical pairs and hence symplectic evolution.
+
+\textbf{The tensor cone.} Positivity gives $A>0$. At a $D$ zero, $A=-G\dot D$, hence $G<0$. At a $G$ zero, $A=D(\dot G-FD)$, so $\dot G$ has the sign of $D$. The interval checks give $G>0.99$ at both boundaries and $G<-1$ at the bounce. There is exactly one downward and one upward zero of $G$, enclosing every directional crossing. Since $G=1-5f$, the odd tensor has $c^2=F>6/5$ between them. This is relative to the action metric. Related isotropic crossing and double-zero behavior appear in \arx{1807.08361}{Mironov, Rubakov and Volkova}, pp.~8 and 12.
+\newpage
+\tagline{FREQUENCY DEPENDENCE}
+\head{5\quad A bound in a constrained norm}
+Let $u,w$ be the even half-canonical momenta per volume, $q=(\zeta,\chi)$, $\theta=2p+\ell$ and $\Delta=\ell-p$. Here $O(q)$ denotes a bounded linear form with coefficients independent of $k$, and likewise for other lists. The joint solve gives
+\begin{align*}
+ C\alpha &=Du+\delta w-Gk^2\zeta+O(q),\\
+ \dot\zeta&=\Delta\zeta-\delta\chi+D\alpha,\qquad
+ \dot\chi=w+\delta\alpha+O(q),\\
+ \dot u&=-(\theta+\Delta)u+Fk^2\zeta+Gk^2\alpha+O(w,\alpha,q),\\
+ \dot w&=\delta u-Fk^2\chi+O(w,\alpha,q).
+\end{align*}
+Indeed, curvature supplies all $k^2$ terms. At fixed lapse only the longitudinal shift contains $u$, with coefficient one. Its position row is $(-\Delta,\delta)$, giving the displayed coefficients in the momentum equations after differentiating the volume factor.
+
+For fixed $\mu>0$ set $L=D^2+\mu^2 G^2$. Since $D,G$ have no common zero, compactness gives a positive lower bound on $L$. Define
+\[
+ x=\frac{Dk\zeta+\mu^2 Gu/k}{L},\quad h=k\chi-\delta x,\quad
+ a=\frac{Du+\delta w-Gk^2\zeta}{C}.
+\]
+With $R_*=(Ca-\delta w)/k$, the inverse has $k\zeta=Dx-\mu^2 G R_*/L$ and $u/k=Gx+D R_*/L$. Thus for $k\ge k_0>0$, the norm of $Y=(x,h,a,w)$ is uniformly equivalent on the constraints to that of $(k\zeta,k\chi,u/k,\alpha,w)$.
+
+Put $v=(x,h)^T$, $r=(a,w)^T$, $K=\diag(C,1)$ and $P_*=K^{1/2}M K^{1/2}$. Differentiating, with $\dot k=-\ell k$, gives
+\[
+ \dot v=kr+O(Y),\qquad K\dot r=-kP_*v+O(Y).
+\]
+The terms $DGk^2\alpha$ cancel in $C\dot a$. The coefficient of $kx$ there is $FD^2-DG(\theta+2\Delta)+G\dot D+2\ell GD-D\dot G+(2G-F)\delta^2$, equal to $-(P_*)_{11}$. Remaining powers of $k$ are nonpositive. Smooth coefficients and their required derivatives are bounded uniformly over the compact interval and directions.
+
+Since $0.35K<P_*<13K$, the energy $\mathcal E=v^TP_*v+r^TKr$ controls $|Y|^2$. Its order-$k$ terms cancel by symmetry, yielding $|\dot{\mathcal E}|\le c_0\mathcal E$ with $c_0$ independent of direction and frequency for the stated lower threshold. The odd oscillator admits the same argument with gradient coefficient $F$. Integrating gives $\mathcal E(t)\le\exp(c_0|t-t_0|)\mathcal E(t_0)$. The interval has finite proper duration since $y$ is bounded below. The threshold applies throughout each trajectory. This estimate leaves the size of $c_0$ open.
+\newpage
+\tagline{INTERPRETATION AND REPLAY}
+\head{6\quad What the estimate leaves open}
+The constrained norm mixes derivative orders. Its bound does not establish nonlinear well-posedness, uniform control of arbitrary gauge data or a small physical gain. The general initial-value problem requires its own formulation, as illustrated in a different class of theories by \arx{2003.08398}{Kov\'acs and Reall}. Nor does the tensor cone by itself decide the existence of a causal ultraviolet completion.
+
+To quantify the normalization issue, write $r_k=k_{\rm in}/|H_{\rm in}|$ and let $T$ take even positions and canonical momenta between the two field surfaces. For endpoint norms $|B_i Z_i|$ on canonical data $Z_i$, the largest amplitude ratio is the leading singular value of $B_{\rm out}T B_{\rm in}^{-1}$. The table uses perpendicular propagation on the central trajectory. Each value optimizes its own input. The metric frame here uses $(k\zeta,k\chi,\dot\zeta,\dot\chi)$ only at the endpoints.
+\begin{center}
+\begin{tabular}{rrrr}
+$r_k$ & Metric and rate & $\sqrt{\mathcal E}$, $\mu=10^{-6}$ & $\sqrt{\mathcal E}$, $\mu=10^{-4}$\\[3pt]
+0.05 & 93.37 & 365.04 & 18,656,549\\
+0.50 & 24.23 & 3.63 & 18,648\\
+5.00 & 22.50 & 4.71 & 18.29\\
+50.00 & 24.37 & 5.02 & 1.72
+\end{tabular}
+\end{center}
+The large long-wave ratios admit an algebraic explanation. At fixed direction the canonical generator is polynomial in $k^2$, so $T=T_0+O(r_k^2)$ on the finite interval. The inverse input frame has a term of order $r_k^{-2}$ in $\zeta$ and the output frame has one of order $r_k^{-1}$ from $u$. Only the entry mapping initial $\zeta$ to final scalar momentum in $T_0$ contributes at order $r_k^{-3}$. A final momentum shear can cancel this entry whenever the $\zeta$-to-$\zeta$ entry is nonzero. Changing coordinates while carrying the norm preserves the ratio exactly. Changing the norm changes the question. No physical state preparation or late-time spectrum is supplied.
+
+\head{Reproduction and status}
+The \proofs{} fixes the code and outputs used here. Start with \texttt{ANGLE.md} for the affine identity and solver hashes, \texttt{ANGLE-CERTIFICATE.md} for both interval checks, \texttt{CANONICAL.md} for the joint inverse, \texttt{UNIFORM.md} for the energy calculation and \texttt{FINITE-GAIN.md} for the transfer experiments. The mixed correction is a directional negative control. The evidence is conditional on the supplied ADM system, numerical conventions and stated interval.
+
+\textbf{Review status.} This is a proposed extension to the axial manuscript. AI assistants contributed to the derivation, implementations, critique and writing. Common assumptions limit the independence of these checks. Human authorship, external replication, novelty assessment and submission approval remain open.
+\end{document}

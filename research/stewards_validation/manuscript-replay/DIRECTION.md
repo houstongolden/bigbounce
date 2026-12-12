@@ -1,0 +1,35 @@
+# Review packet · Directional bounds through constraint crossing
+
+[Read the six-page manuscript](direction.pdf) · [Download LaTeX and figure](direction-source.tar.gz) · [Source](direction.tex) · [Hashes](direction.sha256)
+
+**Decision proposed for the axial paper.** Use the two-direction reduction and the interval result as the main extension. Keep the clock comparison as a separate question about measurements. The finite-gain experiment explains why neither instantaneous speed nor a large singular value is a primordial spectrum. Resolve overlap before treating this as a separate publication. Both earlier frozen drafts remain unchanged.
+
+## What a referee should try to break
+
+1. Rebuild the oblique action without the project's projected matrices. An omitted shift term or an incorrect derivative of the moving frame could change the angular cancellation. See [angular proof and negative control](ANGLE.md).
+2. Repeat the [interval calculation](ANGLE-CERTIFICATE.md) from the differential equations. Both implementations currently share background assumptions. The claim is confined to a bracket of positive-shear seeds and the two field surfaces.
+3. Test the [joint inverse](CANONICAL.md) at a constraint zero. Separately challenge the norm equivalence in the [energy estimate](UNIFORM.md). A uniform constant in that norm can still be large.
+4. Specify an incoming state and an observable before interpreting [finite gain](FINITE-GAIN.md). Check the tensor light cone relative to the matter sector before inferring physical viability.
+
+## Prior literature and scope
+
+* [Pereira, Pitrou and Uzan, Sec. IV](https://arxiv.org/pdf/0707.0736#page=19) and [Agullo, Olmedo and Sreenath, physical Hamiltonian](https://arxiv.org/pdf/2003.08428#page=11) already address coupled Bianchi I perturbations and Hamiltonian evolution. Neither concept is a priority claim here.
+* [Mironov and Shtennikova, Fig. 3 and conclusion](https://arxiv.org/pdf/2305.19171#page=8) report an instability induced by small anisotropy in their Horndeski example. The novel element to investigate is the affine identity for this specific normalized angular matrix and its use for continuous certification. A targeted search does not prove novelty.
+* [Mironov, Rubakov and Volkova](https://arxiv.org/pdf/1807.08361#page=12) discuss regular gamma crossing and a related pair of zeros. The directional ordering and common interval require the present hypotheses.
+* [Ilyas et al., v2](https://arxiv.org/pdf/2002.08269v2#page=6) and [Cai, Easson and Brandenberger](https://arxiv.org/pdf/1206.2382#page=4) differ in sign. This reconstruction adopts the positive sign. The earlier simulations and definitive journal typography have not been established here.
+
+## Build and verify
+
+From this directory with pdfLaTeX and Python/NumPy available, choose a fresh build directory.
+
+    python -B direction_verify.py
+    shasum -a 256 -c direction.sha256
+    mkdir direction-build
+    tar xzf direction-source.tar.gz -C direction-build
+    cd direction-build
+    SOURCE_DATE_EPOCH=1797062400 FORCE_SOURCE_DATE=1 pdflatex -interaction=nonstopmode -halt-on-error direction.tex
+    cmp direction.pdf ../direction.pdf
+
+The clean extraction reproduced the PDF byte for byte on the Pro. Other TeX environments may differ. The archive contains the two inputs required for typesetting. The linked reproduction archive in the manuscript pins the scientific programs and receipts separately. [Packaging](direction_package.py) and [table check](direction_verify.py) are included.
+
+**LaTeX audit passed.** Six rendered pages reviewed, one figure and one table. Zero compilation errors, undefined references, overfull boxes, table overflows, raw path warnings or date overflow risks. All nine distinct linked destinations returned HTTP 200. A first-run outline file notice has no unresolved cross-reference. The numerical table matches the four source rows at displayed precision.
