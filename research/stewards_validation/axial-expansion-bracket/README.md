@@ -1,5 +1,7 @@
 # A unique expansion response zero in an axial bounce
 
+[Paper writer handoff and five endpoint comparisons](MANUSCRIPT.md) · [Prior art and limits](PRIOR-ART.md)
+
 Candidate supplement to [the axial methods draft](../../../papers/axial-constraint-transfer/main.tex). The manuscript and its archived numerical results are unchanged.
 
 Choose either uniform scalar field or local uniform kinetic scalar X to define the two endpoint surfaces. Consider two linear perturbations with the same incoming perturbation of the local expansion, but different incoming curvature. **At one wavenumber in the tested band they must have the same outgoing expansion.** At every other wavenumber in that band, changing the incoming curvature at fixed expansion changes the outgoing expansion. Changing which physical surfaces define the endpoints moves that wavenumber in both examples.
