@@ -163,6 +163,51 @@ equations. The Hessian in scalar velocity, lapse and shift divergence
 has determinant $-C$ in the mode normalization used there.''')
 patch('Matching the incoming harmonic and slope leaves the scalar pair free.',
       r'''Matching the incoming harmonic and slope leaves the scalar pair free. The compensated example agrees closely on field slices yet differs by $8.84\%$ on slices with uniform transverse area through second order. The choice of clock matters even away from a zero of the carried coefficient.''')
+patch('The close agreement depends on which events are compared.',r'''On slices of uniform scalar-flow expansion even the uncompensated reset coefficient changes sign. The comparison depends on which events are sampled.''')
+patch('the events sampled on each history. It requires no global area clock.',r'''the events sampled on each history. It requires no global area clock.
+
+For a scalar $Q$ with second harmonic $q$ and nonzero background
+proper-time derivative $\dot Q$, use $T=-q/\dot Q$. Then
+\begin{align}
+ S&=9v/2-9\ell A/4+2pA,\\
+ \mathcal R_{3,Q}&=\mathcal R_3-Sq/\dot Q.
+\end{align}
+An intermediate displacement $d$ adds $Sd$ to the curvature and
+$\dot Qd$ to the clock perturbation. These cancel for a fixed choice
+of $Q$. Changing $Q$ changes the measurement.
+For kinetic density $X$ the displacement is $y\alpha_2/\dot y$,
+where $y=\dot\phi$. For the expansion $\Theta$ of the scalar flow it is
+$-(2\dot Z-\xi_2-3H\alpha_2)/(3\dot H)$, with $\xi_2$ the shift
+divergence coefficient. We evaluate the original flow on the new
+surface. Both derivatives are nonzero locally at exit.
+
+\begin{table}[!t]
+\caption{Exit coefficients in units of $10^{-3}$ for the same initial
+data. The last column uses the compensated preparation.}
+\label{tab:clocks}
+\centering
+\begin{tabular}{lrrr}
+\hline
+Uniform quantity & Carried & Reset & Compensated\\
+\hline
+Field & 1.95289225 & 0.00437299 & 1.95289272\\
+Orbit area & 2.14269685 & 0.00479939 & 1.95331912\\
+Kinetic density & 1.95288627 & 0.00436693 & 1.95288666\\
+Flow expansion & 1.78376974 & $-0.16728779$ & 1.78123194\\
+\hline
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:clocks} shows a sign reversal in the reset column.
+The signed carry/reset ratio is $-10.66$ for uniform expansion.
+A \href{https://github.com/houstongolden/bigbounce/blob/fc982cff435d2fbe8ac3308c3b1510a0673b09d6/research/stewards_validation/manuscript-replay/CLOCK-GRAPH.md}{direct level-set projection}
+on the same truncated evolutions agrees within $2.5\times10^{-11}$
+after extrapolation. This is a local geometric test. Related work
+on \href{https://arxiv.org/abs/0909.0942}{third-order transformations},
+\href{https://arxiv.org/abs/2012.14016}{induced wave spectra}
+and \href{https://arxiv.org/abs/2303.16218}{relational observables}
+provides context. Here we compare a particular intrinsic harmonic
+across preparations. We infer no detector signal.''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
