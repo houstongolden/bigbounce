@@ -4,7 +4,8 @@ from pathlib import Path
 
 if not __debug__:
     raise RuntimeError("Assertions required")
-pullback=sys.argv[2:]==['pullback']
+contrast=sys.argv[2:]==['contrast']
+pullback=contrast or sys.argv[2:]==['pullback']
 conditioning=sys.argv[2:]==['conditioning']
 compare=sys.argv[2:]==['compare']
 if compare or conditioning or pullback:
@@ -20,7 +21,7 @@ if sys.argv[1]!='refined':
         data=subprocess.check_output(['git','archive',ref,*paths],cwd=here.parents[3])
         with tarfile.open(fileobj=io.BytesIO(data)) as archive:
             archive.extractall(tmp,filter='data')
-        sys_flags=['pullback'] if pullback else ['compare'] if compare else ['conditioning'] if conditioning else []
+        sys_flags=['contrast'] if contrast else ['pullback'] if pullback else ['compare'] if compare else ['conditioning'] if conditioning else []
         subprocess.run([sys.executable,'-B',here,'refined']+sys_flags,cwd=Path(tmp)/paths[2],check=True)
     sys.exit()
 
@@ -178,6 +179,10 @@ def shoot(method,p4,rule='canonical'):
         print(*('%.10g'%a for a in row),flush=True)
         out.append(row)
     return np.array(out)
+if contrast:
+    from exit_contrast import check
+    check(shoot,rhs,read,cut,end)
+    sys.exit()
 if pullback:
     from early_paths import check
     check(shoot,rhs,read,geometry,d['early_phi'],cut,end)
