@@ -47,6 +47,8 @@ A stronger test would compute scaled differences at multiple decreasing amplitud
 
 **New [seventh-order challenge](SEVENTH.md).** The frozen exit cancellation fails at the next order in four tests. Two additional free initial coefficients restore it at one time. The two-time seventh-order residual depends on holding the initial sixth-order fourth harmonic fixed. [Releasing it](MODES.md) nearly cancels that coefficient at both times. The fifth-order mismatch survives. [Matching area and kinetic ratio](MATCHING.md) fixes the free scalar pairs. Controlling the incoming fundamental then matters in all four tests. This is a differential series calculation. The nonlinear remainder and physical preparation remain open.
 
+**[Geometric preparation](GEOMETRIC.md).** Matching incoming log strain and shear in all three retained harmonics removes the later fit freedom in four cases. The fifth-order residual increases by factors of about 250 and 3,895. A separate phase near 2.15188 radians makes the initial slope equation incompatible in this family. This is a conditional limitation of the matching prescription.
+
 ## Reproduce
 
 Follow the [all-pairs setup](PAIRS.md#replay). The numerical comparison reuses the two saved response grids.

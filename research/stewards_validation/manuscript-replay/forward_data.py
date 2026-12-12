@@ -99,7 +99,7 @@ if __name__ == '__main__':
         if sys.argv[3:4]==['seventh']:
             shutil.copyfile(Path(__file__).with_name('seventh.py'),runner.with_name('seventh.py'))
             shutil.copyfile(Path(__file__).with_name('cancellation.txt'),runner.with_name('cancellation.txt'))
-            if 'physical' in sys.argv[4:]:
+            if {'physical','shear'} & set(sys.argv[4:]):
                 shutil.copyfile(Path(__file__).with_name('sixth_match.py'),runner.with_name('sixth_match.py'))
             if 'hold' in sys.argv[4:]:
                 shutil.copyfile(Path(__file__).with_name('modes-fits.txt'),runner.with_name('modes-fits.txt'))

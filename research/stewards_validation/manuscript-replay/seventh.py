@@ -94,10 +94,15 @@ def measure(t,state):
 def experiment(initial,early,cut,end,rhs,read):
     method,*options = os.environ['SEVENTH_MODE'].split(',')
     assert method in ('DOP853','Radau')
+    if options==['exceptional']:
+        exceptional(initial,early)
+        return
     adjust = options==['retune']
     hold = options==['hold']
-    physical = options==['physical']
-    extra = physical or hold or options==['extra']
+    shear = options==['shear']
+    physical = shear or options==['physical']
+    full = options==['geometric']
+    extra = full or physical or hold or options==['extra']
     assert not options or adjust or extra
     cache = {}
     for row in Path(__file__).with_name('cancellation.txt').read_text().splitlines():
@@ -129,11 +134,42 @@ def experiment(initial,early,cut,end,rhs,read):
                         evolve(t,z,audit=True)
                     output.append(measure(t,z))
                 return np.array(output)
+            if full:
+                # Match all odd tensor log-strain and normal shear differences
+                # through fifth order as well as the incoming curvature pair.
+                assert state[16]==0 and state[0]!=0
+                old = integrate(state)
+                state[14:16] = 0.
+                state[18:24] = 0.
+                zero = measure(early,state)[1]
+                state[15] = 1.
+                gain = measure(early,state)[1]-zero
+                analytic = gains(early,state)
+                np.testing.assert_allclose([gain,zero],analytic*[1.,state[17]],rtol=1e-10,atol=1e-15)
+                assert abs(gain)>1e-12
+                state[15] = -zero/gain
+                check_shear(state,np.zeros(4))
+                residual = np.max(abs(measure(early,state)[:2]))
+                assert residual<1e-13
+                # Rebuild from the original initial-data generator as a cross-check.
+                rebuilt = initial(theta,second,'kinetic',0.,state[15]/a[7])
+                np.testing.assert_allclose(rebuilt[14:]-b[14:],state[[14,15,16,17,20,21]],
+                                           rtol=1e-11,atol=1e-13)
+                result = integrate(state)
+                print(method,count,theta,second,state[0],state[17],gain,state[15],residual,
+                      np.linalg.norm(old[[0,2],:2]),np.linalg.norm(result[[0,2],:2]),
+                      *result[:,:2].ravel(),flush=True)
+                continue
             values = integrate(state)
             if physical:
                 from sixth_match import test
+                geometric = None
+                if shear:
+                    # State[1] is the common fundamental momentum in fixed units.
+                    geometric = np.array([0.,state[1]*state[14],0.,state[1]*state[16]])
+                    check_shear(state,geometric)
                 test(method,count,theta,second,state,integrate,values,
-                     lambda data: evolve(early,data,matching=True))
+                     lambda data: evolve(early,data,matching=True),geometric)
                 continue
             if hold:
                 from sixth_modes import replay
@@ -232,3 +268,57 @@ def verify(env):
         if power==2:
             target += np.array([U5,q*env['F']*T5])
         np.testing.assert_allclose(result,target,rtol=1e-6,atol=1e-16)
+
+
+def check_shear(state,b):
+    # Independently extract the relative order-two term in exp(-W) U
+    # with sigma = epsilon squared. Common higher orders cancel.
+    u = .25*np.exp(2j*np.pi*np.arange(32)[:,None]/32)
+    H = 2*state[14:18:2]@ce
+    momentum = np.array([b[1],state[21],b[3]])@co
+    def field(sign):
+        return np.exp(-sign*u**2*H)*(state[1]*c[0]+sign*u**2*momentum)
+    sample = np.mean((field(1)-field(-1))/(2*u**2),axis=0)
+    harmonics = 2*co@sample/count
+    expected = state[21]-state[1]*(state[14]+state[16])
+    np.testing.assert_allclose(harmonics,[0,expected,0],rtol=1e-10,atol=1e-13)
+
+
+def gains(early,state):
+    args,params = stage(early,state)
+    D,B,C,_,F,_,q,unit,_ = params
+    v,A = args[16],args[19]
+    J = 1+(D-B)*D/C
+    return unit/(3*np.sqrt(F*q))*(4.5*v*D/C+A*np.array(
+        [9*J/4+2*D*D/C,-9*J/8-4*D*D/C]))
+
+
+def exceptional(initial,early):
+    def coefficients(theta):
+        state = initial(theta,'kinetic','kinetic')
+        return np.r_[state[0],gains(early,state)]
+    first,quarter = coefficients(0.),coefficients(np.pi/2)
+    for i,kind in enumerate(['node','singular']):
+        theta = np.arctan2(-first[i],quarter[i])%np.pi
+        A,g2,g4 = coefficients(theta)
+        assert abs([A,g2][i])<1e-13
+        for second in ('kinetic','expansion'):
+            a = initial(theta,second,'kinetic')
+            b = initial(theta,second,'expansion')
+            state = np.r_[a[:14],np.zeros(3),a[17]-b[17],np.zeros(12)]
+            offset = measure(early,state)[1]
+            state[15] = 1.
+            np.testing.assert_allclose([measure(early,state)[1]-offset,offset],
+                                       [g2,g4*state[17]],rtol=1e-10,atol=2e-15)
+            print(kind,theta,second,A,g2,g4,state[17],offset)
+            if kind=='singular':
+                for dt in (-1e-5,-1e-6,1e-6,1e-5):
+                    angle = theta+dt
+                    a = initial(angle,second,'kinetic')
+                    b = initial(angle,second,'expansion')
+                    k2,k4 = gains(early,a)
+                    r4 = a[17]-b[17]
+                    r2 = -k4*r4/k2
+                    test = np.r_[a[:14],0.,r2,0.,r4,np.zeros(12)]
+                    assert np.max(abs(measure(early,test)[:2]))<1e-12
+                    print('near',angle,second,dt,k2,k4,r4,r2)

@@ -2,7 +2,7 @@
 import numpy as np
 
 
-def test(method,count,theta,second,state,integrate,values,match):
+def test(method,count,theta,second,state,integrate,values,match,geometric=None):
     free = [18,19,22,23]
     def scalar(h):
         x = state.copy()
@@ -21,6 +21,21 @@ def test(method,count,theta,second,state,integrate,values,match):
         out = integrate(data)
         np.testing.assert_allclose(out[:,:2],values[:,:2],rtol=0,atol=1e-12)
         return out[:,2:],data[24:28],mismatch
+
+    if geometric is not None:
+        fixed,h0,err = run(geometric)
+        columns = np.stack([run(geometric+e)[0]-fixed for e in np.eye(4)[2:]],axis=-1)
+        for label,ix in [('AC',[0,2]),('ABC',[0,1,2])]:
+            T = columns[ix].reshape(-1,2)
+            step,_,rank,sv = np.linalg.lstsq(T,-fixed[ix].ravel(),rcond=None)
+            b = geometric+np.r_[0.,0.,step]
+            after,h,mismatch = run(b)
+            error = np.max(abs(after-(fixed+columns@step)))
+            shear3 = state[21]-state[1]*(state[14]+state[16])
+            print(method,count,theta,second,label,geometric[1],geometric[3],state[20],shear3,
+                  rank,sv[0]/sv[-1],np.linalg.norm(fixed[ix]),np.linalg.norm(after[ix]),
+                  np.linalg.norm(after[1]),error,max(err,mismatch),*step,*h0,*h,flush=True)
+        return
 
     fixed,h0,err = run(np.zeros(4))
     columns = np.stack([run(e)[0]-fixed for e in np.eye(4)],axis=-1)
