@@ -1,0 +1,11 @@
+time graph mode 2 response 2*A*H - 9*A*L/4 + 9*v/2
+time graph mode 4 response -4*A*H + 9*A*L/8 + 9*v/2
+time graph mode 6 response 0
+response-output.txt active determinant [1.65248657e-13 +/- 3.56e-22] optimum [8.91e-14 +/- 6.24e-17]
+signed fifth-order weights [0.358252 +/- 5.41e-7] [-0.3582515 +/- 6.91e-8] [-0.0943678 +/- 4.64e-8] [-0.0473807 +/- 2.28e-8] [0.141748467 +/- 3.94e-10]
+PASS common offsets and three individual clock sensitivities
+inactive bounce kinetic [-4.13e-14 +/- 5.60e-17]
+response-calibrated.txt active determinant [1.6524864e-13 +/- 7.40e-21] optimum [9e-14 +/- 1.96e-15]
+signed fifth-order weights [0.35825 +/- 8.53e-6] [-0.35825 +/- 5.03e-6] [-0.09437 +/- 3.99e-6] [-0.04738 +/- 2.44e-6] [0.14174846 +/- 6.02e-9]
+PASS common offsets and three individual clock sensitivities
+inactive bounce kinetic [-4e-14 +/- 2.35e-15]
