@@ -4,6 +4,8 @@ Research supplement for [Cubic Boundary Response at 7198aeb0](https://github.com
 
 **Candidate result.** In the reduced equations, a nonzero linear tensor wave precludes identically vanishing transverse intrinsic Ricci difference at third harmonic and order ε³ on any open interval of the connected regular analytic branch through the bounce. This holds separately for constant scalar field φ and for any regular local patch of constant kinetic scalar X, allowing arbitrary finite second-harmonic scalar and cubic tensor initial pairs. The determinant test covers bounce shear seeds in [0,10⁻⁵] at comoving k = 8.906660565627987 × 10⁻⁶ ± 10⁻²⁰ in paper units. The validated time window below applies to narrower seed ranges.
 
+**[Elapsed proper time](ELAPSED.md)** gives a third test. For ideal freely falling observers synchronized at entry, a twelve-variable monomial calculation also excludes persistent cancellation in the stated sector. It has a separate replay and shares the underlying equations.
+
 Instantaneous zeros can differ between clocks. At the reference exit, tuning the paper's φ coefficient to zero leaves an estimated X coefficient of −5.98 × 10⁻⁹. This small difference is a floating-point diagnostic. The proof gives no lower limit on detectability. A scalar-only disturbance with both tensor pairs zero is an exception to any claim about arbitrary disturbances. No vacuum, EFT cutoff, exterior evolution, survey prediction or priority is inferred.
 
 ## From covariant action to the bulk equations
