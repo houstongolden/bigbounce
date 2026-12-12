@@ -33,6 +33,8 @@ Section V now distinguishes the absolute separation between two scaled signals f
 
 The [fixed 16-phase validation](HELDOUT.md) favors retaining the original measurement as a control. The proposed later time sometimes makes the preparations harder to distinguish. The exploratory three-time comparison depends strongly on the allowed input adjustment.
 
+[Comparison with all three pairs](PAIRS.md) on 16 further phases finds multiple changes of winner as the input cap varies. The unlimited result does not justify an unconditional recommendation to add a third time.
+
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
 ## Evidence and remaining decisions

@@ -38,6 +38,8 @@ For the largest relative loss (index 2 at 0.490874 rad, unlimited), the original
 
 ## Exploratory follow-up after seeing the test results
 
+[Follow-up with every pair and 16 further phases](PAIRS.md) includes the previously excluded pair that omits the exit.
+
 Could the two observation pairs prefer incompatible initial adjustments? Stack all three times and fit **one** adjustment. To account for the added sample, compare the residual per square root of the number of times against the better of the two original designs at each phase. This is an oracle comparison with equal component weights. It does not model measurement noise, physical accessibility or cost.
 
 With unlimited adjustment the three-time design improves on both two-time designs at all 16 phases on this scale. Its median advantage is 26.0× (range 2.04–177.86×). The large ratios can arise when both separate fits are exceptionally good. At every finite cap tested, including zero, the best pair instead wins at every phase on this scale. The unrestricted result is highly sensitive to how much freedom is assigned to the initial conditions.

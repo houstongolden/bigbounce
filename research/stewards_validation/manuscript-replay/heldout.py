@@ -25,10 +25,17 @@ def fit(A,b,cap):
 def validate(initial,early,cut,end,rhs,read):
     from __main__ import sol, stage, geometry, signal, flow, match, project, response
     indices = os.environ['TEST_PHASE_IDS']
+    export = indices.split(',')[0] in ('quarter','midpoint')
+    offset = .25 if indices.split(',')[0]=='quarter' else .5
+    if export:
+        indices = ','.join(indices.split(',')[1:])
     extra = indices.split(',')[0]=='triple'
     if extra:
         indices = ','.join(indices.split(',')[1:])
     method = 'Radau' if indices else 'DOP853'
+    # A half-unit basis avoids cancellation in the early curvature constraint.
+    # The cubic difference is linear in the injected scalar data.
+    step = .5 if offset==.25 else 1.
     times = [cut,-.01590,end]
     def run(fun,x):
         ans = solve_ivp(fun,(early,end),x,method=method,t_eval=times,
@@ -42,7 +49,7 @@ def validate(initial,early,cut,end,rhs,read):
     def cubic(x,index):
         state = x[:14].copy()
         if index:
-            state[index] += 1.
+            state[index] += step
         state = match(early,x[:14],state)
         values = []
         for t,y in zip(times,run(flow,state),strict=True):
@@ -56,7 +63,7 @@ def validate(initial,early,cut,end,rhs,read):
         return np.array([2*x[14],-2*beta])
 
     for i in (map(int,indices.split(',')) if indices else range(16)):
-        theta = (i+.5)*np.pi/16
+        theta = (i+offset)*np.pi/16
         ref = initial(theta,None,None)
         k = initial(theta,'kinetic','kinetic')
         e = initial(theta,'kinetic','expansion')
@@ -67,8 +74,14 @@ def validate(initial,early,cut,end,rhs,read):
         unit = np.eye(20)
         B = np.column_stack([shape(k+unit[j])-shape(k) for j in (14,15)])
         base = cubic(ref,None)
-        transfer = np.stack([cubic(ref,j)-base for j in (6,7)],axis=-1)
+        transfer = np.stack([(cubic(ref,j)-base)/step for j in (6,7)],axis=-1)
         transform = np.linalg.inv(B)*scale
+        if export:
+            import json
+            A = transfer.reshape(6,2)@transform
+            print(json.dumps(dict(method=method,i=i,theta=theta,A=A.tolist(),y=y.ravel().tolist()),
+                             allow_nan=False),flush=True)
+            continue
         for cap in (0.,.1,1.,10.,np.inf):
             scores = []
             errors = []
