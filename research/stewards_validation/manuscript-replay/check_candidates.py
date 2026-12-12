@@ -116,3 +116,31 @@ for i,line in enumerate(prep):
     if i<2:
         assert f"({D(row[-4]):.6f},{D(row[-3]):.6f})" in cubic
 print("PASS: early preparation contrast for both solvers and all four phases.")
+
+history='cb3a7ef6c620bb6e2a7b52e7b156cbb4c01b99d6'
+assert history in cubic
+records=source(history,'manuscript-replay/early_paths.txt').splitlines()
+assert len(records)==26
+for start in (0,13):
+    block=records[start:start+13]
+    assert block[0].split()[1:4] in (['DOP853','forward','Radau'],['Radau','forward','DOP853'])
+    for i,name in enumerate(('kinetic','expansion','midpoint')):
+        row=block[2+3*i].split()
+        assert row[0]==name and D(row[2])<D('1e-10') and D(row[4])<D('1e-10')
+        assert f'Q(0)={D(row[6]):.6f}' in cubic
+        area=D(block[4+3*i].split()[4])
+        assert f'${area*10**7:.6f}$ & ${D(row[8]):+.6f}$' in cubic
+    jump=D(block[11].split()[-1])
+    assert f'{jump*10**6:.5f}'+r'\times10^{-6}' in cubic
+    cross=block[12].split()
+    assert f'{D(cross[2]):.6f}' in cubic and abs(D(cross[-1]))<D('1e-6')
+assert records[0].split()[1]!=records[13].split()[1]
+logs=source(history,'manuscript-replay/restart.txt').splitlines()
+checks=set()
+for i,row in enumerate(logs):
+    if row.startswith('rule ') and row.split()[4]=='0.0':
+        measure=logs[i+5].split()
+        assert D(measure[0])==D('0.001') and D(measure[-1])<0
+        checks.add((row.split()[1],logs[i+1].split()[0]))
+assert len(checks)==4
+print('PASS: uninterrupted states, area jump, interpolated zero and window sensitivity.')

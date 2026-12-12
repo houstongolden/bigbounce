@@ -52,7 +52,7 @@ This compares the early data recovered by two backward integrations with the sig
 
 ## Fifth-order restart supplement
 
-Read the [one-page note](restart-note.pdf) alongside the cubic draft. It is proposed additional material and does not change either manuscript. See [restart prescriptions](RESTART.md), [tensor evolution](QUINTIC.md) and the frozen [scalar constraints](frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence/FOURTH.md). The additional replay requires SymPy, NumPy and SciPy.
+Read the [one-page note](restart-note.pdf) alongside the cubic draft. The cubic review now includes the instantaneous comparison and continuity test in Section V. The note gives the full window table. Neither baseline manuscript has been changed. See [restart prescriptions](RESTART.md), [tensor evolution](QUINTIC.md) and the frozen [scalar constraints](frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence/FOURTH.md). The additional replay requires SymPy, NumPy and SciPy.
 
     python -B referee.py restart ../restart-check
 

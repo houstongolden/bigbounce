@@ -97,11 +97,17 @@ Independent replication and author review remain open.
         old='The first-order trajectory is held fixed in all transport and cubic displacement controls.'
         assert text.count(old)==1
         text=text.replace(old,'Each comparison uses the same first-order trajectory for both preparations. Only the phase scan in Sec.~V varies this trajectory between comparisons.')
+        text=text.replace(r'\begin{figure}[t]',r'\begin{figure}[tbp]').replace(r'\begin{table}[b]',r'\begin{table}[tbp]')
+        text=text.replace(r'\section{Conclusions}',r'''\paragraph{Relation to earlier calculations.}
+\href{https://arxiv.org/abs/1308.3044}{Xue et al.} already tracked higher Fourier modes of integrated expansion through a simulated bounce. Our test concerns the dependence of a projected intrinsic curvature response on the preparation. The matching conditions studied by \href{https://arxiv.org/abs/0907.3618}{Arroja et al.} for second-order tensors and by \href{https://arxiv.org/abs/1401.1045}{Nishi et al.} for linear perturbations in Horndeski theory concern transitions. Here a fixed field slice labels alternative solutions. Matching two projections does not impose the junction conditions of a transition.
+
+\section{Conclusions}''')
         i=text.index(r'\section{Conclusions}')
         j=text.index(r'\begin{acknowledgments}',i)
         text=text[:i]+r"""\section{Conclusions}
 Matching the incoming harmonic and slope leaves the scalar pair free.
 Two preparations can then agree in exit value while differing in exit slope.
+A continuous splice would also require equal transverse orbit area, which the compensated reset fails to preserve for the wave in Table~\ref{tab:histories}. The sign contrast in that table compares distinct uninterrupted solutions in the retained system.
 The three phase crossings illustrate a different ambiguity. A small absolute change in the third harmonic can dominate a nearly vanishing carried signal. For comparisons across initial waves we therefore report both coefficients before forming a ratio.
 
 In the shifted phase scan, subtracting full solutions and evolving the difference directly agreed to within $2.3\times10^{-14}$ in absolute terms. Their largest relative discrepancy was $0.386\%$, at the zero-field restart. This is a comparison of numerical methods, not a bound on the physical effect.

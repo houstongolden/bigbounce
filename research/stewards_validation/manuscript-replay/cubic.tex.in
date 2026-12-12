@@ -1,6 +1,6 @@
 How much of a cubic curvature signal is inherited?\\ Matched initial data in an axial DHOST bounce
 %%
-On one reconstructed Bianchi~I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973\% of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by $4.7071\times10^{-10}$ (0.241 parts per million). At the same initial wave energy the carried coefficient can pass through zero, making a relative comparison ill-conditioned. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. Backward evolution shows that the compensated reset requires nonzero higher-order initial data. The comparison measures sensitivity to the preparation and makes no observational prediction.
+On one reconstructed Bianchi~I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973\% of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by $4.7071\times10^{-10}$ (0.241 parts per million). At the same initial wave energy the carried coefficient can pass through zero, making a relative comparison ill-conditioned. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. Backward evolution shows that the compensated reset requires nonzero higher-order initial data. The reset changes transverse area and cannot continuously join the two histories under our fixed identification. Separate uninterrupted histories reproduce opposite signs of the first correction to an exit norm ratio on the same field slice. We make no observational prediction.
 %%
 \section{Matching the incoming measurement}
 The direct and reset solutions differ before the bounce. At the reference cut the carried $\mathcal R_3$ is 0.00194846636 and the reset value is zero. The gap is already 0.999973 of the exit gap. The ratio 446.6 does not measure growth through the bounce.
@@ -45,3 +45,41 @@ A second fit shifted by $\pi/8$ gives three distinct zeros modulo $\pi$ (Table~\
 
 \paragraph{Which early data change?}
 With a regular deterministic flow, distinct states at the reference event cannot evolve from identical complete initial data. We quantify the difference by \href{https://github.com/houstongolden/bigbounce/blob/a9686f86b111e3b710379a1c01aa9a5e96083beb/research/stewards_validation/manuscript-replay/PRIOR-ART.md}{integrating backward} to $\phi=-0.16$. For the selected wave the compensated reset requires $(Z,P_Z)\simeq(-0.000555,-0.001686)$ there, whereas both entries originally vanish. Both solvers also recover nonzero scalar data at each phase in Table~\ref{tab:phase}. The largest absolute component discrepancy on the round trips is below $9\times10^{-15}$. Thus if the early higher-order data must vanish, the reset requires an intervention. Matching two measured quantities at the restart does not make the histories equivalent.
+
+\subsection{A continuity test for the compensated reset}
+Consider a different wave on the same energy circle,
+$\theta=0.6128801228754006$ radians. We selected it for a large relative response at the reference exit. Fix the transverse symmetry generators, proper axial phase and reflection origin. The area of their orbit relative to background is $\exp(2\zeta)$, where $\zeta$ is the common transverse logarithmic warp. Write $\varepsilon$ for wave amplitude. If $\zeta$ contains $\varepsilon^2 Z\cos(2u)$, the corresponding area coefficient at this order is $2Z$. The traceless tensor deformation cancels from the transverse determinant.
+
+Clearing the scalar pair on the contracting cut changes that coefficient by $-7.15431\times10^{-6}$, even after matching the third curvature harmonic and its derivative. A continuous induced metric under this identification requires a continuous orbit area. The mismatch at order $\varepsilon^2$ cannot be repaired by a higher-order correction in a regular expansion. Thus a literal splice fails a necessary continuity test. We instead ask whether separate histories can pass through the matched states.
+
+\subsection{Uninterrupted histories}
+We extend the comparison by two powers of amplitude in the axial reduction. Let $\mathbf c$ and $\mathbf m$ denote the carried and matched exit pairs. Each pair consists of the third curvature harmonic and its proper-time derivative scaled by $1/(3\sqrt{F}K)$. Remove the common factor $\varepsilon^3$ from both pairs. For $\sigma=\varepsilon^2$, define
+\[
+ Q(\sigma)=\frac{\lVert \mathbf m-\mathbf c\rVert_2}{\lVert \mathbf c\rVert_2}.
+\]
+At the cut we retain the fourth-order mode-two scalar pair. For mode four, match the fourth-order area coefficient and either the scalar kinetic ratio $N^{-2}$ or the volume expansion of the field normal, where $N$ is the lapse. The area fixes the mode-four warp $W_4$. The second condition fixes its conjugate momentum with a nonzero slope in each case. Adjust the fifth-order tensor pair to rematch the third curvature harmonic and derivative. The \href{https://github.com/houstongolden/bigbounce/blob/cb3a7ef6c620bb6e2a7b52e7b156cbb4c01b99d6/research/stewards_validation/manuscript-replay/QUINTIC.md}{projected equations} retain the cubic fundamental in the fifth-order curvature.
+
+Specifically, let $W_2,W_4$ be the order-four scalar warp coefficients and $b_3$ the order-five tensor coefficient at mode three. Expanding the intrinsic curvature in Sec.~II gives the fifth-order contribution
+\[
+ 9b_3 + 2Za_1 + 2AW_2 - 4AW_4.
+\]
+The product of the second and third modes contributes only to modes one and five. In the order-five calculation the fourth-order homogeneous scalar terms multiply the fundamental and drop out of mode three.
+
+Let $\alpha_2$ and $\beta_4$ denote the order-two mode-two and order-four mode-four lapse coefficients. The kinetic condition fixes $-2\beta_4+3\alpha_2^2/2$. At fixed area put $D=H_\perp-b/2$ and $d_4=DP_*/(C\mathcal V)$. From the scalar constraints, the derivatives of the kinetic and expansion coefficients with respect to the dimensionless fourth-mode momentum are $-2d_4$ and $-P_*/\mathcal V-3bd_4/2$, respectively. We check both derivatives by varying this momentum at the cut. After this step the tensor coordinate and momentum can be set successively as at cubic order.
+
+\begin{table}[t]
+\caption{Distinct early states at $\phi=-0.16$ with the same cubic ratio $Q(0)=2.084395$. The early area coefficient is $A_4=2W_4+Z^2$. The derivative is with respect to $\sigma$ at the reference exit.}\label{tab:histories}
+\begin{tabular}{lrr}
+\toprule
+Preparation & $10^7 A_4$ & $Q'(0)$ \\
+\midrule
+Area and kinetic ratio & $6.961490$ & $-0.028138$ \\
+Midpoint & $6.978868$ & $+0.043591$ \\
+Area and expansion & $6.996246$ & $+0.115320$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We \href{https://github.com/houstongolden/bigbounce/blob/cb3a7ef6c620bb6e2a7b52e7b156cbb4c01b99d6/research/stewards_validation/manuscript-replay/EARLY.md}{propagate each state backward} to the early slice, then forward without resetting any variable. We exchange DOP853 and Radau between the two legs. The alternatives agree through cubic order with each other but differ from the reference in the early scalar pair. Their first corrections have opposite signs (Table~\ref{tab:histories}). Along the segment joining their early states, the higher-order equations at fixed lower orders are affine. So is $Q'(0)$, since the zeroth-order pairs in the ratio are fixed. Direct propagation at fraction $0.196141$ from the kinetic end, using the unrounded interpolation, gives $|Q'(0)|<10^{-6}$.
+
+The sign contrast depends on the readout. For example, using root mean square norms over a field half-width of $0.001$ around the exit with background proper-time weighting gives negative slopes for both endpoints. These comparisons neither prescribe a mechanism for preparing the early states nor bound the finite-amplitude remainder.
