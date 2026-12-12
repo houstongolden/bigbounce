@@ -1,5 +1,7 @@
 # Author decision sheet · December 12, 2026
 
+**Axial revision awaiting review** · [Read Section II.D](axial-readout.pdf#page=2) · [Comparison with the frozen cubic paper](AXIAL-REVISION.md) · [Source archive](axial-readout-source.tar.gz). The two originals remain available below.
+
 **New review material** · [Directional bounds through constraint crossing](DIRECTION.md) consolidates a proposed extension to the axial paper. [Read the twelve-page PDF](direction.pdf). Both original submission candidates remain frozen.
 
 **Two review drafts. Neither is cleared for submission.** The [author branch](https://github.com/houstongolden/bigbounce/pull/44) still points to 7198aeb0. The files below belong to the [review branch](https://github.com/houstongolden/bigbounce/pull/46). The PDFs retain review markings. The later experiments are separate supplements and do not change the frozen PDFs.

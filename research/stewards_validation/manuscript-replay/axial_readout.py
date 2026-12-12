@@ -1,0 +1,116 @@
+"""Create a separate review candidate from the immutable axial packet."""
+import gzip, hashlib, io, json, os, re, shutil, subprocess, sys, tarfile
+from pathlib import Path
+if not __debug__:
+    raise RuntimeError("Enable assertions")
+dest=Path(sys.argv[1]).resolve()
+dest.mkdir()
+root=Path(__file__).resolve().parent
+manifest=json.loads((root/'review-sources.json').read_text())
+for kind in ('axial','cubic'):
+    for key,ending in [('source','-source.tar.gz'),('pdf','.pdf')]:
+        data=(root/(kind+'-review'+ending)).read_bytes()
+        assert hashlib.sha256(data).hexdigest()==manifest[kind][key+'_sha256']
+with tarfile.open(root/'axial-review-source.tar.gz') as tar:
+    files={m.name:tar.extractfile(m).read() for m in tar}
+tex=files['main.tex'].decode()
+def patch(old,new):
+    global tex
+    assert tex.count(old)==1
+    tex=tex.replace(old,new)
+patch('December 11, 2026','December 12, 2026')
+patch('Sixteen sampled finite-wavenumber transfers remain regular.',
+      r'''Sixteen sampled finite-wavenumber transfers remain regular.
+At the crossing, curvature and its proper-time rate miss a momentum datum. Pairing curvature with the perturbation of normal expansion on the same field slice recovers that datum. We bound the absolute determinant of this reconstruction between 0.99 and 1.01 on the isotropic trajectory and a calibrated shear interval.''')
+patch(r'\section{Methods (numerics)}',r'''\subsection{Which data specify the state at crossing?}
+Fix a nonzero axial wave number. The readout
+$(\zeta,\dot\zeta)$ has Jacobian determinant $D^2/C$
+with respect to $(\zeta,u)$. At a simple zero of $D$, two
+states differing by a unit increment of $u$ at fixed $\zeta$
+therefore agree in $\dot\zeta$ and $\alpha$ as well.
+For their difference, indicated by brackets,
+\begin{align}
+ [\xi]_* &= 1,\qquad [\dot\alpha]_*=\dot D_*/C_*,\nonumber\\
+ [\ddot\zeta]_* &=0,\qquad [\dddot\zeta]_* = 2\dot D_*^2/C_* .
+\end{align}
+Here the star denotes crossing. These follow by differentiating
+the constraints before setting $D=0$. The cubic return has
+an isotropic precedent in Eqs.~(14)--(17) of
+Ref.~\cite{mironov2018bouncehorndeskigrasymptotics}.
+
+A different datum distinguishes the states immediately.
+Let $E_\phi$ be the perturbation of the trace of extrinsic
+curvature on a uniform-field slice, with no clock displacement.
+Using $D+B=3H-3b/2$ gives
+\begin{align}
+ E_\phi &= 2\dot\zeta-\xi-3H\alpha \nonumber\\
+         &= \Delta\zeta-u-\tfrac32 b\alpha,\\
+ L_\phi &\equiv 1+\frac{3bD}{2C},\qquad
+ L_\phi u=\left(\Delta+\frac{3bJ}{2C}\right)\zeta-E_\phi .
+\end{align}
+Thus the determinant for $(\zeta,E_\phi)$ relative to
+$(\zeta,u)$ is $-L_\phi$, exactly $-1$ at crossing.
+Its value depends on the momentum convention. For the
+normalized momentum $\mathsf P/n$ the determinant is
+$-w L_\phi$.
+
+The \href{https://github.com/houstongolden/bigbounce/blob/d999d6f47fb7054968a19d2b21d778eb94244aff/research/stewards_validation/manuscript-replay/EXPANSION-READOUT.md}{interval calculation}
+encloses $0.99<L_\phi<1.01$ from entry to exit at
+$s_b=0$ and separately for
+\[
+ s_b=1.7725099365127051\times10^{-6}\ \pm\,3\times10^{-22}.
+\]
+With 192-bit directed rounding, the order-16 integrator
+checks $C>0$ and $|3bD/2|<0.01C$ over each accepted
+Picard enclosure (2,994 and 2,995 steps, respectively).
+The homogeneous background and this determinant are
+independent of the two curvature corrections. The inverse
+still contains $J$, which depends on wave number. The
+determinant alone gives no uniform noise guarantee.
+This simultaneous pair of measurements differs from
+asking what a single expansion measurement fixes at
+another event.
+
+\section{Methods (numerics)}''')
+patch('at the crossing. The calculation is internal, linear and axial.',
+      r'''at the crossing. The missing momentum can be recovered from curvature and normal expansion on a common field slice.
+The calculation is internal, linear and axial.''')
+# Queue the double-column figure a page before its discussion in REVTeX.
+start=tex.index(r'\begin{figure*}')
+stop=tex.index(r'\begin{figure}',start)
+fig=tex[start:stop]
+tex=tex[:start]+tex[stop:]
+anchor=r'\subsection{Regular transfer system}'
+patch(anchor,fig+anchor)
+tex=tex.replace('figure}[t]','figure}[!t]').replace('figure*}[t]','figure*}[!t]').replace('table*}[t]','table*}[!t]')
+files['main.tex']=tex.encode()
+epoch=1797062400
+archive=dest/'axial-readout-source.tar.gz'
+with archive.open('xb') as raw,gzip.GzipFile(filename='',fileobj=raw,mode='wb',mtime=0) as stream:
+    with tarfile.open(fileobj=stream,mode='w',format=tarfile.USTAR_FORMAT) as tar:
+        for name,data in files.items():
+            m=tarfile.TarInfo(name)
+            m.size=len(data)
+            m.mtime=epoch
+            tar.addfile(m,io.BytesIO(data))
+env=dict(os.environ,SOURCE_DATE_EPOCH=str(epoch),FORCE_SOURCE_DATE='1',TEXMFHOME=str(dest/'empty'))
+for key in ('TEXINPUTS','BIBINPUTS','BSTINPUTS','TEXMFOUTPUT'):
+    env.pop(key,None)
+for name in ('source','replay'):
+    work=dest/name
+    with tarfile.open(archive) as tar:
+        tar.extractall(work,filter='data')
+    for n in range(3):
+        with (work/f'pass{n}.txt').open('wb') as log:
+            subprocess.run(['pdflatex','-no-shell-escape','-halt-on-error','-interaction=nonstopmode','main.tex'],
+                           cwd=work,env=env,stdout=log,check=True)
+    log=(work/'main.log').read_text()
+    assert not re.search(r'Overfull|undefined|multiply defined|^!|Token not allowed',log,re.M)
+    assert all((work/k).read_bytes()==v for k,v in files.items())
+    subprocess.run(['bibtex','main'],cwd=work,env=env,stdout=subprocess.DEVNULL,check=True)
+    assert (work/'main.bbl').read_bytes()==files['main.bbl']
+pdf=dest/'axial-readout.pdf'
+shutil.copyfile(work/'main.pdf',pdf)
+assert pdf.read_bytes()==(dest/'source/main.pdf').read_bytes()
+for f in (pdf,archive):
+    print(hashlib.sha256(f.read_bytes()).hexdigest(),f.name,sep='  ')
