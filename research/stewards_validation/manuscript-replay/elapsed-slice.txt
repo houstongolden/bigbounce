@@ -1,0 +1,10 @@
+All three shifts match local divergence. Missing advection detected.
+Joint determinant -C/16, auxiliary determinant -D^2/16, crossing and odd kinetic checks passed.
+Ricci contraction including odd gradient passed. Missing lapse dependence of F detected.
+Local lapse variation matches off shell, including the volume term.
+All three pure spatial gauge directions cancel. Frozen physical direction detected.
+Proper endpoints -0.3187267546162429 0.8814118437475716 fields -0.020392528009166164 0.09314315886078983
+cubic DOP853 R U -2.49439096748165e-05 7.460332178077421 det 0.21809711546692928 Ricci det 9.065277643684067e-12 U if reset at bounce 5.298245397755863e-05
+cubic Radau R U -2.4943909674915942e-05 7.460332178107122 det 0.21809711546779753 Ricci det 9.065277643720156e-12 U if reset at bounce 5.2982453977769556e-05
+mixed DOP853 R U 3.7204956249214244e-05 7.460332178073671 det 0.2180971154668197 Ricci det 1.5142978938282455e-10 U if reset at bounce 5.29824539775577e-05
+mixed Radau R U 3.720495624937755e-05 7.460332178106176 det 0.21809711546776997 Ricci det 1.5142978938348433e-10 U if reset at bounce 5.2982453977669634e-05

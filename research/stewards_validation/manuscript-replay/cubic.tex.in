@@ -1,0 +1,92 @@
+How much of a cubic curvature signal is inherited?\\ Matched initial data in an axial DHOST bounce
+%%
+On one reconstructed Bianchi~I bounce trajectory we compare preparations with the same linear tensor wave. Resetting all higher-order variables at a contracting reference slice reduces the outgoing third curvature harmonic by a factor of 446.6. The incoming gap already equals 99.9973\% of the outgoing gap in the same normalization. We therefore match both the harmonic and its field derivative at the restart. In one such preparation, removing the scalar second harmonic and compensating the cubic tensor pair changes the outgoing coefficient by $4.7071\times10^{-10}$ (0.241 parts per million). At the same initial wave energy the carried coefficient can pass through zero, making a relative comparison ill-conditioned. Tuning the scalar momentum in a separate preparation reproduces the exit value numerically while changing the exit derivative. Backward evolution shows that the compensated reset requires nonzero higher-order initial data. The reset changes transverse area and cannot continuously join the two histories under our fixed identification. For two uninterrupted preparations the first correction to the absolute separation of the scaled curvature pairs has opposite signs. Symmetric averaging preserves this contrast in our numerical test even where normalization by the carried signal erases it. We make no observational prediction.
+%%
+\section{Matching the incoming measurement}
+The direct and reset solutions differ before the bounce. At the reference cut the carried $\mathcal R_3$ is 0.00194846636 and the reset value is zero. The gap is already 0.999973 of the exit gap. The ratio 446.6 does not measure growth through the bounce.
+
+Hold the linear pair and all unrelated data fixed on that same cut. For a chosen second harmonic pair, solve for the incoming cubic coordinate from the desired $\mathcal R_3$ using $a_3=(\mathcal R_3-2AZ)/9$. With the coordinate fixed, the derivative $d\mathcal R_3/d\phi$ varies linearly with dimensionless cubic momentum with slope $9P_*/(\mathcal V\dot\phi)$. This is nonzero here. Matching the two measurements uniquely fixes that tensor pair for each scalar choice. The slope holds normalized proper phase fixed.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figures/control.pdf}
+\caption{Decomposition of the outgoing harmonic. Clearing the scalar pair and compensating the tensor pair (last row) nearly preserves the total while redistributing its two terms. Units are $10^{-3}$.}\label{fig:match}
+\end{figure*}
+
+Clearing the second harmonic pair with this compensation changes the exit coefficient by $4.7071\times10^{-10}$, or $+0.241$ parts per million of the carried result (Fig.~\ref{fig:match}). To avoid relying on subtraction of nearby values, we also propagate their difference. With $\Delta$ denoting a difference between preparations and $v$ the common linear tensor velocity, the product rule gives
+\begin{align}
+\Delta\dot{\mathcal R}_3
+&=9\Delta\dot a_3+2v\Delta Z+2A\Delta\dot Z .
+\end{align}
+Substituting $\Delta a_3=(\Delta\mathcal R_3-2A\Delta Z)/9$ in the momentum equation closes the difference system with the linear scalar difference.
+
+To match the exit value by construction, set the incoming scalar coordinate to zero and increase its momentum by approximately 31.51\%, compensating the tensor data as above. With the unrounded adjustment, both solvers give an absolute exit discrepancy below $7\times10^{-15}$ but a field derivative difference of about $-3.5264\times10^{-8}$. This is about $-139$ parts per million of the carried exit slope $2.53762\times10^{-4}$. The residual slope tests information beyond the fitted value. The \href{https://github.com/houstongolden/bigbounce/blob/190a13522684c3ae56db82bf087698e926ee631a/research/stewards_validation/cubic-clock-persistence/MATCHED.md}{matched-data supplement} gives the difference equations, full integrations and numerical controls.
+
+\paragraph{Background sensitivity.}
+For the selected wave the baseline background uses relative tolerance $5\times10^{-13}$. In the matched control we tighten both background integrations to relative and absolute tolerances $3\times10^{-14}$ and $10^{-20}$ with maximum field step $0.0005$. Holding the seed, wave and units fixed, the carried exit coefficient shifts by about $2.9\times10^{-12}$. This exceeds the solver discrepancy at fixed background. Repeating the directly evolved difference with both backgrounds and both solvers gives $4.7071\times10^{-10}$ in all four runs at the displayed precision. This comparison does not bound model error.
+
+\paragraph{Dependence on the preparation.}
+For the same early wave, restarting at $\phi=-0.08,-0.04$ and $0$ instead gives changes of $1.2671\times10^{-8}$, $1.6885\times10^{-9}$ and $2.7380\times10^{-11}$, respectively. Both the removed state and the interval left to evolve change with the restart.
+
+For comparisons at the reference cut we vary the early wave at $\phi=-0.16$. Rotate $(A,v/\omega)$ at the initial slice by an angle $\theta$ from the selected wave, with $\omega^2=F K^2$ evaluated there. The initial quadratic energy is proportional to $v^2+\omega^2 A^2$ at fixed volume, so the rotation preserves it. Higher orders vanish at $-0.16$ and generally develop before the cut. The scalar forcing is quadratic in the pair and the third harmonic and its compensation are cubic. Four phases separated by $\pi/4$ determine each homogeneous cubic in $\cos\theta,\sin\theta$. We check two further phases by direct integration with Radau.
+
+The \href{https://github.com/houstongolden/bigbounce/blob/a47440c28b36d6cd55ebd9dbc6025a19ba80098a/research/stewards_validation/manuscript-replay/ROBUSTNESS.md}{phase scan} gives a maximum absolute change of $6.2326\times10^{-10}$ at this restart. At $\theta\simeq-0.881679$ radians the carried coefficient crosses zero. At offsets of $\pm10^{-5}$ radians about the fitted root it has opposite signs, while the change remains approximately $+5.7691\times10^{-10}$ on both sides. Thus a large fractional change can result from cancellation in the denominator. The reported 0.241 parts per million applies to the selected wave alone.
+
+\begin{table}[t]
+\caption{Carried zeros modulo $\pi$ at the reference restart. The middle columns give the carried exit coefficient at offsets of $-10^{-8}$ and $+10^{-8}$ radians from the fit angles recorded in the supplement. The last column gives the matched change at the fit. All three coefficients are in units of $10^{-10}$.}\label{tab:phase}
+\begin{tabular}{rrrr}
+\toprule
+$\theta$ (rad) & Left & Right & Change \\
+\midrule
+$-1.043554$ & $+0.08218$ & $-0.08225$ & $+5.24738$ \\
+$-0.881679$ & $-0.08228$ & $+0.08217$ & $+5.76912$ \\
+$+0.608995$ & $+0.50844$ & $-0.50853$ & $+1.23232$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A second fit shifted by $\pi/8$ gives three distinct zeros modulo $\pi$ (Table~\ref{tab:phase}). A homogeneous cubic has at most three such zeros unless it vanishes identically. A separate \href{https://github.com/houstongolden/bigbounce/blob/b2835515082150ff1b8546bbc555f2256f09948d/research/stewards_validation/manuscript-replay/ROBUSTNESS.md}{proper-time calculation} evolves the background and the closed six-variable sector together, locating the same field events by Taylor expansion. At orders 28 and 36 the carried exit coefficient changes sign across all three brackets and its magnitude at each fitted angle is below $6\times10^{-15}$. These are numerical checks on the truncated equations.
+
+\paragraph{Which early data change?}
+With a regular deterministic flow, distinct states at the reference event cannot evolve from identical complete initial data. We quantify the difference by \href{https://github.com/houstongolden/bigbounce/blob/a9686f86b111e3b710379a1c01aa9a5e96083beb/research/stewards_validation/manuscript-replay/PRIOR-ART.md}{integrating backward} to $\phi=-0.16$. For the selected wave the compensated reset requires $(Z,P_Z)\simeq(-0.000555,-0.001686)$ there, whereas both entries originally vanish. Both solvers also recover nonzero scalar data at each phase in Table~\ref{tab:phase}. The largest absolute component discrepancy on the round trips is below $9\times10^{-15}$. Thus if the early higher-order data must vanish, the reset requires an intervention. Matching two measured quantities at the restart does not make the histories equivalent.
+
+\subsection{A continuity test for the compensated reset}
+Consider a different wave on the same energy circle,
+$\theta=0.6128801228754006$ radians. We selected it for a large relative response at the reference exit. Fix the transverse symmetry generators, proper axial phase and reflection origin. The area of their orbit relative to background is $\exp(2\zeta)$, where $\zeta$ is the common transverse logarithmic warp. Write $\varepsilon$ for wave amplitude. If $\zeta$ contains $\varepsilon^2 Z\cos(2u)$, the corresponding area coefficient at this order is $2Z$. The traceless tensor deformation cancels from the transverse determinant.
+
+Clearing the scalar pair on the contracting cut changes that coefficient by $-7.15431\times10^{-6}$, even after matching the third curvature harmonic and its derivative. A continuous induced metric under this identification requires a continuous orbit area. The mismatch at order $\varepsilon^2$ cannot be repaired by a higher-order correction in a regular expansion. Thus a literal splice fails a necessary continuity test. We instead ask whether separate histories can pass through the matched states.
+
+\subsection{Uninterrupted histories}
+We extend the comparison by two powers of amplitude in the axial reduction. Let $\mathbf c$ and $\mathbf m$ denote the carried and matched exit pairs. Each pair consists of the third curvature harmonic and its derivative with respect to background proper time at fixed normalized phase, $\dot\phi_{\rm bg}\partial_\phi$, scaled by $1/(3\sqrt{F}K)$. Remove the common factor $\varepsilon^3$ from both pairs. For $\sigma=\varepsilon^2$, define
+\[
+ Q(\sigma)=\frac{\lVert \mathbf m-\mathbf c\rVert_2}{\lVert \mathbf c\rVert_2}.
+\]
+At the cut we retain the fourth-order mode-two scalar pair. For mode four, match the fourth-order area coefficient and either the scalar kinetic ratio $N^{-2}$ or the volume expansion of the field normal, where $N$ is the lapse. The area fixes the mode-four warp $W_4$. The second condition fixes its conjugate momentum with a nonzero slope in each case. Adjust the fifth-order tensor pair to rematch the third curvature harmonic and derivative. The \href{https://github.com/houstongolden/bigbounce/blob/cb3a7ef6c620bb6e2a7b52e7b156cbb4c01b99d6/research/stewards_validation/manuscript-replay/QUINTIC.md}{projected equations} retain the cubic fundamental in the fifth-order curvature.
+
+Specifically, let $W_2,W_4$ be the order-four scalar warp coefficients and $b_3$ the order-five tensor coefficient at mode three. Expanding the intrinsic curvature in Sec.~II gives the fifth-order contribution
+\[
+ 9b_3 + 2Za_1 + 2AW_2 - 4AW_4.
+\]
+The product of the second and third modes contributes only to modes one and five. In the order-five calculation the fourth-order homogeneous scalar terms multiply the fundamental and drop out of mode three.
+
+Let $\alpha_2$ and $\beta_4$ denote the order-two mode-two and order-four mode-four lapse coefficients. The kinetic condition fixes $-2\beta_4+3\alpha_2^2/2$. At fixed area put $D=H_\perp-b/2$ and $d_4=DP_*/(C\mathcal V)$. From the scalar constraints, the derivatives of the kinetic and expansion coefficients with respect to the dimensionless fourth-mode momentum are $-2d_4$ and $-P_*/\mathcal V-3bd_4/2$, respectively. We check both derivatives by varying this momentum at the cut. After this step the tensor coordinate and momentum can be set successively as at cubic order. The curvature derivative with respect to $b_3$ is 9. At fixed $b_3$ the scaled slope has momentum derivative $3P_*/(\mathcal V\sqrt{F}K)$.
+
+\begin{table}[t]
+\caption{Distinct early states at $\phi=-0.16$ with the same cubic ratio $Q(0)=2.084395$. The early area coefficient is $A_4=2W_4+Z^2$. The derivative is with respect to $\sigma$ at the reference exit.}\label{tab:histories}
+\begin{tabular}{lrr}
+\toprule
+Preparation & $10^7 A_4$ & $Q'(0)$ \\
+\midrule
+Area and kinetic ratio & $6.961490$ & $-0.028138$ \\
+Midpoint & $6.978868$ & $+0.043591$ \\
+Area and expansion & $6.996246$ & $+0.115320$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We \href{https://github.com/houstongolden/bigbounce/blob/cb3a7ef6c620bb6e2a7b52e7b156cbb4c01b99d6/research/stewards_validation/manuscript-replay/EARLY.md}{propagate each state backward} to the early slice, then forward without resetting any variable. We exchange DOP853 and Radau between the two legs. The alternatives agree through cubic order with each other but differ from the reference in the early scalar pair. Their first corrections have opposite signs (Table~\ref{tab:histories}). Along the segment joining their early states, the higher-order equations at fixed lower orders are affine. So is $Q'(0)$, since the zeroth-order pairs in the ratio are fixed. Direct propagation at fraction $0.196141$ from the kinetic end, using the unrounded interpolation, gives $|Q'(0)|<10^{-6}$.
+
+The contrast survives removing the denominator. At $\sigma=0$ the instantaneous norms of $\mathbf c$, $\mathbf m$ and their difference are respectively $1.976$, $4.593$ and $4.118$ in units of $10^{-5}$. Differentiating each norm by $d\|v\|/d\sigma=v\cdot v'/\|v\|$ gives a positive slope for each individual norm in both preparations. The absolute gap $\|\mathbf m-\mathbf c\|$ has slope $-4.584\times10^{-7}$ for kinetic matching and $+2.376\times10^{-6}$ for expansion matching. The sign describes the separation between the signals, not growth or decay of either signal.
+
+The ratio is more sensitive to the measurement convention. Replacing both squared norms by $x_1^2+0.06 x_1x_2+x_2^2$ makes both instantaneous ratio slopes positive, while both gap signs persist. With $D=\mathbf m-\mathbf c$ at zero and $W=D'$, the gap sign for a fixed positive definite metric $G$ is the sign of $D^T G W$. For unit vectors $a,b$ along $D,W$ with $b$ flipped if needed to give $a^Tb>0$, the sign persists whenever the eigenvalue ratio of $G$ is below $\|a+b\|^2/\|a-b\|^2$. This follows by expanding $4a^TGb$ as a difference of quadratic forms. Both numerical thresholds exceed $10^9$ in our scaled coordinates.
+
+For a window centered on the exit, use Euclidean root mean square norms with normalized measure $d\phi/\dot\phi_{\rm bg}$. At field half-width $0.001$ the gap slopes are $-7.637\times10^{-7}$ and $+3.015\times10^{-6}$ in table order, although both ratio slopes are negative. The expansion ratio slope crosses zero near half-width $0.00049050$. The gap slope has the sign of the proper-time integral of $D^TW$. Pairing opposite field offsets, the sums of $D^TW/\dot\phi_{\rm bg}$ retain their respective signs out to offset $0.01$ in cubic splines on 400 and 800 subintervals. Thus any common nonnegative symmetric field weight of positive integral preserves the contrast for these interpolants. Symmetry matters. On the earlier side alone the kinetic integrand changes sign near offset $0.00044289$. For a window ending at the exit the kinetic gap slope crosses zero near width $0.004192$, leaving both gap slopes positive at width $0.005$. These numerical tests neither certify the flow between samples nor bound the finite-amplitude remainder.

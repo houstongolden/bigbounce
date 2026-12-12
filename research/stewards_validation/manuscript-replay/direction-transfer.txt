@@ -1,0 +1,6 @@
+All three shifts match local divergence. Missing advection detected.
+Joint determinant -C/16, auxiliary determinant -D^2/16, crossing and odd kinetic checks passed.
+Ricci contraction including odd gradient passed. Missing lapse dependence of F detected.
+Local lapse variation matches off shell, including the volume term.
+All three pure spatial gauge directions cancel. Frozen physical direction detected.
+96 full 10x10 matrices passed. Maximum absolute difference 1.421e-14

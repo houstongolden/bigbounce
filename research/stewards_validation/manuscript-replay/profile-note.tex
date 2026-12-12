@@ -1,0 +1,64 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.88in]{geometry}
+\usepackage{amsmath,xcolor}
+\definecolor{ink}{HTML}{172F40}
+\definecolor{teal}{HTML}{006B68}
+\usepackage[colorlinks=true,urlcolor=teal,pdftitle={A sign test at zero mean expansion}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\color{ink}
+{\small\sffamily\bfseries\color{teal} BIGBOUNCE LAB\quad / \quad BACKGROUND CHECK\quad / \quad REVIEW DRAFT}
+
+{\LARGE\bfseries A sign test at zero mean expansion}
+
+\textbf{Claim.} With the negative profile printed in
+\href{https://arxiv.org/abs/2002.08269v2}{Ilyas et al., Eq.~(3.2)}, the flat Case~1 background
+at the parameters of Eq.~(3.12) cannot undergo a smooth transition from contraction to
+expansion. The same conclusion holds for the axial Bianchi~I reconstruction below.
+The argument concerns the printed functions. It cannot identify the sign used in the original simulations.
+
+\textbf{Setup.} In reduced Planck units let $H$ be the mean expansion rate, $s$ the shear
+with directional rates $H-s,H-s,H+2s$, $y=\dot\phi$, $X=y^2/2$, $G=1-g$ and $W=-V$.
+Use $\beta=5$, $\gamma=0.003$ and
+\[
+ g=\frac{-2.2}{e^{-\sqrt{200}\phi}+e^{\sqrt{200}\phi/2}},\qquad
+ W=\frac{2\times10^{-8}}{e^{-\sqrt{20}\phi}+e^{100\sqrt{20}\phi}} .
+\]
+With lapse $N$ and coordinate rates before setting $N=1$, the homogeneous Lagrangian
+per spatial volume, up to a boundary term, is
+\[
+ L=-3(H^2-s^2)/N+GX/N+\beta X^2/N^3-NV+\gamma H y^3/N^3 .
+\]
+The intrinsic curvature correction vanishes on these flat slices. Vary lapse, log mean
+scale and field before imposing $N=1$ and $H=0$. The lapse constraint gives
+\[
+ W=GX+3\beta X^2+3s^2 .
+\]
+Define $R=GX+\beta X^2+W+3s^2$, $K=G+6\beta X$ and $B=V'-g'X$, with primes
+denoting field derivatives. The remaining two equations at that event are
+\[
+ 2\dot H-\gamma y^2\dot y=-R,\qquad 3\gamma y^2\dot H+K\dot y=-B .
+\]
+At $s=0$ the constraint and evolution equations follow from Eqs.~(3.6)--(3.9) of the cited preprint with $f=f(X)$.
+
+\textbf{Sign.} For every finite real $\phi$, each exponential denominator is at least one.
+Its logarithmic derivative is a weighted mean of the two exponents' slopes.
+Thus $0<W\le 2\times10^{-8}$, $|V'|\le448W$ and $|g'|<32$.
+Since $G\ge1$, the constraint implies $X\le W$. Hence $K\ge1$, $R\ge W$ and
+\[
+ |\gamma y^2B|\le 0.006\,W(448W+32W)\le 5.76\times10^{-8} W .
+\]
+Eliminating $\dot y$ gives
+\[
+ \boxed{\displaystyle \dot H=-\frac{KR+\gamma y^2 B}{2K+3\gamma^2 y^4}<0 .}
+\]
+Every regular zero of $H$ is therefore a crossing toward contraction. No division by
+$y$ is required, so both velocity signs and $y=0$ are covered.
+
+\textbf{Scope.} The positive profile in \href{https://arxiv.org/abs/1206.2382}{Cai et al., Eq.~(15)}
+has $G(0)<0$ for this choice of parameters. The bound fails there. At the isotropic
+origin the positive reconstruction gives $\dot H\simeq 2.274\times10^{-4}$.
+This test does not settle perturbative stability, spatial curvature or other actions.
+\end{document}

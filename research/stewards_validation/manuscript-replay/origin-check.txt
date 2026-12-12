@@ -1,0 +1,26 @@
+N roots
+-0.0000452520 -0.0000452519 left sign 1
+0.00004525299484563 0.00004525299484564 left sign -1
+0.00325555050906036 0.00325555050906037 left sign 1
+D positive root
+0.00333333331333333 0.00333333331333334 left sign -1
+S positive root
+0.00666676666516671 0.00666676666516672 left sign 1
+No shared root of N and the scaled tangency derivative
+Equal shear invariant 2017/2000000000
+X 0 dH/dt -1e-08
+X 1/100000 dH/dt -9.511036258e-09
+X 1/1000 dH/dt 4.823419707e-06
+X 33/10000 dH/dt -7.259460897e-05
+Fold RHS relative error 1.156e-07
+Fold RHS relative error 1.156e-07
+X 1/300 dH/dt 216.0235102
+X 1997/300000 dH/dt 0.0002267310681
+X 1/100000 velocity -1 t -0.01 H 9.462329e-11 constraint < 1e-16
+X 1/100000 velocity -1 t 0.01 H -9.559754e-11 constraint < 1e-16
+X 1/100000 velocity 1 t -0.01 H 9.559754e-11 constraint < 1e-16
+X 1/100000 velocity 1 t 0.01 H -9.462329e-11 constraint < 1e-16
+X 1997/300000 velocity -1 t -0.01 H -2.368426e-06 constraint < 1e-16
+X 1997/300000 velocity -1 t 0.01 H 2.168424e-06 constraint < 1e-16
+X 1997/300000 velocity 1 t -0.01 H -2.168424e-06 constraint < 1e-16
+X 1997/300000 velocity 1 t 0.01 H 2.368426e-06 constraint < 1e-16

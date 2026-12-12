@@ -1,0 +1,27 @@
+steps 704 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+seed [1.772509936512704800000e-6 +/- 3e-32] fraction [0.0099999999999999965068 +/- 5.28e-23]
+steps 704 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+seed [1.772509936512705400000e-6 +/- 1e-32] fraction [0.0100000000000000033445 +/- 3.58e-23]
+steps 704 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+seed [1.772509936512705e-6 +/- 4.01e-22] fraction [0.0100000000000 +/- 1.35e-15]
+clock kinetic X
+steps 394 C lower [3.39447e-8 +/- 3.73e-14] y lower [0.00828441 +/- 2.98e-9]
+steps 743 C lower [3.30070e-7 +/- 1.08e-13] y lower [0.0146391 +/- 2.73e-8]
+PASS: D crosses once with positive derivative; constraint enclosures contain zero
+model (300, 600000, '0.43315585', '0.43315588') slope [2.93e-5 +/- 5.50e-8] left [-3.7e-13 +/- 5.09e-15] right [3.9e-13 +/- 4.84e-15]
+zeta across band at exit [1.00000638 +/- 6.54e-9]
+gain at root [0.9995388 +/- 3.06e-8] power ratio [0.9990778 +/- 7.38e-8]
+model (0, 2000000, '0.36693068', '0.36693071') slope [4.08e-5 +/- 4.32e-8] left [-3.3e-13 +/- 4.16e-15] right [5.7e-13 +/- 4.35e-15]
+zeta across band at exit [1.00000638 +/- 6.52e-9]
+gain at root [0.9995388 +/- 3.06e-8] power ratio [0.9990778 +/- 7.37e-8]
+clock field
+steps 394 C lower [3.39447e-8 +/- 3.73e-14] y lower [0.00828441 +/- 2.98e-9]
+steps 743 C lower [3.30070e-7 +/- 1.08e-13] y lower [0.0146391 +/- 2.73e-8]
+PASS: D crosses once with positive derivative; constraint enclosures contain zero
+model (300, 600000, '0.45599845', '0.45599847') slope [2.725e-5 +/- 4.58e-9] left [-1.6e-13 +/- 5.56e-15] right [3.4e-13 +/- 2.59e-15]
+zeta across band at exit [1.00000638 +/- 6.54e-9]
+gain at root [0.99957303 +/- 7.19e-9] power ratio [0.9991462 +/- 4.71e-8]
+model (0, 2000000, '0.38233439', '0.38233441') slope [3.876e-5 +/- 2.95e-9] left [-2.8e-13 +/- 3.24e-15] right [3.1e-13 +/- 5.64e-15]
+zeta across band at exit [1.00000638 +/- 6.52e-9]
+gain at root [0.99957303 +/- 7.27e-9] power ratio [0.9991462 +/- 4.71e-8]
+PASS: one simple expansion bracket zero per model for 0 < r <= 1

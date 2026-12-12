@@ -1,0 +1,10 @@
+PASS: general, affine, tuned and arbitrary nonzero gain identities
+steps 725 H [-1.781325969e-5 +/- 1.57e-15] y [0.008458696991 +/- 4.25e-13]
+entry ydot [0.1932284029 +/- 1.95e-11]
+steps 1035 H [0.0002436150424 +/- 3.27e-14] y [0.0210029 +/- 1.77e-8]
+model 300 600000 exit ydot [-0.23968 +/- 5.22e-6]
+normalized wedge for phi + X [-0.4770 +/- 3.63e-5]
+steps 1 H [0.0002436150415 +/- 3.11e-14] y [0.0210006 +/- 6.41e-8]
+model 0 2000000 exit ydot [-0.23966 +/- 7.70e-6]
+normalized wedge for phi + X [-0.4769 +/- 5.06e-5]
+PASS: monotonic phi + X, opposite signs and nonzero normalized wedge

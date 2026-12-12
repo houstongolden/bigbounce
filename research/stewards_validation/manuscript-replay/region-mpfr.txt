@@ -1,0 +1,2 @@
+ steps 40006 incoming including negative witnesses
+ steps 3441 outgoing. PASS: rectangle, t=0.016, both negative witnesses

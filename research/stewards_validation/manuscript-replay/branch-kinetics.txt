@@ -1,0 +1,15 @@
+ADM Hessian, shift constraint, square completion and determinant passed
+C = X E / 2 at the origin
+Double positive-kinetic window has S_max - S < 6.001e-21
+Surviving smaller roots have Hdot > 210 in reduced Planck units
+mixed 1/100000 1 A -2.96578941 c_ax^2 1.0020465
+mixed 1/100000 -1 A -2.96579215 c_ax^2 1.00200971
+mixed 1997/300000 1 A 1958.6294 c_ax^2 10.7692049
+mixed 1997/300000 -1 A 1990.0139 c_ax^2 -10.7329826
+cubic 1/100000 1 A -2.96578941 c_ax^2 1.00203133
+cubic 1/100000 -1 A -2.96579215 c_ax^2 1.00202497
+cubic 1997/300000 1 A 1958.6294 c_ax^2 35.551484
+cubic 1997/300000 -1 A 1990.0139 c_ax^2 -34.0318744
+flux step 0.001 max relative error 3.77e-10
+flux step 0.0005 max relative error 2.05e-10
+flux step 0.00025 max relative error 3.87e-10

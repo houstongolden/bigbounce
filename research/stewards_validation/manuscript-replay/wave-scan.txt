@@ -1,0 +1,23 @@
+cut -0.08 original 0.001952892251 delta 1.267113029e-08 ppm 6.4883919 max_abs_delta 1.898089019e-08 angle -0.6457575133
+delta coefficients 1.26711302935e-08 -1.64380408987e-08 1.49920275629e-08 -8.6262506746e-09
+cut -0.04 original 0.001952892251 delta 1.688457764e-09 ppm 0.86459341 max_abs_delta 2.345775252e-09 angle -0.5993037828
+delta coefficients 1.68845776379e-09 -1.97468468499e-09 1.627181167e-09 -1.16012559706e-09
+cut -0.020392528009 original 0.001952892251 delta 4.707064783e-10 ppm 0.24103044 max_abs_delta 6.232649763e-10 angle -0.5637082403
+delta coefficients 4.70706478312e-10 -4.99662694693e-10 4.20993979169e-10 -3.05639434451e-10
+cut 0 original 0.001952892251 delta 2.737965224e-11 ppm 0.014020053 max_abs_delta 3.409878192e-11 angle 0.6640990374
+delta coefficients 2.73796522432e-11 9.58970657085e-12 5.34665019927e-11 4.56521100794e-12
+near carried zero angle -0.8816789768531 |carried| < 1e-13 delta 5.76912119e-10
+offset -1e-05 carried -8.2221908e-09 delta 5.7690938e-10
+offset 1e-05 carried 8.2231805e-09 delta 5.7691486e-10
+cut -0.08 stationary 1 peak 1.898089019e-08 max fit errors 6.5e-14 4.93e-18
+full subtraction max abs 1.67e-14 max relative 5.22e-06
+cut -0.04 stationary 1 peak 2.345775252e-09 max fit errors 5.6e-14 6.73e-20
+full subtraction max abs 1.54e-14 max relative 4.27e-05
+cut -0.02039252801 stationary 1 peak 6.232649763e-10 max fit errors 5.74e-14 1.68e-20
+full subtraction max abs 2.27e-14 max relative 0.000214
+carried zero mod pi -1.043554198299 delta 5.247380182e-10
+carried zero mod pi -0.8816789768541 delta 5.769121188e-10
+carried zero mod pi 0.6089947749487 delta 1.232323123e-10
+cut 0 stationary 1 peak 3.409878192e-11 max fit errors 5.03e-14 9.44e-22
+full subtraction max abs 1.96e-14 max relative 0.00386
+relative spread of early quadratic energy 9.77e-16

@@ -1,0 +1,21 @@
+--- a/signed_background.py
++++ b/signed_background.py
+@@ -36 +36 @@
+-    y = brentq(lambda y: (1-g)*y*y/2 + 3*beta*y**4/4 + v + 3*shear**2, .1, .15)
++    y = brentq(lambda y: (1-g)*y*y/2 + 3*beta*y**4/4 + v + 3*shear**2, .1, .15, xtol=1.e-19)
+@@ -38 +38 @@
+-                    rtol=2e-12, atol=1e-16, dense_output=True)
++                    rtol=3e-14, atol=1e-19, max_step=2e-4, dense_output=True)
+--- a/orientation.py
++++ b/orientation.py
+@@ -42 +42 @@
+-        sol = solve_ivp(rhs,(entry,end_phi),start,method='DOP853',rtol=3e-12,atol=1e-21,max_step=5e-4)
++        sol = solve_ivp(rhs,(entry,end_phi),start,method='DOP853',rtol=3e-14,atol=1e-21,max_step=2e-4)
+@@ -77 +77 @@
+-    return sqrt(brentq(residual,*limits,xtol=1e-13)*eps)
++    return sqrt(brentq(residual,*limits,xtol=1e-14)*eps)
+--- a/common_check.py
++++ b/common_check.py
+@@ -56 +56 @@
+-        offset = brentq(gap, -.001, -1.e-6, xtol=1.e-13)
++        offset = brentq(gap, -.001, -1.e-6, xtol=1.e-15)

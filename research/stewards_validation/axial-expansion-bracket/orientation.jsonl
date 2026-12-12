@@ -1,0 +1,12 @@
+{"model": "mixed", "kinetic": false, "eps": 0.01, "a": 21.00057270007216, "b": 0.0009762235359552185, "positive": 0.45599845628657454, "negative": 0.455996347055268, "observed_over_leading": 0.9901260892075099}
+{"model": "mixed", "kinetic": true, "eps": 0.01, "a": 18.951231988536847, "b": 0.0007837539975854397, "positive": 0.43315586473066126, "negative": 0.433154082238916, "observed_over_leading": 0.9900713247705107}
+{"model": "x3", "kinetic": false, "eps": 0.01, "a": 14.76375578701706, "b": 0.0006838056509016042, "positive": 0.38233439946272185, "negative": 0.38233263740567497, "observed_over_leading": 0.99011514949966}
+{"model": "x3", "kinetic": true, "eps": 0.01, "a": 13.598972831568311, "b": 0.0005685330897336522, "positive": 0.36693069098282227, "negative": 0.3669291645584429, "observed_over_leading": 0.9900852721920257}
+{"model": "mixed", "kinetic": false, "eps": 0.001, "a": 21.00057270007216, "b": 0.0009762235359552185, "positive": 0.14484369811356765, "negative": 0.14484348529937574, "observed_over_leading": 0.9990032051317248}
+{"model": "mixed", "kinetic": true, "eps": 0.001, "a": 18.951231988536847, "b": 0.0007837539975854397, "positive": 0.1375943126375168, "negative": 0.13759413278103835, "observed_over_leading": 0.998998970802326}
+{"model": "x3", "kinetic": false, "eps": 0.001, "a": 14.76375578701706, "b": 0.0006838056509016042, "positive": 0.12144570853147842, "negative": 0.12144553074418067, "observed_over_leading": 0.9990022581683303}
+{"model": "x3", "kinetic": true, "eps": 0.001, "a": 13.598972831568311, "b": 0.0005685330897336522, "positive": 0.1165561973531665, "negative": 0.11655604333629181, "observed_over_leading": 0.9990002868964957}
+{"model": "mixed", "kinetic": false, "eps": 0.0001, "a": 21.00057270007216, "b": 0.0009762235359552185, "positive": 0.04582410928941859, "negative": 0.04582408798882173, "observed_over_leading": 0.9999034528380347}
+{"model": "mixed", "kinetic": true, "eps": 0.0001, "a": 18.951231988536847, "b": 0.0007837539975854397, "positive": 0.04353083035219361, "negative": 0.043530812350359, "observed_over_leading": 0.9998980519465951}
+{"model": "x3", "kinetic": false, "eps": 0.0001, "a": 14.76375578701706, "b": 0.0006838056509016042, "positive": 0.038421725074052115, "negative": 0.03842170727929968, "observed_over_leading": 0.9999025853964113}
+{"model": "x3", "kinetic": true, "eps": 0.0001, "a": 13.598972831568311, "b": 0.0005685330897336522, "positive": 0.03687494124599211, "negative": 0.03687492583045808, "observed_over_leading": 0.9998984169771732}

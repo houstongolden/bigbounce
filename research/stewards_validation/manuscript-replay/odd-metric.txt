@@ -1,0 +1,12 @@
+All three shifts match local divergence. Missing advection detected.
+Joint determinant -C/16, auxiliary determinant -D^2/16, crossing and odd kinetic checks passed.
+Ricci contraction including odd gradient passed. Missing lapse dependence of F detected.
+Local lapse variation matches off shell, including the volume term.
+All three pure spatial gauge directions cancel. Frozen physical direction detected.
+Proper endpoints -0.3187267546162429 0.8814118437475716 fields -0.020392528009166164 0.09314315886078983
+Unshifted rate identity passed. Missing mass term detected.
+initial k, negative normalized derivative, fixed gain, regular gain
+10 1.0009011161695136 1000.9011619966374 1.0009006821125697
+100 1.0000006951706926 10000.007409565245 1.0000006901708147
+1000 1.000000062673195 100000.01084589983 1.0000000626231962
+10000 1.0000000062319812 1000000.0520177817 1.000000006231481

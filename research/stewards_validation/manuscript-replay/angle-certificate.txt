@@ -1,0 +1,8 @@
+steps 704 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+seed [1.772509936512704800000e-6 +/- 3e-32] fraction [0.0099999999999999965068 +/- 5.28e-23]
+steps 704 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+seed [1.772509936512705400000e-6 +/- 1e-32] fraction [0.0100000000000000033445 +/- 3.58e-23]
+direction -1 steps 704 cells 1013 C lower [3.71698e-8 +/- 4.90e-14] y lower [0.00843429 +/- 2.81e-9]
+direction 1 steps 1428 cells 1428 C lower [3.44507e-7 +/- 7.22e-14] y lower [0.0147183 +/- 3.71e-8]
+PASS: each fixed nonzero comoving direction crosses D=0 once with positive derivative
+PASS: 0.35 < scaled squared speeds < 13 at both angles on every cell

@@ -1,0 +1,19 @@
+Shift, spatial curvature, kinetic normalization, affine identity, determinant and negative control passed
+1% incoming shear, phi=-0.01518609
+mixed axial min 0.0313042606 perpendicular min -0.00801024156 D_perp -1.65310468e-05
+physical angle at zero 63.167468 degrees D -1.7072761e-05
+Equal-shear larger root, velocity 1
+mixed axial min 1.19027234 perpendicular min -5.35595777 D_perp 0.000287595201
+physical angle at zero 54.806154 degrees D -1.295094e-06
+Equal-shear larger root, velocity -1
+mixed axial min -10.7329826 perpendicular min 1.18993539 D_perp 0.000292203615
+physical angle at zero 54.665129 degrees D 1.2951074e-06
+1% incoming shear, phi=-0.01518609
+x3 axial min 0.617483966 perpendicular min 0.498672046 D_perp -1.65310468e-05
+Equal-shear larger root, velocity 1
+x3 axial min 1.58992992 perpendicular min -16.6314398 D_perp 0.000287595201
+physical angle at zero 55.624823 degrees D 1.0349451e-05
+Equal-shear larger root, velocity -1
+x3 axial min -34.0318744 perpendicular min 1.58906831 D_perp 0.000292203615
+physical angle at zero 53.855833 degrees D -1.035265e-05
+8528 angular comparisons, peak absolute error 7.105e-15

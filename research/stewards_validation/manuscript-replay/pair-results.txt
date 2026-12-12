@@ -1,0 +1,35 @@
+unit vs half max relative ratio change 1.9506855464257455e-08
+midpoint
+0.0 wins 0 min median max 0.8165035 0.8205472 0.9140164 pairs {'BC': 13, 'AB': 1, 'AC': 2}
+0.1 wins 0 min median max 0.816503 0.8201805 0.8900017 pairs {'BC': 14, 'AB': 1, 'AC': 1}
+1.0 wins 0 min median max 0.8175362 0.836181 0.9990191 pairs {'BC': 15, 'AC': 1}
+10.0 wins 0 min median max 0.8186794 0.945076 0.9866196 pairs {'BC': 13, 'AC': 3}
+100.0 wins 1 min median max 0.8199032 0.9520142 1.279577 pairs {'BC': 12, 'AB': 3, 'AC': 1}
+1000.0 wins 14 min median max 0.817342 24.47009 102.7826 pairs {'BC': 10, 'AC': 2, 'AB': 4}
+inf wins 16 min median max 2.04024 24.89018 102.7826 pairs {'BC': 11, 'AC': 1, 'AB': 4}
+exit pairs only median 26.019121689769946
+quarter
+0.0 wins 0 min median max 0.8164968 0.8207168 0.8914099 pairs {'BC': 13, 'AB': 1, 'AC': 2}
+0.1 wins 0 min median max 0.816534 0.8194017 0.8775881 pairs {'BC': 14, 'AB': 1, 'AC': 1}
+1.0 wins 0 min median max 0.8177671 0.837634 0.9490276 pairs {'BC': 15, 'AC': 1}
+10.0 wins 0 min median max 0.8299073 0.9154731 0.9627904 pairs {'BC': 15, 'AC': 1}
+100.0 wins 2 min median max 0.8314568 0.942886 1.502632 pairs {'BC': 13, 'AB': 2, 'AC': 1}
+1000.0 wins 14 min median max 0.8701547 24.80209 175.6498 pairs {'BC': 9, 'AC': 3, 'AB': 4}
+inf wins 16 min median max 1.401522 25.58127 175.6498 pairs {'BC': 9, 'AC': 3, 'AB': 4}
+exit pairs only median 28.932451993944753
+index 0 saturation 442.4065 crossings 264.3306 350.6443 415.5989
+index 1 saturation 625.3964 crossings 261.9857 429.1463 556.1883
+index 2 saturation 1419.892 crossings 226.4885 588.53 999.4643
+index 3 saturation 2787.651 crossings 1234.658
+index 4 saturation 226.033 crossings 37.59303
+index 5 saturation 246.8331 crossings 237.9625
+index 6 saturation 429.5741 crossings 414.8812
+index 7 saturation 825.0992 crossings 729.5162
+index 8 saturation 51267.35 crossings 13761.61
+index 9 saturation 684.0216 crossings 503.0105
+index 10 saturation 370.7555 crossings 104.1765
+index 11 saturation 559.5993 crossings 136.0635
+index 12 saturation 686.6493 crossings 83.12222 102.4364 132.7707
+index 13 saturation 207.6576 crossings 165.7012 182.8533 202.9435
+index 14 saturation 272.5913 crossings 215.5604 241.1455 265.6564
+index 15 saturation 344.6247 crossings 247.3553 293.5342 331.7127
