@@ -51,3 +51,5 @@ Run `bash branch_phase.sh branch-build` in a fresh directory argument using the 
 An initial direct integration missed the requested 2 × 10⁻⁸ relative agreement on auxiliary integrals. Tightening solver tolerances to 6 × 10⁻¹⁴ relative and 10⁻²⁰ absolute resolved the discrepancy without changing the comparison threshold. DOP853 and Radau then agreed on the five returned components. A Claude Code Sonnet 5.5 text review checked the variation estimate and a weaker B < 1 argument. It flagged the fixed normalization and distinct intervals. It did not run the code or review the stronger classical inequality application.
 
 What remains is an explicit exterior with compatible background, scalar and tensor dynamics, controlled interactions and a justified state. A free initial pair is a boundary condition. The zero-count result gives no probability distribution over such pairs.
+
+[Modified exterior comparison](BRIDGE-SCALAR.md) separately tests a switched ADM model and the initial data needed to preserve the original tensor fundamental.
