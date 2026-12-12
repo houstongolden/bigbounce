@@ -208,6 +208,41 @@ on \href{https://arxiv.org/abs/0909.0942}{third-order transformations},
 and \href{https://arxiv.org/abs/2303.16218}{relational observables}
 provides context. Here we compare a particular intrinsic harmonic
 across preparations. We infer no detector signal.''')
+phase_pdf=(root/'clock-phase.pdf').read_bytes()
+assert hashlib.sha256(phase_pdf).hexdigest()=='442d8d36a337ef13a7ca61715b1a32e706e189d59135626248a84ce9c0b36bf4'
+files['figures/clock-phase.pdf']=phase_pdf
+patch('On slices of uniform scalar-flow expansion even the uncompensated reset coefficient changes sign.',
+      r'''The reset coefficient has opposite signs on uniform field and uniform scalar-flow expansion slices over $83.19\%$ of the equal-energy phase circle at the reference wavenumber.''')
+patch(r'\section{Verification}',r'''\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/clock-phase.pdf}
+\caption{The same reset histories measured on two exit surfaces.
+The vertical scales differ by a factor of 100. Shading marks
+opposite signs. The narrow interval of agreement near
+$\theta=0.60752$ radians is below the line width.}
+\label{fig:clocks}
+\end{figure*}
+\paragraph{Extent of the reversal.}
+For the reset data the displacement is quadratic in the initial
+wave and $S$ is linear. Thus the exit coefficient on each slice
+remains a homogeneous cubic in $\cos\theta,\sin\theta$.
+We fit its four coefficients at angles separated by $\pi/4$,
+partition $[0,\pi)$ at the real zeros of both cubics and compare
+signs on each interval. The other half circle reverses both signs.
+A second solver with angles shifted by $0.17$ radians gives the
+same fractions to eight decimal places. The full system confirms
+the reduced calculation at all seven interval midpoints.
+
+The shaded intervals in Fig.~\ref{fig:clocks} cover $83.19\%$
+of the phase circle and contain $97.01\%$ of the phase integral
+of the squared field-slice coefficient. The effect thus extends
+well beyond small denominators. Across
+\href{https://github.com/houstongolden/bigbounce/blob/1fc79c23676d1f7c23db7cbff60614230e6dfdc6/research/stewards_validation/manuscript-replay/CLOCK-PHASE.md}{nine sampled wavenumbers}
+from one quarter to four times the reference value, the angular
+fraction ranges from $62.89\%$ to $95.39\%$. These lengths describe
+the chosen phase parameterization. We assume no population distribution.
+
+\section{Verification}''')
 files['main.tex']=tex.encode()
 epoch=1797062400
 archive=dest/'cubic-exterior-source.tar.gz'
