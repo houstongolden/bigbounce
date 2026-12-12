@@ -38,7 +38,7 @@ DOP853 with 16 spatial samples and Radau with 32 gave directions within 4.73 × 
 
 ## Manuscript decision
 
-Keep this as a supplement to the preparation study. The analytic criterion explains the degeneracy. No result here tests the later residual ratios across backgrounds, establishes a preferred physical preparation or demonstrates novelty. [Arroja et al.](https://arxiv.org/abs/0907.3618) study second-order tensor matching across an abrupt transition. [Zhu et al.](https://arxiv.org/abs/2108.01339) study DHOST bounce spectra and initial conditions. These abstract-level comparisons do not settle priority for the constrained fifth-order problem. A decisive follow-up would replace the redundant incoming curvature slope with a directly specified scalar datum and compare the resulting later responses.
+Keep this as a supplement to the preparation study. The analytic criterion explains the degeneracy. No result here tests the later residual ratios across backgrounds, establishes a preferred physical preparation or demonstrates novelty. [Arroja et al.](https://arxiv.org/abs/0907.3618) study second-order tensor matching across an abrupt transition. [Zhu et al.](https://arxiv.org/abs/2108.01339) study DHOST bounce spectra and initial conditions. These abstract-level comparisons do not settle priority for the constrained fifth-order problem. The [propagation control](PROPAGATION.md) finds a sign change in the exit slope ratio when the wave direction follows the matching failure. It disappears at fixed direction on the sampled backgrounds.
 
 ## Reproduce
 

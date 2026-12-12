@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 
-def sample(method,factor):
+def sample(method,factor,mode):
     import numpy as np
     from scipy.integrate import solve_ivp
     sys.path.insert(0,os.getcwd())
@@ -42,8 +42,9 @@ def sample(method,factor):
     origin = np.arctan2(-.46656965309535636*unit/omega,.8192279148168076)
     print('background',method,factor,s,y,max(residual),direction,origin,
           27*J/8+6*D*D/C,unit/omega,flush=True)
-    os.environ.update(SEVENTH_MODE=method+',exceptional',FORWARD_CONTROLS='seventh',
+    os.environ.update(SEVENTH_MODE=method+','+mode,FORWARD_CONTROLS='seventh',
                       DIFF_GRID='16' if method=='DOP853' else '32')
+    os.environ['SHEAR_FACTOR'] = str(factor)
     runner = Path(__file__).with_name('quintic.py')
     sys.argv = [str(runner),'refined','pullback']
     runpy.run_path(str(runner),run_name='__main__')
@@ -52,8 +53,10 @@ def sample(method,factor):
 if __name__=='__main__':
     assert __debug__
     if sys.argv[1]=='sample':
-        sample(sys.argv[2],float(sys.argv[3]))
+        sample(sys.argv[2],float(sys.argv[3]),sys.argv[4])
     else:
+        mode = sys.argv[3] if len(sys.argv)>3 else 'exceptional'
+        assert mode in ('exceptional','propagate')
         root = Path(sys.argv[1]).resolve()
         cwd = root/'frozen/e97a5ee4ccb70d3f9ec96777b2852219bd77484f/research/stewards_validation/cubic-clock-persistence'
         with tempfile.TemporaryDirectory(dir=sys.argv[2]) as tmp:
@@ -61,7 +64,12 @@ if __name__=='__main__':
             shutil.copyfile(root/'quintic.py',folder/'quintic.py')
             for src,dst in [('forward_data','early_paths'),('phase_family','phase_family'),('seventh','seventh')]:
                 shutil.copyfile(Path(__file__).with_name(src+'.py'),folder/(dst+'.py'))
+            if mode=='propagate':
+                shutil.copyfile(Path(__file__).with_name('propagate.py'),folder/'propagate.py')
             for method in ('DOP853','Radau'):
-                for factor in (1.,0.,-1.,.5,1.5,2.):
-                    subprocess.run([sys.executable,'-B',folder/'phase_family.py','sample',method,str(factor)],
+                factors = (1.,0.,-1.,.5,1.5,2.)
+                if mode=='propagate':
+                    factors += (1.05,1.1)
+                for factor in factors:
+                    subprocess.run([sys.executable,'-B',folder/'phase_family.py','sample',method,str(factor),mode],
                                    cwd=cwd,check=True)

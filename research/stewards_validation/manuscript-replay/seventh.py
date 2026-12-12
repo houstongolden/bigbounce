@@ -94,6 +94,10 @@ def measure(t,state):
 def experiment(initial,early,cut,end,rhs,read):
     method,*options = os.environ['SEVENTH_MODE'].split(',')
     assert method in ('DOP853','Radau')
+    if options==['propagate']:
+        from propagate import compare
+        compare(initial,early,end,method,rhs,read,gains)
+        return
     if options==['exceptional']:
         exceptional(initial,early)
         return
