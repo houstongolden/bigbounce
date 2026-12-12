@@ -25,6 +25,9 @@ def fit(A,b,cap):
 def validate(initial,early,cut,end,rhs,read):
     from __main__ import sol, stage, geometry, signal, flow, match, project, response
     indices = os.environ['TEST_PHASE_IDS']
+    scales = indices=='scales'
+    if scales:
+        indices = ''
     export = indices.split(',')[0] in ('quarter','midpoint')
     offset = .25 if indices.split(',')[0]=='quarter' else .5
     if export:
@@ -61,6 +64,15 @@ def validate(initial,early,cut,end,rhs,read):
         args,pars = stage(early,x)
         beta = response(x[14:18],project(args),pars)[4]
         return np.array([2*x[14],-2*beta])
+
+    if scales:
+        for offset in (.25,.5):
+            for i in range(16):
+                theta=(i+offset)*np.pi/16
+                k,e = (initial(theta,'kinetic',rule) for rule in ('kinetic','expansion'))
+                scale = abs(geometry(early,k)[1]-geometry(early,e)[1])
+                print(offset,i,theta,scale)
+        return
 
     for i in (map(int,indices.split(',')) if indices else range(16)):
         theta = (i+offset)*np.pi/16

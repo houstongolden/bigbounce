@@ -35,6 +35,8 @@ The [fixed 16-phase validation](HELDOUT.md) favors retaining the original measur
 
 [Comparison with all three pairs](PAIRS.md) on 16 further phases finds multiple changes of winner as the input cap varies. The unlimited result does not justify an unconditional recommendation to add a third time.
 
+[Internal critique and fixed-radius test](DESIGN-REVIEW.md) support keeping the design comparison in the supplement. A large unrestricted ratio does not establish physical distinguishability.
+
 Review whether the measurement and initial states are physically motivated. A literal reset fails area continuity under the fixed identification. The calculations use distinct uninterrupted trajectories. Both solver orders share equations. The spline tests do not certify the underlying flow, and the finite-amplitude remainder remains unbounded by this calculation.
 
 ## Evidence and remaining decisions
