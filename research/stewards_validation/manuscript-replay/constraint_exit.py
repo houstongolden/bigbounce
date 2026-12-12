@@ -7,7 +7,7 @@ from volume_four import H0
 from absolute_exit import evolve,measure
 
 
-def constraints(f,w,e,pw,pe,Z,zx,zxx,pz,U,T,subtract=True):
+def constraints(f,w,e,pw,pe,Z,zx,zxx,pz,U,T,subtract=True,full=False):
     P,L,X,g,V,b,q,unit,C=(f[k] for k in ('P','L','X','g','V','b','q','unit','C'))
     phase=np.arange(len(Z))*2*np.pi/len(Z)
     modes=np.arange(2,len(Z)//2,2)
@@ -45,6 +45,8 @@ def constraints(f,w,e,pw,pe,Z,zx,zxx,pz,U,T,subtract=True):
     div=B.mean()-B
     shift=((2*co@div/len(Z))/modes)@si
     u=A-P+shift*zx
+    if full:
+        return locals()
     return N,div,shift,u-u.mean(),max(abs(h))/C,base/C
 
 

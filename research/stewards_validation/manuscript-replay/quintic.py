@@ -5,11 +5,11 @@ from pathlib import Path
 if not __debug__:
     raise RuntimeError("Assertions required")
 mode=sys.argv[2] if len(sys.argv)==3 else ''
-if mode in ('constraint','physical','absolute','tensor5','hom4','budget','contrast','pullback','conditioning','compare'):
+if mode in ('nonlinear','constraint','physical','absolute','tensor5','hom4','budget','contrast','pullback','conditioning','compare'):
     sys.argv.pop()
 absolute,tensor5,hom4,budget,conditioning,compare=[mode==m for m in
     ('absolute','tensor5','hom4','budget','conditioning','compare')]
-contrast=mode in ('constraint','physical','absolute','tensor5','hom4','budget','contrast')
+contrast=mode in ('nonlinear','constraint','physical','absolute','tensor5','hom4','budget','contrast')
 pullback=contrast or mode=='pullback'
 if len(sys.argv)!=2:
     raise SystemExit("Supply an existing scratch parent")
@@ -181,6 +181,10 @@ def shoot(method,p4,rule='canonical'):
         print(*('%.10g'%a for a in row),flush=True)
         out.append(row)
     return np.array(out)
+if mode=="nonlinear":
+    from nonlinear_exit import check
+    check(shoot,read,cut,end)
+    sys.exit()
 if mode=="constraint":
     from constraint_exit import check
     check(shoot,cut,end)
