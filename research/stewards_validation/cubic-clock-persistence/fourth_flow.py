@@ -5,9 +5,9 @@ from axial_dhost import matter
 from fourth_sources import project
 
 
-def stage(phi,x):
-    H,y,s,*_ = sol(phi)
-    vol,_,K,F,G,A,v,(w,E,a0),(Z,a2,xi),hom,zd,_ = local(phi,x[:14])
+def stage(phi,x,*,background=sol,fields=local):
+    H,y,s,*_ = background(phi)
+    vol,_,K,F,G,A,v,(w,E,a0),(Z,a2,xi),hom,zd,_ = fields(phi,x[:14])
     g,_,V,_ = matter(phi)
     P,L,X,b,q = H-s,H+2*s,y*y/2,.003*y**3,K*K
     wd,ed = hom[:2]

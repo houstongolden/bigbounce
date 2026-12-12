@@ -95,3 +95,20 @@ In particular the shift advection contributes −ξZ/2. For h = P_* / volume and
 Run `python entry_geometry.py` in the same environment. The [test](entry_geometry.py) extracts the harmonics directly on a 41-point spatial grid and a 24-point complex σ contour, tests the slopes, and compares direct DOP853 integrations against Radau basis transport. [Replay output](entry-geometry.txt). Both methods share the reduced equations.
 
 The two trials show why the area condition alone is insufficient even when the remaining input is specified by a local scalar. Neither condition is derived from a contracting exterior. An exterior matching calculation could select different data or exclude both trials. The opposite signs concern a correction to the normalized optimum, with no inference about the sign of a finite-amplitude observable.
+
+## How much earlier can the same contracting branch prepare the state?
+
+Extending the manuscript equations backward from φ = −0.16 gives a **turnaround** near φ = −0.35600042. Here the mean Hubble rate crosses from positive to negative in forward time and its proper-time derivative is negative. This is distinct from the later bounce at φ = 0. Over the added contracting interval the mean log scale factor falls by only 0.007671. The fundamental mode accumulates ∫√F k exp(−log a∥) dt ≈ 0.01491 radians of integrated gradient frequency. This diagnostic omits friction and pump terms. It gives no evidence for a long oscillatory preparation on this segment. In particular, a large ratio of frequency to |H| near H = 0 would by itself be misleading.
+
+The [extension](contraction.py) integrates the background anew from the original boundary and locates the same event in both field and proper time. Only the background is followed beyond the turnaround to bracket it. The lower 14 components of the rounded witness are transported backward to each trial slice. There we impose the two area-based prescriptions above, zero the order-four second harmonic pair, then evolve forward and check recovery of all 14 lower components. The original synchronized clock still starts at −0.16. The forward fourth-order data at that slice feed the same linear response calculation as before.
+
+| Preparation φ | Kinetic condition, m′(0) | Expansion condition, m′(0) |
+|---|---:|---:|
+| −0.16 | −1.00011 × 10⁻⁶ | +4.25346 × 10⁻⁶ |
+| −0.20 | −2.28009 × 10⁻⁶ | +4.16382 × 10⁻⁶ |
+| −0.30 | −1.01273 × 10⁻⁵ | +3.88542 × 10⁻⁶ |
+| Turnaround | −3.15080 × 10⁻⁵ | +3.69430 × 10⁻⁶ |
+
+Run `python contraction.py refined` for the [seven-slice replay](contraction.txt). DOP853 and Radau agree within the scripted tolerances. On 501 samples the maximum absolute Friedmann residual divided by 3H² + |ρ| + 3s² was below 4.9 × 10⁻⁸. As a sensitivity check, solving the constraint for the entry field velocity shifted it by −6.82 × 10⁻¹⁵ on the extension only, reducing the sampled residual below 4.8 × 10⁻¹³ and preserving the signs. The original interior calculation stays fixed in this check.
+
+This is a conditional continuation of the same profiles beyond the manuscript domain. It tests a fixed lower-order trajectory with different fourth-order preparations. It neither generates that trajectory from an independent past state nor establishes stability, a physical exterior, a vacuum prescription or a sign theorem between the sampled slices.
